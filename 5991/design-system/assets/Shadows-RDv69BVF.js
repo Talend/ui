@@ -1,0 +1,4 @@
+import{j as o}from"./index-hxan1sCQ.js";import{u as e,M as a}from"./blocks-0OorjXM_.js";import{t as i}from"./TalendDesignTokens-JgHEBmOa.js";import"./iframe-BIMX3dSs.js";import{D as m}from"./Dialog-Ck1MbFo-.js";import"./index-DtD8huFc.js";import"./useCopyToClipboard-DHQb3RKe.js";import{T as c}from"./TokenValue-zKCG317_.js";import"./index-CvHKqL8n.js";import"./preload-helper-PPVm8Dsz.js";import"./dictionary-CKKJDmnH.js";function r(t){const n={h1:"h1",...e(),...t.components};return o.jsxs(o.Fragment,{children:[o.jsx(a,{title:"Design Tokens/Shadows"}),`
+`,o.jsx(n.h1,{id:"shadows",children:"Shadows"}),`
+`,o.jsx(m,{}),`
+`,o.jsx(c,{style:s=>({backgroundColor:i.coralColorAccentBackground,boxShadow:s.value}),type:"shadow",sortOnValue:!0})]})}function k(t={}){const{wrapper:n}={...e(),...t.components};return n?o.jsx(n,{...t,children:o.jsx(r,{...t})}):r(t)}export{k as default};

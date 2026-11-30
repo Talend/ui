@@ -1,0 +1,4 @@
+import{j as t}from"./index-hxan1sCQ.js";import{u as e,M as i}from"./blocks-0OorjXM_.js";import"./iframe-BIMX3dSs.js";import{D as a}from"./Dialog-Ck1MbFo-.js";import"./index-DtD8huFc.js";import"./useCopyToClipboard-DHQb3RKe.js";import"./TalendDesignTokens-JgHEBmOa.js";import{T as c}from"./TokenValue-zKCG317_.js";import"./index-CvHKqL8n.js";import"./preload-helper-PPVm8Dsz.js";import"./dictionary-CKKJDmnH.js";function r(o){const n={h1:"h1",...e(),...o.components};return t.jsxs(t.Fragment,{children:[t.jsx(i,{title:"Design Tokens/Colors"}),`
+`,t.jsx(n.h1,{id:"colors",children:"Colors"}),`
+`,t.jsx(a,{}),`
+`,t.jsx(c,{style:s=>({backgroundColor:s.value}),type:"color",category:"neutral",categories:["neutral","accent","info","success","warning","beta","charts","illustration","assistive","branding"]})]})}function D(o={}){const{wrapper:n}={...e(),...o.components};return n?t.jsx(n,{...o,children:t.jsx(r,{...o})}):r(o)}export{D as default};
