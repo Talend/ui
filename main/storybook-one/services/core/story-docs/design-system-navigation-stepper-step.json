@@ -1,0 +1,37 @@
+{
+  "components": {
+    "design-system-navigation-stepper-step": {
+      "id": "design-system-navigation-stepper-step",
+      "name": "Stepper.Step",
+      "path": "../design-system/src/stories/navigation/Stepper.Step.stories.tsx",
+      "import": "import { StackVertical, Stepper } from '@talend/design-system';",
+      "stories": {
+        "design-system-navigation-stepper-step--default": {
+          "id": "design-system-navigation-stepper-step--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n\t<StackVertical gap=\"M\" justify=\"stretch\" align=\"stretch\">\n\t\t<Stepper.Step.Skeleton />\n\t\t<Stepper.Step.Validated data-index={1} title=\"Lorem Ipsum\" />\n\t\t<Stepper.Step.InProgress data-index={2} title=\"Lorem Ipsum\" />\n\t\t<Stepper.Step.Enabled data-index={3} title=\"Lorem Ipsum\" />\n\t\t<Stepper.Step.Disabled data-index={3} title=\"Lorem Ipsum\" />\n\t\t<Stepper.Step.Disabled tooltip=\"Here is why\" data-index={3} title=\"Lorem Ipsum\" />\n\t</StackVertical>\n);",
+          "template": [
+            "const Default = () => (\n\t<StackVertical gap=\"M\" justify=\"stretch\" align=\"stretch\">\n\t\t<Stepper.Step.Skeleton />\n\t\t<Stepper.Step.Validated data-index={1} title=\"Lorem Ipsum\" />\n\t\t<Stepper.Step.InProgress data-index={2} title=\"Lorem Ipsum\" />\n\t\t<Stepper.Step.Enabled data-index={3} title=\"Lorem Ipsum\" />\n\t\t<Stepper.Step.Disabled data-index={3} title=\"Lorem Ipsum\" />\n\t\t<Stepper.Step.Disabled tooltip=\"Here is why\" data-index={3} title=\"Lorem Ipsum\" />\n\t</StackVertical>\n);"
+          ]
+        },
+        "design-system-navigation-stepper-step--overflow": {
+          "id": "design-system-navigation-stepper-step--overflow",
+          "name": "Overflow",
+          "snippet": "const Overflow = () => (\n\t<StackVertical gap=\"M\" justify=\"stretch\" align=\"stretch\">\n\t\t<Stepper.Step.Validated data-index={1} title=\"Lorem Ipsum dolor sit amet non consectetur\" />\n\t\t<Stepper.Step.InProgress data-index={2} title=\"Lorem Ipsum dolor sit amet non consectetur\" />\n\t\t<Stepper.Step.Enabled data-index={3} title=\"Lorem Ipsum dolor sit amet non consectetur\" />\n\t\t<Stepper.Step.Disabled data-index={3} title=\"Lorem Ipsum dolor sit amet non consectetur\" />\n\t\t<Stepper.Step.Disabled\n\t\t\ttooltip=\"Here is why\"\n\t\t\tdata-index={3}\n\t\t\ttitle=\"Lorem Ipsum dolor sit amet non consectetur\"\n\t\t/>\n\t</StackVertical>\n);",
+          "template": [
+            "const Overflow = () => (\n\t<StackVertical gap=\"M\" justify=\"stretch\" align=\"stretch\">\n\t\t<Stepper.Step.Validated data-index={1} title=\"Lorem Ipsum dolor sit amet non consectetur\" />\n\t\t<Stepper.Step.InProgress data-index={2} title=\"Lorem Ipsum dolor sit amet non consectetur\" />\n\t\t<Stepper.Step.Enabled data-index={3} title=\"Lorem Ipsum dolor sit amet non consectetur\" />\n\t\t<Stepper.Step.Disabled data-index={3} title=\"Lorem Ipsum dolor sit amet non consectetur\" />\n\t\t<Stepper.Step.Disabled\n\t\t\ttooltip=\"Here is why\"\n\t\t\tdata-index={3}\n\t\t\ttitle=\"Lorem Ipsum dolor sit amet non consectetur\"\n\t\t/>\n\t</StackVertical>\n);"
+          ]
+        },
+        "design-system-navigation-stepper-step--usage": {
+          "id": "design-system-navigation-stepper-step--usage",
+          "name": "Usage",
+          "snippet": "const Usage = ({ variant, index, ...props }: any) => {\n\tconst StepComponent = Stepper.Step[variant];\n\tStepComponent.displayName = `Step.${variant}`;\n\treturn <StepComponent data-index={index} {...props} />;\n};",
+          "template": [
+            "const Usage = ({ variant, index, ...props }: any) => {\n\tconst StepComponent = Stepper.Step[variant];\n\tStepComponent.displayName = `Step.${variant}`;\n\treturn <StepComponent data-index={index} {...props} />;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

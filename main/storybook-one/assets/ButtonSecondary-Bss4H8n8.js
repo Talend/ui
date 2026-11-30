@@ -1,0 +1,1 @@
+import{r as o,j as t,bU as e}from"./iframe-DwL_1sMb.js";const n="_secondary_17x8q_1",a={secondary:n};function c(r,s){return t.jsx(e,{...r,ref:s,className:a.secondary})}const y=o.forwardRef(c);export{y as B};

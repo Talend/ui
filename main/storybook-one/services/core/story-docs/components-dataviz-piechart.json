@@ -1,0 +1,61 @@
+{
+  "components": {
+    "components-dataviz-piechart": {
+      "id": "components-dataviz-piechart",
+      "name": "PieChart",
+      "path": "../components/src/PieChart/PieChart.stories.jsx",
+      "import": "import { ActionButton, PieChart } from '@talend/react-components';",
+      "stories": {
+        "components-dataviz-piechart--pie-chart-icon-default": {
+          "id": "components-dataviz-piechart--pie-chart-icon-default",
+          "name": "Pie Chart Icon Default",
+          "snippet": "const PieChartIconDefault = () => (\n\t<div>\n\t\t<p>Small :</p>\n\t\t<PieChart display=\"small\" model={pieChartData1} />\n\t\t<p>custom size</p>\n\t\t<PieChart size={25} model={pieChartData1} />\n\t\t<p>Medium :</p>\n\t\t<PieChart display=\"medium\" model={pieChartData1} />\n\t\t<p>Large : </p>\n\t\t<PieChart display=\"large\" model={pieChartData1} />\n\t\t<p>X-Large : </p>\n\t\t<PieChart display=\"xlarge\" model={pieChartData1} />\n\t\t<p>XX-Large : </p>\n\t\t<PieChart display=\"xxlarge\" model={pieChartData1} />\n\t\t<p>with other data :</p>\n\t\t<PieChart display=\"medium\" model={pieChartData2} />\n\t\t<p>without label :</p>\n\t\t<PieChart display=\"medium\" model={pieChartData2} hideLabel />\n\t\t<p>without label to 0% :</p>\n\t\t<PieChart display=\"medium\" model={pieChartData3} />\n\t\t<p>with tooltip :</p>\n\t\t<PieChart\n\t\t\tdisplay=\"medium\"\n\t\t\tmodel={pieChartData3}\n\t\t\ttooltip\n\t\t\tlabel=\"This is a tooltip\"\n\t\t\ttooltipPlacement=\"right\"\n\t\t/>\n\t</div>\n);",
+          "template": [
+            "const PieChartIconDefault = () => (\n\t<div>\n\t\t<p>Small :</p>\n\t\t<PieChart display=\"small\" model={pieChartData1} />\n\t\t<p>custom size</p>\n\t\t<PieChart size={25} model={pieChartData1} />\n\t\t<p>Medium :</p>\n\t\t<PieChart display=\"medium\" model={pieChartData1} />\n\t\t<p>Large : </p>\n\t\t<PieChart display=\"large\" model={pieChartData1} />\n\t\t<p>X-Large : </p>\n\t\t<PieChart display=\"xlarge\" model={pieChartData1} />\n\t\t<p>XX-Large : </p>\n\t\t<PieChart display=\"xxlarge\" model={pieChartData1} />\n\t\t<p>with other data :</p>\n\t\t<PieChart display=\"medium\" model={pieChartData2} />\n\t\t<p>without label :</p>\n\t\t<PieChart display=\"medium\" model={pieChartData2} hideLabel />\n\t\t<p>without label to 0% :</p>\n\t\t<PieChart display=\"medium\" model={pieChartData3} />\n\t\t<p>with tooltip :</p>\n\t\t<PieChart\n\t\t\tdisplay=\"medium\"\n\t\t\tmodel={pieChartData3}\n\t\t\ttooltip\n\t\t\tlabel=\"This is a tooltip\"\n\t\t\ttooltipPlacement=\"right\"\n\t\t/>\n\t</div>\n);"
+          ]
+        },
+        "components-dataviz-piechart--pie-charts-with-edge-values": {
+          "id": "components-dataviz-piechart--pie-charts-with-edge-values",
+          "name": "Pie Charts With Edge Values",
+          "snippet": "const PieChartsWithEdgeValues = () => {\n\tconst pieChartDataEdge1 = [\n\t\t{\n\t\t\tcolor: 'rio-grande',\n\t\t\tpercentage: 99.2,\n\t\t},\n\t\t{\n\t\t\tcolor: 'chestnut-rose',\n\t\t\tpercentage: 0.8,\n\t\t},\n\t];\n\n\treturn (\n\t\t<div>\n\t\t\t<p> Greater than 99% :</p>\n\t\t\t<PieChart display=\"medium\" model={pieChartDataEdge1} />\n\t\t\t<p> Less than 1% :</p>\n\t\t\t<PieChart display=\"medium\" model={pieChartDataEdge1} labelIndex={1} />\n\t\t</div>\n\t);\n};",
+          "template": [
+            "const PieChartsWithEdgeValues = () => {\n\tconst pieChartDataEdge1 = [\n\t\t{\n\t\t\tcolor: 'rio-grande',\n\t\t\tpercentage: 99.2,\n\t\t},\n\t\t{\n\t\t\tcolor: 'chestnut-rose',\n\t\t\tpercentage: 0.8,\n\t\t},\n\t];\n\n\treturn (\n\t\t<div>\n\t\t\t<p> Greater than 99% :</p>\n\t\t\t<PieChart display=\"medium\" model={pieChartDataEdge1} />\n\t\t\t<p> Less than 1% :</p>\n\t\t\t<PieChart display=\"medium\" model={pieChartDataEdge1} labelIndex={1} />\n\t\t</div>\n\t);\n};"
+          ]
+        },
+        "components-dataviz-piechart--pie-chart-lot-of-sizes": {
+          "id": "components-dataviz-piechart--pie-chart-lot-of-sizes",
+          "name": "Pie Chart Lot Of Sizes",
+          "snippet": "const PieChartLotOfSizes = () => (\n\t<div>\n\t\t{sizes.map(size => (\n\t\t\t<div key={size}>\n\t\t\t\t<p>{size}px</p>\n\t\t\t\t<PieChart size={size} model={pieChartData1} />\n\t\t\t</div>\n\t\t))}\n\t</div>\n);",
+          "template": [
+            "const PieChartLotOfSizes = () => (\n\t<div>\n\t\t{sizes.map(size => (\n\t\t\t<div key={size}>\n\t\t\t\t<p>{size}px</p>\n\t\t\t\t<PieChart size={size} model={pieChartData1} />\n\t\t\t</div>\n\t\t))}\n\t</div>\n);"
+          ]
+        },
+        "components-dataviz-piechart--pie-chart-lot-of-loading": {
+          "id": "components-dataviz-piechart--pie-chart-lot-of-loading",
+          "name": "Pie Chart Lot Of Loading",
+          "snippet": "const PieChartLotOfLoading = () => (\n\t<div>\n\t\t<div>\n\t\t\t{sizes.map(size => (\n\t\t\t\t<div key={size}>\n\t\t\t\t\t<p>{size}px</p>\n\t\t\t\t\t<PieChart loading size={size} model={pieChartData1} />\n\t\t\t\t</div>\n\t\t\t))}\n\t\t</div>\n\t</div>\n);",
+          "template": [
+            "const PieChartLotOfLoading = () => (\n\t<div>\n\t\t<div>\n\t\t\t{sizes.map(size => (\n\t\t\t\t<div key={size}>\n\t\t\t\t\t<p>{size}px</p>\n\t\t\t\t\t<PieChart loading size={size} model={pieChartData1} />\n\t\t\t\t</div>\n\t\t\t))}\n\t\t</div>\n\t</div>\n);"
+          ]
+        },
+        "components-dataviz-piechart--pie-chart-button-default": {
+          "id": "components-dataviz-piechart--pie-chart-button-default",
+          "name": "Pie Chart Button Default",
+          "snippet": "const PieChartButtonDefault = () => (\n\t<div>\n\t\t<p>Small :</p>\n\t\t<PieChart display=\"small\" model={pieChartData1} onClick={onClick} />\n\t\t<p>custom size</p>\n\t\t<PieChart size={25} model={pieChartData1} onClick={onClick} />\n\t\t<p>Medium :</p>\n\t\t<PieChart display=\"medium\" model={pieChartData1} onClick={onClick} onMouseDown={onMouseDown} />\n\t\t<p>Large : </p>\n\t\t<PieChart display=\"large\" model={pieChartData1} onClick={onClick} />\n\t\t<p>with other data :</p>\n\t\t<PieChart display=\"medium\" model={pieChartData2} onClick={onClick} />\n\t\t<p>without label :</p>\n\t\t<PieChart display=\"medium\" model={pieChartData2} onClick={onClick} hideLabel />\n\t\t<p>without label to 0% :</p>\n\t\t<PieChart display=\"medium\" model={pieChartData3} onClick={onClick} />\n\t\t<p>with overlay component</p>\n\t\t<PieChart\n\t\t\tdisplay=\"medium\"\n\t\t\tlabelIndex={2}\n\t\t\tmodel={pieChartData2}\n\t\t\toverlayComponent={overlayComponent}\n\t\t\toverlayId=\"id-popover\"\n\t\t\tonClick={onClick}\n\t\t/>\n\t\t<p>with a tooltip</p>\n\t\t<PieChart\n\t\t\tdisplay=\"medium\"\n\t\t\tmodel={pieChartData2}\n\t\t\tlabel=\"this is a tooltip\"\n\t\t\ttooltip\n\t\t\ttooltipPlacement=\"right\"\n\t\t\tonClick={onClick}\n\t\t/>\n\t</div>\n);",
+          "template": [
+            "const PieChartButtonDefault = () => (\n\t<div>\n\t\t<p>Small :</p>\n\t\t<PieChart display=\"small\" model={pieChartData1} onClick={onClick} />\n\t\t<p>custom size</p>\n\t\t<PieChart size={25} model={pieChartData1} onClick={onClick} />\n\t\t<p>Medium :</p>\n\t\t<PieChart display=\"medium\" model={pieChartData1} onClick={onClick} onMouseDown={onMouseDown} />\n\t\t<p>Large : </p>\n\t\t<PieChart display=\"large\" model={pieChartData1} onClick={onClick} />\n\t\t<p>with other data :</p>\n\t\t<PieChart display=\"medium\" model={pieChartData2} onClick={onClick} />\n\t\t<p>without label :</p>\n\t\t<PieChart display=\"medium\" model={pieChartData2} onClick={onClick} hideLabel />\n\t\t<p>without label to 0% :</p>\n\t\t<PieChart display=\"medium\" model={pieChartData3} onClick={onClick} />\n\t\t<p>with overlay component</p>\n\t\t<PieChart\n\t\t\tdisplay=\"medium\"\n\t\t\tlabelIndex={2}\n\t\t\tmodel={pieChartData2}\n\t\t\toverlayComponent={overlayComponent}\n\t\t\toverlayId=\"id-popover\"\n\t\t\tonClick={onClick}\n\t\t/>\n\t\t<p>with a tooltip</p>\n\t\t<PieChart\n\t\t\tdisplay=\"medium\"\n\t\t\tmodel={pieChartData2}\n\t\t\tlabel=\"this is a tooltip\"\n\t\t\ttooltip\n\t\t\ttooltipPlacement=\"right\"\n\t\t\tonClick={onClick}\n\t\t/>\n\t</div>\n);"
+          ]
+        },
+        "components-dataviz-piechart--loading-state": {
+          "id": "components-dataviz-piechart--loading-state",
+          "name": "Loading State",
+          "snippet": "const LoadingState = () => {\n\tclass WithLayout extends Component {\n\t\tconstructor() {\n\t\t\tsuper();\n\t\t\tthis.changeState = this.changeState.bind(this);\n\t\t\tthis.state = { loading: true };\n\t\t}\n\n\t\tchangeState() {\n\t\t\tthis.setState(prevState => ({\n\t\t\t\tloading: !prevState.loading,\n\t\t\t}));\n\t\t}\n\n\t\trender() {\n\t\t\treturn (\n\t\t\t\t<div>\n\t\t\t\t\t<ActionButton label=\"changestatus\" onClick={this.changeState} />\n\t\t\t\t\t<p>Small :</p>\n\t\t\t\t\t<PieChart display=\"small\" model={pieChartData1} loading={this.state.loading} />\n\t\t\t\t\t<p>Medium :</p>\n\t\t\t\t\t<PieChart display=\"medium\" model={pieChartData1} loading={this.state.loading} />\n\t\t\t\t\t<p>Large :</p>\n\t\t\t\t\t<PieChart display=\"large\" model={pieChartData1} loading={this.state.loading} />\n\t\t\t\t\t<p>Small without label:</p>\n\t\t\t\t\t<PieChart display=\"small\" hideLabel model={pieChartData1} loading={this.state.loading} />\n\t\t\t\t\t<p>Medium without label:</p>\n\t\t\t\t\t<PieChart display=\"medium\" hideLabel model={pieChartData1} loading={this.state.loading} />\n\t\t\t\t\t<p>Large without label:</p>\n\t\t\t\t\t<PieChart display=\"large\" hideLabel model={pieChartData1} loading={this.state.loading} />\n\t\t\t\t\t<p>after large</p>\n\t\t\t\t</div>\n\t\t\t);\n\t\t}\n\t}\n\treturn <WithLayout />;\n};",
+          "template": [
+            "const LoadingState = () => {\n\tclass WithLayout extends Component {\n\t\tconstructor() {\n\t\t\tsuper();\n\t\t\tthis.changeState = this.changeState.bind(this);\n\t\t\tthis.state = { loading: true };\n\t\t}\n\n\t\tchangeState() {\n\t\t\tthis.setState(prevState => ({\n\t\t\t\tloading: !prevState.loading,\n\t\t\t}));\n\t\t}\n\n\t\trender() {\n\t\t\treturn (\n\t\t\t\t<div>\n\t\t\t\t\t<ActionButton label=\"changestatus\" onClick={this.changeState} />\n\t\t\t\t\t<p>Small :</p>\n\t\t\t\t\t<PieChart display=\"small\" model={pieChartData1} loading={this.state.loading} />\n\t\t\t\t\t<p>Medium :</p>\n\t\t\t\t\t<PieChart display=\"medium\" model={pieChartData1} loading={this.state.loading} />\n\t\t\t\t\t<p>Large :</p>\n\t\t\t\t\t<PieChart display=\"large\" model={pieChartData1} loading={this.state.loading} />\n\t\t\t\t\t<p>Small without label:</p>\n\t\t\t\t\t<PieChart display=\"small\" hideLabel model={pieChartData1} loading={this.state.loading} />\n\t\t\t\t\t<p>Medium without label:</p>\n\t\t\t\t\t<PieChart display=\"medium\" hideLabel model={pieChartData1} loading={this.state.loading} />\n\t\t\t\t\t<p>Large without label:</p>\n\t\t\t\t\t<PieChart display=\"large\" hideLabel model={pieChartData1} loading={this.state.loading} />\n\t\t\t\t\t<p>after large</p>\n\t\t\t\t</div>\n\t\t\t);\n\t\t}\n\t}\n\treturn <WithLayout />;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
