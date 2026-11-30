@@ -79,4 +79,25 @@ describe('IconsProvider injectIcon', () => {
 		expect(icon.querySelector('path[d="M9 9"]')).not.toBeInTheDocument();
 		expect(IconsProvider.getCurrentIconIds()).toEqual(['talend-trash']);
 	});
+
+	it('should share the icons registry across module instances', async () => {
+		global.self.fetch = vi.fn().mockResolvedValue({
+			status: 200,
+			ok: true,
+			text: () =>
+				Promise.resolve(
+					'<svg xmlns="http://www.w3.org/2000/svg"><symbol id="shared-icon"><path d="M7 7"/></symbol></svg>',
+				),
+		});
+		render(<IconsProvider bundles={['shared-bundle.svg']} />);
+		await waitFor(() => expect(IconsProvider.getCurrentIconIds()).toContain('shared-icon'));
+
+		vi.resetModules();
+		const other = await import('./IconsProvider');
+		expect(other.IconsProvider).not.toBe(IconsProvider);
+
+		const target = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+		other.IconsProvider.injectIcon('shared-icon', target);
+		expect(target.querySelector('path[d="M7 7"]')).not.toBeNull();
+	});
 });
