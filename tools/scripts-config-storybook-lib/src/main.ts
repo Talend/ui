@@ -117,7 +117,6 @@ export async function createMainConfig(options: MainConfigOptions = {}): Promise
 			},
 		},
 		typescript: {
-			reactDocgen: false,
 			check: false,
 		},
 		core: {

@@ -118,11 +118,15 @@ export function createPreviewConfig(options: PreviewConfigOptions): Preview {
 	}
 
 	const defaultPreview: Preview = {
+		initialGlobals: {
+			bootstrapTheme: 'true',
+			theme: 'light',
+			locale: 'en',
+		},
 		globalTypes: {
 			bootstrapTheme: {
 				name: 'Bootstrap theme',
 				description: 'Activate bootstrap theme',
-				defaultValue: 'true',
 				toolbar: {
 					icon: 'beaker',
 					items: [
@@ -135,7 +139,6 @@ export function createPreviewConfig(options: PreviewConfigOptions): Preview {
 			theme: {
 				name: 'Theme',
 				description: 'Choose a theme to apply to the design system',
-				defaultValue: 'light',
 				toolbar: {
 					icon: 'paintbrush',
 					items: [
@@ -148,7 +151,6 @@ export function createPreviewConfig(options: PreviewConfigOptions): Preview {
 			},
 			locale: {
 				name: 'Locale',
-				defaultValue: 'en',
 				toolbar: {
 					icon: 'globe',
 					items: [

@@ -36,7 +36,6 @@ export default {
 		},
 	},
 	typescript: {
-		reactDocgen: false,
 		check: false,
 	},
 };

@@ -21,7 +21,6 @@ const config: StorybookConfig = {
 		},
 	},
 	typescript: {
-		reactDocgen: false,
 		check: false,
 	},
 };

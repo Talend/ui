@@ -15,8 +15,11 @@
 [devdependencies-image]: https://david-dm.org/Talend/ui/dev-status.svg?path=packages/storybook-cmf
 [devdependencies-url]: https://david-dm.org/Talend/ui?path=packages/storybook-cmf&type=dev
 
-
 This addon let you create a storybook for [react-cmf](https://github.com/Talend/ui).
+
+## Storybook compatibility
+
+This package declares Storybook `11.0.0-rc.1` as a peer dependency. Consumers must use Storybook 11 with this release; Storybook 10 applications are not compatible.
 
 For example please look at [react-cmf-bootstrap](https://github.com/Talend/react-cmf-bootstrap)
 
