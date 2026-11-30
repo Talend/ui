@@ -1,0 +1,18 @@
+{
+  "components": {
+    "navigation-breadcrumbs": {
+      "id": "navigation-breadcrumbs",
+      "name": "navigation-breadcrumbs",
+      "docs": {
+        "navigation-breadcrumbs--docs": {
+          "id": "navigation-breadcrumbs--docs",
+          "name": "Docs",
+          "path": "../design-system/src/stories/navigation/Breadcrumbs.mdx",
+          "title": "Navigation/Breadcrumbs",
+          "content": "import { Canvas, Meta } from '@storybook/addon-docs/blocks';\n\nimport * as Stories from './Breadcrumbs.stories';\nimport { Status } from '../Status.block';\n\n<Meta of={Stories} />\n<Status id=\"breadcrumbs\" />\n\n# Breadcrumbs\n\nBreadcrumbs are navigation elements providing comprehensive context to users.\n\nIt helps them locate the current page within a larger workflow.\n\n## Style\n\n<Canvas of={Stories.Basic} />\n\n### Variations\n\nBreadcrumbs cannot display more than 4 items without collapsing the \"crumbs\" somewhat. Here's how it behaves above 4 links.\n\n<Canvas height=\"15rem\" story={Stories.Advanced} />\n\n## States\n\n### Overflow\n\nThe individual items of a `Breadcrumbs` component have a max-width of 320px.\n\nIf they do not have enough space to spread that wide, the text-overflow sets in as needed:\n\n<Canvas of={Stories.FullWidth} />\n\n## Interactions\n\n## Content\n\n## Usage\n\n### With Router Links\n\n`Breadcrumb` uses `Link` components in the background. You can use a subset of `Link`'s props, including `as`.\n\nThis enables third-party router links to be used in a breadcrumb.\n\n<Canvas of={Stories.Usage} />\n\n## Accessibility\n\nBreadcrumbs have:\n\n- `aria-label=\"breadcrumb\"` on their outer `nav` DOM element\n- `aria-current=\"page\"` on the last link it shows\n- The button triggering the dropdown for collapsed links has screen-ready specific text: `Display collapsed links`\n- The dropdown with the collapsed links has `aria-label=\"Collapsed links\"`\n\n[Learn more here.](https://www.w3.org/TR/wai-aria-practices/examples/breadcrumb/index.html)\n",
+          "summary": "# Breadcrumbs Breadcrumbs are navigation elements providing comprehensive context to users..."
+        }
+      }
+    }
+  }
+}

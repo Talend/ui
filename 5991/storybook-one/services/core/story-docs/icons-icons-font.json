@@ -1,0 +1,36 @@
+{
+  "components": {
+    "icons-icons-font": {
+      "id": "icons-icons-font",
+      "name": "I",
+      "path": "../icons/stories/IconsFont.stories.tsx",
+      "import": "import { I } from '@talend/icons';",
+      "stories": {
+        "icons-icons-font--usage": {
+          "id": "icons-icons-font--usage",
+          "name": "Usage",
+          "snippet": "const Usage = () => <I className=\"icon icon-box\" />;",
+          "template": [
+            "const Usage = () => <I",
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": " className=\"icon icon-box\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

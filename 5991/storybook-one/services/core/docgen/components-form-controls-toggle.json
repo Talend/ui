@@ -1,0 +1,40 @@
+{
+  "components": {
+    "components-form-controls-toggle": {
+      "id": "components-form-controls-toggle",
+      "name": "Toggle",
+      "path": "../components/src/Toggle/Toggle.stories.jsx",
+      "jsDocTags": {
+        "param": [
+          "id : the id to be used for htmlFor and maybe QA",
+          "label : a status label to be shown near toggle",
+          "className : className to be added to root div",
+          "props : all props passed down to the input\n\nRequired: [ id, onChange ]\nDefaults: { checked: false, disabled: false, label: '', className: '' }"
+        ],
+        "return": [
+          "XML(JSX) React pure component"
+        ]
+      },
+      "description": "The Toggle component is basically a fancy checkbox.\nProperties:",
+      "reactComponentMeta": {
+        "displayName": "Toggle",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/components/src/Toggle/Toggle.component.jsx",
+        "description": "The Toggle component is basically a fancy checkbox.\nProperties:",
+        "jsDocTags": {
+          "param": [
+            "id : the id to be used for htmlFor and maybe QA",
+            "label : a status label to be shown near toggle",
+            "className : className to be added to root div",
+            "props : all props passed down to the input\n\nRequired: [ id, onChange ]\nDefaults: { checked: false, disabled: false, label: '', className: '' }"
+          ],
+          "return": [
+            "XML(JSX) React pure component"
+          ]
+        },
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

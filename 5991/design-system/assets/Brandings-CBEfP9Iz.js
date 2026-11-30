@@ -1,4 +1,0 @@
-import{j as n}from"./index-hxan1sCQ.js";import{u as e,M as a}from"./blocks-0OorjXM_.js";import{t as s}from"./TalendDesignTokens-JgHEBmOa.js";import"./iframe-BIMX3dSs.js";import{D as m}from"./Dialog-Ck1MbFo-.js";import"./index-DtD8huFc.js";import"./useCopyToClipboard-DHQb3RKe.js";import{T as c}from"./TokenValue-zKCG317_.js";import"./index-CvHKqL8n.js";import"./preload-helper-PPVm8Dsz.js";import"./dictionary-CKKJDmnH.js";function r(o){const t={h1:"h1",...e(),...o.components};return n.jsxs(n.Fragment,{children:[n.jsx(a,{title:"Design Tokens/Branding"}),`
-`,n.jsx(t.h1,{id:"branding",children:"Branding"}),`
-`,n.jsx(m,{}),`
-`,n.jsx(c,{style:i=>({backgroundColor:s.coralColorNeutralBackgroundMedium,backgroundImage:i.value,backgroundRepeat:"no-repeat",backgroundPosition:"center"}),type:"branding"})]})}function h(o={}){const{wrapper:t}={...e(),...o.components};return t?n.jsx(t,{...o,children:n.jsx(r,{...o})}):r(o)}export{h as default};

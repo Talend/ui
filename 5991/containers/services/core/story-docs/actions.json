@@ -1,0 +1,21 @@
+{
+  "components": {
+    "actions": {
+      "id": "actions",
+      "name": "Actions",
+      "path": "./src/Actions/Actions.stories.jsx",
+      "import": "import { Actions } from '@talend/react-containers';",
+      "stories": {
+        "actions--default": {
+          "id": "actions--default",
+          "name": "Default",
+          "snippet": "function Default() {\n\treturn (\n\t\t<div>\n\t\t\t<p>using action ids</p>\n\t\t\t<Actions actionIds={['menu:first', 'menu:second', 'menu:third']} />\n\t\t\t<p>Using pure component props</p>\n\t\t\t<Actions actions={infos} />\n\t\t\t<p>Using with items defined by id</p>\n\t\t\t<Actions actionIds={['menu:items-id']} />\n\t\t\t<p>Using with dynamics items by an expression</p>\n\t\t\t<Actions actionIds={['menu:items']} />\n\t\t</div>\n\t);\n}",
+          "template": [
+            "function Default() {\n\treturn (\n\t\t<div>\n\t\t\t<p>using action ids</p>\n\t\t\t<Actions actionIds={['menu:first', 'menu:second', 'menu:third']} />\n\t\t\t<p>Using pure component props</p>\n\t\t\t<Actions actions={infos} />\n\t\t\t<p>Using with items defined by id</p>\n\t\t\t<Actions actionIds={['menu:items-id']} />\n\t\t\t<p>Using with dynamics items by an expression</p>\n\t\t\t<Actions actionIds={['menu:items']} />\n\t\t</div>\n\t);\n}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
