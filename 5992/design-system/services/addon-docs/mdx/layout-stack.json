@@ -1,0 +1,18 @@
+{
+  "components": {
+    "layout-stack": {
+      "id": "layout-stack",
+      "name": "layout-stack",
+      "docs": {
+        "layout-stack--docs": {
+          "id": "layout-stack--docs",
+          "name": "Docs",
+          "path": "../design-system/src/stories/layout/Stack.mdx",
+          "title": "Layout/Stack",
+          "content": "import { Canvas, Controls, Meta } from '@storybook/addon-docs/blocks';\n\nimport * as Stories from './Stack.stories';\nimport { Status } from '../Status.block';\n\n<Meta of={Stories} title=\"Layout/Stack\" />\n<Status id=\"stack\" />\n\n# Stack (aka \"Autolayout\")\n\n`StackVertical` and `StackHorizontal` are opinionated layout components. They serve has wrappers for most layout needs that would otherwise require manual CSS.\n\n`Stacks` limit margin and padding options to design tokens, rather than allowing arbitrary values.\n\nIt is built around a `StrackPrimitive` private component for composition.\n\n## Style\n\nNA\n\n## States\n\nNA\n\n## Interactions\n\nNA\n\n## Content\n\n`StackVertical` and `StackHorizontal` accept any children as long as they are valid React children types.\n\nIf you need to override the positional behavior of a child element, use the `StackItem` component:\n\n```tsx\n<StackVertical gap=\"XS\" as=\"ul\">\n\t<li>List entry</li>\n\t<StackItem as=\"li\" align=\"center\" grow>\n\t\tList entry 2\n\t</StackItem>\n\t<li>List entry 3</li>\n</StackVertical>\n```\n\n## Usage\n\nSimply import the appropriate Stack and start composing your layout.\n\n```tsx\nimport { Button, StackHorizontal } from '../../';\n\nfunction myComponent() {\n\treturn (\n\t\t<StackHorizontal padding=\"S\" gap=\"S\" align=\"start\" justify=\"start\">\n\t\t\t<p>\n\t\t\t\tLorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut\n\t\t\t\tlabore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco\n\t\t\t\tlaboris nisi ut aliquip ex ea commodo consequat.\n\t\t\t</p>\n\t\t\t<Button.Primary onClick={clickHandler}>Click here</Button.Primary>\n\t\t</StackHorizontal>\n\t);\n}\n```\n\n### Simple StackHorizontal\n\n<Canvas of={Stories.TestHorizontal} />\n<Controls of={Stories.TestHorizontal} />\n\n### Simple StackHorizontal with complex spacing\n\nSpacing can also be set as an object `{ x: SizeToken, y: SizeToken }` or `{top: SizeToken, left: SizeToken, right: SizeToken, bottom: SizeToken}` like this:\n\n<Canvas of={Stories.TestHorizontalWithExplicitSpacing} />\n<Controls of={Stories.TestHorizontalWithExplicitSpacing} />\n\nYou do need to set all the values for each of these objects when using them.\n\n### Simple StackVertical\n\n<Canvas of={Stories.TestVertical} />\n<Controls of={Stories.TestVertical} />\n\n### Nesting Stacks to compose a layout\n\n<Canvas of={Stories.StackNesting} />\n\n### Using StackItem\n\n<Canvas of={Stories.StackWithStackItem} />\n<Controls of={Stories.StackWithStackItem} />\n\n## Accessibility\n",
+          "summary": "# Stack (aka \"Autolayout\") `StackVertical` and `StackHorizontal` are opinionated layout co..."
+        }
+      }
+    }
+  }
+}

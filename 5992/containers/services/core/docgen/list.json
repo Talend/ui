@@ -1,0 +1,19 @@
+{
+  "components": {
+    "list": {
+      "id": "list",
+      "name": "List",
+      "path": "./src/List/List.stories.jsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "List",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/containers/src/List/index.js",
+        "description": "",
+        "jsDocTags": {},
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

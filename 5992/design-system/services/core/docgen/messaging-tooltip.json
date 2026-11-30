@@ -1,0 +1,210 @@
+{
+  "components": {
+    "messaging-tooltip": {
+      "id": "messaging-tooltip",
+      "name": "Tooltip",
+      "path": "../design-system/src/stories/messaging/Tooltip.stories.tsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Tooltip",
+        "exportName": "Tooltip",
+        "filePath": "/home/runner/work/ui/ui/packages/design-system/src/index.ts",
+        "description": "",
+        "jsDocTags": {},
+        "props": {
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "../design-system/src/components/Tooltip/Tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Tooltip/Tooltip.tsx"
+              }
+            ]
+          },
+          "placement": {
+            "name": "placement",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"top-start\" | \"top\" | \"top-end\" | \"right-start\" | \"right\" | \"right-end\" | \"bottom-end\" | \"bottom\" | \"bottom-start\" | \"left-end\" | \"left\" | \"left-start\"",
+              "value": [
+                {
+                  "value": "\"top-start\""
+                },
+                {
+                  "value": "\"top\""
+                },
+                {
+                  "value": "\"top-end\""
+                },
+                {
+                  "value": "\"right-start\""
+                },
+                {
+                  "value": "\"right\""
+                },
+                {
+                  "value": "\"right-end\""
+                },
+                {
+                  "value": "\"bottom-end\""
+                },
+                {
+                  "value": "\"bottom\""
+                },
+                {
+                  "value": "\"bottom-start\""
+                },
+                {
+                  "value": "\"left-end\""
+                },
+                {
+                  "value": "\"left\""
+                },
+                {
+                  "value": "\"left-start\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'top'"
+            },
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "../design-system/src/components/Tooltip/Tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Tooltip/Tooltip.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "../design-system/src/components/Tooltip/Tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Tooltip/Tooltip.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ChildOrGenerator<ReactElement<any, string | JSXElementConstructor<any>>, TooltipChildrenFnProps, any>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "../design-system/src/components/Tooltip/Tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Tooltip/Tooltip.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "placement": {
+          "name": "placement",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"top-start\" | \"top\" | \"top-end\" | \"right-start\" | \"right\" | \"right-end\" | \"bottom-end\" | \"bottom\" | \"bottom-start\" | \"left-end\" | \"left\" | \"left-start\"",
+            "name": "enum",
+            "value": [
+              "top-start",
+              "top",
+              "top-end",
+              "right-start",
+              "right",
+              "right-end",
+              "bottom-end",
+              "bottom",
+              "bottom-start",
+              "left-end",
+              "left",
+              "left-start"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"top-start\" | \"top\" | \"top-end\" | \"right-start\" | \"right\" | \"right-end\" | \"bottom-end\" | \"bottom\" | \"bottom-start\" | \"left-end\" | \"left\" | \"left-start\""
+            },
+            "defaultValue": {
+              "summary": "'top'"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ChildOrGenerator<ReactElement<any, string | JSXElementConstructor<any>>, TooltipChildrenFnProps, any>"
+          },
+          "table": {
+            "type": {
+              "summary": "ChildOrGenerator<ReactElement<any, string | JSXElementConstructor<any>>, TooltipChildrenFnProps, any>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "components": {
+    "slider": {
+      "id": "slider",
+      "name": "Slider",
+      "path": "./src/Slider/Slider.stories.jsx",
+      "import": "import { Slider } from '@talend/react-containers';",
+      "stories": {
+        "slider--default": {
+          "id": "slider--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n\t<div style={{ padding: '0 0.75rem' }}>\n\t\t<div style={delimiterStyle}>\n\t\t\t<p style={paragraphStyle}>default</p>\n\t\t\t<Slider id=\"slider1\" initialState={initialState} />\n\t\t</div>\n\t\t<div style={delimiterStyle}>\n\t\t\t<p style={paragraphStyle}>with some icons</p>\n\t\t\t<Slider id=\"slider2\" captionIcons={icons} initialState={nullState} />\n\t\t</div>\n\t\t<div style={delimiterStyle}>\n\t\t\t<p style={paragraphStyle}>with some actions icons</p>\n\t\t\t<Slider id=\"slider3\" captionActions={actions} initialState={initialState} />\n\t\t</div>\n\t\t<div style={delimiterStyle}>\n\t\t\t<p style={paragraphStyle}>with step number</p>\n\t\t\t<Slider\n\t\t\t\tid=\"slider4\"\n\t\t\t\tinitialState={initialState}\n\t\t\t\tcaptionsFormat={functionToFormat}\n\t\t\t\tcaptionTextStepNumber={5}\n\t\t\t/>\n\t\t</div>\n\t</div>\n);",
+          "template": [
+            "const Default = () => (\n\t<div style={{ padding: '0 0.75rem' }}>\n\t\t<div style={delimiterStyle}>\n\t\t\t<p style={paragraphStyle}>default</p>\n\t\t\t<Slider id=\"slider1\" initialState={initialState} />\n\t\t</div>\n\t\t<div style={delimiterStyle}>\n\t\t\t<p style={paragraphStyle}>with some icons</p>\n\t\t\t<Slider id=\"slider2\" captionIcons={icons} initialState={nullState} />\n\t\t</div>\n\t\t<div style={delimiterStyle}>\n\t\t\t<p style={paragraphStyle}>with some actions icons</p>\n\t\t\t<Slider id=\"slider3\" captionActions={actions} initialState={initialState} />\n\t\t</div>\n\t\t<div style={delimiterStyle}>\n\t\t\t<p style={paragraphStyle}>with step number</p>\n\t\t\t<Slider\n\t\t\t\tid=\"slider4\"\n\t\t\t\tinitialState={initialState}\n\t\t\t\tcaptionsFormat={functionToFormat}\n\t\t\t\tcaptionTextStepNumber={5}\n\t\t\t/>\n\t\t</div>\n\t</div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

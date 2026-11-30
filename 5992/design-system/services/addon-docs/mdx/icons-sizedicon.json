@@ -1,0 +1,18 @@
+{
+  "components": {
+    "icons-sizedicon": {
+      "id": "icons-sizedicon",
+      "name": "icons-sizedicon",
+      "docs": {
+        "icons-sizedicon--docs": {
+          "id": "icons-sizedicon--docs",
+          "name": "Docs",
+          "path": "../design-system/src/stories/icons/SizedIcon.mdx",
+          "title": "Icons/SizedIcon",
+          "content": "import { Canvas, Controls, Meta } from '@storybook/addon-docs/blocks';\n\nimport * as Stories from './SizedIcon.stories';\nimport { Status } from '../Status.block';\n\n<Meta of={Stories} />\n<Status id=\"sizedIcon\" />\n\n# SizedIcon\n\nThis component serves every icon in the Icon Library.\n\nIt follows the same ruleset: an icon is defined by its size first, its name second.\n\n## Style\n\nAll of those icons are styles through `currentColor`: they will take on the color of the parent's `color` CSS attribute.\n\nThe expected tokens for icons are the `coral-color-[semantic]-text` or `coral-color-[semantic]-icon` ones.\n\nYou may need to wrap your icon with a `span` node to target it specifically.\n\n### Variations\n\n#### Size XS\n\n<Canvas of={Stories.IconXS} />\n<Controls of={Stories.IconXS} />\n\n#### Size S\n\n<Canvas of={Stories.IconS} />\n<Controls of={Stories.IconS} />\n\n#### Size M\n\n<Canvas of={Stories.IconM} />\n<Controls of={Stories.IconM} />\n\n#### Size L\n\n<Canvas of={Stories.IconL} />\n<Controls of={Stories.IconL} />\n\n## States\n\nNA\n\n## Interactions\n\nNA\n\n## Content\n\nNA\n\n## Usage\n\nIcons are illustrative elements, not interactive. If you need a clickable icon, check out [the ButtonIcon docs here.](/docs/clickable-buttonicon--docs)\n\n## Accessibility\n\nIcons sport the `aria-hidden` attribute. As purely illustrative elements, they must not have contextual value.\n",
+          "summary": "# SizedIcon This component serves every icon in the Icon Library. It follows the same rule..."
+        }
+      }
+    }
+  }
+}
