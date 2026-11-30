@@ -234,7 +234,7 @@ in your package.json
 +  "@storybook/react-vite": "11.0.0-rc.1",
 -  "@talend/scripts-config-storybook-lib": "^5.8.0",
 +  "@talend/scripts-config-storybook-lib": "^6.0.0",
-+  "storybook": "^10.1.11"
++  "storybook": "11.0.0-rc.1"
 }
 ```
 
