@@ -12,47 +12,30 @@ import style from './IconsProvider.module.css';
 
 const DEFAULT_BUNDLES = [allBundle, extraSmallBundle, smallBundle, mediumBundle, largeBundle];
 
-type Registry = {
-	FETCHING_BUNDLES: { [url: string]: Promise<Response> };
-	PROVIDER_ELEMENTS: Set<Element>;
-	BUNDLE_CONTAINERS: Set<Element>;
-};
+const FETCHING_BUNDLES: { [url: string]: Promise<Response> } = {};
 
 /**
  * Icon sources are tracked by reference and never matched by class or id in the document:
  * remote (user provided) content can carry any class or id, it must not be able to register
  * itself as an icon source.
- * The registry is shared through a global symbol so that several copies of this module
- * (duplicated package, lib vs src) see the same sources.
  */
-const REGISTRY_KEY = Symbol.for('@talend/design-system/IconsProvider');
-
-function getRegistry(): Registry {
-	const holder = globalThis as unknown as { [REGISTRY_KEY]?: Registry };
-	if (!holder[REGISTRY_KEY]) {
-		holder[REGISTRY_KEY] = {
-			FETCHING_BUNDLES: {},
-			PROVIDER_ELEMENTS: new Set<Element>(),
-			BUNDLE_CONTAINERS: new Set<Element>(),
-		};
-	}
-	return holder[REGISTRY_KEY] as Registry;
-}
+const PROVIDER_ELEMENTS = new Set<Element>();
+const BUNDLE_CONTAINERS = new Set<Element>();
 
 function getBundleContainers() {
-	getRegistry().BUNDLE_CONTAINERS.forEach(container => {
+	BUNDLE_CONTAINERS.forEach(container => {
 		if (!container.isConnected) {
-			getRegistry().BUNDLE_CONTAINERS.delete(container);
+			BUNDLE_CONTAINERS.delete(container);
 		}
 	});
-	return Array.from(getRegistry().BUNDLE_CONTAINERS);
+	return Array.from(BUNDLE_CONTAINERS);
 }
 
 /**
  * Containers created by IconsProvider that hold icons: rendered providers then loaded bundles
  */
 function getIconContainers() {
-	return [...Array.from(getRegistry().PROVIDER_ELEMENTS), ...getBundleContainers()];
+	return [...Array.from(PROVIDER_ELEMENTS), ...getBundleContainers()];
 }
 
 function queryIconContainers(selector: string) {
@@ -60,7 +43,7 @@ function queryIconContainers(selector: string) {
 }
 
 function hasBundle(url: string) {
-	if (Object.prototype.hasOwnProperty.call(getRegistry().FETCHING_BUNDLES, url)) {
+	if (Object.prototype.hasOwnProperty.call(FETCHING_BUNDLES, url)) {
 		return true;
 	}
 	return getBundleContainers().some(container => container.getAttribute('data-url') === url);
@@ -81,7 +64,7 @@ function getCurrentIconIds() {
  * @returns <Array<string>> Array of id if available icons
  */
 function getAllIconIds() {
-	return Promise.all(Object.values(getRegistry().FETCHING_BUNDLES)).then(getCurrentIconIds);
+	return Promise.all(Object.values(FETCHING_BUNDLES)).then(getCurrentIconIds);
 }
 
 /**
@@ -112,10 +95,8 @@ function injectIcon(id: string, container: Element) {
 			}
 		}
 		container.appendChild(element.children[0].cloneNode(true));
-	} else if (Object.keys(getRegistry().FETCHING_BUNDLES).length) {
-		Promise.any(Object.values(getRegistry().FETCHING_BUNDLES)).then(() =>
-			injectIcon(id, container),
-		);
+	} else if (Object.keys(FETCHING_BUNDLES).length) {
+		Promise.any(Object.values(FETCHING_BUNDLES)).then(() => injectIcon(id, container));
 	}
 }
 
@@ -134,7 +115,7 @@ function addBundle(response: Response, url: string) {
 				container.setAttribute('data-url', url);
 				container.innerHTML = content;
 				document.body.appendChild(container);
-				getRegistry().BUNDLE_CONTAINERS.add(container);
+				BUNDLE_CONTAINERS.add(container);
 			}
 			return response;
 		});
@@ -145,7 +126,7 @@ function addBundle(response: Response, url: string) {
 type IconSet = Record<string, ReactElement>;
 
 function isRootProvider(element: Element | null) {
-	const providers = Array.from(getRegistry().PROVIDER_ELEMENTS);
+	const providers = Array.from(PROVIDER_ELEMENTS);
 	if (element && providers.length > 0) {
 		return providers[0] === element;
 	}
@@ -177,9 +158,9 @@ export function IconsProvider({
 	const ref = useCallback((node: SVGSVGElement | null) => {
 		if (node) {
 			element.current = node;
-			getRegistry().PROVIDER_ELEMENTS.add(node);
+			PROVIDER_ELEMENTS.add(node);
 		} else if (element.current) {
-			getRegistry().PROVIDER_ELEMENTS.delete(element.current);
+			PROVIDER_ELEMENTS.delete(element.current);
 			element.current = null;
 		}
 	}, []);
@@ -194,10 +175,10 @@ export function IconsProvider({
 			.concat(additionalBundles)
 			.filter(url => !hasBundle(url))
 			.forEach(url => {
-				getRegistry().FETCHING_BUNDLES[url] = fetch(url)
+				FETCHING_BUNDLES[url] = fetch(url)
 					.then(res => addBundle(res, url))
 					.finally(() => {
-						delete getRegistry().FETCHING_BUNDLES[url];
+						delete FETCHING_BUNDLES[url];
 					});
 			});
 	}, [bundles, additionalBundles]);
