@@ -1,1 +1,0 @@
-import{r as o,j as a,b6 as s,ar as n}from"./iframe-DwL_1sMb.js";import{r as i}from"./isNil-CNubgsjE.js";function e(r,t){return a.jsx(s,{...r,variant:"floating",ref:t})}const u=o.forwardRef(e);var m=i();const x=n(m);export{u as B,x as m};
