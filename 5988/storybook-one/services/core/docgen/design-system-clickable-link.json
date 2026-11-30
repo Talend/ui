@@ -1,0 +1,256 @@
+{
+  "components": {
+    "design-system-clickable-link": {
+      "id": "design-system-clickable-link",
+      "name": "Link",
+      "path": "../design-system/src/stories/clickable/Link.stories.tsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Link",
+        "exportName": "Link",
+        "filePath": "/home/runner/work/ui/ui/packages/design-system/src/index.ts",
+        "description": "",
+        "jsDocTags": {},
+        "props": {
+          "as": {
+            "name": "as",
+            "required": false,
+            "type": {
+              "name": "ReactElement<any, string | JSXElementConstructor<any>> | \"a\" | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkableType",
+              "fileName": "../design-system/src/components/Linkable/Linkable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Linkable/Linkable.tsx"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": false,
+            "type": {
+              "name": "string | ReactElement<any, string | JSXElementConstructor<any>> | undefined"
+            },
+            "description": "The icon to display before",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkableType",
+              "fileName": "../design-system/src/components/Linkable/Linkable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Linkable/Linkable.tsx"
+              },
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Link/Link.tsx"
+              }
+            ]
+          },
+          "hideExternalIcon": {
+            "name": "hideExternalIcon",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkableType",
+              "fileName": "../design-system/src/components/Linkable/Linkable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Linkable/Linkable.tsx"
+              }
+            ]
+          },
+          "isNaturallyAligned": {
+            "name": "isNaturallyAligned",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkableType",
+              "fileName": "../design-system/src/components/Linkable/Linkable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Linkable/Linkable.tsx"
+              }
+            ]
+          },
+          "withEllipsis": {
+            "name": "withEllipsis",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkableType",
+              "fileName": "../design-system/src/components/Linkable/Linkable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Linkable/Linkable.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "((string | number | boolean | ReactElement<any, string | JSXElementConstructor<any>> | Iterable<ReactNode> | ReactPortal | Iterable<...>) & (string | ... 5 more ... | ReactNode[])) | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HTMLAttributes",
+              "fileName": "../../node_modules/.pnpm/react-i18next@17.0.15_i18next@26.4.2_typescript@5.9.3__react-dom@18.3.1_react@18.3.1__react@18.3.1_typescript@5.9.3/node_modules/react-i18next/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "HTMLAttributes",
+                "fileName": "../../node_modules/.pnpm/react-i18next@17.0.15_i18next@26.4.2_typescript@5.9.3__react-dom@18.3.1_react@18.3.1__react@18.3.1_typescript@5.9.3/node_modules/react-i18next/index.d.ts"
+              },
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Linkable/Linkable.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "if the link is disabled",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkComponentProps",
+              "fileName": "../design-system/src/components/Link/Link.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Link/Link.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "as": {
+          "name": "as",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactElement<any, string | JSXElementConstructor<any>> | \"a\" | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactElement<any, string | JSXElementConstructor<any>> | \"a\" | undefined"
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "The icon to display before",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | ReactElement<any, string | JSXElementConstructor<any>> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | ReactElement<any, string | JSXElementConstructor<any>> | undefined"
+            }
+          }
+        },
+        "hideExternalIcon": {
+          "name": "hideExternalIcon",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "isNaturallyAligned": {
+          "name": "isNaturallyAligned",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "withEllipsis": {
+          "name": "withEllipsis",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "((string | number | boolean | ReactElement<any, string | JSXElementConstructor<any>> | Iterable<ReactNode> | ReactPortal | Iterable<...>) & (string | ... 5 more ... | ReactNode[])) | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "((string | number | boolean | ReactElement<any, string | JSXElementConstructor<any>> | Iterable<ReactNode> | ReactPortal | Iterable<...>) & (string | ... 5 more ... | ReactNode[])) | null | undefined"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "if the link is disabled",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

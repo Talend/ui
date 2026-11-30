@@ -1,0 +1,21 @@
+{
+  "components": {
+    "components-form-controls-toggle": {
+      "id": "components-form-controls-toggle",
+      "name": "Toggle",
+      "path": "../components/src/Toggle/Toggle.stories.jsx",
+      "import": "import { Toggle } from '@talend/react-components';",
+      "stories": {
+        "components-form-controls-toggle--default": {
+          "id": "components-form-controls-toggle--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n\t<div>\n\t\t<h1>Toggle</h1>\n\t\t<h2>Definition</h2>\n\t\t<p>The Toggle component is basically a fancy checkbox like you have in your iphone</p>\n\t\t<h2>Examples</h2>\n\t\t<form>\n\t\t\t<h3>Default Toggle</h3>\n\t\t\t<Toggle {...defaultProps} />\n\n\t\t\t<h3>\n\t\t\t\tToggle with <code>checked: true</code>\n\t\t\t</h3>\n\t\t\t<Toggle {...checked} />\n\n\t\t\t<h3>\n\t\t\t\tToggle with <code>disabled: true</code>\n\t\t\t</h3>\n\t\t\t<Toggle {...disabled} />\n\n\t\t\t<h3>\n\t\t\t\tToggle with <code>label: 'Some label'</code>\n\t\t\t</h3>\n\t\t\t<Toggle {...withLabel} />\n\t\t</form>\n\t</div>\n);",
+          "template": [
+            "const Default = () => (\n\t<div>\n\t\t<h1>Toggle</h1>\n\t\t<h2>Definition</h2>\n\t\t<p>The Toggle component is basically a fancy checkbox like you have in your iphone</p>\n\t\t<h2>Examples</h2>\n\t\t<form>\n\t\t\t<h3>Default Toggle</h3>\n\t\t\t<Toggle {...defaultProps} />\n\n\t\t\t<h3>\n\t\t\t\tToggle with <code>checked: true</code>\n\t\t\t</h3>\n\t\t\t<Toggle {...checked} />\n\n\t\t\t<h3>\n\t\t\t\tToggle with <code>disabled: true</code>\n\t\t\t</h3>\n\t\t\t<Toggle {...disabled} />\n\n\t\t\t<h3>\n\t\t\t\tToggle with <code>label: 'Some label'</code>\n\t\t\t</h3>\n\t\t\t<Toggle {...withLabel} />\n\t\t</form>\n\t</div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

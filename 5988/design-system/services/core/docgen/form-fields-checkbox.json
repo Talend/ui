@@ -1,0 +1,242 @@
+{
+  "components": {
+    "form-fields-checkbox": {
+      "id": "form-fields-checkbox",
+      "name": "Form.Checkbox",
+      "path": "../design-system/src/stories/form/Field/Input/Input.Checkbox.stories.tsx",
+      "jsDocTags": {
+        "template": [
+          "P The props the component accepts, if any."
+        ],
+        "see": [
+          "{@link ExoticComponent}"
+        ]
+      },
+      "description": "The type of the component returned from {@link forwardRef}.",
+      "reactComponentMeta": {
+        "displayName": "Form.Checkbox",
+        "exportName": "Form",
+        "filePath": "/home/runner/work/ui/ui/packages/design-system/src/index.ts",
+        "description": "The type of the component returned from {@link forwardRef}.",
+        "jsDocTags": {
+          "template": [
+            "P The props the component accepts, if any."
+          ],
+          "see": [
+            "{@link ExoticComponent}"
+          ]
+        },
+        "props": {
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputHTMLAttributes",
+              "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "InputHTMLAttributes",
+                "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+              },
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Form/Primitives/Checkbox/Checkbox.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "((string | number | readonly string[]) & (string | number)) | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputHTMLAttributes",
+              "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "InputHTMLAttributes",
+                "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+              },
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Form/Primitives/Checkbox/Checkbox.tsx"
+              }
+            ]
+          },
+          "indeterminate": {
+            "name": "indeterminate",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckboxPrimitiveType",
+              "fileName": "../design-system/src/components/Form/Primitives/Checkbox/Checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Form/Primitives/Checkbox/Checkbox.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "string | ReactElement<any, string | JSXElementConstructor<any>>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckboxPrimitiveType",
+              "fileName": "../design-system/src/components/Form/Primitives/Checkbox/Checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Form/Primitives/Checkbox/Checkbox.tsx"
+              }
+            ]
+          },
+          "isInline": {
+            "name": "isInline",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckboxPrimitiveType",
+              "fileName": "../design-system/src/components/Form/Primitives/Checkbox/Checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Form/Primitives/Checkbox/Checkbox.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HTMLAttributes",
+              "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "HTMLAttributes",
+                "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+              },
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Form/Primitives/Checkbox/Checkbox.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "name": {
+          "name": "name",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "((string | number | readonly string[]) & (string | number)) | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "((string | number | readonly string[]) & (string | number)) | undefined"
+            }
+          }
+        },
+        "indeterminate": {
+          "name": "indeterminate",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "string | ReactElement<any, string | JSXElementConstructor<any>>"
+          },
+          "table": {
+            "type": {
+              "summary": "string | ReactElement<any, string | JSXElementConstructor<any>>"
+            }
+          }
+        },
+        "isInline": {
+          "name": "isInline",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

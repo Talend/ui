@@ -1,0 +1,50 @@
+{
+  "components": {
+    "components-dataviz-radarchart": {
+      "id": "components-dataviz-radarchart",
+      "name": "RadarChart",
+      "path": "../components/src/RadarChart/RadarChart.stories.jsx",
+      "jsDocTags": {
+        "param": [
+          "children required child elements",
+          "className style classes for the component",
+          "cx the horizontal start position of the chart",
+          "cy the vertical start position of the chart",
+          "data the data to be rendered in the chart",
+          "domain the minimum and maximum chart values",
+          "height the height of the chart container",
+          "innerRadius the starting radius of the chart",
+          "outerRadius the ending radius of the chart",
+          "tick option to show a value scale on the chart",
+          "tickLine option to draw a line from the chart to the tick/label",
+          "width the width of the chart container"
+        ]
+      },
+      "description": "This function renders a Recharts radar chart for a given set of data",
+      "reactComponentMeta": {
+        "displayName": "RadarChart",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/components/src/RadarChart/index.js",
+        "description": "This function renders a Recharts radar chart for a given set of data",
+        "jsDocTags": {
+          "param": [
+            "children required child elements",
+            "className style classes for the component",
+            "cx the horizontal start position of the chart",
+            "cy the vertical start position of the chart",
+            "data the data to be rendered in the chart",
+            "domain the minimum and maximum chart values",
+            "height the height of the chart container",
+            "innerRadius the starting radius of the chart",
+            "outerRadius the ending radius of the chart",
+            "tick option to show a value scale on the chart",
+            "tickLine option to draw a line from the chart to the tick/label",
+            "width the width of the chart container"
+          ]
+        },
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}
