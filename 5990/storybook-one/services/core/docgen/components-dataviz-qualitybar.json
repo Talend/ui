@@ -1,0 +1,381 @@
+{
+  "components": {
+    "components-dataviz-qualitybar": {
+      "id": "components-dataviz-qualitybar",
+      "name": "QualityBar",
+      "path": "../components/src/QualityBar/QualityBar.stories.jsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "QualityBar",
+        "exportName": "QualityBar",
+        "filePath": "/home/runner/work/ui/ui/packages/components/src/QualityBar/QualityBar.component.tsx",
+        "description": "",
+        "jsDocTags": {},
+        "props": {
+          "valid": {
+            "name": "valid",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "QualityTypeValues",
+              "fileName": "../design-system/lib-esm/components/QualityBar/QualityBar.types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/lib-esm/components/QualityBar/QualityBar.types.d.ts"
+              }
+            ]
+          },
+          "invalid": {
+            "name": "invalid",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "QualityTypeValues",
+              "fileName": "../design-system/lib-esm/components/QualityBar/QualityBar.types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/lib-esm/components/QualityBar/QualityBar.types.d.ts"
+              }
+            ]
+          },
+          "empty": {
+            "name": "empty",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "QualityTypeValues",
+              "fileName": "../design-system/lib-esm/components/QualityBar/QualityBar.types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/lib-esm/components/QualityBar/QualityBar.types.d.ts"
+              }
+            ]
+          },
+          "na": {
+            "name": "na",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "QualityTypeValues",
+              "fileName": "../design-system/lib-esm/components/QualityBar/QualityBar.types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/lib-esm/components/QualityBar/QualityBar.types.d.ts"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "QualityCommonProps",
+              "fileName": "../design-system/lib-esm/components/QualityBar/QualityBar.types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/lib-esm/components/QualityBar/QualityBar.types.d.ts"
+              }
+            ]
+          },
+          "getDataFeature": {
+            "name": "getDataFeature",
+            "required": false,
+            "type": {
+              "name": "(type: string) => string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "QualityCommonProps",
+              "fileName": "../design-system/lib-esm/components/QualityBar/QualityBar.types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/lib-esm/components/QualityBar/QualityBar.types.d.ts"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "(e: MouseEvent<HTMLElement, MouseEvent>, data: { type: EnrichedQualityType; }) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "QualityCommonProps",
+              "fileName": "../design-system/lib-esm/components/QualityBar/QualityBar.types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/lib-esm/components/QualityBar/QualityBar.types.d.ts"
+              }
+            ]
+          },
+          "placeholder": {
+            "name": "placeholder",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "QualityCommonProps",
+              "fileName": "../design-system/lib-esm/components/QualityBar/QualityBar.types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/lib-esm/components/QualityBar/QualityBar.types.d.ts"
+              }
+            ]
+          },
+          "tooltipLabels": {
+            "name": "tooltipLabels",
+            "required": false,
+            "type": {
+              "name": "QualityBarTooltips"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "QualityCommonProps",
+              "fileName": "../design-system/lib-esm/components/QualityBar/QualityBar.types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/lib-esm/components/QualityBar/QualityBar.types.d.ts"
+              }
+            ]
+          },
+          "digits": {
+            "name": "digits",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "1"
+            },
+            "parent": {
+              "name": "QualityBarProps",
+              "fileName": "../components/src/QualityBar/QualityBar.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../components/src/QualityBar/QualityBar.component.tsx"
+              }
+            ]
+          },
+          "split": {
+            "name": "split",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "QualityBarProps",
+              "fileName": "../components/src/QualityBar/QualityBar.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../components/src/QualityBar/QualityBar.component.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "valid": {
+          "name": "valid",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "invalid": {
+          "name": "invalid",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "empty": {
+          "name": "empty",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "na": {
+          "name": "na",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "getDataFeature": {
+          "name": "getDataFeature",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(type: string) => string"
+          },
+          "table": {
+            "type": {
+              "summary": "(type: string) => string"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: MouseEvent<HTMLElement, MouseEvent>, data: { type: EnrichedQualityType; }) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: MouseEvent<HTMLElement, MouseEvent>, data: { type: EnrichedQualityType; }) => void"
+            }
+          }
+        },
+        "placeholder": {
+          "name": "placeholder",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "tooltipLabels": {
+          "name": "tooltipLabels",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "QualityBarTooltips"
+          },
+          "table": {
+            "type": {
+              "summary": "QualityBarTooltips"
+            }
+          }
+        },
+        "digits": {
+          "name": "digits",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "1"
+            }
+          }
+        },
+        "split": {
+          "name": "split",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

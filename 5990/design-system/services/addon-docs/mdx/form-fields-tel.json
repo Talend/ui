@@ -1,0 +1,18 @@
+{
+  "components": {
+    "form-fields-tel": {
+      "id": "form-fields-tel",
+      "name": "form-fields-tel",
+      "docs": {
+        "form-fields-tel--docs": {
+          "id": "form-fields-tel--docs",
+          "name": "Docs",
+          "path": "../design-system/src/stories/form/Field/Input/Input.Tel.mdx",
+          "title": "Form/Fields/Tel",
+          "content": "import { Canvas, Meta } from '@storybook/addon-docs/blocks';\n\nimport * as Stories from './Input.Tel.stories';\nimport { Status } from '../../../Status.block';\n\n<Meta of={Stories} />\n<Status id=\"formFieldInputTel\" />\n\n# Tel\n\n`Form.Tel` lets users enter and edit a telephone number. It's a semantic field and its validation patterns are browser dependent.\n\n## Style\n\n## States\n\n### Default\n\n<Canvas of={Stories.Tel} />\n\n## Interactions\n\nN/C\n\n## Usage\n\nN/C\n\n## Accessibility\n\nN/C\n",
+          "summary": "# Tel `Form.Tel` lets users enter and edit a telephone number. It's a semantic field and i..."
+        }
+      }
+    }
+  }
+}

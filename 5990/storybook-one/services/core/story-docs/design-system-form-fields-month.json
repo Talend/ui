@@ -1,0 +1,21 @@
+{
+  "components": {
+    "design-system-form-fields-month": {
+      "id": "design-system-form-fields-month",
+      "name": "Form.Month",
+      "path": "../design-system/src/stories/form/Field/Input/Input.Month.stories.tsx",
+      "import": "import { Form, StackVertical } from '@talend/design-system';",
+      "stories": {
+        "design-system-form-fields-month--month": {
+          "id": "design-system-form-fields-month--month",
+          "name": "Month",
+          "snippet": "const Month = () => (\n\t<StackVertical gap=\"M\" justify=\"stretch\" align=\"stretch\">\n\t\t<Form.Month placeholder=\"Placeholder\" name=\"month\" label=\"Month\" />\n\t\t<Form.Month placeholder=\"Placeholder\" name=\"month\" label=\"Month disabled\" disabled />\n\t\t<Form.Month placeholder=\"Placeholder\" name=\"month\" label=\"Month read-only\" readOnly />\n\t\t<Form.Month name=\"month\" label=\"Month filled\" defaultValue=\"2022-10\" />\n\t\t<Form.Month name=\"month\" label=\"Month filled disabled\" defaultValue=\"2022-10\" disabled />\n\t\t<Form.Month name=\"month\" label=\"Month filled read-only\" defaultValue=\"2022-10\" readOnly />\n\t</StackVertical>\n);",
+          "template": [
+            "const Month = () => (\n\t<StackVertical gap=\"M\" justify=\"stretch\" align=\"stretch\">\n\t\t<Form.Month placeholder=\"Placeholder\" name=\"month\" label=\"Month\" />\n\t\t<Form.Month placeholder=\"Placeholder\" name=\"month\" label=\"Month disabled\" disabled />\n\t\t<Form.Month placeholder=\"Placeholder\" name=\"month\" label=\"Month read-only\" readOnly />\n\t\t<Form.Month name=\"month\" label=\"Month filled\" defaultValue=\"2022-10\" />\n\t\t<Form.Month name=\"month\" label=\"Month filled disabled\" defaultValue=\"2022-10\" disabled />\n\t\t<Form.Month name=\"month\" label=\"Month filled read-only\" defaultValue=\"2022-10\" readOnly />\n\t</StackVertical>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

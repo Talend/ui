@@ -1,0 +1,18 @@
+{
+  "components": {
+    "navigation-accordion": {
+      "id": "navigation-accordion",
+      "name": "navigation-accordion",
+      "docs": {
+        "navigation-accordion--docs": {
+          "id": "navigation-accordion--docs",
+          "name": "Docs",
+          "path": "../design-system/src/stories/navigation/Accordion.mdx",
+          "title": "Navigation/Accordion",
+          "content": "import { Canvas, Meta } from '@storybook/addon-docs/blocks';\n\nimport * as Stories from './Accordion.stories';\nimport { Status } from '../Status.block';\n\nimport { InlineMessageWarning } from '../../';\n\n<Meta of={Stories} />\n<Status id=\"accordion\" />\n\n# Accordion\n\nAccordion is used to display expandable/collapsable cards with a title.\n\n## Collapsible panel\n\n<Canvas of={Stories.SimpleCollapsiblePanel} />\n\n## Collapsible panel with status\n\n<Canvas of={Stories.StatusCollapsiblePanel} />\n\n## Variations\n\n**Disabled**\n\nA disabled panel will hide its chevron and action, will not be clickable and will display its title in `neutral-text-disabled`.\n\n<Canvas of={Stories.DisabledPanel} />\n\n**Small size**\n\nUse the prop `size` to change the height, font size and icon size of the panel header.\n\n(currently there is only <b>M</b>(default) and <b>S</b> supported)\n\n<Canvas of={Stories.SmallPanel} />\n\n**With actions**\n\nThe prop `action` takes an object or an array of objects with 3 attributes :\n\n- <b>icon</b>: a string containing a talend icon id\n- <b>title</b>: the content of the tooltip displayed on mouseOver\n- <b>callback</b>: a function called when the action is triggered\n\n<Canvas of={Stories.WithActions} />\n\n**With metadata**\n\nThe prop `metadata` takes an array of ReactElement or String, and displays them between the panel title and action.\n\nA vertical divider is inserted between each metadata.\n\nUsing Accordions that way is discouraged.\n\n<Canvas of={Stories.WithMetadata} />\n\n## Accordion wrapper\n\nYou can wrap a group of panels with an <b>Accordion</b> component.\n\nIt will control the expand/collapse of each panel so that only one is open at the same time.\n\n<Canvas of={Stories.AccordionWrapper} />\n\n## group of panels\n\n<Canvas of={Stories.GroupOfSimplePanels} />\n\n## Accessibility\n\n- Press <kbd>Tabs</kbd> to focus on the item controling each panel and/or the action\n\n- Press <kbd>Space</kbd> or <kbd>Enter</kbd> to expand/collapse the panel or call the action\n",
+          "summary": "# Accordion Accordion is used to display expandable/collapsable cards with a title. ## Col..."
+        }
+      }
+    }
+  }
+}

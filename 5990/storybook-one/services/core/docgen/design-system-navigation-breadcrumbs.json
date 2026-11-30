@@ -1,0 +1,61 @@
+{
+  "components": {
+    "design-system-navigation-breadcrumbs": {
+      "id": "design-system-navigation-breadcrumbs",
+      "name": "Breadcrumbs",
+      "path": "../design-system/src/stories/navigation/Breadcrumbs.stories.tsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Breadcrumbs",
+        "exportName": "Breadcrumbs",
+        "filePath": "/home/runner/work/ui/ui/packages/design-system/src/index.ts",
+        "description": "",
+        "jsDocTags": {},
+        "props": {
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "BreadcrumbsItem",
+              "element": {
+                "name": "BreadcrumbsRouterLink | BreadcrumbsLink"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BreadCrumbsProps",
+              "fileName": "../design-system/src/components/Breadcrumbs/Breadcrumbs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Breadcrumbs/Breadcrumbs.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "items": {
+          "name": "items",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "BreadcrumbsItem",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "BreadcrumbsRouterLink | BreadcrumbsLink"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "BreadcrumbsItem"
+            }
+          }
+        }
+      }
+    }
+  }
+}
