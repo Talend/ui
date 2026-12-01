@@ -1,5 +1,0 @@
-import{j as r}from"./index-DtpqkA6i.js";import"./DialogBackdrop-ZRFkTL_5.js";import{a as s}from"./Skeleton-DZaLf0Tv.js";import"./iframe-BKbu-a3j.js";import"./useCopyToClipboard-CpF5MEHv.js";import"./index-CXxfuOr6.js";import"./TalendDesignTokens-JgHEBmOa.js";import"./index-Dd5xOr0N.js";import"./preload-helper-PPVm8Dsz.js";const c="_card_1gl2g_1",n="_card__header_1gl2g_9",_="_card__body_1gl2g_10",t={card:c,card__header:n,card__body:_};function d({header:e,children:o}){return r.jsx("div",{className:t.card,children:r.jsxs(s,{gap:"L",alignContent:"center",children:[e&&r.jsx("header",{className:t.card__header,children:e}),r.jsx("div",{className:t.card__body,children:o})]})})}const j={component:d,title:"Layout/Card",argTypes:{header:{control:{type:"text"}}},args:{header:"Card Header"}},a=e=>r.jsx(d,{...e,children:r.jsx("p",{children:"Here lies the card's content"})}),y=["DefaultCard"];a.parameters={...a.parameters,docs:{...a.parameters?.docs,source:{originalSource:`(props: any): ReactNode => (
-	<Card {...props}>
-		<p>Here lies the card's content</p>
-	</Card>
-)`,...a.parameters?.docs?.source}}};export{a as DefaultCard,y as __namedExportsOrder,j as default};

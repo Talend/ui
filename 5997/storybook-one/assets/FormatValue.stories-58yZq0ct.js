@@ -1,2 +1,0 @@
-import{j as o}from"./iframe-D9nw6eP6.js";import{F as t}from"./FormatValue.component-Dpth1DNl.js";import"./preload-helper-PPVm8Dsz.js";import"./escapeRegExp-CrEJbo6R.js";import"./constants-CZYEPhht.js";import"./index-w2DZCUtt.js";const p={title:"Components/Formatter/FormatValue",component:t,tags:["autodocs"]},i={render:()=>o.jsx(t,{value:`   Show special     chars and newline
-      `})},l=["Default"];export{i as Default,l as __namedExportsOrder,p as default};
