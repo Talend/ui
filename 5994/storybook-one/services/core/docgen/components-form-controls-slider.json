@@ -1,0 +1,629 @@
+{
+  "components": {
+    "components-form-controls-slider": {
+      "id": "components-form-controls-slider",
+      "name": "Slider",
+      "path": "../components/src/Slider/Slider.stories.jsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Slider",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/components/src/Slider/Slider.component.tsx",
+        "description": "",
+        "jsDocTags": {},
+        "props": {
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "../components/src/Slider/Slider.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../components/src/Slider/Slider.component.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "number | number[] | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "../components/src/Slider/Slider.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../components/src/Slider/Slider.component.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": true,
+            "type": {
+              "name": "(value: number | number[]) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "../components/src/Slider/Slider.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../components/src/Slider/Slider.component.tsx"
+              }
+            ]
+          },
+          "getTooltipContainer": {
+            "name": "getTooltipContainer",
+            "required": false,
+            "type": {
+              "name": "() => HTMLElement"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "../components/src/Slider/Slider.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../components/src/Slider/Slider.component.tsx"
+              }
+            ]
+          },
+          "onAfterChange": {
+            "name": "onAfterChange",
+            "required": false,
+            "type": {
+              "name": "(value: number | number[]) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "../components/src/Slider/Slider.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../components/src/Slider/Slider.component.tsx"
+              }
+            ]
+          },
+          "captionActions": {
+            "name": "captionActions",
+            "required": false,
+            "type": {
+              "name": "SliderCaptionAction[]",
+              "element": {
+                "name": "SliderCaptionAction"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "../components/src/Slider/Slider.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../components/src/Slider/Slider.component.tsx"
+              }
+            ]
+          },
+          "captionIcons": {
+            "name": "captionIcons",
+            "required": false,
+            "type": {
+              "name": "string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "../components/src/Slider/Slider.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../components/src/Slider/Slider.component.tsx"
+              }
+            ]
+          },
+          "captionTextStepNumber": {
+            "name": "captionTextStepNumber",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "../components/src/Slider/Slider.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../components/src/Slider/Slider.component.tsx"
+              }
+            ]
+          },
+          "min": {
+            "name": "min",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "../components/src/Slider/Slider.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../components/src/Slider/Slider.component.tsx"
+              }
+            ]
+          },
+          "max": {
+            "name": "max",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "100"
+            },
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "../components/src/Slider/Slider.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../components/src/Slider/Slider.component.tsx"
+              }
+            ]
+          },
+          "step": {
+            "name": "step",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "1"
+            },
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "../components/src/Slider/Slider.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../components/src/Slider/Slider.component.tsx"
+              }
+            ]
+          },
+          "mode": {
+            "name": "mode",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"greaterThan\" | \"equals\" | \"exclusive\"",
+              "value": [
+                {
+                  "value": "\"greaterThan\""
+                },
+                {
+                  "value": "\"equals\""
+                },
+                {
+                  "value": "\"exclusive\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "../components/src/Slider/Slider.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../components/src/Slider/Slider.component.tsx"
+              }
+            ]
+          },
+          "captionsFormat": {
+            "name": "captionsFormat",
+            "required": false,
+            "type": {
+              "name": "(value?: number | undefined) => string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "(captionValue: any) => captionValue"
+            },
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "../components/src/Slider/Slider.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../components/src/Slider/Slider.component.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "../components/src/Slider/Slider.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../components/src/Slider/Slider.component.tsx"
+              }
+            ]
+          },
+          "hideTooltip": {
+            "name": "hideTooltip",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "../components/src/Slider/Slider.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../components/src/Slider/Slider.component.tsx"
+              }
+            ]
+          },
+          "allowCross": {
+            "name": "allowCross",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "../components/src/Slider/Slider.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../components/src/Slider/Slider.component.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "LegacyRef<SliderRef> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | number[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | number[] | undefined"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(value: number | number[]) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: number | number[]) => void"
+            }
+          }
+        },
+        "getTooltipContainer": {
+          "name": "getTooltipContainer",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => HTMLElement"
+          },
+          "table": {
+            "type": {
+              "summary": "() => HTMLElement"
+            }
+          }
+        },
+        "onAfterChange": {
+          "name": "onAfterChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: number | number[]) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: number | number[]) => void"
+            }
+          }
+        },
+        "captionActions": {
+          "name": "captionActions",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "SliderCaptionAction[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "SliderCaptionAction"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "SliderCaptionAction[]"
+            }
+          }
+        },
+        "captionIcons": {
+          "name": "captionIcons",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "string[]"
+            }
+          }
+        },
+        "captionTextStepNumber": {
+          "name": "captionTextStepNumber",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "min": {
+          "name": "min",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "max": {
+          "name": "max",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "100"
+            }
+          }
+        },
+        "step": {
+          "name": "step",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "1"
+            }
+          }
+        },
+        "mode": {
+          "name": "mode",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"greaterThan\" | \"equals\" | \"exclusive\"",
+            "name": "enum",
+            "value": [
+              "greaterThan",
+              "equals",
+              "exclusive"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"greaterThan\" | \"equals\" | \"exclusive\""
+            }
+          }
+        },
+        "captionsFormat": {
+          "name": "captionsFormat",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value?: number | undefined) => string"
+          },
+          "table": {
+            "type": {
+              "summary": "(value?: number | undefined) => string"
+            },
+            "defaultValue": {
+              "summary": "(captionValue: any) => captionValue"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "hideTooltip": {
+          "name": "hideTooltip",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "allowCross": {
+          "name": "allowCross",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "components": {
+    "forms-rhf-select": {
+      "id": "forms-rhf-select",
+      "name": "Select",
+      "path": "../forms/src/rhf/fields/Select/Select.stories.jsx",
+      "import": "import { Form } from '@talend/design-system';\nimport { FormProvider } from 'react-hook-form';\nimport { Select } from '@talend/react-forms';",
+      "stories": {
+        "forms-rhf-select--states": {
+          "id": "forms-rhf-select--states",
+          "name": "States",
+          "snippet": "const States = props => {\n\tconst rhf = useForm();\n\treturn (\n\t\t<FormProvider {...rhf}>\n\t\t\t<Form onSubmit={rhf.handleSubmit(action('submit'))} noValidate>\n\t\t\t\t<Select id=\"name\" {...props} />\n\t\t\t\t<Select id=\"disabled\" name=\"disabled\" label=\"Disabled\" options={props.options} disabled />\n\t\t\t\t<Form.Buttons>\n\t\t\t\t\t<button type=\"submit\" className=\"btn btn-primary\">\n\t\t\t\t\t\tSubmit\n\t\t\t\t\t</button>\n\t\t\t\t</Form.Buttons>\n\t\t\t</Form>\n\t\t</FormProvider>\n\t);\n};",
+          "template": [
+            "const States = props => {\n\tconst rhf = useForm();\n\treturn (\n\t\t<FormProvider {...rhf}>\n\t\t\t<Form onSubmit={rhf.handleSubmit(action('submit'))} noValidate>\n\t\t\t\t<Select id=\"name\" {...props} />\n\t\t\t\t<Select id=\"disabled\" name=\"disabled\" label=\"Disabled\" options={props.options} disabled />\n\t\t\t\t<Form.Buttons>\n\t\t\t\t\t<button type=\"submit\" className=\"btn btn-primary\">\n\t\t\t\t\t\tSubmit\n\t\t\t\t\t</button>\n\t\t\t\t</Form.Buttons>\n\t\t\t</Form>\n\t\t</FormProvider>\n\t);\n};"
+          ]
+        },
+        "forms-rhf-select--description": {
+          "id": "forms-rhf-select--description",
+          "name": "Description",
+          "snippet": "const Description = props => {\n\tconst rhf = useForm();\n\n\treturn (\n\t\t<FormProvider {...rhf}>\n\t\t\t<Form onSubmit={rhf.handleSubmit(action('submit'))} noValidate>\n\t\t\t\t<Select id=\"name\" {...props} />\n\t\t\t\t<Form.Buttons>\n\t\t\t\t\t<button type=\"submit\" className=\"btn btn-primary\">\n\t\t\t\t\t\tSubmit\n\t\t\t\t\t</button>\n\t\t\t\t</Form.Buttons>\n\t\t\t</Form>\n\t\t</FormProvider>\n\t);\n};",
+          "template": [
+            "const Description = props => {\n\tconst rhf = useForm();\n\n\treturn (\n\t\t<FormProvider {...rhf}>\n\t\t\t<Form onSubmit={rhf.handleSubmit(action('submit'))} noValidate>\n\t\t\t\t<Select id=\"name\" {...props} />\n\t\t\t\t<Form.Buttons>\n\t\t\t\t\t<button type=\"submit\" className=\"btn btn-primary\">\n\t\t\t\t\t\tSubmit\n\t\t\t\t\t</button>\n\t\t\t\t</Form.Buttons>\n\t\t\t</Form>\n\t\t</FormProvider>\n\t);\n};"
+          ]
+        },
+        "forms-rhf-select--validation": {
+          "id": "forms-rhf-select--validation",
+          "name": "Validation",
+          "snippet": "const Validation = props => {\n\tconst rhf = useForm({ mode: 'onBlur' });\n\n\treturn (\n\t\t<FormProvider {...rhf}>\n\t\t\t<Form onSubmit={rhf.handleSubmit(action('submit'))} noValidate>\n\t\t\t\t<Select id=\"required\" {...props} rules={{ required: 'This is required' }} />\n\n\t\t\t\t<Select\n\t\t\t\t\tid=\"notBlue\"\n\t\t\t\t\tname=\"notBlue\"\n\t\t\t\t\tlabel=\"Not blue\"\n\t\t\t\t\tplaceholder=\"Select a color\"\n\t\t\t\t\toptions={[\n\t\t\t\t\t\t{ value: 'blue', name: 'Blue color' },\n\t\t\t\t\t\t{ value: 'red', name: 'Red color' },\n\t\t\t\t\t]}\n\t\t\t\t\trules={{\n\t\t\t\t\t\tvalidate(value) {\n\t\t\t\t\t\t\treturn value === 'blue' ? 'This should not be blue' : null;\n\t\t\t\t\t\t},\n\t\t\t\t\t}}\n\t\t\t\t\trequired\n\t\t\t\t/>\n\t\t\t\t<Form.Buttons>\n\t\t\t\t\t<button type=\"submit\" className=\"btn btn-primary\">\n\t\t\t\t\t\tSubmit\n\t\t\t\t\t</button>\n\t\t\t\t</Form.Buttons>\n\t\t\t</Form>\n\t\t</FormProvider>\n\t);\n};",
+          "template": [
+            "const Validation = props => {\n\tconst rhf = useForm({ mode: 'onBlur' });\n\n\treturn (\n\t\t<FormProvider {...rhf}>\n\t\t\t<Form onSubmit={rhf.handleSubmit(action('submit'))} noValidate>\n\t\t\t\t<Select id=\"required\" {...props} rules={{ required: 'This is required' }} />\n\n\t\t\t\t<Select\n\t\t\t\t\tid=\"notBlue\"\n\t\t\t\t\tname=\"notBlue\"\n\t\t\t\t\tlabel=\"Not blue\"\n\t\t\t\t\tplaceholder=\"Select a color\"\n\t\t\t\t\toptions={[\n\t\t\t\t\t\t{ value: 'blue', name: 'Blue color' },\n\t\t\t\t\t\t{ value: 'red', name: 'Red color' },\n\t\t\t\t\t]}\n\t\t\t\t\trules={{\n\t\t\t\t\t\tvalidate(value) {\n\t\t\t\t\t\t\treturn value === 'blue' ? 'This should not be blue' : null;\n\t\t\t\t\t\t},\n\t\t\t\t\t}}\n\t\t\t\t\trequired\n\t\t\t\t/>\n\t\t\t\t<Form.Buttons>\n\t\t\t\t\t<button type=\"submit\" className=\"btn btn-primary\">\n\t\t\t\t\t\tSubmit\n\t\t\t\t\t</button>\n\t\t\t\t</Form.Buttons>\n\t\t\t</Form>\n\t\t</FormProvider>\n\t);\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

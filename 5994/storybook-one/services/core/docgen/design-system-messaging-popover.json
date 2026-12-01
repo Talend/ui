@@ -1,0 +1,381 @@
+{
+  "components": {
+    "design-system-messaging-popover": {
+      "id": "design-system-messaging-popover",
+      "name": "Popover",
+      "path": "../design-system/src/stories/messaging/Popover.stories.tsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Popover",
+        "exportName": "Popover",
+        "filePath": "/home/runner/work/ui/ui/packages/design-system/src/index.ts",
+        "description": "",
+        "jsDocTags": {},
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "PopoverChildNode | Iterable<PopoverChildNode>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopoverProps",
+              "fileName": "../design-system/src/components/Popover/Popover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Popover/Popover.tsx"
+              }
+            ]
+          },
+          "disclosure": {
+            "name": "disclosure",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopoverProps",
+              "fileName": "../design-system/src/components/Popover/Popover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Popover/Popover.tsx"
+              }
+            ]
+          },
+          "initialOpen": {
+            "name": "initialOpen",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopoverOptions",
+              "fileName": "../design-system/src/components/Popover/Popover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Popover/Popover.tsx"
+              }
+            ]
+          },
+          "placement": {
+            "name": "placement",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"bottom\" | \"bottom-end\" | \"bottom-start\" | \"left\" | \"left-end\" | \"left-start\" | \"right\" | \"right-end\" | \"right-start\" | \"top\" | \"top-end\" | \"top-start\"",
+              "value": [
+                {
+                  "value": "\"bottom\""
+                },
+                {
+                  "value": "\"bottom-end\""
+                },
+                {
+                  "value": "\"bottom-start\""
+                },
+                {
+                  "value": "\"left\""
+                },
+                {
+                  "value": "\"left-end\""
+                },
+                {
+                  "value": "\"left-start\""
+                },
+                {
+                  "value": "\"right\""
+                },
+                {
+                  "value": "\"right-end\""
+                },
+                {
+                  "value": "\"right-start\""
+                },
+                {
+                  "value": "\"top\""
+                },
+                {
+                  "value": "\"top-end\""
+                },
+                {
+                  "value": "\"top-start\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopoverOptions",
+              "fileName": "../design-system/src/components/Popover/Popover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Popover/Popover.tsx"
+              }
+            ]
+          },
+          "modal": {
+            "name": "modal",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "PopoverOptions",
+              "fileName": "../design-system/src/components/Popover/Popover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Popover/Popover.tsx"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopoverOptions",
+              "fileName": "../design-system/src/components/Popover/Popover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Popover/Popover.tsx"
+              }
+            ]
+          },
+          "isFixed": {
+            "name": "isFixed",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "PopoverOptions",
+              "fileName": "../design-system/src/components/Popover/Popover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Popover/Popover.tsx"
+              }
+            ]
+          },
+          "onOpenChange": {
+            "name": "onOpenChange",
+            "required": false,
+            "type": {
+              "name": "(open: boolean) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopoverOptions",
+              "fileName": "../design-system/src/components/Popover/Popover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Popover/Popover.tsx"
+              }
+            ]
+          },
+          "hasPadding": {
+            "name": "hasPadding",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "PopoverOptions",
+              "fileName": "../design-system/src/components/Popover/Popover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Popover/Popover.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "PopoverChildNode | Iterable<PopoverChildNode>"
+          },
+          "table": {
+            "type": {
+              "summary": "PopoverChildNode | Iterable<PopoverChildNode>"
+            }
+          }
+        },
+        "disclosure": {
+          "name": "disclosure",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "initialOpen": {
+          "name": "initialOpen",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "placement": {
+          "name": "placement",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"bottom\" | \"bottom-end\" | \"bottom-start\" | \"left\" | \"left-end\" | \"left-start\" | \"right\" | \"right-end\" | \"right-start\" | \"top\" | \"top-end\" | \"top-start\"",
+            "name": "enum",
+            "value": [
+              "bottom",
+              "bottom-end",
+              "bottom-start",
+              "left",
+              "left-end",
+              "left-start",
+              "right",
+              "right-end",
+              "right-start",
+              "top",
+              "top-end",
+              "top-start"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"bottom\" | \"bottom-end\" | \"bottom-start\" | \"left\" | \"left-end\" | \"left-start\" | \"right\" | \"right-end\" | \"right-start\" | \"top\" | \"top-end\" | \"top-start\""
+            }
+          }
+        },
+        "modal": {
+          "name": "modal",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "isFixed": {
+          "name": "isFixed",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onOpenChange": {
+          "name": "onOpenChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(open: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(open: boolean) => void"
+            }
+          }
+        },
+        "hasPadding": {
+          "name": "hasPadding",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        }
+      }
+    }
+  }
+}

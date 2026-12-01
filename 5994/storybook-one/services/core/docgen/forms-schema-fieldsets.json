@@ -1,0 +1,14 @@
+{
+  "components": {
+    "forms-schema-fieldsets": {
+      "id": "forms-schema-fieldsets",
+      "name": "UIForm",
+      "path": "../forms/stories/SchemaFieldsets.stories.tsx",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the \"UIForm\" component.\n/home/runner/work/ui/ui/packages/forms/stories/SchemaFieldsets.stories.tsx: (7:0)\n> 7 | export default {\n    | ^\n\n../forms/stories/SchemaFieldsets.stories.tsx:\nimport type { Meta } from '@storybook/react';\n\nimport { UIForm } from '../src';\nimport { argTypes } from './argTypes';\nimport { fieldsets } from './json';\n\nexport default {\n\ttitle: 'Forms/Schema/Fieldsets',\n\tcomponent: UIForm,\n\targTypes,\n\tparameters: {\n\t\tformStoryDisplayMode: {\n\t\t\tcategory: 'fieldsets',\n\t\t},\n\t},\n} as Meta<typeof UIForm>;\n\nexport const CoreArraysComplex = {\n\tparameters: {\n\t\tformStoryDisplayMode: {\n\t\t\tdoc: 'Array/README.md',\n\t\t},\n\t},\n\targs: {\n\t\tdata: fieldsets.coreArraysComplex,\n\t},\n};\nexport const CoreArraysWithCustomOptions = {\n\tparameters: {\n\t\tformStoryDisplayMode: {\n\t\t\tdoc: 'Array/README.md',\n\t\t},\n\t},\n\targs: {\n\t\tdata: fieldsets.coreArraysWithCustomOptions,\n\t},\n};\nexport const CoreArrays = {\n\tparameters: {\n\t\tformStoryDisplayMode: {\n\t\t\tdoc: 'Array/README.md',\n\t\t},\n\t},\n\targs: {\n\t\tdata: fieldsets.coreArrays,\n\t},\n};\nexport const CoreCollapsibleFieldset = {\n\tparameters: {\n\t\tformStoryDisplayMode: {\n\t\t\tdoc: 'CollapsibleFieldset/README.md',\n\t\t},\n\t},\n\targs: {\n\t\tdata: fieldsets.coreCollapsibleFieldset,\n\t},\n};\nexport const CoreArraysCollapsibleFieldset = {\n\tparameters: {\n\t\tformStoryDisplayMode: {\n\t\t\tdoc: 'ArraysCollapsibleFieldset/README.md',\n\t\t},\n\t},\n\targs: {\n\t\tdata: fieldsets.coreArraysCollapsibleFieldset,\n\t},\n};\nexport const CoreColumns = {\n\tparameters: {\n\t\tformStoryDisplayMode: {\n\t\t\tdoc: 'Columns/README.md',\n\t\t},\n\t},\n\targs: {\n\t\tdata: fieldsets.coreColumns,\n\t},\n};\nexport const CoreFieldset = {\n\tparameters: {\n\t\tformStoryDisplayMode: {\n\t\t\tdoc: 'Fieldset/README.md',\n\t\t},\n\t},\n\targs: {\n\t\tdata: fieldsets.coreFieldset,\n\t},\n};\nexport const CoreTabs = {\n\tparameters: {\n\t\tformStoryDisplayMode: {\n\t\t\tdoc: 'Tabs/README.md',\n\t\t},\n\t},\n\targs: {\n\t\tdata: fieldsets.coreTabs,\n\t},\n};\n"
+      }
+    }
+  }
+}

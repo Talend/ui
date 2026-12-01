@@ -1,0 +1,14 @@
+{
+  "components": {
+    "forms-schema-core": {
+      "id": "forms-schema-core",
+      "name": "UIForm",
+      "path": "../forms/stories/SchemaCore.stories.tsx",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the \"UIForm\" component.\n/home/runner/work/ui/ui/packages/forms/stories/SchemaCore.stories.tsx: (7:0)\n> 7 | export default {\n    | ^\n\n../forms/stories/SchemaCore.stories.tsx:\nimport type { Meta } from '@storybook/react';\nimport { action } from 'storybook/actions';\nimport { UIForm } from '../src';\nimport { concepts } from './json';\nimport { argTypes } from './argTypes';\n\nexport default {\n\ttitle: 'Forms/Schema/Core',\n\tcomponent: UIForm,\n\targTypes,\n} as Meta<typeof UIForm>;\n\nexport const ConditionalRender = {\n\targs: {\n\t\tdata: concepts.conditionalRender,\n\t},\n};\n\nexport const CustomValidation = {\n\targs: {\n\t\tdata: concepts.customValidation,\n\t\tCustomValidation: (schema: any, value: any, properties: any) => {\n\t\t\taction('customValidation')(schema, value, properties);\n\t\t\treturn value.length >= 5 && 'Custom validation : The value should be less than 5 chars';\n\t\t},\n\t},\n};\nexport const FormatValidation = {\n\targs: {\n\t\tdata: concepts.formatValidation,\n\t},\n};\nexport const Hint = {\n\targs: {\n\t\tdata: concepts.hint,\n\t},\n};\nexport const Simple = {\n\targs: {\n\t\tdata: concepts.simple,\n\t},\n};\nexport const StructuredModel = {\n\targs: {\n\t\tdata: concepts.structuredModel,\n\t},\n};\nexport const TriggerAfter = {\n\targs: {\n\t\tdata: concepts.triggerAfter,\n\t},\n};\n"
+      }
+    }
+  }
+}

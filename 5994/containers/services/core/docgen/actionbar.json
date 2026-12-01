@@ -1,0 +1,19 @@
+{
+  "components": {
+    "actionbar": {
+      "id": "actionbar",
+      "name": "ActionBar",
+      "path": "./src/ActionBar/ActionBar.stories.jsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ActionBar",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/containers/src/ActionBar/index.js",
+        "description": "",
+        "jsDocTags": {},
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

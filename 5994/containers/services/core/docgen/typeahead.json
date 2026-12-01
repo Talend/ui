@@ -1,0 +1,19 @@
+{
+  "components": {
+    "typeahead": {
+      "id": "typeahead",
+      "name": "Typeahead",
+      "path": "./src/Typeahead/Typeahead.stories.jsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Typeahead",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/containers/src/Typeahead/index.js",
+        "description": "",
+        "jsDocTags": {},
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

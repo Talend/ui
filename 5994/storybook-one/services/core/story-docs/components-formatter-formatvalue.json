@@ -1,0 +1,21 @@
+{
+  "components": {
+    "components-formatter-formatvalue": {
+      "id": "components-formatter-formatvalue",
+      "name": "FormatValue",
+      "path": "../components/src/FormatValue/FormatValue.stories.jsx",
+      "import": "import { FormatValue } from '@talend/react-components';",
+      "stories": {
+        "components-formatter-formatvalue--default": {
+          "id": "components-formatter-formatvalue--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n\t<FormatValue\n\t\tvalue={`   Show special     chars and newline\n      `}\n\t/>\n);",
+          "template": [
+            "const Default = () => (\n\t<FormatValue\n\t\tvalue={`   Show special     chars and newline\n      `}\n\t/>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,82 @@
+{
+  "components": {
+    "components-deprecated-jsonschemarenderer": {
+      "id": "components-deprecated-jsonschemarenderer",
+      "name": "JSONSchemaRenderer",
+      "path": "../components/src/JSONSchemaRenderer/JSONSchemaRenderer.stories.jsx",
+      "jsDocTags": {
+        "throws": [
+          "{InvalidSchemaException} schema must contain a jsonSchema and\nproperties"
+        ],
+        "returns": [
+          "- HTML markup for the component"
+        ]
+      },
+      "description": "JSONSchemaRenderer renders elements based on a JSONSchema and data",
+      "reactComponentMeta": {
+        "displayName": "JSONSchemaRenderer",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/components/src/JSONSchemaRenderer/JSONSchemaRenderer.component.jsx",
+        "description": "JSONSchemaRenderer renders elements based on a JSONSchema and data",
+        "jsDocTags": {
+          "throws": [
+            "{InvalidSchemaException} schema must contain a jsonSchema and\nproperties"
+          ],
+          "returns": [
+            "- HTML markup for the component"
+          ]
+        },
+        "props": {
+          "schema": {
+            "name": "schema",
+            "required": true,
+            "type": {
+              "name": "any"
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "className": {
+            "name": "className",
+            "required": true,
+            "type": {
+              "name": "any"
+            },
+            "description": "",
+            "defaultValue": null
+          }
+        }
+      },
+      "argTypes": {
+        "schema": {
+          "name": "schema",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "any"
+          },
+          "table": {
+            "type": {
+              "summary": "any"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "any"
+          },
+          "table": {
+            "type": {
+              "summary": "any"
+            }
+          }
+        }
+      }
+    }
+  }
+}

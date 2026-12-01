@@ -1,0 +1,21 @@
+{
+  "components": {
+    "form-fields-datalist": {
+      "id": "form-fields-datalist",
+      "name": "Form.Datalist",
+      "path": "../design-system/src/stories/form/Field/Datalist/Input.Datalist.stories.tsx",
+      "import": "import { Form, StackVertical } from '@talend/design-system';",
+      "stories": {
+        "form-fields-datalist--datalist": {
+          "id": "form-fields-datalist--datalist",
+          "name": "Datalist",
+          "snippet": "const Datalist = () => (\n\t<StackVertical gap=\"M\" justify=\"stretch\" align=\"stretch\">\n\t\t<Form.Datalist\n\t\t\tplaceholder=\"Placeholder\"\n\t\t\tname=\"datalist\"\n\t\t\tlabel=\"Datalist\"\n\t\t\tvalues={['', 'foo', 'bar']}\n\t\t/>\n\t\t<Form.Datalist\n\t\t\tplaceholder=\"Placeholder\"\n\t\t\tname=\"datalist\"\n\t\t\tlabel=\"Datalist disabled\"\n\t\t\tvalues={['', 'foo', 'bar']}\n\t\t\tdisabled\n\t\t/>\n\t\t<Form.Datalist\n\t\t\tplaceholder=\"Placeholder\"\n\t\t\tname=\"datalist\"\n\t\t\tlabel=\"Datalist read-only\"\n\t\t\tvalues={['', 'foo', 'bar']}\n\t\t\treadOnly\n\t\t/>\n\t\t<Form.Datalist\n\t\t\tname=\"datalist\"\n\t\t\tlabel=\"Datalist filled\"\n\t\t\tdefaultValue=\"foo\"\n\t\t\tvalues={['', 'foo', 'bar']}\n\t\t/>\n\t\t<Form.Datalist\n\t\t\tname=\"datalist\"\n\t\t\tlabel=\"Datalist filled disabled\"\n\t\t\tdefaultValue=\"foo\"\n\t\t\tvalues={['', 'foo', 'bar']}\n\t\t\tdisabled\n\t\t/>\n\t\t<Form.Datalist\n\t\t\tname=\"datalist\"\n\t\t\tlabel=\"Datalist filled read-only\"\n\t\t\tdefaultValue=\"foo\"\n\t\t\tvalues={['', 'foo', 'bar']}\n\t\t\treadOnly\n\t\t/>\n\t</StackVertical>\n);",
+          "template": [
+            "const Datalist = () => (\n\t<StackVertical gap=\"M\" justify=\"stretch\" align=\"stretch\">\n\t\t<Form.Datalist\n\t\t\tplaceholder=\"Placeholder\"\n\t\t\tname=\"datalist\"\n\t\t\tlabel=\"Datalist\"\n\t\t\tvalues={['', 'foo', 'bar']}\n\t\t/>\n\t\t<Form.Datalist\n\t\t\tplaceholder=\"Placeholder\"\n\t\t\tname=\"datalist\"\n\t\t\tlabel=\"Datalist disabled\"\n\t\t\tvalues={['', 'foo', 'bar']}\n\t\t\tdisabled\n\t\t/>\n\t\t<Form.Datalist\n\t\t\tplaceholder=\"Placeholder\"\n\t\t\tname=\"datalist\"\n\t\t\tlabel=\"Datalist read-only\"\n\t\t\tvalues={['', 'foo', 'bar']}\n\t\t\treadOnly\n\t\t/>\n\t\t<Form.Datalist\n\t\t\tname=\"datalist\"\n\t\t\tlabel=\"Datalist filled\"\n\t\t\tdefaultValue=\"foo\"\n\t\t\tvalues={['', 'foo', 'bar']}\n\t\t/>\n\t\t<Form.Datalist\n\t\t\tname=\"datalist\"\n\t\t\tlabel=\"Datalist filled disabled\"\n\t\t\tdefaultValue=\"foo\"\n\t\t\tvalues={['', 'foo', 'bar']}\n\t\t\tdisabled\n\t\t/>\n\t\t<Form.Datalist\n\t\t\tname=\"datalist\"\n\t\t\tlabel=\"Datalist filled read-only\"\n\t\t\tdefaultValue=\"foo\"\n\t\t\tvalues={['', 'foo', 'bar']}\n\t\t\treadOnly\n\t\t/>\n\t</StackVertical>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
