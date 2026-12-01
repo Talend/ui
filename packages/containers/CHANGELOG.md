@@ -1,5 +1,28 @@
 # @talend/react-containers
 
+## 15.0.2
+
+### Patch Changes
+
+- 78ffaec: Upgrade the repository Storybook configuration and development dependencies to the published Storybook 11 release candidate.
+
+  `@talend/react-storybook-cmf` now requires Storybook `11.0.0-rc.1` in its peer dependencies instead of Storybook 10. This is a breaking compatibility change for consumers that still use Storybook 10. Other published packages in this migration only update Storybook development tooling and do not change public Storybook peer requirements.
+
+- Updated dependencies [5566d97]
+- Updated dependencies [57bcb30]
+- Updated dependencies [0377fb0]
+- Updated dependencies [297e352]
+- Updated dependencies [1ca42eb]
+- Updated dependencies [4cc58d0]
+- Updated dependencies [acc6daf]
+- Updated dependencies [68cfad6]
+- Updated dependencies [f8512b8]
+- Updated dependencies [b82c034]
+- Updated dependencies [78ffaec]
+  - @talend/react-forms@19.0.2
+  - @talend/react-components@21.0.2
+  - @talend/design-system@14.0.1
+
 ## 15.0.1
 
 ### Patch Changes
