@@ -1,0 +1,77 @@
+{
+  "components": {
+    "navigation-tabs": {
+      "id": "navigation-tabs",
+      "name": "Tabs",
+      "path": "../design-system/src/stories/navigation/Tabs.stories.tsx",
+      "import": "import { StackHorizontal, StackVertical, Tabs } from '@talend/design-system';",
+      "stories": {
+        "navigation-tabs--styles": {
+          "id": "navigation-tabs--styles",
+          "name": "Styles",
+          "snippet": "const Styles = () => (\n\t<StackHorizontal gap=\"M\" justify=\"spaceBetween\">\n\t\t<StackVertical gap=\"S\" align=\"center\">\n\t\t\t<h2>Default</h2>\n\t\t\t<Tabs.Container defaultActiveKey=\"profile\">\n\t\t\t\t<Tabs.List>\n\t\t\t\t\t<Tabs.Tab aria-controls=\"home\" title=\"Home\" />\n\t\t\t\t\t<Tabs.Tab aria-controls=\"profile\" title=\"Profile\" />\n\t\t\t\t\t<Tabs.Tab aria-controls=\"contact\" title=\"Contact\" disabled />\n\t\t\t\t</Tabs.List>\n\t\t\t\t<Tabs.Panel id=\"home\">Tab content for Home</Tabs.Panel>\n\t\t\t\t<Tabs.Panel id=\"profile\">Tab content for Profile</Tabs.Panel>\n\t\t\t\t<Tabs.Panel id=\"contact\">Tab content for Contact</Tabs.Panel>\n\t\t\t</Tabs.Container>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" align=\"center\">\n\t\t\t<h2>Large</h2>\n\t\t\t<Tabs.Container size=\"L\" defaultActiveKey=\"profile\">\n\t\t\t\t<Tabs.List>\n\t\t\t\t\t<Tabs.Tab aria-controls=\"home\" title=\"Home\" />\n\t\t\t\t\t<Tabs.Tab aria-controls=\"profile\" title=\"Profile\" />\n\t\t\t\t\t<Tabs.Tab aria-controls=\"contact\" title=\"Contact\" disabled />\n\t\t\t\t</Tabs.List>\n\t\t\t\t<Tabs.Panel id=\"home\">Tab content for Home</Tabs.Panel>\n\t\t\t\t<Tabs.Panel id=\"profile\">Tab content for Profile</Tabs.Panel>\n\t\t\t\t<Tabs.Panel id=\"contact\">Tab content for Contact</Tabs.Panel>\n\t\t\t</Tabs.Container>\n\t\t</StackVertical>\n\t</StackHorizontal>\n);",
+          "template": [
+            "const Styles = () => (\n\t<StackHorizontal gap=\"M\" justify=\"spaceBetween\">\n\t\t<StackVertical gap=\"S\" align=\"center\">\n\t\t\t<h2>Default</h2>\n\t\t\t<Tabs.Container defaultActiveKey=\"profile\">\n\t\t\t\t<Tabs.List>\n\t\t\t\t\t<Tabs.Tab aria-controls=\"home\" title=\"Home\" />\n\t\t\t\t\t<Tabs.Tab aria-controls=\"profile\" title=\"Profile\" />\n\t\t\t\t\t<Tabs.Tab aria-controls=\"contact\" title=\"Contact\" disabled />\n\t\t\t\t</Tabs.List>\n\t\t\t\t<Tabs.Panel id=\"home\">Tab content for Home</Tabs.Panel>\n\t\t\t\t<Tabs.Panel id=\"profile\">Tab content for Profile</Tabs.Panel>\n\t\t\t\t<Tabs.Panel id=\"contact\">Tab content for Contact</Tabs.Panel>\n\t\t\t</Tabs.Container>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" align=\"center\">\n\t\t\t<h2>Large</h2>\n\t\t\t<Tabs.Container size=\"L\" defaultActiveKey=\"profile\">\n\t\t\t\t<Tabs.List>\n\t\t\t\t\t<Tabs.Tab aria-controls=\"home\" title=\"Home\" />\n\t\t\t\t\t<Tabs.Tab aria-controls=\"profile\" title=\"Profile\" />\n\t\t\t\t\t<Tabs.Tab aria-controls=\"contact\" title=\"Contact\" disabled />\n\t\t\t\t</Tabs.List>\n\t\t\t\t<Tabs.Panel id=\"home\">Tab content for Home</Tabs.Panel>\n\t\t\t\t<Tabs.Panel id=\"profile\">Tab content for Profile</Tabs.Panel>\n\t\t\t\t<Tabs.Panel id=\"contact\">Tab content for Contact</Tabs.Panel>\n\t\t\t</Tabs.Container>\n\t\t</StackVertical>\n\t</StackHorizontal>\n);"
+          ]
+        },
+        "navigation-tabs--tabs-with-error": {
+          "id": "navigation-tabs--tabs-with-error",
+          "name": "Tabs With Error",
+          "snippet": "const TabsWithError = () => (\n\t<Tabs\n\t\ttabs={[\n\t\t\t{\n\t\t\t\ttabTitle: {\n\t\t\t\t\ticon: 'user',\n\t\t\t\t\ttitle: 'User',\n\t\t\t\t\terror: true,\n\t\t\t\t},\n\t\t\t\ttabContent: <h2>Users tab content</h2>,\n\t\t\t},\n\t\t\t{\n\t\t\t\ttabTitle: {\n\t\t\t\t\ticon: 'calendar',\n\t\t\t\t\ttitle: 'Calendar',\n\t\t\t\t},\n\t\t\t\ttabContent: <h2>Calendar tab content</h2>,\n\t\t\t},\n\t\t]}\n\t/>\n);",
+          "template": [
+            "const TabsWithError = () => (\n\t<Tabs\n\t\ttabs={[\n\t\t\t{\n\t\t\t\ttabTitle: {\n\t\t\t\t\ticon: 'user',\n\t\t\t\t\ttitle: 'User',\n\t\t\t\t\terror: true,\n\t\t\t\t},\n\t\t\t\ttabContent: <h2>Users tab content</h2>,\n\t\t\t},\n\t\t\t{\n\t\t\t\ttabTitle: {\n\t\t\t\t\ticon: 'calendar',\n\t\t\t\t\ttitle: 'Calendar',\n\t\t\t\t},\n\t\t\t\ttabContent: <h2>Calendar tab content</h2>,\n\t\t\t},\n\t\t]}\n\t/>\n);"
+          ]
+        },
+        "navigation-tabs--tabs-with-icon": {
+          "id": "navigation-tabs--tabs-with-icon",
+          "name": "Tabs With Icon",
+          "snippet": "const TabsWithIcon = () => (\n\t<Tabs.Container defaultActiveKey=\"profile\">\n\t\t<Tabs.List>\n\t\t\t<Tabs.Tab aria-controls=\"user\" title=\"User\" icon=\"user\" />\n\t\t\t<Tabs.Tab aria-controls=\"calendar\" title=\"Calendar\" icon=\"calendar\" />\n\t\t\t<Tabs.Tab aria-controls=\"favorite\" title=\"Favorite\" icon=\"star\" disabled />\n\t\t</Tabs.List>\n\t\t<Tabs.Panel id=\"user\">Users tab content</Tabs.Panel>\n\t\t<Tabs.Panel id=\"calendar\">Calendar tab content</Tabs.Panel>\n\t\t<Tabs.Panel id=\"favorite\">Favorite tab content</Tabs.Panel>\n\t</Tabs.Container>\n);",
+          "template": [
+            "const TabsWithIcon = () => (\n\t<Tabs.Container defaultActiveKey=\"profile\">\n\t\t<Tabs.List>\n\t\t\t<Tabs.Tab aria-controls=\"user\" title=\"User\" icon=\"user\" />\n\t\t\t<Tabs.Tab aria-controls=\"calendar\" title=\"Calendar\" icon=\"calendar\" />\n\t\t\t<Tabs.Tab aria-controls=\"favorite\" title=\"Favorite\" icon=\"star\" disabled />\n\t\t</Tabs.List>\n\t\t<Tabs.Panel id=\"user\">Users tab content</Tabs.Panel>\n\t\t<Tabs.Panel id=\"calendar\">Calendar tab content</Tabs.Panel>\n\t\t<Tabs.Panel id=\"favorite\">Favorite tab content</Tabs.Panel>\n\t</Tabs.Container>\n);"
+          ]
+        },
+        "navigation-tabs--tabs-with-tag": {
+          "id": "navigation-tabs--tabs-with-tag",
+          "name": "Tabs With Tag",
+          "snippet": "const TabsWithTag = () => (\n\t<Tabs.Container defaultActiveKey=\"profile\">\n\t\t<Tabs.List>\n\t\t\t<Tabs.Tab aria-controls=\"user\" title=\"User\" icon=\"user\" tag={13} />\n\t\t\t<Tabs.Tab aria-controls=\"calendar\" title=\"Calendar\" icon=\"calendar\" tag={54} />\n\t\t\t<Tabs.Tab\n\t\t\t\taria-controls=\"favorite\"\n\t\t\t\ttitle=\"Favorite\"\n\t\t\t\ticon=\"star\"\n\t\t\t\ttag=\"999+\"\n\t\t\t\ttooltip=\"1534 Favorite items\"\n\t\t\t/>\n\t\t</Tabs.List>\n\t\t<Tabs.Panel id=\"user\">Users tab content</Tabs.Panel>\n\t\t<Tabs.Panel id=\"calendar\">Calendar tab content</Tabs.Panel>\n\t\t<Tabs.Panel id=\"favorite\">Favorite tab content</Tabs.Panel>\n\t</Tabs.Container>\n);",
+          "template": [
+            "const TabsWithTag = () => (\n\t<Tabs.Container defaultActiveKey=\"profile\">\n\t\t<Tabs.List>\n\t\t\t<Tabs.Tab aria-controls=\"user\" title=\"User\" icon=\"user\" tag={13} />\n\t\t\t<Tabs.Tab aria-controls=\"calendar\" title=\"Calendar\" icon=\"calendar\" tag={54} />\n\t\t\t<Tabs.Tab\n\t\t\t\taria-controls=\"favorite\"\n\t\t\t\ttitle=\"Favorite\"\n\t\t\t\ticon=\"star\"\n\t\t\t\ttag=\"999+\"\n\t\t\t\ttooltip=\"1534 Favorite items\"\n\t\t\t/>\n\t\t</Tabs.List>\n\t\t<Tabs.Panel id=\"user\">Users tab content</Tabs.Panel>\n\t\t<Tabs.Panel id=\"calendar\">Calendar tab content</Tabs.Panel>\n\t\t<Tabs.Panel id=\"favorite\">Favorite tab content</Tabs.Panel>\n\t</Tabs.Container>\n);"
+          ]
+        },
+        "navigation-tabs--tabs-with-long-titles": {
+          "id": "navigation-tabs--tabs-with-long-titles",
+          "name": "Tabs With Long Titles",
+          "snippet": "const TabsWithLongTitles = () => (\n\t<Tabs.Container defaultActiveKey=\"user\">\n\t\t<Tabs.List>\n\t\t\t<Tabs.Tab aria-controls=\"user\" title=\"User\" icon=\"user\" tag={13} />\n\t\t\t<Tabs.Tab\n\t\t\t\taria-controls=\"notification\"\n\t\t\t\ttitle=\"A much too long title that will trigger the overflow limit\"\n\t\t\t\ticon=\"information-stroke\"\n\t\t\t\ttag=\"999+\"\n\t\t\t\ttooltip=\"1239 notifications - A much too long title that will trigger the overflow limit\"\n\t\t\t/>\n\t\t</Tabs.List>\n\t\t<Tabs.Panel id=\"user\">Users tab content</Tabs.Panel>\n\t\t<Tabs.Panel id=\"notification\">\n\t\t\t<h2>About tab content</h2>\n\t\t</Tabs.Panel>\n\t</Tabs.Container>\n);",
+          "template": [
+            "const TabsWithLongTitles = () => (\n\t<Tabs.Container defaultActiveKey=\"user\">\n\t\t<Tabs.List>\n\t\t\t<Tabs.Tab aria-controls=\"user\" title=\"User\" icon=\"user\" tag={13} />\n\t\t\t<Tabs.Tab\n\t\t\t\taria-controls=\"notification\"\n\t\t\t\ttitle=\"A much too long title that will trigger the overflow limit\"\n\t\t\t\ticon=\"information-stroke\"\n\t\t\t\ttag=\"999+\"\n\t\t\t\ttooltip=\"1239 notifications - A much too long title that will trigger the overflow limit\"\n\t\t\t/>\n\t\t</Tabs.List>\n\t\t<Tabs.Panel id=\"user\">Users tab content</Tabs.Panel>\n\t\t<Tabs.Panel id=\"notification\">\n\t\t\t<h2>About tab content</h2>\n\t\t</Tabs.Panel>\n\t</Tabs.Container>\n);"
+          ]
+        },
+        "navigation-tabs--tab-standalone-controlled": {
+          "id": "navigation-tabs--tab-standalone-controlled",
+          "name": "Tab Standalone Controlled",
+          "snippet": "const TabStandaloneControlled = () => {\n\tconst [key, setKey] = useState<string>('home');\n\treturn (\n\t\t<Tabs.Container activeKey={key} onSelect={(e, k) => setKey(k)}>\n\t\t\t<Tabs.List>\n\t\t\t\t<Tabs.Tab aria-controls=\"home\" title=\"Home\" />\n\t\t\t\t<Tabs.Tab aria-controls=\"profile\" title=\"Profile\" />\n\t\t\t\t<Tabs.Tab aria-controls=\"contact\" title=\"Contact\" disabled />\n\t\t\t</Tabs.List>\n\t\t\t<Tabs.Panel id=\"home\">Tab content for Home</Tabs.Panel>\n\t\t\t<Tabs.Panel id=\"profile\">Tab content for Profile</Tabs.Panel>\n\t\t\t<Tabs.Panel id=\"contact\">Tab content for Contact</Tabs.Panel>\n\t\t</Tabs.Container>\n\t);\n};",
+          "template": [
+            "const TabStandaloneControlled = () => {\n\tconst [key, setKey] = useState<string>('home');\n\treturn (\n\t\t<Tabs.Container activeKey={key} onSelect={(e, k) => setKey(k)}>\n\t\t\t<Tabs.List>\n\t\t\t\t<Tabs.Tab aria-controls=\"home\" title=\"Home\" />\n\t\t\t\t<Tabs.Tab aria-controls=\"profile\" title=\"Profile\" />\n\t\t\t\t<Tabs.Tab aria-controls=\"contact\" title=\"Contact\" disabled />\n\t\t\t</Tabs.List>\n\t\t\t<Tabs.Panel id=\"home\">Tab content for Home</Tabs.Panel>\n\t\t\t<Tabs.Panel id=\"profile\">Tab content for Profile</Tabs.Panel>\n\t\t\t<Tabs.Panel id=\"contact\">Tab content for Contact</Tabs.Panel>\n\t\t</Tabs.Container>\n\t);\n};"
+          ]
+        },
+        "navigation-tabs--tabs-with-status-dot": {
+          "id": "navigation-tabs--tabs-with-status-dot",
+          "name": "Tabs With Status Dot",
+          "snippet": "const TabsWithStatusDot = () => {\n\treturn (\n\t\t<Tabs.Container defaultActiveKey=\"profile\">\n\t\t\t<Tabs.List>\n\t\t\t\t<Tabs.Tab\n\t\t\t\t\taria-controls=\"user\"\n\t\t\t\t\ttitle=\"User\"\n\t\t\t\t\ticon=\"user\"\n\t\t\t\t\ttag={13}\n\t\t\t\t\tstatusDot={StatusDotVariants.beta}\n\t\t\t\t/>\n\t\t\t\t<Tabs.Tab\n\t\t\t\t\taria-controls=\"calendar\"\n\t\t\t\t\ttitle=\"Calendar\"\n\t\t\t\t\ticon=\"calendar\"\n\t\t\t\t\ttag={54}\n\t\t\t\t\tstatusDot={StatusDotVariants.information}\n\t\t\t\t/>\n\t\t\t\t<Tabs.Tab\n\t\t\t\t\taria-controls=\"favorite\"\n\t\t\t\t\ttitle=\"Favorite\"\n\t\t\t\t\ticon=\"star\"\n\t\t\t\t\ttag=\"999+\"\n\t\t\t\t\ttooltip=\"1534 Favorite items\"\n\t\t\t\t\tstatusDot={StatusDotVariants.success}\n\t\t\t\t/>\n\t\t\t</Tabs.List>\n\t\t\t<Tabs.Panel id=\"user\">Users tab content</Tabs.Panel>\n\t\t\t<Tabs.Panel id=\"calendar\">Calendar tab content</Tabs.Panel>\n\t\t\t<Tabs.Panel id=\"favorite\">Favorite tab content</Tabs.Panel>\n\t\t</Tabs.Container>\n\t);\n};",
+          "template": [
+            "const TabsWithStatusDot = () => {\n\treturn (\n\t\t<Tabs.Container defaultActiveKey=\"profile\">\n\t\t\t<Tabs.List>\n\t\t\t\t<Tabs.Tab\n\t\t\t\t\taria-controls=\"user\"\n\t\t\t\t\ttitle=\"User\"\n\t\t\t\t\ticon=\"user\"\n\t\t\t\t\ttag={13}\n\t\t\t\t\tstatusDot={StatusDotVariants.beta}\n\t\t\t\t/>\n\t\t\t\t<Tabs.Tab\n\t\t\t\t\taria-controls=\"calendar\"\n\t\t\t\t\ttitle=\"Calendar\"\n\t\t\t\t\ticon=\"calendar\"\n\t\t\t\t\ttag={54}\n\t\t\t\t\tstatusDot={StatusDotVariants.information}\n\t\t\t\t/>\n\t\t\t\t<Tabs.Tab\n\t\t\t\t\taria-controls=\"favorite\"\n\t\t\t\t\ttitle=\"Favorite\"\n\t\t\t\t\ticon=\"star\"\n\t\t\t\t\ttag=\"999+\"\n\t\t\t\t\ttooltip=\"1534 Favorite items\"\n\t\t\t\t\tstatusDot={StatusDotVariants.success}\n\t\t\t\t/>\n\t\t\t</Tabs.List>\n\t\t\t<Tabs.Panel id=\"user\">Users tab content</Tabs.Panel>\n\t\t\t<Tabs.Panel id=\"calendar\">Calendar tab content</Tabs.Panel>\n\t\t\t<Tabs.Panel id=\"favorite\">Favorite tab content</Tabs.Panel>\n\t\t</Tabs.Container>\n\t);\n};"
+          ]
+        },
+        "navigation-tabs--tab-api": {
+          "id": "navigation-tabs--tab-api",
+          "name": "Tab API",
+          "snippet": "const TabAPI = () => (\n\t<Tabs\n\t\ttabs={[\n\t\t\t{\n\t\t\t\ttabTitle: 'Tabs 1',\n\t\t\t\ttabContent: <>Tab 1</>,\n\t\t\t},\n\t\t\t{\n\t\t\t\ttabTitle: {\n\t\t\t\t\ttitle: 'Tabs 2',\n\t\t\t\t},\n\t\t\t\ttabContent: <>Tab 2</>,\n\t\t\t},\n\t\t\t{\n\t\t\t\ttabTitle: {\n\t\t\t\t\ttitle: 'Tabs 3',\n\t\t\t\t\ticon: 'user',\n\t\t\t\t\ttag: '999+',\n\t\t\t\t\ttooltip: '1534 Favorite',\n\t\t\t\t},\n\t\t\t\ttabContent: <>Tab 3</>,\n\t\t\t},\n\t\t]}\n\t/>\n);",
+          "template": [
+            "const TabAPI = () => (\n\t<Tabs\n\t\ttabs={[\n\t\t\t{\n\t\t\t\ttabTitle: 'Tabs 1',\n\t\t\t\ttabContent: <>Tab 1</>,\n\t\t\t},\n\t\t\t{\n\t\t\t\ttabTitle: {\n\t\t\t\t\ttitle: 'Tabs 2',\n\t\t\t\t},\n\t\t\t\ttabContent: <>Tab 2</>,\n\t\t\t},\n\t\t\t{\n\t\t\t\ttabTitle: {\n\t\t\t\t\ttitle: 'Tabs 3',\n\t\t\t\t\ticon: 'user',\n\t\t\t\t\ttag: '999+',\n\t\t\t\t\ttooltip: '1534 Favorite',\n\t\t\t\t},\n\t\t\t\ttabContent: <>Tab 3</>,\n\t\t\t},\n\t\t]}\n\t/>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

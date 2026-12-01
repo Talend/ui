@@ -1,0 +1,21 @@
+{
+  "components": {
+    "actionbar": {
+      "id": "actionbar",
+      "name": "ActionBar",
+      "path": "./src/ActionBar/ActionBar.stories.jsx",
+      "import": "import { ActionBar } from '@talend/react-containers';",
+      "stories": {
+        "actionbar--default": {
+          "id": "actionbar--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n\t<div>\n\t\t<p>using action ids</p>\n\t\t<ActionBar actionIds={{ left: ['menu:first', 'menu:second', 'menu:third', 'menu:fourth'] }} />\n\t\t<p>using btn groups</p>\n\t\t<ActionBar\n\t\t\tactionIds={{\n\t\t\t\tleft: [\n\t\t\t\t\t{\n\t\t\t\t\t\tdisplayMode: 'btnGroup',\n\t\t\t\t\t\tactionIds: ['menu:first', 'menu:second', 'menu:third'],\n\t\t\t\t\t},\n\t\t\t\t],\n\t\t\t}}\n\t\t/>\n\t\t<p>using dropdown</p>\n\t\t<ActionBar\n\t\t\tactionIds={{\n\t\t\t\tleft: [\n\t\t\t\t\t{\n\t\t\t\t\t\tdisplayMode: 'dropdown',\n\t\t\t\t\t\tactionId: 'menu:items',\n\t\t\t\t\t},\n\t\t\t\t],\n\t\t\t}}\n\t\t/>\n\t\t<p>using split dropdown</p>\n\t\t<ActionBar\n\t\t\tactionIds={{\n\t\t\t\tleft: [\n\t\t\t\t\t{\n\t\t\t\t\t\tdisplayMode: 'splitDropdown',\n\t\t\t\t\t\tactionId: 'menu:items',\n\t\t\t\t\t},\n\t\t\t\t],\n\t\t\t}}\n\t\t/>\n\t\t<p>Using pure component props</p>\n\t\t<ActionBar actions={{ left: infos }} />\n\t</div>\n);",
+          "template": [
+            "const Default = () => (\n\t<div>\n\t\t<p>using action ids</p>\n\t\t<ActionBar actionIds={{ left: ['menu:first', 'menu:second', 'menu:third', 'menu:fourth'] }} />\n\t\t<p>using btn groups</p>\n\t\t<ActionBar\n\t\t\tactionIds={{\n\t\t\t\tleft: [\n\t\t\t\t\t{\n\t\t\t\t\t\tdisplayMode: 'btnGroup',\n\t\t\t\t\t\tactionIds: ['menu:first', 'menu:second', 'menu:third'],\n\t\t\t\t\t},\n\t\t\t\t],\n\t\t\t}}\n\t\t/>\n\t\t<p>using dropdown</p>\n\t\t<ActionBar\n\t\t\tactionIds={{\n\t\t\t\tleft: [\n\t\t\t\t\t{\n\t\t\t\t\t\tdisplayMode: 'dropdown',\n\t\t\t\t\t\tactionId: 'menu:items',\n\t\t\t\t\t},\n\t\t\t\t],\n\t\t\t}}\n\t\t/>\n\t\t<p>using split dropdown</p>\n\t\t<ActionBar\n\t\t\tactionIds={{\n\t\t\t\tleft: [\n\t\t\t\t\t{\n\t\t\t\t\t\tdisplayMode: 'splitDropdown',\n\t\t\t\t\t\tactionId: 'menu:items',\n\t\t\t\t\t},\n\t\t\t\t],\n\t\t\t}}\n\t\t/>\n\t\t<p>Using pure component props</p>\n\t\t<ActionBar actions={{ left: infos }} />\n\t</div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,289 @@
+{
+  "components": {
+    "clickable-button": {
+      "id": "clickable-button",
+      "name": "ButtonPrimary",
+      "path": "../design-system/src/stories/clickable/Button.stories.tsx",
+      "import": "import {\n  Button,\n  ButtonDestructive,\n  ButtonPrimary,\n  ButtonSecondary,\n  ButtonTertiary,\n  Skeleton,\n  StackHorizontal,\n  StackVertical,\n  Tooltip,\n} from '@talend/design-system';\nimport { action } from 'storybook/actions';",
+      "stories": {
+        "clickable-button--primary": {
+          "id": "clickable-button--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => {\n\treturn <ButtonPrimary onClick={action('Button clicked')} icon=\"talend-plus\" isLoading={false} size=\"M\">Primary</ButtonPrimary>;\n};",
+          "template": [
+            "const Primary = () => {\n\treturn <ButtonPrimary",
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": " onClick={action('Button clicked')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon=\"talend-plus\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "isLoading",
+              "text": " isLoading={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"M\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onClick",
+                "icon",
+                "isLoading",
+                "size",
+                "children"
+              ],
+              "text": ""
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Primary"
+            },
+            "</ButtonPrimary>;\n};"
+          ]
+        },
+        "clickable-button--destructive": {
+          "id": "clickable-button--destructive",
+          "name": "Destructive",
+          "snippet": "const Destructive = () => {\n\treturn <ButtonDestructive onClick={action('Button clicked')} icon=\"talend-plus\" isLoading={false} size=\"M\">Destructive</ButtonDestructive>;\n};",
+          "template": [
+            "const Destructive = () => {\n\treturn <ButtonDestructive",
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": " onClick={action('Button clicked')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon=\"talend-plus\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "isLoading",
+              "text": " isLoading={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"M\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onClick",
+                "icon",
+                "isLoading",
+                "size",
+                "children"
+              ],
+              "text": ""
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Destructive"
+            },
+            "</ButtonDestructive>;\n};"
+          ]
+        },
+        "clickable-button--secondary": {
+          "id": "clickable-button--secondary",
+          "name": "Secondary",
+          "snippet": "const Secondary = () => {\n\treturn <ButtonSecondary onClick={action('Button clicked')} icon=\"talend-plus\" isLoading={false} size=\"M\">Secondary</ButtonSecondary>;\n};",
+          "template": [
+            "const Secondary = () => {\n\treturn <ButtonSecondary",
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": " onClick={action('Button clicked')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon=\"talend-plus\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "isLoading",
+              "text": " isLoading={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"M\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onClick",
+                "icon",
+                "isLoading",
+                "size",
+                "children"
+              ],
+              "text": ""
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Secondary"
+            },
+            "</ButtonSecondary>;\n};"
+          ]
+        },
+        "clickable-button--tertiary": {
+          "id": "clickable-button--tertiary",
+          "name": "Tertiary",
+          "snippet": "const Tertiary = () => {\n\treturn <ButtonTertiary onClick={action('Button clicked')} icon=\"talend-plus\" isLoading={false} size=\"M\">Tertiary</ButtonTertiary>;\n};",
+          "template": [
+            "const Tertiary = () => {\n\treturn <ButtonTertiary",
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": " onClick={action('Button clicked')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon=\"talend-plus\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "isLoading",
+              "text": " isLoading={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"M\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onClick",
+                "icon",
+                "isLoading",
+                "size",
+                "children"
+              ],
+              "text": ""
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Tertiary"
+            },
+            "</ButtonTertiary>;\n};"
+          ]
+        },
+        "clickable-button--primary-variations": {
+          "id": "clickable-button--primary-variations",
+          "name": "Primary Variations",
+          "snippet": "const PrimaryVariations = () => (\n\t<StackHorizontal gap=\"S\" justify=\"spaceBetween\" align=\"stretch\">\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Default</h3>\n\t\t\t<ButtonPrimary onClick={action('Clicked')}>Primary M</ButtonPrimary>\n\t\t\t<ButtonPrimary onClick={action('Clicked')} size=\"S\">\n\t\t\t\tPrimary S\n\t\t\t</ButtonPrimary>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>With icon</h3>\n\t\t\t<ButtonPrimary icon=\"upload\" onClick={action('Clicked')}>\n\t\t\t\tPrimary M\n\t\t\t</ButtonPrimary>\n\t\t\t<ButtonPrimary onClick={action('Clicked')} size=\"S\" icon=\"upload\">\n\t\t\t\tPrimary S\n\t\t\t</ButtonPrimary>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>With dropdown indicator</h3>\n\t\t\t<ButtonPrimary icon=\"upload\" isDropdown onClick={action('Clicked')}>\n\t\t\t\tPrimary M\n\t\t\t</ButtonPrimary>\n\t\t\t<ButtonPrimary icon=\"upload\" isDropdown onClick={action('Clicked')} size=\"S\">\n\t\t\t\tPrimary S\n\t\t\t</ButtonPrimary>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Disabled</h3>\n\t\t\t<ButtonPrimary icon=\"upload\" isDropdown onClick={action('Clicked')} disabled>\n\t\t\t\tPrimary M\n\t\t\t</ButtonPrimary>\n\t\t\t<ButtonPrimary icon=\"upload\" isDropdown onClick={action('Clicked')} size=\"S\" disabled>\n\t\t\t\tPrimary S\n\t\t\t</ButtonPrimary>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Loading</h3>\n\t\t\t<ButtonPrimary icon=\"upload\" isDropdown onClick={action('Clicked')} isLoading>\n\t\t\t\tPrimary M\n\t\t\t</ButtonPrimary>\n\t\t\t<ButtonPrimary icon=\"upload\" isDropdown onClick={action('Clicked')} size=\"S\" isLoading>\n\t\t\t\tPrimary S\n\t\t\t</ButtonPrimary>\n\t\t</StackVertical>\n\t</StackHorizontal>\n);",
+          "template": [
+            "const PrimaryVariations = () => (\n\t<StackHorizontal gap=\"S\" justify=\"spaceBetween\" align=\"stretch\">\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Default</h3>\n\t\t\t<ButtonPrimary onClick={action('Clicked')}>Primary M</ButtonPrimary>\n\t\t\t<ButtonPrimary onClick={action('Clicked')} size=\"S\">\n\t\t\t\tPrimary S\n\t\t\t</ButtonPrimary>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>With icon</h3>\n\t\t\t<ButtonPrimary icon=\"upload\" onClick={action('Clicked')}>\n\t\t\t\tPrimary M\n\t\t\t</ButtonPrimary>\n\t\t\t<ButtonPrimary onClick={action('Clicked')} size=\"S\" icon=\"upload\">\n\t\t\t\tPrimary S\n\t\t\t</ButtonPrimary>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>With dropdown indicator</h3>\n\t\t\t<ButtonPrimary icon=\"upload\" isDropdown onClick={action('Clicked')}>\n\t\t\t\tPrimary M\n\t\t\t</ButtonPrimary>\n\t\t\t<ButtonPrimary icon=\"upload\" isDropdown onClick={action('Clicked')} size=\"S\">\n\t\t\t\tPrimary S\n\t\t\t</ButtonPrimary>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Disabled</h3>\n\t\t\t<ButtonPrimary icon=\"upload\" isDropdown onClick={action('Clicked')} disabled>\n\t\t\t\tPrimary M\n\t\t\t</ButtonPrimary>\n\t\t\t<ButtonPrimary icon=\"upload\" isDropdown onClick={action('Clicked')} size=\"S\" disabled>\n\t\t\t\tPrimary S\n\t\t\t</ButtonPrimary>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Loading</h3>\n\t\t\t<ButtonPrimary icon=\"upload\" isDropdown onClick={action('Clicked')} isLoading>\n\t\t\t\tPrimary M\n\t\t\t</ButtonPrimary>\n\t\t\t<ButtonPrimary icon=\"upload\" isDropdown onClick={action('Clicked')} size=\"S\" isLoading>\n\t\t\t\tPrimary S\n\t\t\t</ButtonPrimary>\n\t\t</StackVertical>\n\t</StackHorizontal>\n);"
+          ]
+        },
+        "clickable-button--destructive-variations": {
+          "id": "clickable-button--destructive-variations",
+          "name": "Destructive Variations",
+          "snippet": "const DestructiveVariations = () => (\n\t<StackHorizontal gap=\"S\" justify=\"spaceBetween\" align=\"stretch\">\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Default</h3>\n\t\t\t<ButtonDestructive onClick={action('Clicked')}>Destructive M</ButtonDestructive>\n\t\t\t<ButtonDestructive onClick={action('Clicked')} size=\"S\">\n\t\t\t\tDestructive S\n\t\t\t</ButtonDestructive>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>With icon</h3>\n\t\t\t<ButtonDestructive icon=\"upload\" onClick={action('Clicked')}>\n\t\t\t\tPrimary M\n\t\t\t</ButtonDestructive>\n\t\t\t<ButtonDestructive icon=\"upload\" onClick={action('Clicked')} size=\"S\">\n\t\t\t\tPrimary S\n\t\t\t</ButtonDestructive>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>With dropdown indicator</h3>\n\t\t\t<ButtonDestructive icon=\"upload\" isDropdown onClick={action('Clicked')}>\n\t\t\t\tDestructive M\n\t\t\t</ButtonDestructive>\n\t\t\t<ButtonDestructive icon=\"upload\" isDropdown onClick={action('Clicked')} size=\"S\">\n\t\t\t\tDestructive S\n\t\t\t</ButtonDestructive>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Disabled</h3>\n\t\t\t<ButtonDestructive icon=\"upload\" isDropdown onClick={action('Clicked')} disabled>\n\t\t\t\tDestructive M\n\t\t\t</ButtonDestructive>\n\t\t\t<ButtonDestructive icon=\"upload\" isDropdown onClick={action('Clicked')} size=\"S\" disabled>\n\t\t\t\tDestructive S\n\t\t\t</ButtonDestructive>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Loading</h3>\n\t\t\t<ButtonDestructive icon=\"upload\" isDropdown onClick={action('Clicked')} isLoading>\n\t\t\t\tDestructive M\n\t\t\t</ButtonDestructive>\n\t\t\t<ButtonDestructive icon=\"upload\" isDropdown onClick={action('Clicked')} size=\"S\" isLoading>\n\t\t\t\tDestructive S\n\t\t\t</ButtonDestructive>\n\t\t</StackVertical>\n\t</StackHorizontal>\n);",
+          "template": [
+            "const DestructiveVariations = () => (\n\t<StackHorizontal gap=\"S\" justify=\"spaceBetween\" align=\"stretch\">\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Default</h3>\n\t\t\t<ButtonDestructive onClick={action('Clicked')}>Destructive M</ButtonDestructive>\n\t\t\t<ButtonDestructive onClick={action('Clicked')} size=\"S\">\n\t\t\t\tDestructive S\n\t\t\t</ButtonDestructive>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>With icon</h3>\n\t\t\t<ButtonDestructive icon=\"upload\" onClick={action('Clicked')}>\n\t\t\t\tPrimary M\n\t\t\t</ButtonDestructive>\n\t\t\t<ButtonDestructive icon=\"upload\" onClick={action('Clicked')} size=\"S\">\n\t\t\t\tPrimary S\n\t\t\t</ButtonDestructive>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>With dropdown indicator</h3>\n\t\t\t<ButtonDestructive icon=\"upload\" isDropdown onClick={action('Clicked')}>\n\t\t\t\tDestructive M\n\t\t\t</ButtonDestructive>\n\t\t\t<ButtonDestructive icon=\"upload\" isDropdown onClick={action('Clicked')} size=\"S\">\n\t\t\t\tDestructive S\n\t\t\t</ButtonDestructive>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Disabled</h3>\n\t\t\t<ButtonDestructive icon=\"upload\" isDropdown onClick={action('Clicked')} disabled>\n\t\t\t\tDestructive M\n\t\t\t</ButtonDestructive>\n\t\t\t<ButtonDestructive icon=\"upload\" isDropdown onClick={action('Clicked')} size=\"S\" disabled>\n\t\t\t\tDestructive S\n\t\t\t</ButtonDestructive>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Loading</h3>\n\t\t\t<ButtonDestructive icon=\"upload\" isDropdown onClick={action('Clicked')} isLoading>\n\t\t\t\tDestructive M\n\t\t\t</ButtonDestructive>\n\t\t\t<ButtonDestructive icon=\"upload\" isDropdown onClick={action('Clicked')} size=\"S\" isLoading>\n\t\t\t\tDestructive S\n\t\t\t</ButtonDestructive>\n\t\t</StackVertical>\n\t</StackHorizontal>\n);"
+          ]
+        },
+        "clickable-button--secondary-variations": {
+          "id": "clickable-button--secondary-variations",
+          "name": "Secondary Variations",
+          "snippet": "const SecondaryVariations = () => (\n\t<StackHorizontal gap=\"S\" justify=\"spaceBetween\" align=\"stretch\">\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Default</h3>\n\t\t\t<ButtonSecondary onClick={action('Clicked')}>Secondary M</ButtonSecondary>\n\t\t\t<ButtonSecondary onClick={action('Clicked')} size=\"S\">\n\t\t\t\tSecondary S\n\t\t\t</ButtonSecondary>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>With icon</h3>\n\t\t\t<ButtonSecondary icon=\"upload\" onClick={action('Clicked')}>\n\t\t\t\tPrimary M\n\t\t\t</ButtonSecondary>\n\t\t\t<ButtonSecondary icon=\"upload\" onClick={action('Clicked')} size=\"S\">\n\t\t\t\tPrimary S\n\t\t\t</ButtonSecondary>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>With dropdown indicator</h3>\n\t\t\t<ButtonSecondary icon=\"upload\" isDropdown onClick={action('Clicked')}>\n\t\t\t\tSecondary M\n\t\t\t</ButtonSecondary>\n\t\t\t<ButtonSecondary icon=\"upload\" isDropdown onClick={action('Clicked')} size=\"S\">\n\t\t\t\tSecondary S\n\t\t\t</ButtonSecondary>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Disabled</h3>\n\t\t\t<ButtonSecondary icon=\"upload\" isDropdown onClick={action('Clicked')} disabled>\n\t\t\t\tSecondary M\n\t\t\t</ButtonSecondary>\n\t\t\t<ButtonSecondary icon=\"upload\" isDropdown onClick={action('Clicked')} size=\"S\" disabled>\n\t\t\t\tSecondary S\n\t\t\t</ButtonSecondary>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Loading</h3>\n\t\t\t<ButtonSecondary icon=\"upload\" isDropdown onClick={action('Clicked')} isLoading>\n\t\t\t\tSecondary M\n\t\t\t</ButtonSecondary>\n\t\t\t<ButtonSecondary icon=\"upload\" isDropdown onClick={action('Clicked')} size=\"S\" isLoading>\n\t\t\t\tSecondary S\n\t\t\t</ButtonSecondary>\n\t\t</StackVertical>\n\t</StackHorizontal>\n);",
+          "template": [
+            "const SecondaryVariations = () => (\n\t<StackHorizontal gap=\"S\" justify=\"spaceBetween\" align=\"stretch\">\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Default</h3>\n\t\t\t<ButtonSecondary onClick={action('Clicked')}>Secondary M</ButtonSecondary>\n\t\t\t<ButtonSecondary onClick={action('Clicked')} size=\"S\">\n\t\t\t\tSecondary S\n\t\t\t</ButtonSecondary>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>With icon</h3>\n\t\t\t<ButtonSecondary icon=\"upload\" onClick={action('Clicked')}>\n\t\t\t\tPrimary M\n\t\t\t</ButtonSecondary>\n\t\t\t<ButtonSecondary icon=\"upload\" onClick={action('Clicked')} size=\"S\">\n\t\t\t\tPrimary S\n\t\t\t</ButtonSecondary>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>With dropdown indicator</h3>\n\t\t\t<ButtonSecondary icon=\"upload\" isDropdown onClick={action('Clicked')}>\n\t\t\t\tSecondary M\n\t\t\t</ButtonSecondary>\n\t\t\t<ButtonSecondary icon=\"upload\" isDropdown onClick={action('Clicked')} size=\"S\">\n\t\t\t\tSecondary S\n\t\t\t</ButtonSecondary>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Disabled</h3>\n\t\t\t<ButtonSecondary icon=\"upload\" isDropdown onClick={action('Clicked')} disabled>\n\t\t\t\tSecondary M\n\t\t\t</ButtonSecondary>\n\t\t\t<ButtonSecondary icon=\"upload\" isDropdown onClick={action('Clicked')} size=\"S\" disabled>\n\t\t\t\tSecondary S\n\t\t\t</ButtonSecondary>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Loading</h3>\n\t\t\t<ButtonSecondary icon=\"upload\" isDropdown onClick={action('Clicked')} isLoading>\n\t\t\t\tSecondary M\n\t\t\t</ButtonSecondary>\n\t\t\t<ButtonSecondary icon=\"upload\" isDropdown onClick={action('Clicked')} size=\"S\" isLoading>\n\t\t\t\tSecondary S\n\t\t\t</ButtonSecondary>\n\t\t</StackVertical>\n\t</StackHorizontal>\n);"
+          ]
+        },
+        "clickable-button--tertiary-variations": {
+          "id": "clickable-button--tertiary-variations",
+          "name": "Tertiary Variations",
+          "snippet": "const TertiaryVariations = () => (\n\t<StackHorizontal gap=\"S\" justify=\"spaceBetween\" align=\"stretch\">\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Default</h3>\n\t\t\t<ButtonTertiary onClick={action('Clicked')}>Tertiary M</ButtonTertiary>\n\t\t\t<ButtonTertiary onClick={action('Clicked')} size=\"S\">\n\t\t\t\tTertiary S\n\t\t\t</ButtonTertiary>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>With icon</h3>\n\t\t\t<ButtonTertiary icon=\"upload\" onClick={action('Clicked')}>\n\t\t\t\tPrimary M\n\t\t\t</ButtonTertiary>\n\t\t\t<ButtonTertiary icon=\"upload\" onClick={action('Clicked')} size=\"S\">\n\t\t\t\tPrimary S\n\t\t\t</ButtonTertiary>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>With dropdown indicator</h3>\n\t\t\t<ButtonTertiary icon=\"upload\" isDropdown onClick={action('Clicked')}>\n\t\t\t\tTertiary M\n\t\t\t</ButtonTertiary>\n\t\t\t<ButtonTertiary icon=\"upload\" isDropdown onClick={action('Clicked')} size=\"S\">\n\t\t\t\tTertiary S\n\t\t\t</ButtonTertiary>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Disabled</h3>\n\t\t\t<ButtonTertiary icon=\"upload\" isDropdown onClick={action('Clicked')} disabled>\n\t\t\t\tTertiary M\n\t\t\t</ButtonTertiary>\n\t\t\t<ButtonTertiary icon=\"upload\" isDropdown onClick={action('Clicked')} size=\"S\" disabled>\n\t\t\t\tTertiary S\n\t\t\t</ButtonTertiary>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Loading</h3>\n\t\t\t<ButtonTertiary icon=\"upload\" isDropdown onClick={action('Clicked')} isLoading>\n\t\t\t\tTertiary M\n\t\t\t</ButtonTertiary>\n\t\t\t<ButtonTertiary icon=\"upload\" isDropdown onClick={action('Clicked')} size=\"S\" isLoading>\n\t\t\t\tTertiary S\n\t\t\t</ButtonTertiary>\n\t\t</StackVertical>\n\t</StackHorizontal>\n);",
+          "template": [
+            "const TertiaryVariations = () => (\n\t<StackHorizontal gap=\"S\" justify=\"spaceBetween\" align=\"stretch\">\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Default</h3>\n\t\t\t<ButtonTertiary onClick={action('Clicked')}>Tertiary M</ButtonTertiary>\n\t\t\t<ButtonTertiary onClick={action('Clicked')} size=\"S\">\n\t\t\t\tTertiary S\n\t\t\t</ButtonTertiary>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>With icon</h3>\n\t\t\t<ButtonTertiary icon=\"upload\" onClick={action('Clicked')}>\n\t\t\t\tPrimary M\n\t\t\t</ButtonTertiary>\n\t\t\t<ButtonTertiary icon=\"upload\" onClick={action('Clicked')} size=\"S\">\n\t\t\t\tPrimary S\n\t\t\t</ButtonTertiary>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>With dropdown indicator</h3>\n\t\t\t<ButtonTertiary icon=\"upload\" isDropdown onClick={action('Clicked')}>\n\t\t\t\tTertiary M\n\t\t\t</ButtonTertiary>\n\t\t\t<ButtonTertiary icon=\"upload\" isDropdown onClick={action('Clicked')} size=\"S\">\n\t\t\t\tTertiary S\n\t\t\t</ButtonTertiary>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Disabled</h3>\n\t\t\t<ButtonTertiary icon=\"upload\" isDropdown onClick={action('Clicked')} disabled>\n\t\t\t\tTertiary M\n\t\t\t</ButtonTertiary>\n\t\t\t<ButtonTertiary icon=\"upload\" isDropdown onClick={action('Clicked')} size=\"S\" disabled>\n\t\t\t\tTertiary S\n\t\t\t</ButtonTertiary>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Loading</h3>\n\t\t\t<ButtonTertiary icon=\"upload\" isDropdown onClick={action('Clicked')} isLoading>\n\t\t\t\tTertiary M\n\t\t\t</ButtonTertiary>\n\t\t\t<ButtonTertiary icon=\"upload\" isDropdown onClick={action('Clicked')} size=\"S\" isLoading>\n\t\t\t\tTertiary S\n\t\t\t</ButtonTertiary>\n\t\t</StackVertical>\n\t</StackHorizontal>\n);"
+          ]
+        },
+        "clickable-button--skeleton-button": {
+          "id": "clickable-button--skeleton-button",
+          "name": "Skeleton Button",
+          "snippet": "const SkeletonButton = () => {\n\treturn (\n\t\t<StackHorizontal gap=\"XS\">\n\t\t\t<Skeleton variant=\"button\" />\n\t\t\t<Skeleton variant=\"button\" size=\"S\" />\n\t\t</StackHorizontal>\n\t);\n};",
+          "template": [
+            "const SkeletonButton = () => {\n\treturn (\n\t\t<StackHorizontal gap=\"XS\">\n\t\t\t<Skeleton variant=\"button\" />\n\t\t\t<Skeleton variant=\"button\" size=\"S\" />\n\t\t</StackHorizontal>\n\t);\n};"
+          ]
+        },
+        "clickable-button--tooltip-button": {
+          "id": "clickable-button--tooltip-button",
+          "name": "Tooltip Button",
+          "snippet": "const TooltipButton = (props: Story<BaseButtonProps<AvailableSizes>>) => (\n\t<Tooltip title=\"Relevant information about contacting the support\">\n\t\t<ButtonPrimary onClick={action('I have been clicked')} icon=\"talend-bubbles\" {...props}>\n\t\t\tContact support\n\t\t</ButtonPrimary>\n\t</Tooltip>\n);",
+          "template": [
+            "const TooltipButton = (props: Story<BaseButtonProps<AvailableSizes>>) => (\n\t<Tooltip title=\"Relevant information about contacting the support\">\n\t\t<ButtonPrimary onClick={action('I have been clicked')} icon=\"talend-bubbles\" {...props}>\n\t\t\tContact support\n\t\t</ButtonPrimary>\n\t</Tooltip>\n);"
+          ]
+        },
+        "clickable-button--loading": {
+          "id": "clickable-button--loading",
+          "name": "Loading",
+          "snippet": "const Loading = (props: Story<BaseButtonProps<AvailableSizes>>) => {\n\t// eslint-disable-next-line react-hooks/rules-of-hooks\n\tconst [loading, isLoading] = useState(false);\n\treturn (\n\t\t<Tooltip title=\"Relevant description of the basic button\">\n\t\t\t<ButtonPrimary\n\t\t\t\ticon=\"talend-check\"\n\t\t\t\tisLoading={loading}\n\t\t\t\tonClick={() => {\n\t\t\t\t\tisLoading(true);\n\t\t\t\t\tsetTimeout(() => isLoading(false), 3000);\n\t\t\t\t}}\n\t\t\t\t{...props}\n\t\t\t>\n\t\t\t\tAsync call to action\n\t\t\t</ButtonPrimary>\n\t\t</Tooltip>\n\t);\n};",
+          "template": [
+            "const Loading = (props: Story<BaseButtonProps<AvailableSizes>>) => {\n\t// eslint-disable-next-line react-hooks/rules-of-hooks\n\tconst [loading, isLoading] = useState(false);\n\treturn (\n\t\t<Tooltip title=\"Relevant description of the basic button\">\n\t\t\t<ButtonPrimary\n\t\t\t\ticon=\"talend-check\"\n\t\t\t\tisLoading={loading}\n\t\t\t\tonClick={() => {\n\t\t\t\t\tisLoading(true);\n\t\t\t\t\tsetTimeout(() => isLoading(false), 3000);\n\t\t\t\t}}\n\t\t\t\t{...props}\n\t\t\t>\n\t\t\t\tAsync call to action\n\t\t\t</ButtonPrimary>\n\t\t</Tooltip>\n\t);\n};"
+          ]
+        },
+        "clickable-button--variations": {
+          "id": "clickable-button--variations",
+          "name": "Variations",
+          "snippet": "const Variations = () => (\n\t<StackHorizontal gap=\"S\" justify=\"spaceBetween\" align=\"stretch\">\n\t\t<StackVertical gap=\"S\" justify=\"spaceAround\" align=\"center\">\n\t\t\t<p>&nbsp;</p>\n\t\t\t<h3>M</h3>\n\t\t\t<h3>S</h3>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Primary</h3>\n\t\t\t<ButtonPrimary icon=\"upload\" onClick={action('Clicked')} isDropdown>\n\t\t\t\tLabel\n\t\t\t</ButtonPrimary>\n\t\t\t<ButtonPrimary icon=\"upload\" onClick={action('Clicked')} size=\"S\" isDropdown>\n\t\t\t\tLabel\n\t\t\t</ButtonPrimary>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Destructive</h3>\n\t\t\t<ButtonDestructive icon=\"upload\" onClick={action('Clicked')} isDropdown>\n\t\t\t\tLabel\n\t\t\t</ButtonDestructive>\n\t\t\t<ButtonDestructive icon=\"upload\" onClick={action('Clicked')} size=\"S\" isDropdown>\n\t\t\t\tLabel\n\t\t\t</ButtonDestructive>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Secondary</h3>\n\t\t\t<ButtonSecondary icon=\"upload\" onClick={action('Clicked')} isDropdown>\n\t\t\t\tLabel\n\t\t\t</ButtonSecondary>\n\t\t\t<ButtonSecondary icon=\"upload\" onClick={action('Clicked')} size=\"S\" isDropdown>\n\t\t\t\tLabel\n\t\t\t</ButtonSecondary>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Tertiary</h3>\n\t\t\t<ButtonTertiary icon=\"upload\" onClick={action('Clicked')} isDropdown>\n\t\t\t\tLabel\n\t\t\t</ButtonTertiary>\n\t\t\t<ButtonTertiary icon=\"upload\" onClick={action('Clicked')} size=\"S\" isDropdown>\n\t\t\t\tLabel\n\t\t\t</ButtonTertiary>\n\t\t</StackVertical>\n\t</StackHorizontal>\n);",
+          "template": [
+            "const Variations = () => (\n\t<StackHorizontal gap=\"S\" justify=\"spaceBetween\" align=\"stretch\">\n\t\t<StackVertical gap=\"S\" justify=\"spaceAround\" align=\"center\">\n\t\t\t<p>&nbsp;</p>\n\t\t\t<h3>M</h3>\n\t\t\t<h3>S</h3>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Primary</h3>\n\t\t\t<ButtonPrimary icon=\"upload\" onClick={action('Clicked')} isDropdown>\n\t\t\t\tLabel\n\t\t\t</ButtonPrimary>\n\t\t\t<ButtonPrimary icon=\"upload\" onClick={action('Clicked')} size=\"S\" isDropdown>\n\t\t\t\tLabel\n\t\t\t</ButtonPrimary>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Destructive</h3>\n\t\t\t<ButtonDestructive icon=\"upload\" onClick={action('Clicked')} isDropdown>\n\t\t\t\tLabel\n\t\t\t</ButtonDestructive>\n\t\t\t<ButtonDestructive icon=\"upload\" onClick={action('Clicked')} size=\"S\" isDropdown>\n\t\t\t\tLabel\n\t\t\t</ButtonDestructive>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Secondary</h3>\n\t\t\t<ButtonSecondary icon=\"upload\" onClick={action('Clicked')} isDropdown>\n\t\t\t\tLabel\n\t\t\t</ButtonSecondary>\n\t\t\t<ButtonSecondary icon=\"upload\" onClick={action('Clicked')} size=\"S\" isDropdown>\n\t\t\t\tLabel\n\t\t\t</ButtonSecondary>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Tertiary</h3>\n\t\t\t<ButtonTertiary icon=\"upload\" onClick={action('Clicked')} isDropdown>\n\t\t\t\tLabel\n\t\t\t</ButtonTertiary>\n\t\t\t<ButtonTertiary icon=\"upload\" onClick={action('Clicked')} size=\"S\" isDropdown>\n\t\t\t\tLabel\n\t\t\t</ButtonTertiary>\n\t\t</StackVertical>\n\t</StackHorizontal>\n);"
+          ]
+        },
+        "clickable-button--variant-component": {
+          "id": "clickable-button--variant-component",
+          "name": "Variant Component",
+          "snippet": "const VariantComponent = () => (\n\t<StackHorizontal gap=\"S\">\n\t\t<Button variant=\"primary\" onClick={action('Clicked')}>\n\t\t\tPrimary Button\n\t\t</Button>\n\t\t<Button variant=\"destructive\" onClick={action('Clicked')}>\n\t\t\tDestructive Button\n\t\t</Button>\n\t\t<Button variant=\"secondary\" onClick={action('Clicked')}>\n\t\t\tSecondary Button\n\t\t</Button>\n\t\t<Button variant=\"tertiary\" onClick={action('Clicked')}>\n\t\t\tTertiary Button\n\t\t</Button>\n\t</StackHorizontal>\n);",
+          "template": [
+            "const VariantComponent = () => (\n\t<StackHorizontal gap=\"S\">\n\t\t<Button variant=\"primary\" onClick={action('Clicked')}>\n\t\t\tPrimary Button\n\t\t</Button>\n\t\t<Button variant=\"destructive\" onClick={action('Clicked')}>\n\t\t\tDestructive Button\n\t\t</Button>\n\t\t<Button variant=\"secondary\" onClick={action('Clicked')}>\n\t\t\tSecondary Button\n\t\t</Button>\n\t\t<Button variant=\"tertiary\" onClick={action('Clicked')}>\n\t\t\tTertiary Button\n\t\t</Button>\n\t</StackHorizontal>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

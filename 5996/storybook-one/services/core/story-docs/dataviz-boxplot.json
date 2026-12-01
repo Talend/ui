@@ -1,0 +1,50 @@
+{
+  "components": {
+    "dataviz-boxplot": {
+      "id": "dataviz-boxplot",
+      "name": "BoxPlot",
+      "path": "../dataviz/src/components/BoxPlot/BoxPlot.stories.tsx",
+      "import": "import { BoxPlot } from '@talend/react-dataviz';",
+      "stories": {
+        "dataviz-boxplot--default": {
+          "id": "dataviz-boxplot--default",
+          "name": "Default",
+          "snippet": "const Default = () => <BoxPlot width={300} height={300} boxPlotData={{\n\tmax: 99712,\n\tmean: 47468.78,\n\tmedian: 44139,\n\tmin: 1581,\n\tq1: 16501.75,\n\tq2: 79971.25,\n}} />;",
+          "template": [
+            "const Default = () => <BoxPlot",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={300}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={300}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "boxPlotData",
+              "text": " boxPlotData={{\n\tmax: 99712,\n\tmean: 47468.78,\n\tmedian: 44139,\n\tmin: 1581,\n\tq1: 16501.75,\n\tq2: 79971.25,\n}}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width",
+                "height",
+                "boxPlotData"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,18 @@
+{
+  "components": {
+    "form-buttons": {
+      "id": "form-buttons",
+      "name": "form-buttons",
+      "docs": {
+        "form-buttons--docs": {
+          "id": "form-buttons--docs",
+          "name": "Docs",
+          "path": "../design-system/src/stories/form/Buttons/FormButtons.mdx",
+          "title": "Form/Buttons",
+          "content": "import { Canvas, Meta } from '@storybook/addon-docs/blocks';\n\nimport * as Stories from './FormButtons.stories';\nimport { Status } from '../../Status.block';\n\n<Meta of={Stories} />\n<Status id=\"formButton\" />\n\n# Form buttons\n\nA Form always displays buttons in order to be cancelled or validated.\n\n## Style\n\n- The gap between buttons should be `spacing-m` ([read the tokens doc here](/docs/design-tokens-measures--docs)).\n\n## States\n\n### Skeleton\n\n<Canvas of={Stories.FormButtonsSkeleton} />\n\n### Default\n\n<Canvas of={Stories.FormButtonsDefault} />\n\n### Loading\n\n<Canvas of={Stories.FormButtonsLoading} />\n\n## Content\n\n### Buttons order\n\nSort the buttons from the least to the most important.\n\n- The main action button is placed on the right\n- Do not use more than one primary button per form\n- Other form buttons should be secondary buttons\n- Depending on the context, consider using a back or cancel button. This button should always be placed at the very left.\n- The other action buttons are placed on the right side.\n\n<Canvas of={Stories.FormButtonsOrder} />\n\nIf there is only one button accompanying the form, then it should stick to the right.\n\n<Canvas sourceState=\"hidden\" of={Stories.FormButtonsSingle} />\n\n### Buttons with icons\n\nConsider using icons only for the main action button when its label isn't understandable enough.\n\n## Interactions\n\nThe buttons related to the form are part of a **sticky footer**.\n\nThe footer containing the buttons should stick to the screen bottom once the user starts scrolling down.\n\n**This behaviour is not implemented by `Form.Buttons`.**\n\n## Usage\n\n_Non applicable_\n\n## Accessibility\n\n_Non applicable_\n",
+          "summary": "# Form buttons A Form always displays buttons in order to be cancelled or validated. ## St..."
+        }
+      }
+    }
+  }
+}

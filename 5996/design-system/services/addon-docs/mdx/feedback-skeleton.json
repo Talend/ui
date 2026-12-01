@@ -1,0 +1,18 @@
+{
+  "components": {
+    "feedback-skeleton": {
+      "id": "feedback-skeleton",
+      "name": "feedback-skeleton",
+      "docs": {
+        "feedback-skeleton--docs": {
+          "id": "feedback-skeleton--docs",
+          "name": "Docs",
+          "path": "../design-system/src/stories/feedback/Skeleton.mdx",
+          "title": "Feedback/Skeleton",
+          "content": "import { Canvas, Controls, Meta } from '@storybook/addon-docs/blocks';\n\nimport { Status } from '../Status.block';\n\nimport * as Stories from './Skeleton.stories';\n\n<Meta of={Stories} />\n<Status id=\"skeleton\" />\n\n# Skeleton\n\nSkeleton is used as placeholder to fill the space while the real content is loading.\n\n## Style\n\n### Button\n\n<Canvas of={Stories.SkeletonButtonStory} />\n<Controls of={Stories.SkeletonButtonStory} />\n\n### ButtonIcon\n\n<Canvas of={Stories.SkeletonButtonIconStory} />\n<Controls of={Stories.SkeletonButtonIconStory} />\n\n### Text\n\n#### Heading\n\nIt illustrates any heading element.\n\n<Canvas of={Stories.SkeletonHeadingStory} />\n<Controls of={Stories.SkeletonHeadingStory} />\n\n#### Paragraph\n\nIt illustrates any paragraph or small copy element.\n\n<Canvas of={Stories.SkeletonParagraphStory} />\n<Controls of={Stories.SkeletonParagraphStory} />\n\n#### Input\n\nIt illustrates any input element.\n\n<Canvas of={Stories.SkeletonInputStory} />\n\n#### Sized\n\nIt can be the size needed\n\n<Canvas of={Stories.SkeletonSizedStory} />\n<Controls of={Stories.SkeletonSizedStory} />\n\n#### Composition example\n\nCombine all of them to mock content!\n\n<Canvas of={Stories.CompositionExample} />\n\n## States\n\nNot Applicable\n\n## Content\n\nNot Applicable\n\n## Interaction\n\nSkeletons use the heartbeat animation.\nThe cursor is set to `progress`.\n\n## Accessibility\n\nEach Skeleton component is hidden to screen readers by default.\nThe goal is to set the current loading content to `aria-busy=\"true\"` instead.\nHere is an article about [more accessible skeletons](https://adrianroselli.com/2020/11/more-accessible-skeletons.html) written by Adrian Roselli.\n\n## Usage\n\nAs you've seen above, `Skeleton` can be used by importing the single variant you need (ie: `SkeletonButton` or `SkeletonHeading`).\n\nYou can also use `Skeleton` and specify the variant you need to use: its props will then match the variant's own.\n\n<Canvas of={Stories.ButtonVariants} />\n",
+          "summary": "# Skeleton Skeleton is used as placeholder to fill the space while the real content is loa..."
+        }
+      }
+    }
+  }
+}
