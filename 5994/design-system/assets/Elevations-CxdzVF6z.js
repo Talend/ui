@@ -1,4 +1,0 @@
-import{j as o}from"./index-DvCtA7I8.js";import{u as i,M as a}from"./blocks-3nCFA1_e.js";import{t as r}from"./TalendDesignTokens-JgHEBmOa.js";import"./iframe-P__SIxdb.js";import{D as c}from"./Dialog-Dh-ijj4V.js";import"./index-BEN4q5of.js";import"./useCopyToClipboard-ByuITsm8.js";import{T as m}from"./TokenValue-DjmtAb1l.js";import"./index-Q-vgQANR.js";import"./preload-helper-PPVm8Dsz.js";import"./dictionary-CKKJDmnH.js";function s(t){const n={h1:"h1",...i(),...t.components};return o.jsxs(o.Fragment,{children:[o.jsx(a,{title:"Design Tokens/Elevations"}),`
-`,o.jsx(n.h1,{id:"elevations",children:"Elevations"}),`
-`,o.jsx(c,{}),`
-`,o.jsx(m,{style:e=>({backgroundColor:r.coralColorAccentBackground,boxShadow:`${r.coralSpacingXs} ${e.value}px 0 ${r.coralColorAccentBackgroundStrong}`}),type:"elevation",sortOnValue:!0,children:e=>e.value})]})}function C(t={}){const{wrapper:n}={...i(),...t.components};return n?o.jsx(n,{...t,children:o.jsx(s,{...t})}):s(t)}export{C as default};
