@@ -1,5 +1,20 @@
 # Changelog
 
+## 11.0.1
+
+### Patch Changes
+
+- 78ffaec: Upgrade the repository Storybook configuration and development dependencies to the published Storybook 11 release candidate.
+
+  `@talend/react-storybook-cmf` now requires Storybook `11.0.0-rc.1` in its peer dependencies instead of Storybook 10. This is a breaking compatibility change for consumers that still use Storybook 10. Other published packages in this migration only update Storybook development tooling and do not change public Storybook peer requirements.
+
+- Updated dependencies [57bcb30]
+- Updated dependencies [0377fb0]
+- Updated dependencies [297e352]
+- Updated dependencies [acc6daf]
+- Updated dependencies [78ffaec]
+  - @talend/react-components@21.0.2
+
 ## 11.0.0
 
 ### Major Changes
