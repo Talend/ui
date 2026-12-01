@@ -1,0 +1,44 @@
+{
+  "components": {
+    "icons-icon": {
+      "id": "icons-icon",
+      "name": "Icon",
+      "path": "../icons/stories/Icon.stories.tsx",
+      "import": "import { Icon, StyleIcon } from '@talend/icons';",
+      "stories": {
+        "icons-icon--usage": {
+          "id": "icons-icon--usage",
+          "name": "Usage",
+          "snippet": "const Usage = () => <Icon name=\"talend-box\" />;",
+          "template": [
+            "const Usage = () => <Icon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"talend-box\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        },
+        "icons-icon--all": {
+          "id": "icons-icon--all",
+          "name": "All",
+          "snippet": "const All = props => {\n\tconst names = Object.keys(icons);\n\treturn (\n\t\t<div>\n\t\t\t<StyleIcon />\n\t\t\t<div style={{ display: 'flex', flexWrap: 'wrap' }}>\n\t\t\t\t{names.map(name => (\n\t\t\t\t\t<div\n\t\t\t\t\t\tkey={name}\n\t\t\t\t\t\tstyle={{\n\t\t\t\t\t\t\tdisplay: 'flex',\n\t\t\t\t\t\t\tflexDirection: 'column',\n\t\t\t\t\t\t\talignItems: 'center',\n\t\t\t\t\t\t\tmargin: '0.625rem',\n\t\t\t\t\t\t}}\n\t\t\t\t\t>\n\t\t\t\t\t\t<Icon name={name} />\n\t\t\t\t\t\t<span style={{ fontSize: '1.25rem' }}>{name}</span>\n\t\t\t\t\t</div>\n\t\t\t\t))}\n\t\t\t</div>\n\t\t</div>\n\t);\n};",
+          "template": [
+            "const All = props => {\n\tconst names = Object.keys(icons);\n\treturn (\n\t\t<div>\n\t\t\t<StyleIcon />\n\t\t\t<div style={{ display: 'flex', flexWrap: 'wrap' }}>\n\t\t\t\t{names.map(name => (\n\t\t\t\t\t<div\n\t\t\t\t\t\tkey={name}\n\t\t\t\t\t\tstyle={{\n\t\t\t\t\t\t\tdisplay: 'flex',\n\t\t\t\t\t\t\tflexDirection: 'column',\n\t\t\t\t\t\t\talignItems: 'center',\n\t\t\t\t\t\t\tmargin: '0.625rem',\n\t\t\t\t\t\t}}\n\t\t\t\t\t>\n\t\t\t\t\t\t<Icon name={name} />\n\t\t\t\t\t\t<span style={{ fontSize: '1.25rem' }}>{name}</span>\n\t\t\t\t\t</div>\n\t\t\t\t))}\n\t\t\t</div>\n\t\t</div>\n\t);\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

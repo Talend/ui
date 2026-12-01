@@ -1,0 +1,18 @@
+{
+  "components": {
+    "icons-about--docs": {
+      "id": "icons-about--docs",
+      "name": "icons-about--docs",
+      "docs": {
+        "icons-about--docs": {
+          "id": "icons-about--docs",
+          "name": "Docs",
+          "path": "../design-system/src/stories/icons/About.mdx",
+          "title": "Icons/About",
+          "content": "import { ArgTypes, Canvas, Meta } from '@storybook/addon-docs/blocks';\n\nimport * as Stories from './Icon.stories';\nimport * as SizedStories from './SizedIcon.stories';\n\n<Meta title=\"Icons/About\" />\n\n# About Icons\n\nTo date, Coral provides two `Icon` components. A legacy one and a new one. Eventually, the newer one will remain, alone.\n\n**Why two components?**\n\n- The original one was built around a philosophy of \"everything goes\". It's a component library approach.\n\n- The newer one does not follow the same principles. It enforces a strict ruleset that is the same for designers and for developers.\n\nThe original `Icon` component can take any size we want, support any color etc... Whereas the newer `SizedIcon` does not.\n\n## SizedIcon\n\nIcons are now strictly defined by size.\n\n`SizedIcon` takes two props `size` and `name`. The available `name`s will be dependent on the chosen `size`!\n\n[Checkout the SizedIcon docs here.](/docs/icons-sizedicon--docs)\n\n<Canvas of={SizedStories.Example} />\n<ArgTypes of={SizedStories.IconXS} />\n\nCalling `<SizedIcon size=\"XS\" name=\"note-pencil\" />` would not compile in TS because `note-pencil` does not exist at this size.\n\nThis is true both for developers and designers.\n\n## Icon (SVG / Remote . Img)\n\nThis is more generic component which is not considered as Icon but more as image&svg loader\n\n[Checkout the Icon docs here.](/docs/icons-icon--docs)\n\n<Canvas of={Stories.Usage} />\n\nThese icons are lawless. Some even have their own colorset. They are impossible to homogenize as part of a design language.\n",
+          "summary": "# About Icons To date, Coral provides two `Icon` components. A legacy one and a new one. E..."
+        }
+      }
+    }
+  }
+}

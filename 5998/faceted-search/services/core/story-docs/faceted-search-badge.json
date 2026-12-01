@@ -1,0 +1,37 @@
+{
+  "components": {
+    "faceted-search-badge": {
+      "id": "faceted-search-badge",
+      "name": "FacetedSearch.Faceted",
+      "path": "./src/stories/badge.stories.jsx",
+      "import": "import { BadgeFacetedProvider, BadgesGenerator, FacetedSearch } from '@talend/react-faceted-search';",
+      "stories": {
+        "faceted-search-badge--with-special-chars": {
+          "id": "faceted-search-badge--with-special-chars",
+          "name": "With Special Chars",
+          "snippet": "const WithSpecialChars = () => {\n\tconst { t } = useTranslation();\n\tconst badgesDictionary = createBadgesDict();\n\tconst badge = cloneDeep(badgesFaceted.badges[0]);\n\tObject.assign(badge.properties, {\n\t\tvalue: '  text  ',\n\t\ttype: 'text',\n\t\tdisplayType: Badge.TYPES.PATTERN,\n\t});\n\treturn (\n\t\t<BadgeFacetedProvider value={{}}>\n\t\t\t<BadgesGenerator\n\t\t\t\tbadges={[badge]}\n\t\t\t\tbadgesDictionary={badgesDictionary}\n\t\t\t\tgetBadgeFromDict={getBadgesFromDict}\n\t\t\t\tt={t}\n\t\t\t/>\n\t\t</BadgeFacetedProvider>\n\t);\n};",
+          "template": [
+            "const WithSpecialChars = () => {\n\tconst { t } = useTranslation();\n\tconst badgesDictionary = createBadgesDict();\n\tconst badge = cloneDeep(badgesFaceted.badges[0]);\n\tObject.assign(badge.properties, {\n\t\tvalue: '  text  ',\n\t\ttype: 'text',\n\t\tdisplayType: Badge.TYPES.PATTERN,\n\t});\n\treturn (\n\t\t<BadgeFacetedProvider value={{}}>\n\t\t\t<BadgesGenerator\n\t\t\t\tbadges={[badge]}\n\t\t\t\tbadgesDictionary={badgesDictionary}\n\t\t\t\tgetBadgeFromDict={getBadgesFromDict}\n\t\t\t\tt={t}\n\t\t\t/>\n\t\t</BadgeFacetedProvider>\n\t);\n};"
+          ]
+        },
+        "faceted-search-badge--date-picker": {
+          "id": "faceted-search-badge--date-picker",
+          "name": "Date Picker",
+          "snippet": "const DatePicker = () => {\n\tconst { t } = useTranslation();\n\tconst badgesDictionary = createBadgesDict();\n\tconst badge = cloneDeep(badgesFaceted.badges[0]);\n\tObject.assign(badge.properties, {\n\t\tvalue: Date.now(),\n\t\ttype: 'date',\n\t});\n\treturn (\n\t\t<BadgeFacetedProvider value={{}}>\n\t\t\t<BadgesGenerator\n\t\t\t\tbadges={[badge]}\n\t\t\t\tbadgesDictionary={badgesDictionary}\n\t\t\t\tgetBadgeFromDict={getBadgesFromDict}\n\t\t\t\tt={t}\n\t\t\t/>\n\t\t</BadgeFacetedProvider>\n\t);\n};",
+          "template": [
+            "const DatePicker = () => {\n\tconst { t } = useTranslation();\n\tconst badgesDictionary = createBadgesDict();\n\tconst badge = cloneDeep(badgesFaceted.badges[0]);\n\tObject.assign(badge.properties, {\n\t\tvalue: Date.now(),\n\t\ttype: 'date',\n\t});\n\treturn (\n\t\t<BadgeFacetedProvider value={{}}>\n\t\t\t<BadgesGenerator\n\t\t\t\tbadges={[badge]}\n\t\t\t\tbadgesDictionary={badgesDictionary}\n\t\t\t\tgetBadgeFromDict={getBadgesFromDict}\n\t\t\t\tt={t}\n\t\t\t/>\n\t\t</BadgeFacetedProvider>\n\t);\n};"
+          ]
+        },
+        "faceted-search-badge--read-only": {
+          "id": "faceted-search-badge--read-only",
+          "name": "Read Only",
+          "snippet": "const ReadOnly = () => {\n\tconst { t } = useTranslation();\n\tconst badgesDictionary = createBadgesDict();\n\treturn (\n\t\t<BadgeFacetedProvider value={{}}>\n\t\t\t<BadgesGenerator\n\t\t\t\tbadges={[\n\t\t\t\t\tset(cloneDeep(badgesFaceted.badges[0]), 'properties.readOnly', true),\n\t\t\t\t\tset(cloneDeep(badgesFaceted.badges[0]), 'properties.removable', false),\n\t\t\t\t]}\n\t\t\t\tbadgesDictionary={badgesDictionary}\n\t\t\t\tgetBadgeFromDict={getBadgesFromDict}\n\t\t\t\tt={t}\n\t\t\t/>\n\t\t</BadgeFacetedProvider>\n\t);\n};",
+          "template": [
+            "const ReadOnly = () => {\n\tconst { t } = useTranslation();\n\tconst badgesDictionary = createBadgesDict();\n\treturn (\n\t\t<BadgeFacetedProvider value={{}}>\n\t\t\t<BadgesGenerator\n\t\t\t\tbadges={[\n\t\t\t\t\tset(cloneDeep(badgesFaceted.badges[0]), 'properties.readOnly', true),\n\t\t\t\t\tset(cloneDeep(badgesFaceted.badges[0]), 'properties.removable', false),\n\t\t\t\t]}\n\t\t\t\tbadgesDictionary={badgesDictionary}\n\t\t\t\tgetBadgeFromDict={getBadgesFromDict}\n\t\t\t\tt={t}\n\t\t\t/>\n\t\t</BadgeFacetedProvider>\n\t);\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
