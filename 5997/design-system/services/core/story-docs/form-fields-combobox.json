@@ -1,0 +1,36 @@
+{
+  "components": {
+    "form-fields-combobox": {
+      "id": "form-fields-combobox",
+      "name": "Combobox",
+      "path": "../design-system/src/stories/form/Combobox.stories.tsx",
+      "import": "import { Combobox } from '@talend/design-system';",
+      "stories": {
+        "form-fields-combobox--default": {
+          "id": "form-fields-combobox--default",
+          "name": "Default",
+          "snippet": "const Default = () => <div style={{ height: '400px' }}>\n\t<Combobox values={[\n\t\t'Acerola',\n\t\t'Apple',\n\t\t'Apricots',\n\t\t'Avocado',\n\t\t'Banana',\n\t\t'Blackberries',\n\t\t'Blackcurrant',\n\t\t'Blueberries',\n\t\t'Breadfruit',\n\t\t'Cantaloupe',\n\t\t'Carambola',\n\t\t'Cherimoya',\n\t\t'Cherries',\n\t\t'Clementine',\n\t\t'Coconut Meat',\n\t\t'Cranberries',\n\t\t'Custard-Apple',\n\t\t'Date Fruit',\n\t\t'Durian',\n\t\t'Elderberries',\n\t\t'Feijoa',\n\t\t'Figs',\n\t\t'Gooseberries',\n\t\t'Grapefruit',\n\t\t'Grapes',\n\t\t'Guava',\n\t\t'Honeydew Melon',\n\t\t'Jackfruit',\n\t\t'Java-Plum',\n\t\t'Jujube Fruit',\n\t\t'Kiwifruit',\n\t\t'Kumquat',\n\t\t'Lemon',\n\t\t'Lime',\n\t\t'Longan',\n\t\t'Loquat',\n\t\t'Lychee',\n\t\t'Mandarin',\n\t\t'Mango',\n\t\t'Mangosteen',\n\t\t'Mulberries',\n\t\t'Nectarine',\n\t\t'Olives',\n\t\t'Orange',\n\t\t'Papaya',\n\t\t'Passion Fruit',\n\t\t'Peaches',\n\t\t'Pear',\n\t\t'Persimmon',\n\t\t'Pitaya',\n\t\t'Pineapple',\n\t\t'Pitanga',\n\t\t'Plantain',\n\t\t'Plums',\n\t\t'Pomegranate',\n\t\t'Prickly Pear',\n\t\t'Prunes',\n\t\t'Pummelo',\n\t\t'Quince',\n\t\t'Raspberries',\n\t\t'Rhubarb',\n\t\t'Rose-Apple',\n\t\t'Sapodilla',\n\t\t'Soursop',\n\t\t'Strawberries',\n\t\t'Sugar-Apple',\n\t\t'Tamarind',\n\t\t'Tangerine',\n\t\t'Watermelon',\n\t]} />\n</div>;",
+          "template": [
+            "const Default = () => <div style={{ height: '400px' }}>\n\t<Combobox",
+            {
+              "kind": "attr",
+              "arg": "values",
+              "text": " values={[\n\t\t'Acerola',\n\t\t'Apple',\n\t\t'Apricots',\n\t\t'Avocado',\n\t\t'Banana',\n\t\t'Blackberries',\n\t\t'Blackcurrant',\n\t\t'Blueberries',\n\t\t'Breadfruit',\n\t\t'Cantaloupe',\n\t\t'Carambola',\n\t\t'Cherimoya',\n\t\t'Cherries',\n\t\t'Clementine',\n\t\t'Coconut Meat',\n\t\t'Cranberries',\n\t\t'Custard-Apple',\n\t\t'Date Fruit',\n\t\t'Durian',\n\t\t'Elderberries',\n\t\t'Feijoa',\n\t\t'Figs',\n\t\t'Gooseberries',\n\t\t'Grapefruit',\n\t\t'Grapes',\n\t\t'Guava',\n\t\t'Honeydew Melon',\n\t\t'Jackfruit',\n\t\t'Java-Plum',\n\t\t'Jujube Fruit',\n\t\t'Kiwifruit',\n\t\t'Kumquat',\n\t\t'Lemon',\n\t\t'Lime',\n\t\t'Longan',\n\t\t'Loquat',\n\t\t'Lychee',\n\t\t'Mandarin',\n\t\t'Mango',\n\t\t'Mangosteen',\n\t\t'Mulberries',\n\t\t'Nectarine',\n\t\t'Olives',\n\t\t'Orange',\n\t\t'Papaya',\n\t\t'Passion Fruit',\n\t\t'Peaches',\n\t\t'Pear',\n\t\t'Persimmon',\n\t\t'Pitaya',\n\t\t'Pineapple',\n\t\t'Pitanga',\n\t\t'Plantain',\n\t\t'Plums',\n\t\t'Pomegranate',\n\t\t'Prickly Pear',\n\t\t'Prunes',\n\t\t'Pummelo',\n\t\t'Quince',\n\t\t'Raspberries',\n\t\t'Rhubarb',\n\t\t'Rose-Apple',\n\t\t'Sapodilla',\n\t\t'Soursop',\n\t\t'Strawberries',\n\t\t'Sugar-Apple',\n\t\t'Tamarind',\n\t\t'Tangerine',\n\t\t'Watermelon',\n\t]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "values"
+              ],
+              "text": ""
+            },
+            " />\n</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

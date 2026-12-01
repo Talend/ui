@@ -1,0 +1,61 @@
+{
+  "components": {
+    "messaging-tooltip": {
+      "id": "messaging-tooltip",
+      "name": "Tooltip",
+      "path": "../design-system/src/stories/messaging/Tooltip.stories.tsx",
+      "import": "import { ButtonPrimary, Tooltip } from '@talend/design-system';",
+      "stories": {
+        "messaging-tooltip--render": {
+          "id": "messaging-tooltip--render",
+          "name": "Render",
+          "snippet": "const render = (props: StoryFn<typeof Tooltip>) => (\n\t<Tooltip {...props}>\n\t\t<ButtonPrimary onClick={action('clicked')}>Lorem ipsum</ButtonPrimary>\n\t</Tooltip>\n);",
+          "template": [
+            "const render = (props: StoryFn<typeof Tooltip>) => (\n\t<Tooltip {...props}>\n\t\t<ButtonPrimary onClick={action('clicked')}>Lorem ipsum</ButtonPrimary>\n\t</Tooltip>\n);"
+          ]
+        },
+        "messaging-tooltip--top": {
+          "id": "messaging-tooltip--top",
+          "name": "Top",
+          "snippet": "const Top = (props: StoryFn<typeof Tooltip>) => (\n\t<Tooltip {...props}>\n\t\t<ButtonPrimary onClick={action('clicked')}>Lorem ipsum</ButtonPrimary>\n\t</Tooltip>\n);",
+          "template": [
+            "const Top = (props: StoryFn<typeof Tooltip>) => (\n\t<Tooltip {...props}>\n\t\t<ButtonPrimary onClick={action('clicked')}>Lorem ipsum</ButtonPrimary>\n\t</Tooltip>\n);"
+          ]
+        },
+        "messaging-tooltip--right": {
+          "id": "messaging-tooltip--right",
+          "name": "Right",
+          "snippet": "const Right = (props: StoryFn<typeof Tooltip>) => (\n\t<Tooltip {...props}>\n\t\t<ButtonPrimary onClick={action('clicked')}>Lorem ipsum</ButtonPrimary>\n\t</Tooltip>\n);",
+          "template": [
+            "const Right = (props: StoryFn<typeof Tooltip>) => (\n\t<Tooltip {...props}>\n\t\t<ButtonPrimary onClick={action('clicked')}>Lorem ipsum</ButtonPrimary>\n\t</Tooltip>\n);"
+          ]
+        },
+        "messaging-tooltip--bottom": {
+          "id": "messaging-tooltip--bottom",
+          "name": "Bottom",
+          "snippet": "const Bottom = (props: StoryFn<typeof Tooltip>) => (\n\t<Tooltip {...props}>\n\t\t<ButtonPrimary onClick={action('clicked')}>Lorem ipsum</ButtonPrimary>\n\t</Tooltip>\n);",
+          "template": [
+            "const Bottom = (props: StoryFn<typeof Tooltip>) => (\n\t<Tooltip {...props}>\n\t\t<ButtonPrimary onClick={action('clicked')}>Lorem ipsum</ButtonPrimary>\n\t</Tooltip>\n);"
+          ]
+        },
+        "messaging-tooltip--left": {
+          "id": "messaging-tooltip--left",
+          "name": "Left",
+          "snippet": "const Left = (props: StoryFn<typeof Tooltip>) => (\n\t<Tooltip {...props}>\n\t\t<ButtonPrimary onClick={action('clicked')}>Lorem ipsum</ButtonPrimary>\n\t</Tooltip>\n);",
+          "template": [
+            "const Left = (props: StoryFn<typeof Tooltip>) => (\n\t<Tooltip {...props}>\n\t\t<ButtonPrimary onClick={action('clicked')}>Lorem ipsum</ButtonPrimary>\n\t</Tooltip>\n);"
+          ]
+        },
+        "messaging-tooltip--usage": {
+          "id": "messaging-tooltip--usage",
+          "name": "Usage",
+          "snippet": "const Usage = (props: StoryFn<typeof Tooltip>) => (\n\t<Tooltip {...props}>\n\t\t<ButtonPrimary onClick={action('clicked')}>Lorem ipsum</ButtonPrimary>\n\t</Tooltip>\n);",
+          "template": [
+            "const Usage = (props: StoryFn<typeof Tooltip>) => (\n\t<Tooltip {...props}>\n\t\t<ButtonPrimary onClick={action('clicked')}>Lorem ipsum</ButtonPrimary>\n\t</Tooltip>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

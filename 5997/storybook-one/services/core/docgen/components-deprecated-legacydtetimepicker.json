@@ -1,0 +1,14 @@
+{
+  "components": {
+    "components-deprecated-legacydtetimepicker": {
+      "id": "components-deprecated-legacydtetimepicker",
+      "name": "LegacyDteTimePicker",
+      "path": "../components/src/DateTimePickers/LegacyDateTimePickers/LegacyDateTimePicker.stories.jsx",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\n/home/runner/work/ui/ui/packages/components/src/DateTimePickers/LegacyDateTimePickers/LegacyDateTimePicker.stories.jsx: (6:0)\n> 6 | export default {\n    | ^\n\n../components/src/DateTimePickers/LegacyDateTimePickers/LegacyDateTimePicker.stories.jsx:\nimport { Fragment } from 'react';\nimport { action } from 'storybook/actions';\n\nimport InputDateTimePicker from '.';\n\nexport default {\n\ttitle: 'Components/Deprecated/LegacyDteTimePicker',\n};\n\nexport const FormModeDateTime = () => {\n\treturn (\n\t\t<Fragment>\n\t\t\t<div style={{ width: 150 }}>\n\t\t\t\t<div> in form mode with validation and submit </div>\n\t\t\t\t<InputDateTimePicker\n\t\t\t\t\tid=\"my-date-picker\"\n\t\t\t\t\tname=\"Datetime\"\n\t\t\t\t\tonBlur={action('onBlur')}\n\t\t\t\t\tonChange={action('onChange')}\n\t\t\t\t\tuseTime\n\t\t\t\t\tformMode\n\t\t\t\t\trequired={false}\n\t\t\t\t\tuseSeconds\n\t\t\t\t/>\n\t\t\t</div>\n\t\t</Fragment>\n\t);\n};\n\nexport const FormModeHybridDateTime = () => {\n\treturn (\n\t\t<Fragment>\n\t\t\t<h3>Hybrid DateTime picker</h3>\n\t\t\t<p>For use when the independent input of date or time within one component is required</p>\n\t\t\t<div style={{ width: 200 }}>\n\t\t\t\t<div>With no preselected value</div>\n\t\t\t\t<InputDateTimePicker\n\t\t\t\t\tid=\"my-date-picker2\"\n\t\t\t\t\tname=\"Datetime\"\n\t\t\t\t\tonBlur={action('onBlur')}\n\t\t\t\t\tonChange={action('onChange')}\n\t\t\t\t\tuseTime\n\t\t\t\t\trequired={false}\n\t\t\t\t\tuseSeconds\n\t\t\t\t\thybridMode\n\t\t\t\t\tformMode\n\t\t\t\t/>\n\t\t\t\t<div>With preselected time</div>\n\t\t\t\t<InputDateTimePicker\n\t\t\t\t\tid=\"my-date-picker2\"\n\t\t\t\t\tname=\"Datetime\"\n\t\t\t\t\tonBlur={action('onBlur')}\n\t\t\t\t\tonChange={action('onChange')}\n\t\t\t\t\tuseTime\n\t\t\t\t\trequired={false}\n\t\t\t\t\tuseSeconds\n\t\t\t\t\thybridMode\n\t\t\t\t\tselectedDateTime=\"14:33:00\"\n\t\t\t\t\tformMode\n\t\t\t\t/>\n\t\t\t\t<div>With preselected date</div>\n\t\t\t\t<InputDateTimePicker\n\t\t\t\t\tid=\"my-date-picker3\"\n\t\t\t\t\tname=\"Datetime\"\n\t\t\t\t\tonBlur={action('onBlur')}\n\t\t\t\t\tonChange={action('onChange')}\n\t\t\t\t\tuseTime\n\t\t\t\t\trequired={false}\n\t\t\t\t\tuseSeconds\n\t\t\t\t\thybridMode\n\t\t\t\t\tselectedDateTime=\"2012-12-12\"\n\t\t\t\t\tformMode\n\t\t\t\t/>\n\t\t\t</div>\n\t\t</Fragment>\n\t);\n};\n"
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "components": {
+    "guidedtour": {
+      "id": "guidedtour",
+      "name": "GuidedTour",
+      "path": "./src/GuidedTour/GuidedTour.stories.jsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "GuidedTour",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/containers/src/GuidedTour/index.js",
+        "description": "",
+        "jsDocTags": {},
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

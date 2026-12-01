@@ -1,0 +1,21 @@
+{
+  "components": {
+    "form-fields-tel": {
+      "id": "form-fields-tel",
+      "name": "Form.Tel",
+      "path": "../design-system/src/stories/form/Field/Input/Input.Tel.stories.tsx",
+      "import": "import { Form, StackVertical } from '@talend/design-system';",
+      "stories": {
+        "form-fields-tel--tel": {
+          "id": "form-fields-tel--tel",
+          "name": "Tel",
+          "snippet": "const Tel = () => (\n\t<StackVertical gap=\"M\" justify=\"stretch\" align=\"stretch\">\n\t\t<Form.Tel placeholder=\"Placeholder\" name=\"tel\" label=\"Tel\" />\n\t\t<Form.Tel placeholder=\"Placeholder\" name=\"tel\" label=\"Tel disabled\" disabled />\n\t\t<Form.Tel placeholder=\"Placeholder\" name=\"tel\" label=\"Tel read-only\" readOnly />\n\t\t<Form.Tel name=\"tel\" label=\"Tel filled\" defaultValue=\"06 12 30 12 30\" />\n\t\t<Form.Tel name=\"tel\" label=\"Tel filled disabled\" defaultValue=\"06 12 30 12 30'\" disabled />\n\t\t<Form.Tel name=\"tel\" label=\"Tel filled read-only\" defaultValue=\"06 12 30 12 30\" readOnly />\n\t</StackVertical>\n);",
+          "template": [
+            "const Tel = () => (\n\t<StackVertical gap=\"M\" justify=\"stretch\" align=\"stretch\">\n\t\t<Form.Tel placeholder=\"Placeholder\" name=\"tel\" label=\"Tel\" />\n\t\t<Form.Tel placeholder=\"Placeholder\" name=\"tel\" label=\"Tel disabled\" disabled />\n\t\t<Form.Tel placeholder=\"Placeholder\" name=\"tel\" label=\"Tel read-only\" readOnly />\n\t\t<Form.Tel name=\"tel\" label=\"Tel filled\" defaultValue=\"06 12 30 12 30\" />\n\t\t<Form.Tel name=\"tel\" label=\"Tel filled disabled\" defaultValue=\"06 12 30 12 30'\" disabled />\n\t\t<Form.Tel name=\"tel\" label=\"Tel filled read-only\" defaultValue=\"06 12 30 12 30\" readOnly />\n\t</StackVertical>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,18 @@
+{
+  "components": {
+    "design-tokens-branding--docs": {
+      "id": "design-tokens-branding--docs",
+      "name": "design-tokens-branding--docs",
+      "docs": {
+        "design-tokens-branding--docs": {
+          "id": "design-tokens-branding--docs",
+          "name": "Docs",
+          "path": "./src/tokens/Brandings.mdx",
+          "title": "Design Tokens/Branding",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport tokens from '@talend/design-tokens';\nimport { Divider, StackHorizontal, StackVertical } from '@talend/design-system';\nimport dictionary from '@talend/design-tokens/lib/light/dictionary';\nimport * as utils from './TokenFormatter';\nimport { TokenList } from './TokenValue';\n\n<Meta title=\"Design Tokens/Branding\" />\n\n# Branding\n\n<Divider />\n\n<TokenList\n\tstyle={token => ({\n\t\tbackgroundColor: tokens.coralColorNeutralBackgroundMedium,\n\t\tbackgroundImage: token.value,\n\t\tbackgroundRepeat: 'no-repeat',\n\t\tbackgroundPosition: 'center',\n\t})}\n\ttype=\"branding\"\n/>\n",
+          "summary": "# Branding"
+        }
+      }
+    }
+  }
+}
