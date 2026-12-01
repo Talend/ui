@@ -56,7 +56,7 @@
     "baseline-browser-mapping": "^2.11.28",
     "cpx2": "^8.0.2",
     "cross-env": "^10.1.0",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^7.1.0",
     "husky": "^8.0.3",
     "i18next-scanner": "^4.6.0",
     "jsdom": "26.1.0",
