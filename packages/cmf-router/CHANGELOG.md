@@ -1,5 +1,13 @@
 # Changelog
 
+## 11.0.2
+
+### Patch Changes
+
+- 46e0978: chore(deps): bump react-router from 7.18.4 to 7.18.5
+- Updated dependencies [46e0978]
+  - @talend/connected-react-router@7.0.1
+
 ## 11.0.1
 
 ### Patch Changes

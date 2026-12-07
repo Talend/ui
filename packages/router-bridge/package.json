@@ -1,6 +1,6 @@
 {
   "name": "@talend/router-bridge",
-  "version": "4.0.0",
+  "version": "4.0.1",
   "description": "Bridge on top of cmf-router or react-router v5 + @talend/connected-react-router",
   "main": "lib/index.js",
   "exports": {

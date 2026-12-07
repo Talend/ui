@@ -1,5 +1,11 @@
 # @talend/router-bridge
 
+## 4.0.1
+
+### Patch Changes
+
+- 46e0978: chore(deps): bump react-router from 7.18.4 to 7.18.5
+
 ## 4.0.0
 
 ### Major Changes
