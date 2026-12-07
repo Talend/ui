@@ -1,0 +1,27 @@
+{
+  "components": {
+    "components-navigation-sidepanel": {
+      "id": "components-navigation-sidepanel",
+      "name": "SidePanel",
+      "path": "../components/src/SidePanel/SidePanel.stories.jsx",
+      "jsDocTags": {
+        "type": [
+          "Function"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "SidePanelWithTranslation",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/components/src/SidePanel/SidePanel.component.jsx",
+        "description": "",
+        "jsDocTags": {
+          "type": [
+            "Function"
+          ]
+        },
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

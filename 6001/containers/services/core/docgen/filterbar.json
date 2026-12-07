@@ -1,0 +1,19 @@
+{
+  "components": {
+    "filterbar": {
+      "id": "filterbar",
+      "name": "FilterBar",
+      "path": "./src/FilterBar/FilterBar.stories.jsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "FilterBar",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/containers/src/FilterBar/index.js",
+        "description": "",
+        "jsDocTags": {},
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

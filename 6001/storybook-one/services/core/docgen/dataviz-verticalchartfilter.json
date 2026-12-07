@@ -1,0 +1,290 @@
+{
+  "components": {
+    "dataviz-verticalchartfilter": {
+      "id": "dataviz-verticalchartfilter",
+      "name": "VerticalChartFilter",
+      "path": "../dataviz/src/components/ChartPanel/VerticalChartFilter/VerticalChartFilter.stories.tsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "VerticalChartFilter",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/dataviz/src/components/ChartPanel/VerticalChartFilter/VerticalChartFilter.component.tsx",
+        "description": "",
+        "jsDocTags": {},
+        "props": {
+          "data": {
+            "name": "data",
+            "required": true,
+            "type": {
+              "name": "VerticalBarChartEntry[]",
+              "element": {
+                "name": "VerticalBarChartEntry"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "VerticalChartFilterProps",
+              "fileName": "../dataviz/src/components/ChartPanel/VerticalChartFilter/VerticalChartFilter.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "VerticalChartFilterProps",
+                "fileName": "../dataviz/src/components/ChartPanel/VerticalChartFilter/VerticalChartFilter.component.tsx"
+              }
+            ]
+          },
+          "barDataFeature": {
+            "name": "barDataFeature",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "VerticalChartFilterProps",
+              "fileName": "../dataviz/src/components/ChartPanel/VerticalChartFilter/VerticalChartFilter.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "VerticalChartFilterProps",
+                "fileName": "../dataviz/src/components/ChartPanel/VerticalChartFilter/VerticalChartFilter.component.tsx"
+              }
+            ]
+          },
+          "activeRange": {
+            "name": "activeRange",
+            "required": false,
+            "type": {
+              "name": "Range"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "VerticalChartFilterProps",
+              "fileName": "../dataviz/src/components/ChartPanel/VerticalChartFilter/VerticalChartFilter.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "VerticalChartFilterProps",
+                "fileName": "../dataviz/src/components/ChartPanel/VerticalChartFilter/VerticalChartFilter.component.tsx"
+              }
+            ]
+          },
+          "rangeLimits": {
+            "name": "rangeLimits",
+            "required": true,
+            "type": {
+              "name": "Range"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "VerticalChartFilterProps",
+              "fileName": "../dataviz/src/components/ChartPanel/VerticalChartFilter/VerticalChartFilter.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "VerticalChartFilterProps",
+                "fileName": "../dataviz/src/components/ChartPanel/VerticalChartFilter/VerticalChartFilter.component.tsx"
+              }
+            ]
+          },
+          "onBarClick": {
+            "name": "onBarClick",
+            "required": true,
+            "type": {
+              "name": "(event: MouseEvent, entry: VerticalBarChartEntry) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "VerticalChartFilterProps",
+              "fileName": "../dataviz/src/components/ChartPanel/VerticalChartFilter/VerticalChartFilter.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "VerticalChartFilterProps",
+                "fileName": "../dataviz/src/components/ChartPanel/VerticalChartFilter/VerticalChartFilter.component.tsx"
+              }
+            ]
+          },
+          "onRangeChange": {
+            "name": "onRangeChange",
+            "required": true,
+            "type": {
+              "name": "(value: Range) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "VerticalChartFilterProps",
+              "fileName": "../dataviz/src/components/ChartPanel/VerticalChartFilter/VerticalChartFilter.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "VerticalChartFilterProps",
+                "fileName": "../dataviz/src/components/ChartPanel/VerticalChartFilter/VerticalChartFilter.component.tsx"
+              }
+            ]
+          },
+          "showXAxis": {
+            "name": "showXAxis",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "VerticalChartFilterProps",
+              "fileName": "../dataviz/src/components/ChartPanel/VerticalChartFilter/VerticalChartFilter.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "VerticalChartFilterProps",
+                "fileName": "../dataviz/src/components/ChartPanel/VerticalChartFilter/VerticalChartFilter.component.tsx"
+              }
+            ]
+          },
+          "rangeHandler": {
+            "name": "rangeHandler",
+            "required": true,
+            "type": {
+              "name": "RangeHandler"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "VerticalChartFilterProps",
+              "fileName": "../dataviz/src/components/ChartPanel/VerticalChartFilter/VerticalChartFilter.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "VerticalChartFilterProps",
+                "fileName": "../dataviz/src/components/ChartPanel/VerticalChartFilter/VerticalChartFilter.component.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "VerticalBarChartEntry[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "VerticalBarChartEntry"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "VerticalBarChartEntry[]"
+            }
+          }
+        },
+        "barDataFeature": {
+          "name": "barDataFeature",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "activeRange": {
+          "name": "activeRange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Range"
+          },
+          "table": {
+            "type": {
+              "summary": "Range"
+            }
+          }
+        },
+        "rangeLimits": {
+          "name": "rangeLimits",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "Range"
+          },
+          "table": {
+            "type": {
+              "summary": "Range"
+            }
+          }
+        },
+        "onBarClick": {
+          "name": "onBarClick",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(event: MouseEvent, entry: VerticalBarChartEntry) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: MouseEvent, entry: VerticalBarChartEntry) => void"
+            }
+          }
+        },
+        "onRangeChange": {
+          "name": "onRangeChange",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(value: Range) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: Range) => void"
+            }
+          }
+        },
+        "showXAxis": {
+          "name": "showXAxis",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "rangeHandler": {
+          "name": "rangeHandler",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "RangeHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "RangeHandler"
+            }
+          }
+        }
+      }
+    }
+  }
+}

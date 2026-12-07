@@ -1,0 +1,21 @@
+{
+  "components": {
+    "feedback-loading": {
+      "id": "feedback-loading",
+      "name": "Loading",
+      "path": "../design-system/src/stories/feedback/Loading.stories.tsx",
+      "import": "import { Loading, StackVertical } from '@talend/design-system';",
+      "stories": {
+        "feedback-loading--default": {
+          "id": "feedback-loading--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n\t<StackVertical gap=\"S\">\n\t\t<Loading size=\"XS\" />\n\t\t<Loading size=\"S\" />\n\t\t<Loading size=\"M\" />\n\t\t<Loading size=\"L\" />\n\t\t<Loading size=\"XL\" />\n\t\t<Loading size=\"XXL\" />\n\t</StackVertical>\n);",
+          "template": [
+            "const Default = () => (\n\t<StackVertical gap=\"S\">\n\t\t<Loading size=\"XS\" />\n\t\t<Loading size=\"S\" />\n\t\t<Loading size=\"M\" />\n\t\t<Loading size=\"L\" />\n\t\t<Loading size=\"XL\" />\n\t\t<Loading size=\"XXL\" />\n\t</StackVertical>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

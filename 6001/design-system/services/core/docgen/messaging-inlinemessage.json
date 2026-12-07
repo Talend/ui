@@ -1,0 +1,308 @@
+{
+  "components": {
+    "messaging-inlinemessage": {
+      "id": "messaging-inlinemessage",
+      "name": "InlineMessage",
+      "path": "../design-system/src/stories/messaging/InlineMessage.stories.tsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "InlineMessage",
+        "exportName": "InlineMessage",
+        "filePath": "/home/runner/work/ui/ui/packages/design-system/src/index.ts",
+        "description": "",
+        "jsDocTags": {},
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"beta\" | \"destructive\" | \"information\" | \"success\" | \"warning\"",
+              "value": [
+                {
+                  "value": "\"beta\""
+                },
+                {
+                  "value": "\"destructive\""
+                },
+                {
+                  "value": "\"information\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"warning\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InlineMessageVariantType",
+              "fileName": "../design-system/src/components/InlineMessage/Primitive/InlineMessagePrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/InlineMessage/Primitive/InlineMessagePrimitive.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HTMLAttributes",
+              "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "HTMLAttributes",
+                "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+              },
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/InlineMessage/Primitive/InlineMessagePrimitive.tsx"
+              }
+            ]
+          },
+          "data-feature": {
+            "name": "data-feature",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DataAttributes",
+              "fileName": "../design-system/src/types/index.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/types/index.ts"
+              }
+            ]
+          },
+          "data-test": {
+            "name": "data-test",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DataAttributes",
+              "fileName": "../design-system/src/types/index.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/types/index.ts"
+              }
+            ]
+          },
+          "data-testid": {
+            "name": "data-testid",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DataAttributes",
+              "fileName": "../design-system/src/types/index.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/types/index.ts"
+              }
+            ]
+          },
+          "withBackground": {
+            "name": "withBackground",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SharedInlineMessageTypes",
+              "fileName": "../design-system/src/components/InlineMessage/Primitive/InlineMessagePrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/InlineMessage/Primitive/InlineMessagePrimitive.tsx"
+              }
+            ]
+          },
+          "link": {
+            "name": "link",
+            "required": false,
+            "type": {
+              "name": "LinkProps"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SharedInlineMessageTypes",
+              "fileName": "../design-system/src/components/InlineMessage/Primitive/InlineMessagePrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/InlineMessage/Primitive/InlineMessagePrimitive.tsx"
+              }
+            ]
+          },
+          "description": {
+            "name": "description",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SharedInlineMessageTypes",
+              "fileName": "../design-system/src/components/InlineMessage/Primitive/InlineMessagePrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/InlineMessage/Primitive/InlineMessagePrimitive.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"beta\" | \"destructive\" | \"information\" | \"success\" | \"warning\"",
+            "name": "enum",
+            "value": [
+              "beta",
+              "destructive",
+              "information",
+              "success",
+              "warning"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"beta\" | \"destructive\" | \"information\" | \"success\" | \"warning\""
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "data-feature": {
+          "name": "data-feature",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "data-test": {
+          "name": "data-test",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "data-testid": {
+          "name": "data-testid",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "withBackground": {
+          "name": "withBackground",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "link": {
+          "name": "link",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "LinkProps"
+          },
+          "table": {
+            "type": {
+              "summary": "LinkProps"
+            }
+          }
+        },
+        "description": {
+          "name": "description",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

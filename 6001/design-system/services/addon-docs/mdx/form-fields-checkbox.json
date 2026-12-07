@@ -1,0 +1,18 @@
+{
+  "components": {
+    "form-fields-checkbox": {
+      "id": "form-fields-checkbox",
+      "name": "form-fields-checkbox",
+      "docs": {
+        "form-fields-checkbox--docs": {
+          "id": "form-fields-checkbox--docs",
+          "name": "Docs",
+          "path": "../design-system/src/stories/form/Field/Input/Input.Checkbox.mdx",
+          "title": "Form/Fields/Checkbox",
+          "content": "import { Canvas, Controls, Meta } from '@storybook/addon-docs/blocks';\n\nimport { Use } from '@talend/storybook-docs';\n\nimport * as Stories from './Input.Checkbox.stories';\nimport { Status } from '../../../Status.block';\n\n<Meta of={Stories} />\n<Status id=\"formFieldInputCheckbox\" />\n\n# Checkbox\n\nCheckbox should be used for item/option selection and only when more than one item can be selected at the same time.\n\nIf there is only two options (on/off), consider using a SwitchToggle. If the user should select only one option among many, use Radio inputs instead.\n\n## States\n\nNote on [indeterminate](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/checkbox#indeterminate_state_checkboxes) state. It is a controlled only state.\n\n> This is a state in which it's impossible to say whether the item is toggled on or off. This is set using the HTMLInputElement object's indeterminate property via JavaScript (it cannot be set using an HTML attribute)\n\n### Default\n\n<Canvas of={Stories.CheckboxFillStates} />\n\n### Disabled\n\n<Canvas of={Stories.CheckboxFillStatesDisabled} />\n\n### Read only\n\n<Canvas of={Stories.CheckboxFillStatesReadonly} />\n\n### Multiple checkboxes\n\n<Canvas of={Stories.CheckboxReactHooksForm} />\n\n### Controlled checkbox\n\n<Canvas of={Stories.CheckboxControlled} />\n\n## Content\n\nCheckboxes appear as a list in UIs, it's therefore important to make their labels as parallel as possible without twisting the language too much.\n\nAim for parallelism but not at the expense of comprehension.\n\n<Use>\n\t<Use.Do>\n\t\t<ul>\n\t\t\t<li>Use positive and active wording for checkbox labels.</li>\n\t\t\t<li>\n\t\t\t\tAim for parallel checkbox labels to ease reading flow and help users make the right choices.\n\t\t\t\tFor example, use \"Search profile, Delete profile, Create profile, Edit profile\" and don't\n\t\t\t\tuse \"Search in profile, Delete profiles, Create a new profile, Edit existing profile\".\n\t\t\t</li>\n\t\t\t<li>Start each label with capital letter.</li>\n\t\t</ul>\n\t</Use.Do>\n\t<Use.Dont>\n\t\t<ul>\n\t\t\t<li>\n\t\t\t\tDon’t use vague or misleading labels that are difficult to understand by average users.\n\t\t\t</li>\n\t\t\t<li>Don’t use punctuations at the end of labels.</li>\n\t\t</ul>\n\t</Use.Dont>\n</Use>\n\n## Interactions\n\n- The label must always be clickable to check or uncheck.\n\n## Usage\n\n<Canvas of={Stories.Basic} />\n<Controls of={Stories.Basic} />\n\n## Accessibility\n\nPress <kbd>Tab</kbd> to focus on a checkbox.\n\nPress <kbd>Tab</kbd> or <kbd>Shift</kbd> + <kbd>Tab</kbd> to navigate between checkboxes.\n\nPress <kbd>Space</kbd> to toggle the checkbox between selected and not selected.\n",
+          "summary": "# Checkbox Checkbox should be used for item/option selection and only when more than one i..."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "components": {
+    "deleteresource": {
+      "id": "deleteresource",
+      "name": "DeleteResource",
+      "path": "./src/DeleteResource/DeleteResource.stories.jsx",
+      "import": "import { DeleteResource } from '@talend/react-containers';",
+      "stories": {
+        "deleteresource--default": {
+          "id": "deleteresource--default",
+          "name": "Default",
+          "snippet": "function Default() {\n\treturn <DeleteResource {...props} />;\n}",
+          "template": [
+            "function Default() {\n\treturn <DeleteResource {...props} />;\n}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

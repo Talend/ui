@@ -1,0 +1,215 @@
+{
+  "components": {
+    "design-system-layout-stack": {
+      "id": "design-system-layout-stack",
+      "name": "StackHorizontal",
+      "path": "../design-system/src/stories/layout/Stack.stories.tsx",
+      "import": "import { ButtonPrimary, Divider, StackHorizontal, StackItem, StackVertical } from '@talend/design-system';",
+      "stories": {
+        "design-system-layout-stack--test-horizontal": {
+          "id": "design-system-layout-stack--test-horizontal",
+          "name": "Test Horizontal",
+          "snippet": "const TestHorizontal = () => <StackHorizontal as=\"div\" gap=\"S\" justify=\"start\" align=\"start\" wrap=\"nowrap\" isFullWidth={false} alignContent=\"start\" display=\"block\" role=\"\">\n\t<Block width=\"60%\" />\n\t<Block width=\"40%\" />\n\t<Block width=\"100%\" />\n</StackHorizontal>;",
+          "template": [
+            "const TestHorizontal = () => <StackHorizontal",
+            {
+              "kind": "attr",
+              "arg": "as",
+              "text": " as=\"div\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "gap",
+              "text": " gap=\"S\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "justify",
+              "text": " justify=\"start\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "align",
+              "text": " align=\"start\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "wrap",
+              "text": " wrap=\"nowrap\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "isFullWidth",
+              "text": " isFullWidth={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "alignContent",
+              "text": " alignContent=\"start\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "display",
+              "text": " display=\"block\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "role",
+              "text": " role=\"\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "as",
+                "gap",
+                "justify",
+                "align",
+                "wrap",
+                "isFullWidth",
+                "alignContent",
+                "display",
+                "role",
+                "children"
+              ],
+              "text": ""
+            },
+            ">\n\t<Block width=\"60%\" />\n\t<Block width=\"40%\" />\n\t<Block width=\"100%\" />\n</StackHorizontal>;"
+          ]
+        },
+        "design-system-layout-stack--test-horizontal-with-explicit-spacing": {
+          "id": "design-system-layout-stack--test-horizontal-with-explicit-spacing",
+          "name": "Test Horizontal With Explicit Spacing",
+          "snippet": "const TestHorizontalWithExplicitSpacing = () => <StackHorizontal gap={{ x: 'S', y: 'XS' }} padding={{ top: 0, right: 'M', bottom: 'S', left: 'S' }}>\n\t<Block width=\"60%\" />\n\t<Block width=\"40%\" />\n\t<Block width=\"100%\" />\n</StackHorizontal>;",
+          "template": [
+            "const TestHorizontalWithExplicitSpacing = () => <StackHorizontal",
+            {
+              "kind": "attr",
+              "arg": "gap",
+              "text": " gap={{ x: 'S', y: 'XS' }}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": " padding={{ top: 0, right: 'M', bottom: 'S', left: 'S' }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "gap",
+                "padding",
+                "children"
+              ],
+              "text": ""
+            },
+            ">\n\t<Block width=\"60%\" />\n\t<Block width=\"40%\" />\n\t<Block width=\"100%\" />\n</StackHorizontal>;"
+          ]
+        },
+        "design-system-layout-stack--test-vertical": {
+          "id": "design-system-layout-stack--test-vertical",
+          "name": "Test Vertical",
+          "snippet": "const TestVertical = () => <StackVertical gap=\"S\">\n\t<Block width=\"60%\" />\n\t<Block width=\"40%\" />\n\t<Block width=\"100%\" />\n</StackVertical>;",
+          "template": [
+            "const TestVertical = () => <StackVertical",
+            {
+              "kind": "attr",
+              "arg": "gap",
+              "text": " gap=\"S\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "gap",
+                "children"
+              ],
+              "text": ""
+            },
+            ">\n\t<Block width=\"60%\" />\n\t<Block width=\"40%\" />\n\t<Block width=\"100%\" />\n</StackVertical>;"
+          ]
+        },
+        "design-system-layout-stack--stack-nesting": {
+          "id": "design-system-layout-stack--stack-nesting",
+          "name": "Stack Nesting",
+          "snippet": "const StackNesting = () => {\n\treturn (\n\t\t<StackVertical gap=\"M\" as=\"article\" align=\"stretch\">\n\t\t\t<StackHorizontal gap=\"S\" padding=\"S\" justify=\"center\" align=\"center\">\n\t\t\t\t<StackItem align=\"end\" grow>\n\t\t\t\t\t<StackVertical gap=\"XS\" as=\"ul\">\n\t\t\t\t\t\t<li>List entry</li>\n\t\t\t\t\t\t<li>List entry 2</li>\n\t\t\t\t\t\t<li>List entry 3</li>\n\t\t\t\t\t</StackVertical>\n\t\t\t\t</StackItem>\n\t\t\t\t<StackVertical gap=\"XS\" as=\"ul\">\n\t\t\t\t\t<li>List entry</li>\n\t\t\t\t\t<StackItem align=\"center\" grow as=\"li\">\n\t\t\t\t\t\tList entry 2\n\t\t\t\t\t</StackItem>\n\t\t\t\t\t<li>List entry 3</li>\n\t\t\t\t</StackVertical>\n\t\t\t\t<StackVertical gap=\"XS\" as=\"ul\">\n\t\t\t\t\t<li>List entry</li>\n\t\t\t\t\t<li>List entry 2</li>\n\t\t\t\t\t<li>List entry 3</li>\n\t\t\t\t\t<li>List entry 4</li>\n\t\t\t\t</StackVertical>\n\t\t\t</StackHorizontal>\n\t\t\t<Divider />\n\t\t\t<StackHorizontal gap=\"XS\" justify=\"center\" align=\"center\">\n\t\t\t\t<p>Lorem ipsum dolor sit amet.</p>\n\t\t\t\t<ButtonPrimary onClick={() => {}}>Click here</ButtonPrimary>\n\t\t\t</StackHorizontal>\n\t\t</StackVertical>\n\t);\n};",
+          "template": [
+            "const StackNesting = () => {\n\treturn (\n\t\t<StackVertical gap=\"M\" as=\"article\" align=\"stretch\">\n\t\t\t<StackHorizontal gap=\"S\" padding=\"S\" justify=\"center\" align=\"center\">\n\t\t\t\t<StackItem align=\"end\" grow>\n\t\t\t\t\t<StackVertical gap=\"XS\" as=\"ul\">\n\t\t\t\t\t\t<li>List entry</li>\n\t\t\t\t\t\t<li>List entry 2</li>\n\t\t\t\t\t\t<li>List entry 3</li>\n\t\t\t\t\t</StackVertical>\n\t\t\t\t</StackItem>\n\t\t\t\t<StackVertical gap=\"XS\" as=\"ul\">\n\t\t\t\t\t<li>List entry</li>\n\t\t\t\t\t<StackItem align=\"center\" grow as=\"li\">\n\t\t\t\t\t\tList entry 2\n\t\t\t\t\t</StackItem>\n\t\t\t\t\t<li>List entry 3</li>\n\t\t\t\t</StackVertical>\n\t\t\t\t<StackVertical gap=\"XS\" as=\"ul\">\n\t\t\t\t\t<li>List entry</li>\n\t\t\t\t\t<li>List entry 2</li>\n\t\t\t\t\t<li>List entry 3</li>\n\t\t\t\t\t<li>List entry 4</li>\n\t\t\t\t</StackVertical>\n\t\t\t</StackHorizontal>\n\t\t\t<Divider />\n\t\t\t<StackHorizontal gap=\"XS\" justify=\"center\" align=\"center\">\n\t\t\t\t<p>Lorem ipsum dolor sit amet.</p>\n\t\t\t\t<ButtonPrimary onClick={() => {}}>Click here</ButtonPrimary>\n\t\t\t</StackHorizontal>\n\t\t</StackVertical>\n\t);\n};"
+          ]
+        },
+        "design-system-layout-stack--stack-with-stack-item": {
+          "id": "design-system-layout-stack--stack-with-stack-item",
+          "name": "Stack With Stack Item",
+          "snippet": "const StackWithStackItem = () => {\n\treturn (\n\t\t<StackVertical gap=\"XS\" as=\"ul\" align=\"stretch\">\n\t\t\t<li>\n\t\t\t\t<Block width=\"3.75rem\" />\n\t\t\t</li>\n\t\t\t<StackItem grow shrink={false} align=\"center\" overflow=\"auto\" as=\"li\" isFullWidth={false}>\n\t\t\t\t<Block width=\"100%\" />\n\t\t\t</StackItem>\n\t\t\t<li>\n\t\t\t\t<Block width=\"5rem\" />\n\t\t\t</li>\n\t\t</StackVertical>\n\t);\n};",
+          "template": [
+            "const StackWithStackItem = () => {\n\treturn (\n\t\t<StackVertical gap=\"XS\" as=\"ul\" align=\"stretch\">\n\t\t\t<li>\n\t\t\t\t<Block width=\"3.75rem\" />\n\t\t\t</li>\n\t\t\t<StackItem",
+            {
+              "kind": "attr",
+              "arg": "grow",
+              "text": " grow",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "shrink",
+              "text": " shrink={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "align",
+              "text": " align=\"center\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "overflow",
+              "text": " overflow=\"auto\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "as",
+              "text": " as=\"li\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "isFullWidth",
+              "text": " isFullWidth={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "grow",
+                "shrink",
+                "align",
+                "overflow",
+                "as",
+                "isFullWidth",
+                "children"
+              ],
+              "text": ""
+            },
+            ">\n\t\t\t\t<Block width=\"100%\" />\n\t\t\t</StackItem>\n\t\t\t<li>\n\t\t\t\t<Block width=\"5rem\" />\n\t\t\t</li>\n\t\t</StackVertical>\n\t);\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,125 @@
+{
+  "components": {
+    "components-layout-applayout": {
+      "id": "components-layout-applayout",
+      "name": "Layout",
+      "path": "../components/src/Layout/AppLayout.stories.jsx",
+      "import": "import { Drawer, HeaderBar, Layout, List, SidePanel, SubHeaderBar } from '@talend/react-components';",
+      "stories": {
+        "components-layout-applayout--one-column": {
+          "id": "components-layout-applayout--one-column",
+          "name": "One Column",
+          "snippet": "const OneColumn = () => <Layout mode=\"OneColumn\" children={content} />;",
+          "template": [
+            "const OneColumn = () => <Layout mode=\"OneColumn\" children={content} />;"
+          ]
+        },
+        "components-layout-applayout--one-column-with-header": {
+          "id": "components-layout-applayout--one-column-with-header",
+          "name": "One Column With Header",
+          "snippet": "const OneColumnWithHeader = () => <Layout mode=\"OneColumn\" header={header} children={content} />;",
+          "template": [
+            "const OneColumnWithHeader = () => <Layout mode=\"OneColumn\" header={header} children={content} />;"
+          ]
+        },
+        "components-layout-applayout--one-column-with-subheader": {
+          "id": "components-layout-applayout--one-column-with-subheader",
+          "name": "One Column With Subheader",
+          "snippet": "const OneColumnWithSubheader = () => (\n\t<Layout mode=\"OneColumn\" header={header} subHeader={subHeader} children={content} />\n);",
+          "template": [
+            "const OneColumnWithSubheader = () => (\n\t<Layout mode=\"OneColumn\" header={header} subHeader={subHeader} children={content} />\n);"
+          ]
+        },
+        "components-layout-applayout--one-column-with-header-and-footer": {
+          "id": "components-layout-applayout--one-column-with-header-and-footer",
+          "name": "One Column With Header And Footer",
+          "snippet": "const OneColumnWithHeaderAndFooter = () => <Layout mode=\"OneColumn\" header={header} footer={footer} children={content} />;",
+          "template": [
+            "const OneColumnWithHeaderAndFooter = () => <Layout mode=\"OneColumn\" header={header} footer={footer} children={content} />;"
+          ]
+        },
+        "components-layout-applayout--one-column-with-tabs": {
+          "id": "components-layout-applayout--one-column-with-tabs",
+          "name": "One Column With Tabs",
+          "snippet": "const OneColumnWithTabs = () => <Layout mode=\"OneColumn\" header={header} tabs={tabs} children={content} />;",
+          "template": [
+            "const OneColumnWithTabs = () => <Layout mode=\"OneColumn\" header={header} tabs={tabs} children={content} />;"
+          ]
+        },
+        "components-layout-applayout--two-columns-with-header": {
+          "id": "components-layout-applayout--two-columns-with-header",
+          "name": "Two Columns With Header",
+          "snippet": "const TwoColumnsWithHeader = () => <Layout mode=\"TwoColumns\" header={header} one={sidePanel} children={content} />;",
+          "template": [
+            "const TwoColumnsWithHeader = () => <Layout mode=\"TwoColumns\" header={header} one={sidePanel} children={content} />;"
+          ]
+        },
+        "components-layout-applayout--two-columns-with-subheader": {
+          "id": "components-layout-applayout--two-columns-with-subheader",
+          "name": "Two Columns With Subheader",
+          "snippet": "const TwoColumnsWithSubheader = () => (\n\t<Layout\n\t\tmode=\"TwoColumns\"\n\t\theader={header}\n\t\tsubHeader={subHeader}\n\t\tone={sidePanel}\n\t\tchildren={content}\n\t/>\n);",
+          "template": [
+            "const TwoColumnsWithSubheader = () => (\n\t<Layout\n\t\tmode=\"TwoColumns\"\n\t\theader={header}\n\t\tsubHeader={subHeader}\n\t\tone={sidePanel}\n\t\tchildren={content}\n\t/>\n);"
+          ]
+        },
+        "components-layout-applayout--two-columns-with-header-and-footer": {
+          "id": "components-layout-applayout--two-columns-with-header-and-footer",
+          "name": "Two Columns With Header And Footer",
+          "snippet": "const TwoColumnsWithHeaderAndFooter = () => (\n\t<Layout mode=\"TwoColumns\" header={header} footer={footer} one={sidePanel} children={content} />\n);",
+          "template": [
+            "const TwoColumnsWithHeaderAndFooter = () => (\n\t<Layout mode=\"TwoColumns\" header={header} footer={footer} one={sidePanel} children={content} />\n);"
+          ]
+        },
+        "components-layout-applayout--two-columns-with-tabs": {
+          "id": "components-layout-applayout--two-columns-with-tabs",
+          "name": "Two Columns With Tabs",
+          "snippet": "const TwoColumnsWithTabs = () => (\n\t<Layout mode=\"TwoColumns\" header={header} one={sidePanel} tabs={tabs} children={content} />\n);",
+          "template": [
+            "const TwoColumnsWithTabs = () => (\n\t<Layout mode=\"TwoColumns\" header={header} one={sidePanel} tabs={tabs} children={content} />\n);"
+          ]
+        },
+        "components-layout-applayout--two-columns-with-big-table-list": {
+          "id": "components-layout-applayout--two-columns-with-big-table-list",
+          "name": "Two Columns With Big Table List",
+          "snippet": "const TwoColumnsWithBigTableList = () => (\n\t<Layout mode=\"TwoColumns\" header={header} one={sidePanel}>\n\t\t<List.Manager id=\"my-list\" collection={items}>\n\t\t\t<List.Toolbar>\n\t\t\t\t<List.DisplayMode id=\"my-list-displayMode\" />\n\t\t\t</List.Toolbar>\n\t\t\t<List.VList id=\"my-vlist\">\n\t\t\t\t<List.VList.Text label=\"Id\" dataKey=\"id\" />\n\t\t\t\t<List.VList.Text label=\"Name\" dataKey=\"name\" />\n\t\t\t\t<List.VList.Text label=\"Author\" dataKey=\"author\" />\n\t\t\t\t<List.VList.Text label=\"Created\" dataKey=\"created\" />\n\t\t\t\t<List.VList.Text label=\"Modified\" dataKey=\"modified\" />\n\t\t\t</List.VList>\n\t\t</List.Manager>\n\t</Layout>\n);",
+          "template": [
+            "const TwoColumnsWithBigTableList = () => (\n\t<Layout mode=\"TwoColumns\" header={header} one={sidePanel}>\n\t\t<List.Manager id=\"my-list\" collection={items}>\n\t\t\t<List.Toolbar>\n\t\t\t\t<List.DisplayMode id=\"my-list-displayMode\" />\n\t\t\t</List.Toolbar>\n\t\t\t<List.VList id=\"my-vlist\">\n\t\t\t\t<List.VList.Text label=\"Id\" dataKey=\"id\" />\n\t\t\t\t<List.VList.Text label=\"Name\" dataKey=\"name\" />\n\t\t\t\t<List.VList.Text label=\"Author\" dataKey=\"author\" />\n\t\t\t\t<List.VList.Text label=\"Created\" dataKey=\"created\" />\n\t\t\t\t<List.VList.Text label=\"Modified\" dataKey=\"modified\" />\n\t\t\t</List.VList>\n\t\t</List.Manager>\n\t</Layout>\n);"
+          ]
+        },
+        "components-layout-applayout--two-columns-with-big-large-list": {
+          "id": "components-layout-applayout--two-columns-with-big-large-list",
+          "name": "Two Columns With Big Large List",
+          "snippet": "const TwoColumnsWithBigLargeList = () => (\n\t<Layout mode=\"TwoColumns\" header={header} one={sidePanel}>\n\t\t<List.Manager id=\"my-list\" collection={items} initialDisplayMode=\"large\">\n\t\t\t<List.Toolbar>\n\t\t\t\t<List.DisplayMode id=\"my-list-displayMode\" />\n\t\t\t</List.Toolbar>\n\t\t\t<List.VList id=\"my-vlist\">\n\t\t\t\t<List.VList.Text label=\"Id\" dataKey=\"id\" />\n\t\t\t\t<List.VList.Text label=\"Name\" dataKey=\"name\" />\n\t\t\t\t<List.VList.Text label=\"Author\" dataKey=\"author\" />\n\t\t\t\t<List.VList.Text label=\"Created\" dataKey=\"created\" />\n\t\t\t\t<List.VList.Text label=\"Modified\" dataKey=\"modified\" />\n\t\t\t</List.VList>\n\t\t</List.Manager>\n\t</Layout>\n);",
+          "template": [
+            "const TwoColumnsWithBigLargeList = () => (\n\t<Layout mode=\"TwoColumns\" header={header} one={sidePanel}>\n\t\t<List.Manager id=\"my-list\" collection={items} initialDisplayMode=\"large\">\n\t\t\t<List.Toolbar>\n\t\t\t\t<List.DisplayMode id=\"my-list-displayMode\" />\n\t\t\t</List.Toolbar>\n\t\t\t<List.VList id=\"my-vlist\">\n\t\t\t\t<List.VList.Text label=\"Id\" dataKey=\"id\" />\n\t\t\t\t<List.VList.Text label=\"Name\" dataKey=\"name\" />\n\t\t\t\t<List.VList.Text label=\"Author\" dataKey=\"author\" />\n\t\t\t\t<List.VList.Text label=\"Created\" dataKey=\"created\" />\n\t\t\t\t<List.VList.Text label=\"Modified\" dataKey=\"modified\" />\n\t\t\t</List.VList>\n\t\t</List.Manager>\n\t</Layout>\n);"
+          ]
+        },
+        "components-layout-applayout--two-columns-docked": {
+          "id": "components-layout-applayout--two-columns-docked",
+          "name": "Two Columns Docked",
+          "snippet": "const TwoColumnsDocked = () => (\n\t<Layout mode=\"TwoColumns\" header={header} one={dockedSidePanel} children={content} />\n);",
+          "template": [
+            "const TwoColumnsDocked = () => (\n\t<Layout mode=\"TwoColumns\" header={header} one={dockedSidePanel} children={content} />\n);"
+          ]
+        },
+        "components-layout-applayout--two-columns-with-drawers": {
+          "id": "components-layout-applayout--two-columns-with-drawers",
+          "name": "Two Columns With Drawers",
+          "snippet": "const TwoColumnsWithDrawers = () => (\n\t<Layout\n\t\tmode=\"TwoColumns\"\n\t\theader={header}\n\t\tone={sidePanel}\n\t\tdrawers={drawers}\n\t\tchildren={content}\n\t/>\n);",
+          "template": [
+            "const TwoColumnsWithDrawers = () => (\n\t<Layout\n\t\tmode=\"TwoColumns\"\n\t\theader={header}\n\t\tone={sidePanel}\n\t\tdrawers={drawers}\n\t\tchildren={content}\n\t/>\n);"
+          ]
+        },
+        "components-layout-applayout--only-subheader": {
+          "id": "components-layout-applayout--only-subheader",
+          "name": "Only Subheader",
+          "snippet": "const OnlySubheader = () => <Layout subHeader={subHeader} children={content} />;",
+          "template": [
+            "const OnlySubheader = () => <Layout subHeader={subHeader} children={content} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

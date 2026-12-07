@@ -1,0 +1,18 @@
+{
+  "components": {
+    "design-tokens-breakpoints--docs": {
+      "id": "design-tokens-breakpoints--docs",
+      "name": "design-tokens-breakpoints--docs",
+      "docs": {
+        "design-tokens-breakpoints--docs": {
+          "id": "design-tokens-breakpoints--docs",
+          "name": "Docs",
+          "path": "./src/tokens/BreakPoints.mdx",
+          "title": "Design Tokens/Breakpoints",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport tokens from '@talend/design-tokens';\nimport { Divider, StackHorizontal, StackVertical } from '@talend/design-system';\nimport dictionary from '@talend/design-tokens/lib/light/dictionary';\nimport * as utils from './TokenFormatter';\nimport { TokenList } from './TokenValue';\n\n<Meta title=\"Design Tokens/Breakpoints\" />\n\n# Breakpoints\n\n<Divider />\n\n<TokenList\n\tstyle={token => ({\n\t\tboxShadow: `${tokens.coralSpacingXs} ${token.value}px 0 ${tokens.coralColorAccentBackgroundStrong}`,\n\t})}\n\ttype=\"breakpoint\"\n\tsortOnValue\n>\n\t{token => token.value}\n</TokenList>\n",
+          "summary": "# Breakpoints"
+        }
+      }
+    }
+  }
+}

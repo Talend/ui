@@ -1,0 +1,99 @@
+{
+  "components": {
+    "icons-icon": {
+      "id": "icons-icon",
+      "name": "Icon",
+      "path": "../icons/stories/Icon.stories.tsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Icon",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/icons/stories/Icon.tsx",
+        "description": "",
+        "jsDocTags": {},
+        "props": {
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../icons/stories/Icon.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"L\" | \"M\" | \"S\" | \"XS\"",
+              "value": [
+                {
+                  "value": "\"L\""
+                },
+                {
+                  "value": "\"M\""
+                },
+                {
+                  "value": "\"S\""
+                },
+                {
+                  "value": "\"XS\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../icons/stories/Icon.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "name": {
+          "name": "name",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"L\" | \"M\" | \"S\" | \"XS\"",
+            "name": "enum",
+            "value": [
+              "L",
+              "M",
+              "S",
+              "XS"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"L\" | \"M\" | \"S\" | \"XS\""
+            }
+          }
+        }
+      }
+    }
+  }
+}

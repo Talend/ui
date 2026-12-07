@@ -1,0 +1,29 @@
+{
+  "components": {
+    "design-system-form-enumeration": {
+      "id": "design-system-form-enumeration",
+      "name": "Enumeration",
+      "path": "../design-system/src/stories/form/Enumeration/Enumeration.stories.tsx",
+      "import": "import { Enumeration } from '@talend/design-system';",
+      "stories": {
+        "design-system-form-enumeration--default": {
+          "id": "design-system-form-enumeration--default",
+          "name": "Default",
+          "snippet": "const Default = () => {\n\tconst [items, setItems] = useState([...getItems(100, 500)]);\n\n\treturn (\n\t\t<Enumeration\n\t\t\tid={'default'}\n\t\t\titems={items}\n\t\t\tloadMoreRows={({ stopIndex }) =>\n\t\t\t\tnew Promise<void>(resolve => {\n\t\t\t\t\tsetItems([...getItems(stopIndex, 500)]);\n\t\t\t\t\tresolve();\n\t\t\t\t})\n\t\t\t}\n\t\t\tonChange={setItems}\n\t\t\tonImport={(data: string[]) => {\n\t\t\t\tsetItems([...data, ...items]);\n\t\t\t}}\n\t\t\ttitle=\"This is a title\"\n\t\t/>\n\t);\n};",
+          "template": [
+            "const Default = () => {\n\tconst [items, setItems] = useState([...getItems(100, 500)]);\n\n\treturn (\n\t\t<Enumeration\n\t\t\tid={'default'}\n\t\t\titems={items}\n\t\t\tloadMoreRows={({ stopIndex }) =>\n\t\t\t\tnew Promise<void>(resolve => {\n\t\t\t\t\tsetItems([...getItems(stopIndex, 500)]);\n\t\t\t\t\tresolve();\n\t\t\t\t})\n\t\t\t}\n\t\t\tonChange={setItems}\n\t\t\tonImport={(data: string[]) => {\n\t\t\t\tsetItems([...data, ...items]);\n\t\t\t}}\n\t\t\ttitle=\"This is a title\"\n\t\t/>\n\t);\n};"
+          ]
+        },
+        "design-system-form-enumeration--empty": {
+          "id": "design-system-form-enumeration--empty",
+          "name": "Empty",
+          "snippet": "const Empty = () => {\n\tconst [items, setItems] = useState<string[]>([]);\n\n\treturn <Enumeration title=\"This is a title\" items={items} id={'empty'} onChange={setItems} />;\n};",
+          "template": [
+            "const Empty = () => {\n\tconst [items, setItems] = useState<string[]>([]);\n\n\treturn <Enumeration title=\"This is a title\" items={items} id={'empty'} onChange={setItems} />;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

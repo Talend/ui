@@ -1,0 +1,18 @@
+{
+  "components": {
+    "design-tokens-measures--docs": {
+      "id": "design-tokens-measures--docs",
+      "name": "design-tokens-measures--docs",
+      "docs": {
+        "design-tokens-measures--docs": {
+          "id": "design-tokens-measures--docs",
+          "name": "Docs",
+          "path": "./src/tokens/Mesures.mdx",
+          "title": "Design Tokens/Measures",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport tokens from '@talend/design-tokens';\nimport { Divider, StackHorizontal, StackVertical } from '@talend/design-system';\nimport dictionary from '@talend/design-tokens/lib/light/dictionary';\nimport * as utils from './TokenFormatter';\nimport { TokenList } from './TokenValue';\n\n<Meta title=\"Design Tokens/Measures\" />\n\n# Measures\n\n<Divider />\n\n## Spacing\n\n<TokenList\n\tstyle={token => ({\n\t\tpadding: token.value,\n\t\tbackgroundColor: tokens.coralColorAccentBackground,\n\t\tminHeight: '100%',\n\n    })}\n    type=\"measure\"\n    category=\"spacing\"\n\n>\n\n    {token => (\n    \t<div\n    \t\tstyle={{\n    \t\t\tborder: `${tokens.coralBorderSDashed} ${tokens.coralColorAccentBorder}`,\n    \t\t\tborderRadius: tokens.coralRadiusM,\n    \t\t\tbackgroundColor: tokens.coralColorNeutralBackground,\n    \t\t\tdisplay: 'flex',\n    \t\t\tjustifyContent: 'center',\n    \t\t\talignItems: 'center',\n    \t\t\twidth: '100%',\n    \t\t\tminHeight: '100%',\n    \t\t}}\n    \t>\n    \t\t{token.value}\n    \t</div>\n    )}\n\n</TokenList>\n\n## Sizing\n\n<TokenList style={token => ({ minHeight: '100%' })} type=\"measure\" category=\"sizing\">\n\t{token => (\n\t\t<div\n\t\t\tstyle={{\n\t\t\t\tdisplay: 'flex',\n\t\t\t\tjustifyContent: 'center',\n\t\t\t\talignItems: 'center',\n\t\t\t\theight: token.value,\n\t\t\t}}\n\t\t>\n\t\t\t{token.value}\n\t\t</div>\n\t)}\n</TokenList>\n",
+          "summary": "# Measures ## Spacing ## Sizing"
+        }
+      }
+    }
+  }
+}

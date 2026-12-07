@@ -1,0 +1,37 @@
+{
+  "components": {
+    "selectobject": {
+      "id": "selectobject",
+      "name": "SelectObject",
+      "path": "./src/SelectObject/SelectObject.stories.jsx",
+      "import": "import { SelectObject } from '@talend/react-containers';",
+      "stories": {
+        "selectobject--default": {
+          "id": "selectobject--default",
+          "name": "Default",
+          "snippet": "const Default = () => <SelectObject {...props} />;",
+          "template": [
+            "const Default = () => <SelectObject {...props} />;"
+          ]
+        },
+        "selectobject--with-preview": {
+          "id": "selectobject--with-preview",
+          "name": "With Preview",
+          "snippet": "const WithPreview = () => <SelectObject {...props} schema={schema} />;",
+          "template": [
+            "const WithPreview = () => <SelectObject {...props} schema={schema} />;"
+          ]
+        },
+        "selectobject--with-filter-mode-set-to-all": {
+          "id": "selectobject--with-filter-mode-set-to-all",
+          "name": "With Filter Mode Set To ALL",
+          "snippet": "const WithFilterModeSetToALL = () => (\n\t<SelectObject {...props} filterMode={SelectObject.FILTER_MODE.ALL} />\n);",
+          "template": [
+            "const WithFilterModeSetToALL = () => (\n\t<SelectObject {...props} filterMode={SelectObject.FILTER_MODE.ALL} />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
