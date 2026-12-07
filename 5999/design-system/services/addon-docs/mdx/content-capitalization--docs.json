@@ -1,0 +1,18 @@
+{
+  "components": {
+    "content-capitalization--docs": {
+      "id": "content-capitalization--docs",
+      "name": "content-capitalization--docs",
+      "docs": {
+        "content-capitalization--docs": {
+          "id": "content-capitalization--docs",
+          "name": "Docs",
+          "path": "./src/content/Capitalization.mdx",
+          "title": "Content/Capitalization",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\n\n<Meta title=\"Content/Capitalization\" />\n\n# Capitalization\n\n## Sentence case & title case\n\nThere are two common forms of capitalization—\"Sentence case\" and \"Title Case\".\n\nAt Talend, **the default is sentence case**, where we capitalize only the first letter of the first word in a phrase. Use sentence cases for titles and button labels.\n\n## Capitalizing all letters (all caps)\n\nIn UI, don't use uppercase—text with all the letters capitalized. All caps affect readability, comprehension, and usability.\nIt is distracting to the user. It changes the tone of voice. Users process uppercase text slower.\n\nAssume that everything is sentence case. Here are the exceptions:\n\n- The word is a product name or a company name.\n- The word is an acronym. Some acronyms have mixed case or lower case, but this is rare.\n- The word is a Talend-specific common noun.\n\nReminder: not all technical terms are common nouns. A common mistake is to capitalize industry-specific terms like engine, server, database, etc. Unless the term is part of a product or is always capitalized in the industry, then do not capitalize.\n\nExtra reading:\n\n- [All Caps on UI: Good or Bad?](https://blog.prototypr.io/all-caps-on-ui-good-or-bad-2570f14dc457)\n- [Making a case for letter case](https://medium.com/@jsaito/making-a-case-for-letter-case-19d09f653c98)\n",
+          "summary": "# Capitalization ## Sentence case & title case There are two common forms of capitalizatio..."
+        }
+      }
+    }
+  }
+}

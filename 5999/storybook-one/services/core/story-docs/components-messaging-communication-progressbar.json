@@ -1,0 +1,37 @@
+{
+  "components": {
+    "components-messaging-communication-progressbar": {
+      "id": "components-messaging-communication-progressbar",
+      "name": "ProgressBar",
+      "path": "../components/src/Progress/ProgressBar.stories.jsx",
+      "import": "import { Progress } from '@talend/react-components';",
+      "stories": {
+        "components-messaging-communication-progressbar--percent": {
+          "id": "components-messaging-communication-progressbar--percent",
+          "name": "Percent",
+          "snippet": "const Percent = () => (\n\t<div>\n\t\t<h1>Action</h1>\n\t\t<h2>Definition</h2>\n\t\t<p>\n\t\t\tThe component displays a progress bar at the top of the window.\n\t\t\t<br />\n\t\t\t<a href=\"http://guidelines.talend.com/document/92132#/messaging-communication/progress-bar-circle\">\n\t\t\t\tSpec\n\t\t\t</a>\n\t\t</p>\n\t\t<h2>Examples</h2>\n\t\tLook above and put the mouse on it\n\t\t<Progress id=\"my-progress\" percent={75} tooltip=\"Hey ! Already 75% !\" />\n\t</div>\n);",
+          "template": [
+            "const Percent = () => (\n\t<div>\n\t\t<h1>Action</h1>\n\t\t<h2>Definition</h2>\n\t\t<p>\n\t\t\tThe component displays a progress bar at the top of the window.\n\t\t\t<br />\n\t\t\t<a href=\"http://guidelines.talend.com/document/92132#/messaging-communication/progress-bar-circle\">\n\t\t\t\tSpec\n\t\t\t</a>\n\t\t</p>\n\t\t<h2>Examples</h2>\n\t\tLook above and put the mouse on it\n\t\t<Progress id=\"my-progress\" percent={75} tooltip=\"Hey ! Already 75% !\" />\n\t</div>\n);"
+          ]
+        },
+        "components-messaging-communication-progressbar--infinite": {
+          "id": "components-messaging-communication-progressbar--infinite",
+          "name": "Infinite",
+          "snippet": "const Infinite = () => (\n\t<div>\n\t\t<h1>Action</h1>\n\t\t<h2>Definition</h2>\n\t\t<p>\n\t\t\tThe component displays an infinite progress bar at the top of the window.\n\t\t\t<br />\n\t\t\t<a href=\"http://guidelines.talend.com/document/92132#/messaging-communication/progress-bar-circle\">\n\t\t\t\tSpec\n\t\t\t</a>\n\t\t</p>\n\t\t<h2>Examples</h2>\n\t\tLook above and put the mouse on it\n\t\t<Progress id=\"my-progress\" infinite tooltip=\"Hey !\" />\n\t</div>\n);",
+          "template": [
+            "const Infinite = () => (\n\t<div>\n\t\t<h1>Action</h1>\n\t\t<h2>Definition</h2>\n\t\t<p>\n\t\t\tThe component displays an infinite progress bar at the top of the window.\n\t\t\t<br />\n\t\t\t<a href=\"http://guidelines.talend.com/document/92132#/messaging-communication/progress-bar-circle\">\n\t\t\t\tSpec\n\t\t\t</a>\n\t\t</p>\n\t\t<h2>Examples</h2>\n\t\tLook above and put the mouse on it\n\t\t<Progress id=\"my-progress\" infinite tooltip=\"Hey !\" />\n\t</div>\n);"
+          ]
+        },
+        "components-messaging-communication-progressbar--contained": {
+          "id": "components-messaging-communication-progressbar--contained",
+          "name": "Contained",
+          "snippet": "const Contained = () => (\n\t<div>\n\t\t<h1>Action</h1>\n\t\t<h2>Definition</h2>\n\t\t<p>\n\t\t\tThe component displays an infinite progress bar at the top of the window.\n\t\t\t<br />\n\t\t\t<a href=\"http://guidelines.talend.com/document/92132#/messaging-communication/progress-bar-circle\">\n\t\t\t\tSpec\n\t\t\t</a>\n\t\t</p>\n\n\t\t<div style={containerStyle}>\n\t\t\t<h2>Examples</h2>\n\t\t\tLook above, the progress bar is contained in a div :<br />\n\t\t\t<Progress id=\"my-progress\" contained percent={75} tooltip=\"Hey ! Already 75% !\" />\n\t\t\tAnd a infinite contained progress bar :<br />\n\t\t\t<Progress id=\"my-infinite-progress\" contained infinite tooltip=\"Hey !\" />\n\t\t</div>\n\t</div>\n);",
+          "template": [
+            "const Contained = () => (\n\t<div>\n\t\t<h1>Action</h1>\n\t\t<h2>Definition</h2>\n\t\t<p>\n\t\t\tThe component displays an infinite progress bar at the top of the window.\n\t\t\t<br />\n\t\t\t<a href=\"http://guidelines.talend.com/document/92132#/messaging-communication/progress-bar-circle\">\n\t\t\t\tSpec\n\t\t\t</a>\n\t\t</p>\n\n\t\t<div style={containerStyle}>\n\t\t\t<h2>Examples</h2>\n\t\t\tLook above, the progress bar is contained in a div :<br />\n\t\t\t<Progress id=\"my-progress\" contained percent={75} tooltip=\"Hey ! Already 75% !\" />\n\t\t\tAnd a infinite contained progress bar :<br />\n\t\t\t<Progress id=\"my-infinite-progress\" contained infinite tooltip=\"Hey !\" />\n\t\t</div>\n\t</div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

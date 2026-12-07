@@ -1,0 +1,53 @@
+{
+  "components": {
+    "components-feedback-httperror": {
+      "id": "components-feedback-httperror",
+      "name": "HttpError",
+      "path": "../components/src/HttpError/HttpError.stories.jsx",
+      "import": "import { HttpError } from '@talend/react-components';",
+      "stories": {
+        "components-feedback-httperror--not-found": {
+          "id": "components-feedback-httperror--not-found",
+          "name": "Not Found",
+          "snippet": "const NotFound = () => (\n\t<div style={notFoundStyle}>\n\t\t<HttpError code={404} message=\"Page not found\" />\n\t</div>\n);",
+          "template": [
+            "const NotFound = () => (\n\t<div style={notFoundStyle}>\n\t\t<HttpError code={404} message=\"Page not found\" />\n\t</div>\n);"
+          ]
+        },
+        "components-feedback-httperror--forbidden": {
+          "id": "components-feedback-httperror--forbidden",
+          "name": "Forbidden",
+          "snippet": "const Forbidden = () => (\n\t<div style={forbiddenStyle}>\n\t\t<HttpError code={403} message=\"Access denied\" />\n\t</div>\n);",
+          "template": [
+            "const Forbidden = () => (\n\t<div style={forbiddenStyle}>\n\t\t<HttpError code={403} message=\"Access denied\" />\n\t</div>\n);"
+          ]
+        },
+        "components-feedback-httperror--server-error": {
+          "id": "components-feedback-httperror--server-error",
+          "name": "Server Error",
+          "snippet": "const ServerError = () => (\n\t<div style={commonStyle}>\n\t\t<HttpError code={500} message=\"Internal server error\" />\n\t</div>\n);",
+          "template": [
+            "const ServerError = () => (\n\t<div style={commonStyle}>\n\t\t<HttpError code={500} message=\"Internal server error\" />\n\t</div>\n);"
+          ]
+        },
+        "components-feedback-httperror--bad-request": {
+          "id": "components-feedback-httperror--bad-request",
+          "name": "Bad Request",
+          "snippet": "const BadRequest = () => (\n\t<div style={commonStyle}>\n\t\t<HttpError code={400} message=\"Bad request\" />\n\t</div>\n);",
+          "template": [
+            "const BadRequest = () => (\n\t<div style={commonStyle}>\n\t\t<HttpError code={400} message=\"Bad request\" />\n\t</div>\n);"
+          ]
+        },
+        "components-feedback-httperror--unauthorized": {
+          "id": "components-feedback-httperror--unauthorized",
+          "name": "Unauthorized",
+          "snippet": "const Unauthorized = () => (\n\t<div style={commonStyle}>\n\t\t<HttpError code={401} message=\"Unauthorized\" />\n\t</div>\n);",
+          "template": [
+            "const Unauthorized = () => (\n\t<div style={commonStyle}>\n\t\t<HttpError code={401} message=\"Unauthorized\" />\n\t</div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

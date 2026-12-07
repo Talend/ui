@@ -1,0 +1,18 @@
+{
+  "components": {
+    "form-fields-radio": {
+      "id": "form-fields-radio",
+      "name": "form-fields-radio",
+      "docs": {
+        "form-fields-radio--docs": {
+          "id": "form-fields-radio--docs",
+          "name": "Docs",
+          "path": "../design-system/src/stories/form/Field/Input/Input.Radio.mdx",
+          "title": "Form/Fields/Radio",
+          "content": "import { Canvas, Controls, Meta } from '@storybook/addon-docs/blocks';\n\nimport { Use } from '@talend/storybook-docs';\n\nimport { Status } from '../../../Status.block';\n\nimport * as Stories from './Input.Radio.stories';\n\n<Meta of={Stories} />\n<Status id=\"formFieldInputRadio\" />\n\n# Radio\n\n`Form.Radio` inputs are used when a question has only one answer. Radio only lets users select one option from a set.\n\nUse radio buttons for exclusive selection when users need to see all available options side-by-side.\n\nOtherwise, consider using [checkboxes](components-form-form-fields-checkbox--checkbox-fill-states) or a [select field](components-form-form-fields-select).\n\n## Style\n\n## States\n\n### Default\n\n<Canvas of={Stories.RadioFillStates} />\n\n### Disabled\n\n<Canvas of={Stories.RadioFillStatesDisabled} />\n\n### Read only\n\n<Canvas of={Stories.RadioFillStatesReadonly} />\n\n### Multiple radios\n\n<Canvas of={Stories.RadioReactHooksForm} />\n\n## Content\n\nRadio buttons appear as a list of two or more options where users can select only one option. It's important to make their labels comprehensive and clearly distinct.\n\n<Use>\n\t<Use.Do>\n\t\t<ul>\n\t\t\t<li>Use positive and active wording for labels.</li>\n\t\t\t<li>\n\t\t\t\tAim for clear and distinct labels to ease the reading flow and help users make the right\n\t\t\t\tchoice.\n\t\t\t</li>\n\t\t\t<li>Start each label with capital letter.</li>\n\t\t</ul>\n\t</Use.Do>\n\t<Use.Dont>\n\t\t<ul>\n\t\t\t<li>\n\t\t\t\tDon’t use vague or misleading labels that are difficult to understand by average users.\n\t\t\t</li>\n\t\t\t<li>Don’t use punctuations at the end of labels.</li>\n\t\t</ul>\n\t</Use.Dont>\n</Use>\n\n## Interactions\n\n- The label must always be clickable to check or uncheck.\n\n## Usage\n\n<Canvas of={Stories.Basic} />\n<Controls of={Stories.Basic} />\n\n## Accessibility\n\nPress <kbd>Tab</kbd> to focus on a radio button.\n\nPress <kbd>Tab</kbd> or <kbd>Shift</kbd> + <kbd>Tab</kbd> to navigate between radio buttons.\n\nPress the arrows keys to change the selection.\n",
+          "summary": "# Radio `Form.Radio` inputs are used when a question has only one answer. Radio only lets ..."
+        }
+      }
+    }
+  }
+}

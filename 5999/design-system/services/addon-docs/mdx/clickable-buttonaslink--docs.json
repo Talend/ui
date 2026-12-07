@@ -1,0 +1,18 @@
+{
+  "components": {
+    "clickable-buttonaslink--docs": {
+      "id": "clickable-buttonaslink--docs",
+      "name": "clickable-buttonaslink--docs",
+      "docs": {
+        "clickable-buttonaslink--docs": {
+          "id": "clickable-buttonaslink--docs",
+          "name": "Docs",
+          "path": "../design-system/src/stories/clickable/ButtonAsLink.mdx",
+          "title": "Clickable/ButtonAsLink",
+          "content": "import { Canvas, Controls, Meta } from '@storybook/addon-docs/blocks';\n\nimport * as ButtonStories from './Button.stories';\nimport * as Stories from './ButtonAsLink.stories';\nimport { Status } from '../Status.block';\n\n<Meta title=\"Clickable/ButtonAsLink\" />\n<Status id=\"buttonAsLink\" />\n\n# Button as links\n\nDespite your complete reliance on best practices, you may be forced into situations that require a button that is actually a link.\n\nTheir abilities are the same as the [Button component](/docs/clickable-button--docs) with exceptions:\n\n- `ButtonAsLink` components can't be in the \"loading\" state\n- `ButtonAsLink` components can't be in the \"disabled\" state\n- `ButtonAsLink` components can't be used for dropdowns\n\n## Style\n\nThe style requirements are the same as `Button`'s with the exceptions of the unnecessary states.\n\nThey are otherwise available in the same sizes and with the same iconset.\n\n### Variations\n\n<Canvas sourceState=\"hidden\" of={Stories.Variations} />\n\n#### ButtonPrimaryAsLink\n\n<Canvas of={Stories.PrimaryAsLink} />\n<Controls of={Stories.PrimaryAsLink} />\n\n#### ButtonDestructiveAsLink\n\n<Canvas of={Stories.DestructiveAsLink} />\n<Controls of={Stories.DestructiveAsLink} />\n\n#### ButtonSecondaryAsLink\n\n<Canvas of={Stories.SecondaryAsLink} />\n<Controls of={Stories.SecondaryAsLink} />\n\n#### ButtonTertiaryAsLink\n\n<Canvas of={Stories.TertiaryAsLink} />\n<Controls of={Stories.TertiaryAsLink} />\n\n#### ButtonAsLink\n\nIf you need to switch from one variant to another, using a prop can be easier than importing multiple components.\n\n`ButtonAsLink` is a standalone component made just for that.\n\n<Canvas of={Stories.VariantComponent} />\n\n## States\n\nN/A\n\n## Interactions\n\nBeing links, `ButtonAsLink` components can be hovered and active, but they cannot be disabled.\n\nThe loading state has been removed as well.\n\n### Button skeletons\n\nUse the same Skeletons as `Button`.\n\n<Canvas of={ButtonStories.SkeletonButton} />\n\n[The Skeleton Documentation is over there!](/docs/feedback-skeleton--docs)\n\n### Button tooltips\n\nButtonsAsLinks can also have a tooltip on hover displaying additional description.\n\n<Canvas of={Stories.TooltipButton} />\n\n## Content\n\nThe rules of `Button` apply here as well. You'll [find them here](/docs/clickable-button--docs#content).\n\n## Usage\n\nLinks in React SPAs are often handled through React Router and similar packages.\n\nEach `ButtonAsLink` is therefore able to shape itself around them, here React Router's `<Link />` for instance:\n\n<Canvas of={Stories.ButtonAsRouterLink} />\n\nThe usual `ButtonAsLink` collection component also enables the same behaviour, if you prefer props to standalone variants.\n\n<Canvas of={Stories.ButtonAsRouterLinkVariant} />\n\n## Accessibility\n\nN/A\n",
+          "summary": "# Button as links Despite your complete reliance on best practices, you may be forced into..."
+        }
+      }
+    }
+  }
+}

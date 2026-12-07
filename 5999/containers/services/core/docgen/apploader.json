@@ -1,0 +1,19 @@
+{
+  "components": {
+    "apploader": {
+      "id": "apploader",
+      "name": "AppLoader",
+      "path": "./src/AppLoader/AppLoader.stories.jsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "connected",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/containers/src/AppLoader/index.js",
+        "description": "",
+        "jsDocTags": {},
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}
