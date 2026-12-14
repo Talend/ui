@@ -1,0 +1,77 @@
+{
+  "components": {
+    "components-form-controls-resourcepicker": {
+      "id": "components-form-controls-resourcepicker",
+      "name": "ResourcePicker",
+      "path": "../components/src/ResourcePicker/ResourcePicker.stories.jsx",
+      "import": "import { ResourcePicker } from '@talend/react-components';",
+      "stories": {
+        "components-form-controls-resourcepicker--default": {
+          "id": "components-form-controls-resourcepicker--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n\t<div>\n\t\t<p>By default :</p>\n\t\t<ResourcePicker id=\"default\" {...props} />\n\t</div>\n);",
+          "template": [
+            "const Default = () => (\n\t<div>\n\t\t<p>By default :</p>\n\t\t<ResourcePicker id=\"default\" {...props} />\n\t</div>\n);"
+          ]
+        },
+        "components-form-controls-resourcepicker--generic-subtitle": {
+          "id": "components-form-controls-resourcepicker--generic-subtitle",
+          "name": "Generic Subtitle",
+          "snippet": "const GenericSubtitle = () => (\n\t<div>\n\t\t<p>By default :</p>\n\t\t<div style={{ width: '25rem', height: '6.25rem' }}>\n\t\t\t<ResourcePicker\n\t\t\t\tid=\"default\"\n\t\t\t\t{...props}\n\t\t\t\tcollection={simpleCollection}\n\t\t\t\ttoolbar={{\n\t\t\t\t\tname,\n\t\t\t\t\tsort: {\n\t\t\t\t\t\tonChange: action('Sort option changed'),\n\t\t\t\t\t\ttypes: [ResourcePicker.TOOLBAR_OPTIONS.SORT_OPTIONS.NAME],\n\t\t\t\t\t\torders: {\n\t\t\t\t\t\t\t[ResourcePicker.TOOLBAR_OPTIONS.SORT_OPTIONS.NAME]:\n\t\t\t\t\t\t\t\tResourcePicker.TOOLBAR_OPTIONS.ORDERS.DESC,\n\t\t\t\t\t\t},\n\t\t\t\t\t},\n\t\t\t\t\tstate: { types: [] },\n\t\t\t\t}}\n\t\t\t/>\n\t\t</div>\n\t</div>\n);",
+          "template": [
+            "const GenericSubtitle = () => (\n\t<div>\n\t\t<p>By default :</p>\n\t\t<div style={{ width: '25rem', height: '6.25rem' }}>\n\t\t\t<ResourcePicker\n\t\t\t\tid=\"default\"\n\t\t\t\t{...props}\n\t\t\t\tcollection={simpleCollection}\n\t\t\t\ttoolbar={{\n\t\t\t\t\tname,\n\t\t\t\t\tsort: {\n\t\t\t\t\t\tonChange: action('Sort option changed'),\n\t\t\t\t\t\ttypes: [ResourcePicker.TOOLBAR_OPTIONS.SORT_OPTIONS.NAME],\n\t\t\t\t\t\torders: {\n\t\t\t\t\t\t\t[ResourcePicker.TOOLBAR_OPTIONS.SORT_OPTIONS.NAME]:\n\t\t\t\t\t\t\t\tResourcePicker.TOOLBAR_OPTIONS.ORDERS.DESC,\n\t\t\t\t\t\t},\n\t\t\t\t\t},\n\t\t\t\t\tstate: { types: [] },\n\t\t\t\t}}\n\t\t\t/>\n\t\t</div>\n\t</div>\n);"
+          ]
+        },
+        "components-form-controls-resourcepicker--with-selected-resources": {
+          "id": "components-form-controls-resourcepicker--with-selected-resources",
+          "name": "With Selected Resources",
+          "snippet": "const WithSelectedResources = () => (\n\t<div>\n\t\t<p>By default :</p>\n\t\t<ResourcePicker id=\"default\" {...props} isSelected={() => true} />\n\t</div>\n);",
+          "template": [
+            "const WithSelectedResources = () => (\n\t<div>\n\t\t<p>By default :</p>\n\t\t<ResourcePicker id=\"default\" {...props} isSelected={() => true} />\n\t</div>\n);"
+          ]
+        },
+        "components-form-controls-resourcepicker--without-toolbar": {
+          "id": "components-form-controls-resourcepicker--without-toolbar",
+          "name": "Without Toolbar",
+          "snippet": "const WithoutToolbar = () => (\n\t<div>\n\t\t<p>By default :</p>\n\t\t<ResourcePicker id=\"default\" collection={collection} />\n\t</div>\n);",
+          "template": [
+            "const WithoutToolbar = () => (\n\t<div>\n\t\t<p>By default :</p>\n\t\t<ResourcePicker id=\"default\" collection={collection} />\n\t</div>\n);"
+          ]
+        },
+        "components-form-controls-resourcepicker--without-sort-options": {
+          "id": "components-form-controls-resourcepicker--without-sort-options",
+          "name": "Without Sort Options",
+          "snippet": "const WithoutSortOptions = () => (\n\t<div>\n\t\t<p>By default :</p>\n\t\t<ResourcePicker id=\"default\" collection={collection} toolbar={{ name, state }} />\n\t</div>\n);",
+          "template": [
+            "const WithoutSortOptions = () => (\n\t<div>\n\t\t<p>By default :</p>\n\t\t<ResourcePicker id=\"default\" collection={collection} toolbar={{ name, state }} />\n\t</div>\n);"
+          ]
+        },
+        "components-form-controls-resourcepicker--with-partial-sort-options": {
+          "id": "components-form-controls-resourcepicker--with-partial-sort-options",
+          "name": "With Partial Sort Options",
+          "snippet": "const WithPartialSortOptions = () => (\n\t<div>\n\t\t<p>By default :</p>\n\t\t<ResourcePicker\n\t\t\tid=\"default\"\n\t\t\tcollection={collection}\n\t\t\ttoolbar={{\n\t\t\t\tname,\n\t\t\t\tstate,\n\t\t\t\tsort: {\n\t\t\t\t\t...sort,\n\t\t\t\t\ttypes: [ResourcePicker.TOOLBAR_OPTIONS.SORT_OPTIONS.DATE],\n\t\t\t\t},\n\t\t\t}}\n\t\t/>\n\t</div>\n);",
+          "template": [
+            "const WithPartialSortOptions = () => (\n\t<div>\n\t\t<p>By default :</p>\n\t\t<ResourcePicker\n\t\t\tid=\"default\"\n\t\t\tcollection={collection}\n\t\t\ttoolbar={{\n\t\t\t\tname,\n\t\t\t\tstate,\n\t\t\t\tsort: {\n\t\t\t\t\t...sort,\n\t\t\t\t\ttypes: [ResourcePicker.TOOLBAR_OPTIONS.SORT_OPTIONS.DATE],\n\t\t\t\t},\n\t\t\t}}\n\t\t/>\n\t</div>\n);"
+          ]
+        },
+        "components-form-controls-resourcepicker--without-state-filter": {
+          "id": "components-form-controls-resourcepicker--without-state-filter",
+          "name": "Without State Filter",
+          "snippet": "const WithoutStateFilter = () => (\n\t<div>\n\t\t<p>By default :</p>\n\t\t<ResourcePicker id=\"default\" collection={collection} toolbar={{ name, sort }} />\n\t</div>\n);",
+          "template": [
+            "const WithoutStateFilter = () => (\n\t<div>\n\t\t<p>By default :</p>\n\t\t<ResourcePicker id=\"default\" collection={collection} toolbar={{ name, sort }} />\n\t</div>\n);"
+          ]
+        },
+        "components-form-controls-resourcepicker--with-partial-state-options": {
+          "id": "components-form-controls-resourcepicker--with-partial-state-options",
+          "name": "With Partial State Options",
+          "snippet": "const WithPartialStateOptions = () => (\n\t<div>\n\t\t<p>By default :</p>\n\t\t<ResourcePicker\n\t\t\tid=\"default\"\n\t\t\tcollection={collection}\n\t\t\ttoolbar={{\n\t\t\t\tname,\n\t\t\t\tsort,\n\t\t\t\tstate: {\n\t\t\t\t\t...state,\n\t\t\t\t\ttypes: [ResourcePicker.TOOLBAR_OPTIONS.STATE_FILTERS.CERTIFIED],\n\t\t\t\t},\n\t\t\t}}\n\t\t/>\n\t</div>\n);",
+          "template": [
+            "const WithPartialStateOptions = () => (\n\t<div>\n\t\t<p>By default :</p>\n\t\t<ResourcePicker\n\t\t\tid=\"default\"\n\t\t\tcollection={collection}\n\t\t\ttoolbar={{\n\t\t\t\tname,\n\t\t\t\tsort,\n\t\t\t\tstate: {\n\t\t\t\t\t...state,\n\t\t\t\t\ttypes: [ResourcePicker.TOOLBAR_OPTIONS.STATE_FILTERS.CERTIFIED],\n\t\t\t\t},\n\t\t\t}}\n\t\t/>\n\t</div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
