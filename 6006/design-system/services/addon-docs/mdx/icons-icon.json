@@ -1,0 +1,18 @@
+{
+  "components": {
+    "icons-icon": {
+      "id": "icons-icon",
+      "name": "icons-icon",
+      "docs": {
+        "icons-icon--docs": {
+          "id": "icons-icon--docs",
+          "name": "Docs",
+          "path": "../design-system/src/stories/icons/Icon.mdx",
+          "title": "Icons/Icon",
+          "content": "import { Canvas, IconItem, Meta } from '@storybook/addon-docs/blocks';\n\nimport * as Stories from './Icon.stories';\nimport { Icon } from '../../';\nimport { Status } from '../Status.block';\nimport { AllIconsDocs } from './Icons';\n\n<Meta of={Stories} />\n<Status id=\"icon\" />\n\n# Icon\n\nThis component is generic and can be seens as a Primitive to display SVG, img, remote or not.\n\n<Canvas of={Stories.Usage} />\n\n## Remote icon\n\nIcon can accept a URL as `name` but it must be prefixed by \"remote-\"\n\n<IconItem name=\"remote-url as svg\">\n\t<Icon name=\"remote-https://statics.cloud.talend.com/@talend/icons/6.1.5/src/svg/core/abc.svg\" />\n</IconItem>\n\n```javascript\n<Icon name=\"remote-https://statics.cloud.talend.com/@talend/icons/6.1.5/src/svg/core/abc.svg\" />\n```\n\n## Icon as image\n\nIcon can accept any type of image but their `name` must be prefixed by \"src-\".\n\n    <IconItem name=\"src-url as img\">\n    \t<Icon name=\"src-https://statics-dev.cloud.talend.com/@talend/common/images/favicon-logo-square.ico\" />\n    </IconItem>\n\n```javascript\n<Icon name=\"src-https://statics-dev.cloud.talend.com/@talend/common/images/favicon-logo-square.ico\" />\n```\n\n## SVG from the bundle all.svg\n\nAll icons can be found below and you can apply transformations on them.\n\n<AllIconsDocs />\n",
+          "summary": "# Icon This component is generic and can be seens as a Primitive to display SVG, img, remo..."
+        }
+      }
+    }
+  }
+}
