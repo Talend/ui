@@ -1,0 +1,19 @@
+{
+  "components": {
+    "components-layout-collapsiblepanel": {
+      "id": "components-layout-collapsiblepanel",
+      "name": "CollapsiblePanel",
+      "path": "../components/src/CollapsiblePanel/CollapsiblePanel.stories.jsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CollapsiblePanel",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/components/src/CollapsiblePanel/CollapsiblePanel.component.jsx",
+        "description": "",
+        "jsDocTags": {},
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}
