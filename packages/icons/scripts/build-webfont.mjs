@@ -1,14 +1,19 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { execSync, execFileSync } from 'child_process';
+import { webfont } from 'webfont';
+import { legacyShapesToPaths } from './legacy-shapes.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
 const svgDir = path.join(rootDir, 'src', 'svg');
-const tmpDir = path.join(rootDir, '.fantasticon-tmp');
-const baseConfigPath = path.join(rootDir, '.fantasticonrc.json');
-const tmpConfigPath = path.join(rootDir, '.fantasticonrc.tmp.json');
+const distDir = path.join(rootDir, 'dist');
+const templatePath = path.join(rootDir, 'src', 'talendicons.template.njk');
+
+const FONT_NAME = 'talendicons';
+const CSS_CLASS_NAME = 'icon';
+const FIRST_CODEPOINT = 0xf101;
+const FONT_FORMATS = ['eot', 'woff', 'woff2', 'ttf', 'svg'];
 
 const T_SHIRT_SIZES = ['XS', 'S', 'M', 'L'];
 
@@ -50,70 +55,47 @@ function collectIcons(dir) {
 	return items;
 }
 
-function ensureCleanDir(dir) {
-	if (fs.existsSync(dir)) {
-		fs.rmSync(dir, { recursive: true, force: true });
-	}
-	fs.mkdirSync(dir, { recursive: true });
-}
-
-function writeTmpSvgs(icons) {
-	ensureCleanDir(tmpDir);
-	for (const { id, abs } of icons) {
-		const dest = path.join(tmpDir, `${id}.svg`);
-		fs.copyFileSync(abs, dest);
-	}
-}
-
-function buildCodepoints(icons) {
-	const start = 0xf101;
-	return icons.reduce((acc, icon, index) => {
-		acc[icon.id] = start + index;
-		return acc;
-	}, {});
-}
-
-function writeTmpConfig(icons) {
-	const baseConfig = JSON.parse(fs.readFileSync(baseConfigPath, 'utf8'));
-	const tmpConfig = {
-		...baseConfig,
-		inputDir: tmpDir,
-		codepoints: buildCodepoints(icons),
-	};
-	fs.writeFileSync(tmpConfigPath, `${JSON.stringify(tmpConfig, null, 2)}\n`);
-}
-
-function cleanupTmp() {
-	if (fs.existsSync(tmpConfigPath)) {
-		fs.rmSync(tmpConfigPath);
-	}
-	if (fs.existsSync(tmpDir)) {
-		fs.rmSync(tmpDir, { recursive: true, force: true });
-	}
-}
-
-function runFantasticon() {
-	execFileSync('npx', ['fantasticon', '--config', path.basename(tmpConfigPath)], {
-		cwd: rootDir,
-		stdio: 'inherit',
-	});
-}
-
-function postProcessCss() {
-	execSync('node scripts/post-process-css.mjs', { cwd: rootDir, stdio: 'inherit' });
-}
-
-function main() {
-	cleanupTmp();
+async function main() {
 	const icons = collectIcons(svgDir);
-	writeTmpSvgs(icons);
-	writeTmpConfig(icons);
-	try {
-		runFantasticon();
-		postProcessCss();
-	} finally {
-		cleanupTmp();
+	const byPath = new Map(
+		icons.map((icon, index) => [
+			icon.abs,
+			{ name: icon.id, unicode: [String.fromCodePoint(FIRST_CODEPOINT + index)] },
+		]),
+	);
+
+	const result = await webfont({
+		// fantasticon fed the glyphs in descending name order; keep it so the fonts stay identical
+		files: [...icons]
+			.sort((a, b) => b.id.localeCompare(a.id, undefined, { sensitivity: 'base' }))
+			.map(icon => icon.abs),
+		fontName: FONT_NAME,
+		formats: FONT_FORMATS,
+		template: templatePath,
+		templateClassName: CSS_CLASS_NAME,
+		normalize: true,
+		fontHeight: 300,
+		sort: false,
+		glyphContentTransformFn: legacyShapesToPaths,
+		metadataProvider: (srcPath, callback) => {
+			const metadata = byPath.get(path.resolve(srcPath));
+			if (metadata) {
+				callback(null, metadata);
+			} else {
+				callback(new Error(`Unexpected icon file ${srcPath}`));
+			}
+		},
+	});
+
+	fs.mkdirSync(distDir, { recursive: true });
+	for (const format of FONT_FORMATS) {
+		fs.writeFileSync(path.join(distDir, `${FONT_NAME}.${format}`), result[format]);
 	}
+	fs.writeFileSync(path.join(distDir, 'talend-icons-webfont.css'), result.template);
+	console.log(`Generated ${icons.length} icons in ${path.relative(rootDir, distDir)}`);
 }
 
-main();
+main().catch(error => {
+	console.error(error);
+	process.exit(1);
+});

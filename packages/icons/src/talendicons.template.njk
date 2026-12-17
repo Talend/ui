@@ -1,0 +1,28 @@
+@font-face {
+    font-family: "{{ fontFamily }}";
+    src: url("{{ fontName }}.eot?#iefix") format("embedded-opentype"),
+url("{{ fontName }}.woff") format("woff"),
+url("{{ fontName }}.woff2") format("woff2"),
+url("{{ fontName }}.ttf") format("truetype"),
+url("{{ fontName }}.svg#{{ fontName }}") format("svg");
+}
+
+.{{ className }} {
+    display: inline-block;
+    font: normal normal normal 14px/1 {{ fontFamily }};
+    font-size: inherit;
+    text-rendering: auto;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    vertical-align: middle;
+}
+
+.{{ className }}:before {
+    display: block;
+}
+
+{% for glyph in glyphs | sort(false, false, "unicode") -%}
+.{{ className }}-{{ glyph.name }}:before {
+    content: "\{{ glyph.unicode[0].codePointAt(0).toString(16) }}";
+}
+{% endfor -%}
