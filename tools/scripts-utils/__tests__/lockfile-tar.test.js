@@ -14,14 +14,15 @@ describe('tar dependency', () => {
 		expect(read('pnpm-lock.yaml')).toMatch(/^ {2}tar@8\.\d+\.\d+:/m);
 	});
 
-	it('should override tar to ^8 and node-gyp to ^13', () => {
-		const workspace = read('pnpm-workspace.yaml');
-		expect(workspace).toMatch(/^ {2}tar: \^8\.\d+\.\d+$/m);
-		expect(workspace).toMatch(/^ {2}node-gyp: \^13\.\d+\.\d+$/m);
+	it('should not resolve the native font toolchain that pulled tar 7', () => {
+		const lockfile = read('pnpm-lock.yaml');
+		for (const name of ['node-gyp', 'ttf2woff2', 'fantasticon']) {
+			expect(lockfile).not.toMatch(new RegExp(`^ {2}${name}@`, 'm'));
+		}
 	});
 
-	it('should pin node >= 24.15 required by node-gyp 13', () => {
+	it('should pin node >= 24.14 required by webfont', () => {
 		const [, major, minor] = read('.tool-versions').match(/^nodejs (\d+)\.(\d+)/m);
-		expect(Number(major) > 24 || (Number(major) === 24 && Number(minor) >= 15)).toBe(true);
+		expect(Number(major) > 24 || (Number(major) === 24 && Number(minor) >= 14)).toBe(true);
 	});
 });
