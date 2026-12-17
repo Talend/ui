@@ -1,4 +1,0 @@
-import{j as t}from"./index-DtpqkA6i.js";import{u as i,M as a}from"./blocks-C80Bny0D.js";import{t as e}from"./TalendDesignTokens-JgHEBmOa.js";import"./iframe-BKbu-a3j.js";import{D as m}from"./Dialog-CVmM_OPu.js";import"./index-CXxfuOr6.js";import"./useCopyToClipboard-CpF5MEHv.js";import{T as p}from"./TokenValue-BagE1EPO.js";import"./index-Dd5xOr0N.js";import"./preload-helper-PPVm8Dsz.js";import"./dictionary-CKKJDmnH.js";function s(o){const n={h1:"h1",...i(),...o.components};return t.jsxs(t.Fragment,{children:[t.jsx(a,{title:"Design Tokens/Breakpoints"}),`
-`,t.jsx(n.h1,{id:"breakpoints",children:"Breakpoints"}),`
-`,t.jsx(m,{}),`
-`,t.jsx(p,{style:r=>({boxShadow:`${e.coralSpacingXs} ${r.value}px 0 ${e.coralColorAccentBackgroundStrong}`}),type:"breakpoint",sortOnValue:!0,children:r=>r.value})]})}function g(o={}){const{wrapper:n}={...i(),...o.components};return n?t.jsx(n,{...o,children:t.jsx(s,{...o})}):s(o)}export{g as default};
