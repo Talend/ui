@@ -1,0 +1,1 @@
+import{v as e,j as s,a as t}from"./iframe-D9nw6eP6.js";import"./preload-helper-PPVm8Dsz.js";const o={component:e,title:"Feedback/Loading"},n=()=>s.jsxs(t,{gap:"S",children:[s.jsx(e,{size:"XS"}),s.jsx(e,{size:"S"}),s.jsx(e,{size:"M"}),s.jsx(e,{size:"L"}),s.jsx(e,{size:"XL"}),s.jsx(e,{size:"XXL"})]}),r=["Default"];export{n as Default,r as __namedExportsOrder,o as default};

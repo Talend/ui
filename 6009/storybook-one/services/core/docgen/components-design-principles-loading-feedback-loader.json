@@ -1,0 +1,95 @@
+{
+  "components": {
+    "components-design-principles-loading-feedback-loader": {
+      "id": "components-design-principles-loading-feedback-loader",
+      "name": "Loader",
+      "path": "../components/src/Loader/Loader.stories.jsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Loader",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/components/src/Loader/index.js",
+        "description": "",
+        "jsDocTags": {},
+        "props": {
+          "id": {
+            "name": "id",
+            "required": true,
+            "type": {
+              "name": "any"
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "className": {
+            "name": "className",
+            "required": true,
+            "type": {
+              "name": "any"
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "any"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "CircularProgress.SIZE.default"
+            }
+          }
+        }
+      },
+      "argTypes": {
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "any"
+          },
+          "table": {
+            "type": {
+              "summary": "any"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "any"
+          },
+          "table": {
+            "type": {
+              "summary": "any"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "any"
+          },
+          "table": {
+            "type": {
+              "summary": "any"
+            },
+            "defaultValue": {
+              "summary": "CircularProgress.SIZE.default"
+            }
+          }
+        }
+      }
+    }
+  }
+}

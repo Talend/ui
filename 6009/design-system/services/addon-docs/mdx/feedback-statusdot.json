@@ -1,0 +1,18 @@
+{
+  "components": {
+    "feedback-statusdot": {
+      "id": "feedback-statusdot",
+      "name": "feedback-statusdot",
+      "docs": {
+        "feedback-statusdot--docs": {
+          "id": "feedback-statusdot--docs",
+          "name": "Docs",
+          "path": "../design-system/src/stories/feedback/StatusDot.mdx",
+          "title": "Feedback/StatusDot",
+          "content": "import { Canvas, Controls, Meta } from '@storybook/addon-docs/blocks';\n\nimport * as Stories from './StatusDot.stories';\nimport { Status } from '../Status.block';\n\n<Meta of={Stories} />\n<Status id=\"status\" />\n\n# StatusDot\n\nThe status dot component displays state information using circle shape with semantic colors\n\n### Variations\n\n<Canvas of={Stories.Beta} />\n<Canvas of={Stories.Error} />\n<Canvas of={Stories.Information} />\n<Canvas of={Stories.Success} />\n<Canvas of={Stories.Warning} />\n",
+          "summary": "# StatusDot The status dot component displays state information using circle shape with se..."
+        }
+      }
+    }
+  }
+}
