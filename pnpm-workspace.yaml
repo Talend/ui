@@ -13,8 +13,6 @@ overrides:
   x-default-browser: ^0.5.2
   reactour>prop-types: ^15.7.2
   qs: '>=6.14.1'
-  tar: ^8.0.2
-  node-gyp: ^13.2.0
   minimist: ^1.2.5
   shell-quote: 1.12.0
 allowBuilds:
@@ -25,7 +23,6 @@ allowBuilds:
   es5-ext: false
   esbuild: true
   msw: true
-  ttf2woff2: false
 minimumReleaseAgeExcludePrune: true
 minimumReleaseAgeExclude:
   - '@csstools/postcss-cascade-layers@6.0.2'
