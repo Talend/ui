@@ -1,0 +1,21 @@
+{
+  "components": {
+    "breadcrumb": {
+      "id": "breadcrumb",
+      "name": "Breadcrumb",
+      "path": "./src/Breadcrumbs/Breadcrumbs.stories.jsx",
+      "import": "import { Breadcrumbs } from '@talend/react-containers';",
+      "stories": {
+        "breadcrumb--default": {
+          "id": "breadcrumb--default",
+          "name": "Default",
+          "snippet": "function Default() {\n\treturn <Breadcrumbs initialState={initialState} />;\n}",
+          "template": [
+            "function Default() {\n\treturn <Breadcrumbs initialState={initialState} />;\n}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,21 @@
+{
+  "components": {
+    "aboutdialog": {
+      "id": "aboutdialog",
+      "name": "AboutDialog",
+      "path": "./src/AboutDialog/AboutDialog.stories.jsx",
+      "import": "import { AboutDialog, Action } from '@talend/react-containers';",
+      "stories": {
+        "aboutdialog--default": {
+          "id": "aboutdialog--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n\t<div>\n\t\t<Action actionId=\"about-dialog:show\" />\n\t\t<AboutDialog icon=\"talend-tdp-colored\" />\n\t</div>\n);",
+          "template": [
+            "const Default = () => (\n\t<div>\n\t\t<Action actionId=\"about-dialog:show\" />\n\t\t<AboutDialog icon=\"talend-tdp-colored\" />\n\t</div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

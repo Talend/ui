@@ -1,0 +1,492 @@
+{
+  "components": {
+    "layout-modal": {
+      "id": "layout-modal",
+      "name": "Modal",
+      "path": "../design-system/src/stories/layout/Modal.stories.tsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Modal",
+        "exportName": "Modal",
+        "filePath": "/home/runner/work/ui/ui/packages/design-system/src/index.ts",
+        "description": "",
+        "jsDocTags": {},
+        "props": {
+          "header": {
+            "name": "header",
+            "required": true,
+            "type": {
+              "name": "{ title: ReactNode; description?: string | undefined; icon?: IconProp | undefined; }"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ModalPropsType",
+              "fileName": "../design-system/src/components/Modal/Modal.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Modal/Modal.tsx"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ModalPropsType",
+              "fileName": "../design-system/src/components/Modal/Modal.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Modal/Modal.tsx"
+              }
+            ]
+          },
+          "disclosure": {
+            "name": "disclosure",
+            "required": false,
+            "type": {
+              "name": "ReactElement<any, string | JSXElementConstructor<any>>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ModalPropsType",
+              "fileName": "../design-system/src/components/Modal/Modal.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Modal/Modal.tsx"
+              }
+            ]
+          },
+          "primaryAction": {
+            "name": "primaryAction",
+            "required": false,
+            "type": {
+              "name": "PrimaryActionPropsType | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ModalPropsType",
+              "fileName": "../design-system/src/components/Modal/Modal.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Modal/Modal.tsx"
+              }
+            ]
+          },
+          "secondaryAction": {
+            "name": "secondaryAction",
+            "required": false,
+            "type": {
+              "name": "ButtonSecondaryPropsType<\"M\">"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ModalPropsType",
+              "fileName": "../design-system/src/components/Modal/Modal.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Modal/Modal.tsx"
+              }
+            ]
+          },
+          "preventEscaping": {
+            "name": "preventEscaping",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ModalPropsType",
+              "fileName": "../design-system/src/components/Modal/Modal.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Modal/Modal.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "((string | number | boolean | ReactElement<any, string | JSXElementConstructor<any>> | Iterable<ReactNode> | ReactPortal | ReactNode[]) & (string | ... 5 more ... | Iterable<...>)) | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ModalPropsType",
+              "fileName": "../design-system/src/components/Modal/Modal.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Modal/Modal.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "../../node_modules/.pnpm/react-i18next@17.0.15_i18next@26.4.2_typescript@5.9.3__react-dom@18.3.1_react@18.3.1__react@18.3.1_typescript@5.9.3/node_modules/react-i18next/index.d.ts"
+              }
+            ]
+          },
+          "preventInteractiveBackdrop": {
+            "name": "preventInteractiveBackdrop",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ModalPropsType",
+              "fileName": "../design-system/src/components/Modal/Modal.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Modal/Modal.tsx"
+              }
+            ]
+          },
+          "aria-modal": {
+            "name": "aria-modal",
+            "required": false,
+            "type": {
+              "name": "boolean | \"false\" | \"true\" | undefined"
+            },
+            "description": "Indicates whether an element is modal when displayed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AriaAttributes",
+              "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "AriaAttributes",
+                "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+              },
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Modal/Primitives/Dialog.tsx"
+              }
+            ]
+          },
+          "onKeyDown": {
+            "name": "onKeyDown",
+            "required": false,
+            "type": {
+              "name": "KeyboardEventHandler<HTMLDivElement> & ((event: KeyboardEvent<HTMLDivElement>) => void)"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DOMAttributes",
+              "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "DOMAttributes",
+                "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+              },
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Modal/Primitives/Dialog.tsx"
+              }
+            ]
+          },
+          "visible": {
+            "name": "visible",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogState",
+              "fileName": "../design-system/src/components/Modal/Primitives/DialogState.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Modal/Primitives/DialogState.ts"
+              }
+            ]
+          },
+          "show": {
+            "name": "show",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogAction",
+              "fileName": "../design-system/src/components/Modal/Primitives/DialogState.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Modal/Primitives/DialogState.ts"
+              }
+            ]
+          },
+          "hide": {
+            "name": "hide",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Changes the `visible` state to `false`",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogAction",
+              "fileName": "../design-system/src/components/Modal/Primitives/DialogState.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Modal/Primitives/DialogState.ts"
+              }
+            ]
+          },
+          "toggle": {
+            "name": "toggle",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Toggles the `visible` state",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogAction",
+              "fileName": "../design-system/src/components/Modal/Primitives/DialogState.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Modal/Primitives/DialogState.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "header": {
+          "name": "header",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "{ title: ReactNode; description?: string | undefined; icon?: IconProp | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ title: ReactNode; description?: string | undefined; icon?: IconProp | undefined; }"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "disclosure": {
+          "name": "disclosure",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactElement<any, string | JSXElementConstructor<any>>"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactElement<any, string | JSXElementConstructor<any>>"
+            }
+          }
+        },
+        "primaryAction": {
+          "name": "primaryAction",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "PrimaryActionPropsType | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "PrimaryActionPropsType | undefined"
+            }
+          }
+        },
+        "secondaryAction": {
+          "name": "secondaryAction",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ButtonSecondaryPropsType<\"M\">"
+          },
+          "table": {
+            "type": {
+              "summary": "ButtonSecondaryPropsType<\"M\">"
+            }
+          }
+        },
+        "preventEscaping": {
+          "name": "preventEscaping",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "((string | number | boolean | ReactElement<any, string | JSXElementConstructor<any>> | Iterable<ReactNode> | ReactPortal | ReactNode[]) & (string | ... 5 more ... | Iterable<...>)) | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "((string | number | boolean | ReactElement<any, string | JSXElementConstructor<any>> | Iterable<ReactNode> | ReactPortal | ReactNode[]) & (string | ... 5 more ... | Iterable<...>)) | null | undefined"
+            }
+          }
+        },
+        "preventInteractiveBackdrop": {
+          "name": "preventInteractiveBackdrop",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "aria-modal": {
+          "name": "aria-modal",
+          "description": "Indicates whether an element is modal when displayed.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "boolean | \"false\" | \"true\" | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean | \"false\" | \"true\" | undefined"
+            }
+          }
+        },
+        "onKeyDown": {
+          "name": "onKeyDown",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "KeyboardEventHandler<HTMLDivElement> & ((event: KeyboardEvent<HTMLDivElement>) => void)"
+          },
+          "table": {
+            "type": {
+              "summary": "KeyboardEventHandler<HTMLDivElement> & ((event: KeyboardEvent<HTMLDivElement>) => void)"
+            }
+          }
+        },
+        "visible": {
+          "name": "visible",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "show": {
+          "name": "show",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "hide": {
+          "name": "hide",
+          "description": "Changes the `visible` state to `false`",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "toggle": {
+          "name": "toggle",
+          "description": "Toggles the `visible` state",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

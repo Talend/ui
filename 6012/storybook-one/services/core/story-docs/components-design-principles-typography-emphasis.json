@@ -1,0 +1,21 @@
+{
+  "components": {
+    "components-design-principles-typography-emphasis": {
+      "id": "components-design-principles-typography-emphasis",
+      "name": "Emphasis",
+      "path": "../components/src/Emphasis/Emphasis.stories.jsx",
+      "import": "import { Emphasis } from '@talend/react-components';",
+      "stories": {
+        "components-design-principles-typography-emphasis--with-value": {
+          "id": "components-design-principles-typography-emphasis--with-value",
+          "name": "With Value",
+          "snippet": "const WithValue = () => (\n\t<div>\n\t\t<h1>With value</h1>\n\t\t<p>The emphasised text is returned (value = BroWn) :</p>\n\t\t<Emphasis value=\"BroWn\" text=\"The quick brown fox jumps over the lazy dog\" />\n\n\t\t<h1>Without value</h1>\n\t\t<p>The original text is returned :</p>\n\t\t<Emphasis text=\"The quick brown fox jumps over the lazy dog\" />\n\n\t\t<h1>With multiple occurences</h1>\n\t\t<p>The emphasised text is returned (value = lazy) :</p>\n\t\t<Emphasis value=\"lazy\" text=\"The lazy quick brown fox jumps over the lazy dog\" />\n\n\t\t<h1>With multiple words</h1>\n\t\t<p>The emphasised text is returned (value = [lazy,fox,dog]) :</p>\n\t\t<Emphasis\n\t\t\tvalue={['lazy', 'fox', 'dog']}\n\t\t\ttext=\"The lazy quick brown fox jumps over the lazy dog\"\n\t\t/>\n\n\t\t<h1>With multiple substrings</h1>\n\t\t<p>The emphasised text is returned (value = [quick brown fox, lazy dog]) :</p>\n\t\t<Emphasis\n\t\t\tvalue={['quick brown fox', 'lazy dog']}\n\t\t\ttext=\"The lazy quick brown fox jumps over the lazy dog\"\n\t\t/>\n\t</div>\n);",
+          "template": [
+            "const WithValue = () => (\n\t<div>\n\t\t<h1>With value</h1>\n\t\t<p>The emphasised text is returned (value = BroWn) :</p>\n\t\t<Emphasis value=\"BroWn\" text=\"The quick brown fox jumps over the lazy dog\" />\n\n\t\t<h1>Without value</h1>\n\t\t<p>The original text is returned :</p>\n\t\t<Emphasis text=\"The quick brown fox jumps over the lazy dog\" />\n\n\t\t<h1>With multiple occurences</h1>\n\t\t<p>The emphasised text is returned (value = lazy) :</p>\n\t\t<Emphasis value=\"lazy\" text=\"The lazy quick brown fox jumps over the lazy dog\" />\n\n\t\t<h1>With multiple words</h1>\n\t\t<p>The emphasised text is returned (value = [lazy,fox,dog]) :</p>\n\t\t<Emphasis\n\t\t\tvalue={['lazy', 'fox', 'dog']}\n\t\t\ttext=\"The lazy quick brown fox jumps over the lazy dog\"\n\t\t/>\n\n\t\t<h1>With multiple substrings</h1>\n\t\t<p>The emphasised text is returned (value = [quick brown fox, lazy dog]) :</p>\n\t\t<Emphasis\n\t\t\tvalue={['quick brown fox', 'lazy dog']}\n\t\t\ttext=\"The lazy quick brown fox jumps over the lazy dog\"\n\t\t/>\n\t</div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

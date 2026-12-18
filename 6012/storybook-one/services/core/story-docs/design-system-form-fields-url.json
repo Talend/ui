@@ -1,0 +1,21 @@
+{
+  "components": {
+    "design-system-form-fields-url": {
+      "id": "design-system-form-fields-url",
+      "name": "Form.Url",
+      "path": "../design-system/src/stories/form/Field/Input/Input.Url.stories.tsx",
+      "import": "import { Form, StackVertical } from '@talend/design-system';",
+      "stories": {
+        "design-system-form-fields-url--url": {
+          "id": "design-system-form-fields-url--url",
+          "name": "Url",
+          "snippet": "const Url = () => (\n\t<StackVertical gap=\"M\" justify=\"stretch\" align=\"stretch\">\n\t\t<Form.Url placeholder=\"Placeholder\" name=\"time\" label=\"Url\" pattern=\"https://.*\" />\n\t\t<Form.Url\n\t\t\tplaceholder=\"Placeholder\"\n\t\t\tname=\"time\"\n\t\t\tlabel=\"Url disabled\"\n\t\t\tdisabled\n\t\t\tpattern=\"https://.*\"\n\t\t/>\n\t\t<Form.Url\n\t\t\tplaceholder=\"Placeholder\"\n\t\t\tname=\"time\"\n\t\t\tlabel=\"Url read-only\"\n\t\t\treadOnly\n\t\t\tpattern=\"https://.*\"\n\t\t/>\n\t\t<Form.Url\n\t\t\tname=\"time\"\n\t\t\tlabel=\"Url filled\"\n\t\t\tdefaultValue=\"https://talend.com\"\n\t\t\tpattern=\"https://.*\"\n\t\t/>\n\t\t<Form.Url\n\t\t\tname=\"time\"\n\t\t\tlabel=\"Url filled disabled\"\n\t\t\tdefaultValue=\"https://talend.com\"\n\t\t\tdisabled\n\t\t\tpattern=\"https://.*\"\n\t\t/>\n\t\t<Form.Url\n\t\t\tname=\"time\"\n\t\t\tlabel=\"Url filled read-only\"\n\t\t\tdefaultValue=\"https://talend.com\"\n\t\t\treadOnly\n\t\t\tpattern=\"https://.*\"\n\t\t/>\n\t</StackVertical>\n);",
+          "template": [
+            "const Url = () => (\n\t<StackVertical gap=\"M\" justify=\"stretch\" align=\"stretch\">\n\t\t<Form.Url placeholder=\"Placeholder\" name=\"time\" label=\"Url\" pattern=\"https://.*\" />\n\t\t<Form.Url\n\t\t\tplaceholder=\"Placeholder\"\n\t\t\tname=\"time\"\n\t\t\tlabel=\"Url disabled\"\n\t\t\tdisabled\n\t\t\tpattern=\"https://.*\"\n\t\t/>\n\t\t<Form.Url\n\t\t\tplaceholder=\"Placeholder\"\n\t\t\tname=\"time\"\n\t\t\tlabel=\"Url read-only\"\n\t\t\treadOnly\n\t\t\tpattern=\"https://.*\"\n\t\t/>\n\t\t<Form.Url\n\t\t\tname=\"time\"\n\t\t\tlabel=\"Url filled\"\n\t\t\tdefaultValue=\"https://talend.com\"\n\t\t\tpattern=\"https://.*\"\n\t\t/>\n\t\t<Form.Url\n\t\t\tname=\"time\"\n\t\t\tlabel=\"Url filled disabled\"\n\t\t\tdefaultValue=\"https://talend.com\"\n\t\t\tdisabled\n\t\t\tpattern=\"https://.*\"\n\t\t/>\n\t\t<Form.Url\n\t\t\tname=\"time\"\n\t\t\tlabel=\"Url filled read-only\"\n\t\t\tdefaultValue=\"https://talend.com\"\n\t\t\treadOnly\n\t\t\tpattern=\"https://.*\"\n\t\t/>\n\t</StackVertical>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
