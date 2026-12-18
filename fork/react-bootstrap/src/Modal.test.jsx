@@ -2,7 +2,9 @@ import events from 'dom-helpers/events';
 import React from 'react';
 import ReactDOM from 'react-dom';
 import ReactTestUtils from 'react-dom/test-utils';
-import BaseModal from 'react-overlays/lib/Modal';
+import { Modal as BaseModal } from 'react-overlays';
+import { render as renderInDocument } from '@testing-library/react';
+import userEvent from '@testing-library/user-event';
 
 import Modal from '../src/Modal';
 
@@ -19,6 +21,25 @@ describe('<Modal>', () => {
 	afterEach(() => {
 		ReactDOM.unmountComponentAtNode(mountPoint);
 		document.body.removeChild(mountPoint);
+	});
+
+	it('renders in a custom container and preserves static backdrop behavior', async () => {
+		const container = document.createElement('div');
+		document.body.appendChild(container);
+		const onHide = vi.fn();
+		const user = userEvent.setup();
+
+		renderInDocument(
+			<Modal show animation={false} backdrop="static" container={container} onHide={onHide}>
+				<Modal.Body>Message</Modal.Body>
+			</Modal>,
+		);
+
+		expect(container.querySelector('[role="dialog"]')).not.toBeNull();
+		await user.click(container.querySelector('.modal-backdrop'));
+		expect(onHide).not.toHaveBeenCalled();
+
+		container.remove();
 	});
 
 	xit('Should render the modal content', () => {

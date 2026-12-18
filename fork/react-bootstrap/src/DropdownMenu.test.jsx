@@ -1,6 +1,7 @@
 // import ReactDOM from 'react-dom';
 // import ReactTestUtils from 'react-dom/test-utils';
 import { render, screen } from '@testing-library/react';
+import userEvent from '@testing-library/user-event';
 
 import DropdownMenu from './DropdownMenu';
 import MenuItem from './MenuItem';
@@ -22,6 +23,23 @@ describe('<Dropdown.Menu>', () => {
 		const node = screen.getByRole('menu');
 		expect(node.tagName).toBe('UL');
 		expect(node).toHaveClass('dropdown-menu');
+	});
+
+	it('closes through the v5 root-close hook when clicking outside', async () => {
+		const onClose = vi.fn();
+		const user = userEvent.setup();
+
+		render(
+			<div>
+				<button type="button">Outside</button>
+				<DropdownMenu open onClose={onClose}>
+					<MenuItem eventKey="1">Item 1</MenuItem>
+				</DropdownMenu>
+			</div>,
+		);
+
+		await user.click(screen.getByRole('button', { name: 'Outside' }));
+		expect(onClose).toHaveBeenCalledWith(expect.any(MouseEvent), { source: 'rootClose' });
 	});
 
 	// xit('has role="menu"', () => {

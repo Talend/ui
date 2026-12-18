@@ -213,7 +213,12 @@ class OverlayTrigger extends React.Component {
 
 	makeOverlay(overlay, props) {
 		return (
-			<Overlay {...props} show={this.state.show} onHide={this.handleHide} target={this}>
+			<Overlay
+				{...props}
+				show={this.state.show}
+				onHide={this.handleHide}
+				target={() => ReactDOM.findDOMNode(this)}
+			>
 				{overlay}
 			</Overlay>
 		);
