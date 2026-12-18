@@ -1,0 +1,1 @@
+import{cS as o,cT as b,cU as c,bX as q}from"./iframe-BQaNSSQf.js";import{r as f}from"./isObject-BXSF7G02.js";var r,e;function m(){if(e)return r;e=1;var n=o(),a=b(),i=f(),t=c(),s=a(function(u){return i(n(u,1,t,!0))});return r=s,r}var p=m();const _=q(p);export{_ as u};

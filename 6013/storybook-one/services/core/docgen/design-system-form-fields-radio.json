@@ -1,0 +1,104 @@
+{
+  "components": {
+    "design-system-form-fields-radio": {
+      "id": "design-system-form-fields-radio",
+      "name": "Form.Radio",
+      "path": "../design-system/src/stories/form/Field/Input/Input.Radio.stories.tsx",
+      "jsDocTags": {
+        "template": [
+          "P The props the component accepts, if any."
+        ],
+        "see": [
+          "{@link ExoticComponent}"
+        ]
+      },
+      "description": "The type of the component returned from {@link forwardRef}.",
+      "reactComponentMeta": {
+        "displayName": "Form.Radio",
+        "exportName": "Form",
+        "filePath": "/home/runner/work/ui/ui/packages/design-system/src/index.ts",
+        "description": "The type of the component returned from {@link forwardRef}.",
+        "jsDocTags": {
+          "template": [
+            "P The props the component accepts, if any."
+          ],
+          "see": [
+            "{@link ExoticComponent}"
+          ]
+        },
+        "props": {
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioPrimitiveType",
+              "fileName": "../design-system/src/components/Form/Primitives/Radio/Radio.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Form/Primitives/Radio/Radio.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HTMLAttributes",
+              "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "HTMLAttributes",
+                "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+              },
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Form/Primitives/Radio/Radio.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}
