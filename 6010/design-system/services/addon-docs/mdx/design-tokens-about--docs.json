@@ -1,0 +1,18 @@
+{
+  "components": {
+    "design-tokens-about--docs": {
+      "id": "design-tokens-about--docs",
+      "name": "design-tokens-about--docs",
+      "docs": {
+        "design-tokens-about--docs": {
+          "id": "design-tokens-about--docs",
+          "name": "Docs",
+          "path": "./src/tokens/A-About.mdx",
+          "title": "Design Tokens/About",
+          "content": "import { Meta, Unstyled } from '@storybook/addon-docs/blocks';\nimport { StackHorizontal, StackVertical } from '@talend/design-system';\nimport TokenDefinition from './definition.png';\nimport ExampleCard from './ExampleCard';\n\n<Meta title=\"Design Tokens/About\" />\n\n# Design tokens\n\nDesign tokens are the single source of truth to name and store a design decision, distributed so teams can use it across design tools and coding languages.\nThey are exported from the design source files using [Supernova](https://www.supernova.io/).\n\n## What are design tokens?\n\n<img\n\tsrc={TokenDefinition}\n\talt=\"This graph shows that for one token name, depending on a theme, the value can be different\"\n\twidth=\"464px\"\n/>\n\nDesign tokens are the foundations of a strong Design System — they are «the visual atoms\nof the Design System». Tokens are a set of <strong>visual properties</strong> such as\ncolors, sizes, shadows, animations...\n\nOurs are using a <strong>semantic</strong> nomenclature instead of a simple description.\nThat way, they create a common language not depending on the component type or the\nplatform where it lives. It ensures developers and designers speak the same language.\nTokens make it easier to build our product by improving communication and design-to-code\nhandoff, enforcing a logical approach behind every design decisions they can target.\n\n## Theming with design tokens\n\nWith Design Tokens, themes are much easier to handle. Each token is purely semantic, its value is dependent on a theme file - a stylesheet assigning a value to that semantic name.\n\nWhen you implement a component using tokens, you are guaranteed that this component will\nsupport any theme. To get different themes to take effect, simply load the correct\nstylesheet and update the <code>data-theme</code> attribute and you’re done.\n\nWith tokens, designing and implementing once works for every possible theme.\nComponents built with tokens are resilient.\n\n<Unstyled>\n\t<ExampleCard />\n</Unstyled>\n\n## Coral design tokens\n\n- [Borders](/docs/design-tokens-borders--docs)\n- [Branding](/docs/design-tokens-branding--docs)\n- [Breakpoints](/docs/design-tokens-breakpoints--docs)\n- [Colors](/docs/design-tokens-colors--docs)\n- [Color Compositions](/docs/design-tokens-color-composition--docs)\n- [Elevations](/docs/design-tokens-elevations--docs)\n- [Gradients](/docs/design-tokens-gradients--docs)\n- [Opacity](/docs/design-tokens-opacity--docs)\n- [Radius](/docs/design-tokens-radius--docs)\n- [Shadows](/docs/design-tokens-shadows--docs)\n- [Measures](/docs/design-tokens-measures--docs)\n- [Typography](/docs/design-tokens-typography--docs)\n- [Transitions](/docs/design-tokens-transitions--docs)\n",
+          "summary": "# Design tokens Design tokens are the single source of truth to name and store a design de..."
+        }
+      }
+    }
+  }
+}

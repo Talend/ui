@@ -1,0 +1,18 @@
+{
+  "components": {
+    "form-form": {
+      "id": "form-form",
+      "name": "form-form",
+      "docs": {
+        "form-form--docs": {
+          "id": "form-form--docs",
+          "name": "Docs",
+          "path": "../design-system/src/stories/form/Form.mdx",
+          "title": "Form/Form",
+          "content": "import { Canvas, Meta } from '@storybook/addon-docs/blocks';\n\nimport { Status } from '../Status.block';\n\nimport * as Stories from './Form.stories.tsx';\n\n<Meta of={Stories} />\n<Status id=\"form\" />\n\n# Form\n\nThe `Form` component is a slightly opinionated `<form>` tag with a flex layout and set vertical gap.\n\n## Style\n\n- The vertical gap between fields, unless specified otherwise, is `spacing-s`.\n- The horizontal gap between inlined elements in a form is `spacing-m`.\n\n[The spacing docs can be found here.](/docs/design-tokens-measures--docs)\n\n## States\n\n### Skeleton\n\n<Canvas of={Stories.FormSkeleton} />\n\n### Field states\n\n<Canvas of={Stories.Default} />\n\n### Error\n\nWhen an error occurs at a level that is not specific to one field, use `InlineMessage` to give the user feedback:\n\n<Canvas of={Stories.Error} />\n\n[The InlineMessage docs can be found here.](/docs/messaging-inlinemessage--docs)\n\n## Content\n\n### Form inline help\n\nConsider using an [Inline message](/?path=/docs/messaging-inlinemessage--docs) when help is needed to fill the form.\n\n<Canvas of={Stories.InlineHelp} />\n\n## Interactions\n\n### Synchronous action\n\n<Canvas of={Stories.Loading} />\n\n### Data loss message\n\nWhen the user clicks on the cancel button or go back to the previous page, provide a confirm dialog.\n\nYou can easily build that dialog with the [Modal component.](/docs/layout-modal--docs).\n\n### Error focus\n\nIn case of error after submission, the focus on the screen should be on the first field errored. If more than one field in error, the focus should be placed on the first one.\n\n## Usage\n\nChoosing between `readonly` and `disabled` states is not really easy!\nA readonly element is not editable, but gets sent when the form is submitted.\nA disabled element isn't editable and isn't sent on submit.\nAnother difference is that readonly elements can be focused (and getting focused when \"tabbing\" through a form) while disabled elements can't.\n\n## Accessibility\n\nNon applicable\n",
+          "summary": "# Form The `Form` component is a slightly opinionated `` tag with a flex layout and set ve..."
+        }
+      }
+    }
+  }
+}

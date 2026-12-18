@@ -1,0 +1,19 @@
+{
+  "components": {
+    "tabbar": {
+      "id": "tabbar",
+      "name": "TabBar",
+      "path": "./src/TabBar/TabBar.stories.jsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TabBar",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/containers/src/TabBar/index.js",
+        "description": "",
+        "jsDocTags": {},
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

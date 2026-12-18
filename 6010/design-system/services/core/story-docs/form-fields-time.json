@@ -1,0 +1,21 @@
+{
+  "components": {
+    "form-fields-time": {
+      "id": "form-fields-time",
+      "name": "Form.Time",
+      "path": "../design-system/src/stories/form/Field/Input/Input.Time.stories.tsx",
+      "import": "import { Form, StackVertical } from '@talend/design-system';",
+      "stories": {
+        "form-fields-time--time": {
+          "id": "form-fields-time--time",
+          "name": "Time",
+          "snippet": "const Time = () => (\n\t<StackVertical gap=\"M\" justify=\"stretch\" align=\"stretch\">\n\t\t<Form.Time placeholder=\"Placeholder\" name=\"time\" label=\"Time\" />\n\t\t<Form.Time placeholder=\"Placeholder\" name=\"time\" label=\"Time disabled\" disabled />\n\t\t<Form.Time placeholder=\"Placeholder\" name=\"time\" label=\"Time read-only\" readOnly />\n\t\t<Form.Time name=\"time\" label=\"Time filled\" defaultValue=\"09:00\" min=\"09:00\" max=\"18:00\" />\n\t\t<Form.Time\n\t\t\tname=\"time\"\n\t\t\tlabel=\"Time filled disabled\"\n\t\t\tdefaultValue=\"09:00\"\n\t\t\tmin=\"09:00\"\n\t\t\tmax=\"18:00\"\n\t\t\tdisabled\n\t\t/>\n\t\t<Form.Time\n\t\t\tname=\"time\"\n\t\t\tlabel=\"Time filled read-only\"\n\t\t\tdefaultValue=\"09:00\"\n\t\t\tmin=\"09:00\"\n\t\t\tmax=\"18:00\"\n\t\t\treadOnly\n\t\t/>\n\t</StackVertical>\n);",
+          "template": [
+            "const Time = () => (\n\t<StackVertical gap=\"M\" justify=\"stretch\" align=\"stretch\">\n\t\t<Form.Time placeholder=\"Placeholder\" name=\"time\" label=\"Time\" />\n\t\t<Form.Time placeholder=\"Placeholder\" name=\"time\" label=\"Time disabled\" disabled />\n\t\t<Form.Time placeholder=\"Placeholder\" name=\"time\" label=\"Time read-only\" readOnly />\n\t\t<Form.Time name=\"time\" label=\"Time filled\" defaultValue=\"09:00\" min=\"09:00\" max=\"18:00\" />\n\t\t<Form.Time\n\t\t\tname=\"time\"\n\t\t\tlabel=\"Time filled disabled\"\n\t\t\tdefaultValue=\"09:00\"\n\t\t\tmin=\"09:00\"\n\t\t\tmax=\"18:00\"\n\t\t\tdisabled\n\t\t/>\n\t\t<Form.Time\n\t\t\tname=\"time\"\n\t\t\tlabel=\"Time filled read-only\"\n\t\t\tdefaultValue=\"09:00\"\n\t\t\tmin=\"09:00\"\n\t\t\tmax=\"18:00\"\n\t\t\treadOnly\n\t\t/>\n\t</StackVertical>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

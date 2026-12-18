@@ -1,0 +1,19 @@
+{
+  "components": {
+    "components-navigation-actionlist": {
+      "id": "components-navigation-actionlist",
+      "name": "ActionList",
+      "path": "../components/src/ActionList/ActionList.stories.jsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ActionList",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/components/src/ActionList/ActionList.component.jsx",
+        "description": "",
+        "jsDocTags": {},
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

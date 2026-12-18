@@ -1,0 +1,19 @@
+{
+  "components": {
+    "components-form-controls-datepicker-date-range": {
+      "id": "components-form-controls-datepicker-date-range",
+      "name": "DateRange",
+      "path": "../components/src/DateTimePickers/InputDateRangePicker/DateRangePicker.stories.jsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "DatePicker",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/components/src/DateTimePickers/Date/Picker/index.js",
+        "description": "",
+        "jsDocTags": {},
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}
