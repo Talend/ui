@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { MouseEvent as ReactMouseEvent, useState } from 'react';
 import { AnimationTiming } from 'recharts/types/util/types';
 import { ChartEntry } from './barChart.types';
 
@@ -56,9 +56,10 @@ export function useBarChart<U>(
 		onMouseMove: (state: any) => {
 			setFocusedBarIndex(state.isTooltipActive ? state.activeTooltipIndex : null);
 		},
-		onClick: (_: any, event: MouseEvent) => {
+		onClick: (_: any, event: ReactMouseEvent<SVGGraphicsElement>) => {
 			if (entry) {
-				onBarClick(event, entry);
+				// recharts hands over the React synthetic event; keep forwarding it as before
+				onBarClick(event as unknown as MouseEvent, entry);
 			}
 		},
 		TooltipContent: () => (entry ? getTooltipContent(entry) : null),
