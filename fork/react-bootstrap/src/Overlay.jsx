@@ -1,7 +1,7 @@
 import classNames from 'classnames';
 import React, { cloneElement } from 'react';
 import PropTypes from 'prop-types';
-import BaseOverlay from 'react-overlays/lib/Overlay';
+import { Overlay as BaseOverlay } from 'react-overlays';
 import elementType from 'prop-types-extra/lib/elementType';
 
 import Fade from './Fade';
@@ -77,19 +77,15 @@ class Overlay extends React.Component {
 
 		const transition = animation === true ? Fade : animation || null;
 
-		let child;
-
-		if (!transition) {
-			child = cloneElement(children, {
-				className: classNames(children.props.className, 'in'),
-			});
-		} else {
-			child = children;
-		}
-
 		return (
 			<BaseOverlay {...props} transition={transition}>
-				{child}
+				{({ props: popperProps }) =>
+					cloneElement(children, {
+						...popperProps,
+						...(!transition && { className: classNames(children.props.className, 'in') }),
+						style: { ...children.props.style, ...popperProps.style },
+					})
+				}
 			</BaseOverlay>
 		);
 	}

@@ -1,6 +1,6 @@
 import React from 'react';
 import ReactDOM from 'react-dom';
-import RootCloseWrapper from 'react-overlays/lib/RootCloseWrapper';
+import { useRootClose } from 'react-overlays';
 
 import classNames from 'classnames';
 import PropTypes from 'prop-types';
@@ -22,6 +22,12 @@ const defaultProps = {
 	bsRole: 'menu',
 	pullRight: false,
 };
+
+function RootCloseWrapper({ children, disabled, onRootClose, event }) {
+	const ref = React.useRef(null);
+	useRootClose(ref, onRootClose, { disabled, clickTrigger: event });
+	return React.cloneElement(children, { ref });
+}
 
 class DropdownMenu extends React.Component {
 	constructor(props) {

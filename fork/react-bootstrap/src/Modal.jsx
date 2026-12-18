@@ -6,8 +6,7 @@ import getScrollbarSize from 'dom-helpers/util/scrollbarSize';
 import React from 'react';
 import PropTypes from 'prop-types';
 import ReactDOM from 'react-dom';
-import BaseModal from 'react-overlays/lib/Modal';
-import isOverflowing from 'react-overlays/lib/utils/isOverflowing';
+import { Modal as BaseModal } from 'react-overlays';
 import elementType from 'prop-types-extra/lib/elementType';
 
 import Fade from './Fade';
@@ -175,6 +174,9 @@ class Modal extends React.Component {
 
 	setModalRef(ref) {
 		this._modal = ref;
+		if (ref && !ref.getDialogElement) {
+			ref.getDialogElement = () => ref.dialog;
+		}
 	}
 
 	handleDialogClick(e) {
@@ -206,13 +208,29 @@ class Modal extends React.Component {
 			return;
 		}
 
-		const dialogNode = this._modal.getDialogElement();
+		const dialogNode = this._modal && this._modal.dialog;
+		if (!dialogNode) {
+			return;
+		}
 		const dialogHeight = dialogNode.scrollHeight;
 
 		const document = ownerDocument(dialogNode);
-		const bodyIsOverflowing = isOverflowing(
-			ReactDOM.findDOMNode(this.props.container || document.body),
-		);
+		let container = this.props.container || document.body;
+		if (typeof container === 'function') {
+			container = container();
+		} else if (container && 'current' in container) {
+			container = container.current;
+		}
+		if (!container) {
+			container = document.body;
+		}
+		if (typeof ReactDOM.findDOMNode === 'function' && !container.nodeType) {
+			container = ReactDOM.findDOMNode(container);
+		}
+		const bodyIsOverflowing =
+			container === document.body
+				? document.body.scrollWidth > document.documentElement.clientWidth
+				: container.scrollHeight > container.clientHeight;
 		const modalIsOverflowing = dialogHeight > document.documentElement.clientHeight;
 
 		this.setState({
@@ -228,7 +246,11 @@ class Modal extends React.Component {
 	};
 
 	handleMouseUp = ev => {
-		const dialogNode = this._modal.getDialogElement();
+		const dialogNode = this._modal && this._modal.dialog;
+		if (!dialogNode) {
+			this._waitingForMouseUp = false;
+			return;
+		}
 		if (this._waitingForMouseUp && ev.target === dialogNode) {
 			this._ignoreBackdropClick = true;
 		}
