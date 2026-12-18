@@ -1,5 +1,16 @@
 # @talend/scripts-config-storybook-lib
 
+## 7.0.4
+
+### Patch Changes
+
+- edb651a: Update Vite from 7.3.7 to 7.3.8.
+- Updated dependencies [942e3d7]
+- Updated dependencies [edb651a]
+- Updated dependencies [edb651a]
+  - @talend/icons@8.0.6
+  - @talend/bootstrap-theme@10.1.6
+
 ## 7.0.3
 
 ### Patch Changes
