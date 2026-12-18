@@ -1,5 +1,11 @@
 # @talend/bootstrap-theme
 
+## 10.1.6
+
+### Patch Changes
+
+- edb651a: Update Vite from 7.3.7 to 7.3.8.
+
 ## 10.1.5
 
 ### Patch Changes

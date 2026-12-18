@@ -1,5 +1,12 @@
 # @talend/icons
 
+## 8.0.6
+
+### Patch Changes
+
+- 942e3d7: Generate the icon font with webfont instead of fantasticon. The generated CSS is unchanged; multi-colour icon cut-outs are kept by rewriting their circles and rects as paths.
+- edb651a: Update Vite from 7.3.7 to 7.3.8.
+
 ## 8.0.5
 
 ### Patch Changes
