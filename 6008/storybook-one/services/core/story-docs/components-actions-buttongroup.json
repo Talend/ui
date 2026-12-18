@@ -1,0 +1,21 @@
+{
+  "components": {
+    "components-actions-buttongroup": {
+      "id": "components-actions-buttongroup",
+      "name": "Actions",
+      "path": "../components/src/Actions/ButtonGroup.stories.jsx",
+      "import": "import { Actions } from '@talend/react-components';",
+      "stories": {
+        "components-actions-buttongroup--default": {
+          "id": "components-actions-buttongroup--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n\t<div>\n\t\t<p>By default :</p>\n\t\t<div id=\"default\">\n\t\t\t<Actions actions={actions} />\n\t\t</div>\n\t\t<p>Vertical</p>\n\t\t<div id=\"vertical\">\n\t\t\t<Actions actions={actions} vertical />\n\t\t</div>\n\t</div>\n);",
+          "template": [
+            "const Default = () => (\n\t<div>\n\t\t<p>By default :</p>\n\t\t<div id=\"default\">\n\t\t\t<Actions actions={actions} />\n\t\t</div>\n\t\t<p>Vertical</p>\n\t\t<div id=\"vertical\">\n\t\t\t<Actions actions={actions} vertical />\n\t\t</div>\n\t</div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

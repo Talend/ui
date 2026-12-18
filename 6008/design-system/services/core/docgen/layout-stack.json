@@ -1,0 +1,2107 @@
+{
+  "components": {
+    "layout-stack": {
+      "id": "layout-stack",
+      "name": "StackHorizontal",
+      "path": "../design-system/src/stories/layout/Stack.stories.tsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "StackHorizontal",
+        "exportName": "StackHorizontal",
+        "filePath": "/home/runner/work/ui/ui/packages/design-system/src/index.ts",
+        "description": "",
+        "jsDocTags": {},
+        "props": {
+          "as": {
+            "name": "as",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"article\" | \"div\" | \"dl\" | \"ol\" | \"section\" | \"span\" | \"ul\"",
+              "value": [
+                {
+                  "value": "\"article\""
+                },
+                {
+                  "value": "\"div\""
+                },
+                {
+                  "value": "\"dl\""
+                },
+                {
+                  "value": "\"ol\""
+                },
+                {
+                  "value": "\"section\""
+                },
+                {
+                  "value": "\"span\""
+                },
+                {
+                  "value": "\"ul\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackPrimitiveProps",
+              "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+              }
+            ]
+          },
+          "justify": {
+            "name": "justify",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"center\" | \"end\" | \"spaceAround\" | \"spaceBetween\" | \"spaceEvenly\" | \"start\" | \"stretch\"",
+              "value": [
+                {
+                  "value": "\"center\""
+                },
+                {
+                  "value": "\"end\""
+                },
+                {
+                  "value": "\"spaceAround\""
+                },
+                {
+                  "value": "\"spaceBetween\""
+                },
+                {
+                  "value": "\"spaceEvenly\""
+                },
+                {
+                  "value": "\"start\""
+                },
+                {
+                  "value": "\"stretch\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackPrimitiveProps",
+              "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+              }
+            ]
+          },
+          "align": {
+            "name": "align",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"baseline\" | \"center\" | \"end\" | \"start\" | \"stretch\"",
+              "value": [
+                {
+                  "value": "\"baseline\""
+                },
+                {
+                  "value": "\"center\""
+                },
+                {
+                  "value": "\"end\""
+                },
+                {
+                  "value": "\"start\""
+                },
+                {
+                  "value": "\"stretch\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackPrimitiveProps",
+              "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+              }
+            ]
+          },
+          "gap": {
+            "name": "gap",
+            "required": true,
+            "type": {
+              "name": "GapType"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackPrimitiveProps",
+              "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+              }
+            ]
+          },
+          "padding": {
+            "name": "padding",
+            "required": false,
+            "type": {
+              "name": "SpacingType | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackPrimitiveProps",
+              "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+              }
+            ]
+          },
+          "margin": {
+            "name": "margin",
+            "required": false,
+            "type": {
+              "name": "SpacingTypeWithAuto | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackPrimitiveProps",
+              "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode | ReactNode[]"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackPrimitiveProps",
+              "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+              }
+            ]
+          },
+          "wrap": {
+            "name": "wrap",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"nowrap\" | \"wrap\" | \"wrapReverse\"",
+              "value": [
+                {
+                  "value": "\"nowrap\""
+                },
+                {
+                  "value": "\"wrap\""
+                },
+                {
+                  "value": "\"wrapReverse\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackPrimitiveProps",
+              "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+              }
+            ]
+          },
+          "alignContent": {
+            "name": "alignContent",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"baseline\" | \"center\" | \"end\" | \"start\" | \"stretch\"",
+              "value": [
+                {
+                  "value": "\"baseline\""
+                },
+                {
+                  "value": "\"center\""
+                },
+                {
+                  "value": "\"end\""
+                },
+                {
+                  "value": "\"start\""
+                },
+                {
+                  "value": "\"stretch\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackPrimitiveProps",
+              "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+              }
+            ]
+          },
+          "display": {
+            "name": "display",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"block\" | \"inline\"",
+              "value": [
+                {
+                  "value": "\"block\""
+                },
+                {
+                  "value": "\"inline\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackPrimitiveProps",
+              "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+              }
+            ]
+          },
+          "role": {
+            "name": "role",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackPrimitiveProps",
+              "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+              }
+            ]
+          },
+          "relative": {
+            "name": "relative",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackPrimitiveProps",
+              "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"100%\" | \"L\" | \"M\" | \"S\" | \"XS\" | \"XXS\" | \"XXXL\" | \"XXXS\"",
+              "value": [
+                {
+                  "value": "\"100%\""
+                },
+                {
+                  "value": "\"L\""
+                },
+                {
+                  "value": "\"M\""
+                },
+                {
+                  "value": "\"S\""
+                },
+                {
+                  "value": "\"XS\""
+                },
+                {
+                  "value": "\"XXS\""
+                },
+                {
+                  "value": "\"XXXL\""
+                },
+                {
+                  "value": "\"XXXS\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackPrimitiveProps",
+              "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+              }
+            ]
+          },
+          "isFullWidth": {
+            "name": "isFullWidth",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackPrimitiveProps",
+              "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+              }
+            ]
+          },
+          "noShrink": {
+            "name": "noShrink",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackPrimitiveProps",
+              "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+              }
+            ]
+          },
+          "noGrow": {
+            "name": "noGrow",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackPrimitiveProps",
+              "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+              }
+            ]
+          },
+          "data-feature": {
+            "name": "data-feature",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DataAttributes",
+              "fileName": "../design-system/src/types/index.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/types/index.ts"
+              }
+            ]
+          },
+          "data-test": {
+            "name": "data-test",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DataAttributes",
+              "fileName": "../design-system/src/types/index.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/types/index.ts"
+              }
+            ]
+          },
+          "data-testid": {
+            "name": "data-testid",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DataAttributes",
+              "fileName": "../design-system/src/types/index.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/types/index.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "LegacyRef<any> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "subcomponents": {
+        "StackVertical": {
+          "name": "StackVertical",
+          "path": "/home/runner/work/ui/ui/packages/design-system/src/index.ts",
+          "import": "import { StackVertical } from '@talend/design-system';",
+          "jsDocTags": {},
+          "reactComponentMeta": {
+            "displayName": "StackVertical",
+            "exportName": "StackVertical",
+            "filePath": "/home/runner/work/ui/ui/packages/design-system/src/index.ts",
+            "description": "",
+            "jsDocTags": {},
+            "props": {
+              "as": {
+                "name": "as",
+                "required": false,
+                "type": {
+                  "name": "enum",
+                  "raw": "\"article\" | \"div\" | \"dl\" | \"ol\" | \"section\" | \"span\" | \"ul\"",
+                  "value": [
+                    {
+                      "value": "\"article\""
+                    },
+                    {
+                      "value": "\"div\""
+                    },
+                    {
+                      "value": "\"dl\""
+                    },
+                    {
+                      "value": "\"ol\""
+                    },
+                    {
+                      "value": "\"section\""
+                    },
+                    {
+                      "value": "\"span\""
+                    },
+                    {
+                      "value": "\"ul\""
+                    }
+                  ]
+                },
+                "description": "",
+                "defaultValue": null,
+                "parent": {
+                  "name": "StackPrimitiveProps",
+                  "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+                  }
+                ]
+              },
+              "justify": {
+                "name": "justify",
+                "required": false,
+                "type": {
+                  "name": "enum",
+                  "raw": "\"center\" | \"end\" | \"spaceAround\" | \"spaceBetween\" | \"spaceEvenly\" | \"start\" | \"stretch\"",
+                  "value": [
+                    {
+                      "value": "\"center\""
+                    },
+                    {
+                      "value": "\"end\""
+                    },
+                    {
+                      "value": "\"spaceAround\""
+                    },
+                    {
+                      "value": "\"spaceBetween\""
+                    },
+                    {
+                      "value": "\"spaceEvenly\""
+                    },
+                    {
+                      "value": "\"start\""
+                    },
+                    {
+                      "value": "\"stretch\""
+                    }
+                  ]
+                },
+                "description": "",
+                "defaultValue": null,
+                "parent": {
+                  "name": "StackPrimitiveProps",
+                  "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+                  }
+                ]
+              },
+              "align": {
+                "name": "align",
+                "required": false,
+                "type": {
+                  "name": "enum",
+                  "raw": "\"baseline\" | \"center\" | \"end\" | \"start\" | \"stretch\"",
+                  "value": [
+                    {
+                      "value": "\"baseline\""
+                    },
+                    {
+                      "value": "\"center\""
+                    },
+                    {
+                      "value": "\"end\""
+                    },
+                    {
+                      "value": "\"start\""
+                    },
+                    {
+                      "value": "\"stretch\""
+                    }
+                  ]
+                },
+                "description": "",
+                "defaultValue": null,
+                "parent": {
+                  "name": "StackPrimitiveProps",
+                  "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+                  }
+                ]
+              },
+              "gap": {
+                "name": "gap",
+                "required": true,
+                "type": {
+                  "name": "GapType"
+                },
+                "description": "",
+                "defaultValue": null,
+                "parent": {
+                  "name": "StackPrimitiveProps",
+                  "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+                  }
+                ]
+              },
+              "padding": {
+                "name": "padding",
+                "required": false,
+                "type": {
+                  "name": "SpacingType | undefined"
+                },
+                "description": "",
+                "defaultValue": null,
+                "parent": {
+                  "name": "StackPrimitiveProps",
+                  "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+                  }
+                ]
+              },
+              "margin": {
+                "name": "margin",
+                "required": false,
+                "type": {
+                  "name": "SpacingTypeWithAuto | undefined"
+                },
+                "description": "",
+                "defaultValue": null,
+                "parent": {
+                  "name": "StackPrimitiveProps",
+                  "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+                  }
+                ]
+              },
+              "children": {
+                "name": "children",
+                "required": true,
+                "type": {
+                  "name": "ReactNode | ReactNode[]"
+                },
+                "description": "",
+                "defaultValue": null,
+                "parent": {
+                  "name": "StackPrimitiveProps",
+                  "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+                  }
+                ]
+              },
+              "wrap": {
+                "name": "wrap",
+                "required": false,
+                "type": {
+                  "name": "enum",
+                  "raw": "\"nowrap\" | \"wrap\" | \"wrapReverse\"",
+                  "value": [
+                    {
+                      "value": "\"nowrap\""
+                    },
+                    {
+                      "value": "\"wrap\""
+                    },
+                    {
+                      "value": "\"wrapReverse\""
+                    }
+                  ]
+                },
+                "description": "",
+                "defaultValue": null,
+                "parent": {
+                  "name": "StackPrimitiveProps",
+                  "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+                  }
+                ]
+              },
+              "alignContent": {
+                "name": "alignContent",
+                "required": false,
+                "type": {
+                  "name": "enum",
+                  "raw": "\"baseline\" | \"center\" | \"end\" | \"start\" | \"stretch\"",
+                  "value": [
+                    {
+                      "value": "\"baseline\""
+                    },
+                    {
+                      "value": "\"center\""
+                    },
+                    {
+                      "value": "\"end\""
+                    },
+                    {
+                      "value": "\"start\""
+                    },
+                    {
+                      "value": "\"stretch\""
+                    }
+                  ]
+                },
+                "description": "",
+                "defaultValue": null,
+                "parent": {
+                  "name": "StackPrimitiveProps",
+                  "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+                  }
+                ]
+              },
+              "display": {
+                "name": "display",
+                "required": false,
+                "type": {
+                  "name": "enum",
+                  "raw": "\"block\" | \"inline\"",
+                  "value": [
+                    {
+                      "value": "\"block\""
+                    },
+                    {
+                      "value": "\"inline\""
+                    }
+                  ]
+                },
+                "description": "",
+                "defaultValue": null,
+                "parent": {
+                  "name": "StackPrimitiveProps",
+                  "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+                  }
+                ]
+              },
+              "role": {
+                "name": "role",
+                "required": false,
+                "type": {
+                  "name": "string"
+                },
+                "description": "",
+                "defaultValue": null,
+                "parent": {
+                  "name": "StackPrimitiveProps",
+                  "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+                  }
+                ]
+              },
+              "relative": {
+                "name": "relative",
+                "required": false,
+                "type": {
+                  "name": "boolean"
+                },
+                "description": "",
+                "defaultValue": null,
+                "parent": {
+                  "name": "StackPrimitiveProps",
+                  "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+                  }
+                ]
+              },
+              "height": {
+                "name": "height",
+                "required": false,
+                "type": {
+                  "name": "enum",
+                  "raw": "\"100%\" | \"L\" | \"M\" | \"S\" | \"XS\" | \"XXS\" | \"XXXL\" | \"XXXS\"",
+                  "value": [
+                    {
+                      "value": "\"100%\""
+                    },
+                    {
+                      "value": "\"L\""
+                    },
+                    {
+                      "value": "\"M\""
+                    },
+                    {
+                      "value": "\"S\""
+                    },
+                    {
+                      "value": "\"XS\""
+                    },
+                    {
+                      "value": "\"XXS\""
+                    },
+                    {
+                      "value": "\"XXXL\""
+                    },
+                    {
+                      "value": "\"XXXS\""
+                    }
+                  ]
+                },
+                "description": "",
+                "defaultValue": null,
+                "parent": {
+                  "name": "StackPrimitiveProps",
+                  "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+                  }
+                ]
+              },
+              "isFullWidth": {
+                "name": "isFullWidth",
+                "required": false,
+                "type": {
+                  "name": "boolean"
+                },
+                "description": "",
+                "defaultValue": null,
+                "parent": {
+                  "name": "StackPrimitiveProps",
+                  "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+                  }
+                ]
+              },
+              "noShrink": {
+                "name": "noShrink",
+                "required": false,
+                "type": {
+                  "name": "boolean"
+                },
+                "description": "",
+                "defaultValue": null,
+                "parent": {
+                  "name": "StackPrimitiveProps",
+                  "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+                  }
+                ]
+              },
+              "noGrow": {
+                "name": "noGrow",
+                "required": false,
+                "type": {
+                  "name": "boolean"
+                },
+                "description": "",
+                "defaultValue": null,
+                "parent": {
+                  "name": "StackPrimitiveProps",
+                  "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "../design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+                  }
+                ]
+              },
+              "data-feature": {
+                "name": "data-feature",
+                "required": false,
+                "type": {
+                  "name": "string"
+                },
+                "description": "",
+                "defaultValue": null,
+                "parent": {
+                  "name": "DataAttributes",
+                  "fileName": "../design-system/src/types/index.ts"
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "../design-system/src/types/index.ts"
+                  }
+                ]
+              },
+              "data-test": {
+                "name": "data-test",
+                "required": false,
+                "type": {
+                  "name": "string"
+                },
+                "description": "",
+                "defaultValue": null,
+                "parent": {
+                  "name": "DataAttributes",
+                  "fileName": "../design-system/src/types/index.ts"
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "../design-system/src/types/index.ts"
+                  }
+                ]
+              },
+              "data-testid": {
+                "name": "data-testid",
+                "required": false,
+                "type": {
+                  "name": "string"
+                },
+                "description": "",
+                "defaultValue": null,
+                "parent": {
+                  "name": "DataAttributes",
+                  "fileName": "../design-system/src/types/index.ts"
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "../design-system/src/types/index.ts"
+                  }
+                ]
+              },
+              "ref": {
+                "name": "ref",
+                "required": false,
+                "type": {
+                  "name": "LegacyRef<any> | undefined"
+                },
+                "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+                "defaultValue": null,
+                "parent": {
+                  "name": "RefAttributes",
+                  "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+                },
+                "declarations": [
+                  {
+                    "name": "RefAttributes",
+                    "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+                  }
+                ]
+              },
+              "key": {
+                "name": "key",
+                "required": false,
+                "type": {
+                  "name": "Key | null | undefined"
+                },
+                "description": "",
+                "defaultValue": null,
+                "parent": {
+                  "name": "Attributes",
+                  "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+                },
+                "declarations": [
+                  {
+                    "name": "Attributes",
+                    "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+                  }
+                ]
+              }
+            }
+          },
+          "argTypes": {
+            "as": {
+              "name": "as",
+              "description": "",
+              "type": {
+                "required": false,
+                "raw": "\"article\" | \"div\" | \"dl\" | \"ol\" | \"section\" | \"span\" | \"ul\"",
+                "name": "enum",
+                "value": [
+                  "article",
+                  "div",
+                  "dl",
+                  "ol",
+                  "section",
+                  "span",
+                  "ul"
+                ]
+              },
+              "table": {
+                "type": {
+                  "summary": "\"article\" | \"div\" | \"dl\" | \"ol\" | \"section\" | \"span\" | \"ul\""
+                }
+              }
+            },
+            "justify": {
+              "name": "justify",
+              "description": "",
+              "type": {
+                "required": false,
+                "raw": "\"center\" | \"end\" | \"spaceAround\" | \"spaceBetween\" | \"spaceEvenly\" | \"start\" | \"stretch\"",
+                "name": "enum",
+                "value": [
+                  "center",
+                  "end",
+                  "spaceAround",
+                  "spaceBetween",
+                  "spaceEvenly",
+                  "start",
+                  "stretch"
+                ]
+              },
+              "table": {
+                "type": {
+                  "summary": "\"center\" | \"end\" | \"spaceAround\" | \"spaceBetween\" | \"spaceEvenly\" | \"start\" | \"stretch\""
+                }
+              }
+            },
+            "align": {
+              "name": "align",
+              "description": "",
+              "type": {
+                "required": false,
+                "raw": "\"baseline\" | \"center\" | \"end\" | \"start\" | \"stretch\"",
+                "name": "enum",
+                "value": [
+                  "baseline",
+                  "center",
+                  "end",
+                  "start",
+                  "stretch"
+                ]
+              },
+              "table": {
+                "type": {
+                  "summary": "\"baseline\" | \"center\" | \"end\" | \"start\" | \"stretch\""
+                }
+              }
+            },
+            "gap": {
+              "name": "gap",
+              "description": "",
+              "type": {
+                "required": true,
+                "name": "other",
+                "value": "GapType"
+              },
+              "table": {
+                "type": {
+                  "summary": "GapType"
+                }
+              }
+            },
+            "padding": {
+              "name": "padding",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "other",
+                "value": "SpacingType | undefined"
+              },
+              "table": {
+                "type": {
+                  "summary": "SpacingType | undefined"
+                }
+              }
+            },
+            "margin": {
+              "name": "margin",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "other",
+                "value": "SpacingTypeWithAuto | undefined"
+              },
+              "table": {
+                "type": {
+                  "summary": "SpacingTypeWithAuto | undefined"
+                }
+              }
+            },
+            "children": {
+              "name": "children",
+              "description": "",
+              "type": {
+                "required": true,
+                "name": "other",
+                "value": "ReactNode | ReactNode[]"
+              },
+              "table": {
+                "type": {
+                  "summary": "ReactNode | ReactNode[]"
+                }
+              }
+            },
+            "wrap": {
+              "name": "wrap",
+              "description": "",
+              "type": {
+                "required": false,
+                "raw": "\"nowrap\" | \"wrap\" | \"wrapReverse\"",
+                "name": "enum",
+                "value": [
+                  "nowrap",
+                  "wrap",
+                  "wrapReverse"
+                ]
+              },
+              "table": {
+                "type": {
+                  "summary": "\"nowrap\" | \"wrap\" | \"wrapReverse\""
+                }
+              }
+            },
+            "alignContent": {
+              "name": "alignContent",
+              "description": "",
+              "type": {
+                "required": false,
+                "raw": "\"baseline\" | \"center\" | \"end\" | \"start\" | \"stretch\"",
+                "name": "enum",
+                "value": [
+                  "baseline",
+                  "center",
+                  "end",
+                  "start",
+                  "stretch"
+                ]
+              },
+              "table": {
+                "type": {
+                  "summary": "\"baseline\" | \"center\" | \"end\" | \"start\" | \"stretch\""
+                }
+              }
+            },
+            "display": {
+              "name": "display",
+              "description": "",
+              "type": {
+                "required": false,
+                "raw": "\"block\" | \"inline\"",
+                "name": "enum",
+                "value": [
+                  "block",
+                  "inline"
+                ]
+              },
+              "table": {
+                "type": {
+                  "summary": "\"block\" | \"inline\""
+                }
+              }
+            },
+            "role": {
+              "name": "role",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "string"
+              },
+              "table": {
+                "type": {
+                  "summary": "string"
+                }
+              }
+            },
+            "relative": {
+              "name": "relative",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "boolean"
+              },
+              "table": {
+                "type": {
+                  "summary": "boolean"
+                }
+              }
+            },
+            "height": {
+              "name": "height",
+              "description": "",
+              "type": {
+                "required": false,
+                "raw": "\"100%\" | \"L\" | \"M\" | \"S\" | \"XS\" | \"XXS\" | \"XXXL\" | \"XXXS\"",
+                "name": "enum",
+                "value": [
+                  "100%",
+                  "L",
+                  "M",
+                  "S",
+                  "XS",
+                  "XXS",
+                  "XXXL",
+                  "XXXS"
+                ]
+              },
+              "table": {
+                "type": {
+                  "summary": "\"100%\" | \"L\" | \"M\" | \"S\" | \"XS\" | \"XXS\" | \"XXXL\" | \"XXXS\""
+                }
+              }
+            },
+            "isFullWidth": {
+              "name": "isFullWidth",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "boolean"
+              },
+              "table": {
+                "type": {
+                  "summary": "boolean"
+                }
+              }
+            },
+            "noShrink": {
+              "name": "noShrink",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "boolean"
+              },
+              "table": {
+                "type": {
+                  "summary": "boolean"
+                }
+              }
+            },
+            "noGrow": {
+              "name": "noGrow",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "boolean"
+              },
+              "table": {
+                "type": {
+                  "summary": "boolean"
+                }
+              }
+            },
+            "data-feature": {
+              "name": "data-feature",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "string"
+              },
+              "table": {
+                "type": {
+                  "summary": "string"
+                }
+              }
+            },
+            "data-test": {
+              "name": "data-test",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "string"
+              },
+              "table": {
+                "type": {
+                  "summary": "string"
+                }
+              }
+            },
+            "data-testid": {
+              "name": "data-testid",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "string"
+              },
+              "table": {
+                "type": {
+                  "summary": "string"
+                }
+              }
+            }
+          }
+        },
+        "StackItem": {
+          "name": "StackItem",
+          "path": "/home/runner/work/ui/ui/packages/design-system/src/index.ts",
+          "import": "import { StackItem } from '@talend/design-system';",
+          "jsDocTags": {},
+          "reactComponentMeta": {
+            "displayName": "StackItem",
+            "exportName": "StackItem",
+            "filePath": "/home/runner/work/ui/ui/packages/design-system/src/index.ts",
+            "description": "",
+            "jsDocTags": {},
+            "props": {
+              "children": {
+                "name": "children",
+                "required": true,
+                "type": {
+                  "name": "ReactNode"
+                },
+                "description": "",
+                "defaultValue": null,
+                "parent": {
+                  "name": "ItemProps",
+                  "fileName": "../design-system/src/components/Stack/StackItem.tsx"
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "../design-system/src/components/Stack/StackItem.tsx"
+                  }
+                ]
+              },
+              "grow": {
+                "name": "grow",
+                "required": false,
+                "type": {
+                  "name": "boolean"
+                },
+                "description": "",
+                "defaultValue": {
+                  "value": "false"
+                },
+                "parent": {
+                  "name": "ItemProps",
+                  "fileName": "../design-system/src/components/Stack/StackItem.tsx"
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "../design-system/src/components/Stack/StackItem.tsx"
+                  }
+                ]
+              },
+              "shrink": {
+                "name": "shrink",
+                "required": false,
+                "type": {
+                  "name": "boolean"
+                },
+                "description": "",
+                "defaultValue": {
+                  "value": "true"
+                },
+                "parent": {
+                  "name": "ItemProps",
+                  "fileName": "../design-system/src/components/Stack/StackItem.tsx"
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "../design-system/src/components/Stack/StackItem.tsx"
+                  }
+                ]
+              },
+              "align": {
+                "name": "align",
+                "required": false,
+                "type": {
+                  "name": "enum",
+                  "raw": "\"auto\" | \"baseline\" | \"center\" | \"end\" | \"start\" | \"stretch\"",
+                  "value": [
+                    {
+                      "value": "\"auto\""
+                    },
+                    {
+                      "value": "\"baseline\""
+                    },
+                    {
+                      "value": "\"center\""
+                    },
+                    {
+                      "value": "\"end\""
+                    },
+                    {
+                      "value": "\"start\""
+                    },
+                    {
+                      "value": "\"stretch\""
+                    }
+                  ]
+                },
+                "description": "",
+                "defaultValue": {
+                  "value": "'auto'"
+                },
+                "parent": {
+                  "name": "ItemProps",
+                  "fileName": "../design-system/src/components/Stack/StackItem.tsx"
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "../design-system/src/components/Stack/StackItem.tsx"
+                  }
+                ]
+              },
+              "overflow": {
+                "name": "overflow",
+                "required": false,
+                "type": {
+                  "name": "enum",
+                  "raw": "\"auto\" | \"hidden\" | \"scroll\" | \"visible\"",
+                  "value": [
+                    {
+                      "value": "\"auto\""
+                    },
+                    {
+                      "value": "\"hidden\""
+                    },
+                    {
+                      "value": "\"scroll\""
+                    },
+                    {
+                      "value": "\"visible\""
+                    }
+                  ]
+                },
+                "description": "",
+                "defaultValue": {
+                  "value": "'auto'"
+                },
+                "parent": {
+                  "name": "ItemProps",
+                  "fileName": "../design-system/src/components/Stack/StackItem.tsx"
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "../design-system/src/components/Stack/StackItem.tsx"
+                  }
+                ]
+              },
+              "as": {
+                "name": "as",
+                "required": false,
+                "type": {
+                  "name": "enum",
+                  "raw": "\"dd\" | \"div\" | \"dt\" | \"li\" | \"section\" | \"span\"",
+                  "value": [
+                    {
+                      "value": "\"dd\""
+                    },
+                    {
+                      "value": "\"div\""
+                    },
+                    {
+                      "value": "\"dt\""
+                    },
+                    {
+                      "value": "\"li\""
+                    },
+                    {
+                      "value": "\"section\""
+                    },
+                    {
+                      "value": "\"span\""
+                    }
+                  ]
+                },
+                "description": "",
+                "defaultValue": {
+                  "value": "'div'"
+                },
+                "parent": {
+                  "name": "ItemProps",
+                  "fileName": "../design-system/src/components/Stack/StackItem.tsx"
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "../design-system/src/components/Stack/StackItem.tsx"
+                  }
+                ]
+              },
+              "isFullWidth": {
+                "name": "isFullWidth",
+                "required": false,
+                "type": {
+                  "name": "boolean"
+                },
+                "description": "",
+                "defaultValue": null,
+                "parent": {
+                  "name": "ItemProps",
+                  "fileName": "../design-system/src/components/Stack/StackItem.tsx"
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "../design-system/src/components/Stack/StackItem.tsx"
+                  }
+                ]
+              },
+              "ref": {
+                "name": "ref",
+                "required": false,
+                "type": {
+                  "name": "LegacyRef<any> | undefined"
+                },
+                "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+                "defaultValue": null,
+                "parent": {
+                  "name": "RefAttributes",
+                  "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+                },
+                "declarations": [
+                  {
+                    "name": "RefAttributes",
+                    "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+                  }
+                ]
+              },
+              "key": {
+                "name": "key",
+                "required": false,
+                "type": {
+                  "name": "Key | null | undefined"
+                },
+                "description": "",
+                "defaultValue": null,
+                "parent": {
+                  "name": "Attributes",
+                  "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+                },
+                "declarations": [
+                  {
+                    "name": "Attributes",
+                    "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+                  }
+                ]
+              }
+            }
+          },
+          "argTypes": {
+            "children": {
+              "name": "children",
+              "description": "",
+              "type": {
+                "required": true,
+                "name": "other",
+                "value": "ReactNode"
+              },
+              "table": {
+                "type": {
+                  "summary": "ReactNode"
+                }
+              }
+            },
+            "grow": {
+              "name": "grow",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "boolean"
+              },
+              "table": {
+                "type": {
+                  "summary": "boolean"
+                },
+                "defaultValue": {
+                  "summary": "false"
+                }
+              }
+            },
+            "shrink": {
+              "name": "shrink",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "boolean"
+              },
+              "table": {
+                "type": {
+                  "summary": "boolean"
+                },
+                "defaultValue": {
+                  "summary": "true"
+                }
+              }
+            },
+            "align": {
+              "name": "align",
+              "description": "",
+              "type": {
+                "required": false,
+                "raw": "\"auto\" | \"baseline\" | \"center\" | \"end\" | \"start\" | \"stretch\"",
+                "name": "enum",
+                "value": [
+                  "auto",
+                  "baseline",
+                  "center",
+                  "end",
+                  "start",
+                  "stretch"
+                ]
+              },
+              "table": {
+                "type": {
+                  "summary": "\"auto\" | \"baseline\" | \"center\" | \"end\" | \"start\" | \"stretch\""
+                },
+                "defaultValue": {
+                  "summary": "'auto'"
+                }
+              }
+            },
+            "overflow": {
+              "name": "overflow",
+              "description": "",
+              "type": {
+                "required": false,
+                "raw": "\"auto\" | \"hidden\" | \"scroll\" | \"visible\"",
+                "name": "enum",
+                "value": [
+                  "auto",
+                  "hidden",
+                  "scroll",
+                  "visible"
+                ]
+              },
+              "table": {
+                "type": {
+                  "summary": "\"auto\" | \"hidden\" | \"scroll\" | \"visible\""
+                },
+                "defaultValue": {
+                  "summary": "'auto'"
+                }
+              }
+            },
+            "as": {
+              "name": "as",
+              "description": "",
+              "type": {
+                "required": false,
+                "raw": "\"dd\" | \"div\" | \"dt\" | \"li\" | \"section\" | \"span\"",
+                "name": "enum",
+                "value": [
+                  "dd",
+                  "div",
+                  "dt",
+                  "li",
+                  "section",
+                  "span"
+                ]
+              },
+              "table": {
+                "type": {
+                  "summary": "\"dd\" | \"div\" | \"dt\" | \"li\" | \"section\" | \"span\""
+                },
+                "defaultValue": {
+                  "summary": "'div'"
+                }
+              }
+            },
+            "isFullWidth": {
+              "name": "isFullWidth",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "boolean"
+              },
+              "table": {
+                "type": {
+                  "summary": "boolean"
+                }
+              }
+            }
+          }
+        }
+      },
+      "argTypes": {
+        "as": {
+          "name": "as",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"article\" | \"div\" | \"dl\" | \"ol\" | \"section\" | \"span\" | \"ul\"",
+            "name": "enum",
+            "value": [
+              "article",
+              "div",
+              "dl",
+              "ol",
+              "section",
+              "span",
+              "ul"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"article\" | \"div\" | \"dl\" | \"ol\" | \"section\" | \"span\" | \"ul\""
+            }
+          }
+        },
+        "justify": {
+          "name": "justify",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"center\" | \"end\" | \"spaceAround\" | \"spaceBetween\" | \"spaceEvenly\" | \"start\" | \"stretch\"",
+            "name": "enum",
+            "value": [
+              "center",
+              "end",
+              "spaceAround",
+              "spaceBetween",
+              "spaceEvenly",
+              "start",
+              "stretch"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"center\" | \"end\" | \"spaceAround\" | \"spaceBetween\" | \"spaceEvenly\" | \"start\" | \"stretch\""
+            }
+          }
+        },
+        "align": {
+          "name": "align",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"baseline\" | \"center\" | \"end\" | \"start\" | \"stretch\"",
+            "name": "enum",
+            "value": [
+              "baseline",
+              "center",
+              "end",
+              "start",
+              "stretch"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"baseline\" | \"center\" | \"end\" | \"start\" | \"stretch\""
+            }
+          }
+        },
+        "gap": {
+          "name": "gap",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "GapType"
+          },
+          "table": {
+            "type": {
+              "summary": "GapType"
+            }
+          }
+        },
+        "padding": {
+          "name": "padding",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "SpacingType | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "SpacingType | undefined"
+            }
+          }
+        },
+        "margin": {
+          "name": "margin",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "SpacingTypeWithAuto | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "SpacingTypeWithAuto | undefined"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode | ReactNode[]"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode | ReactNode[]"
+            }
+          }
+        },
+        "wrap": {
+          "name": "wrap",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"nowrap\" | \"wrap\" | \"wrapReverse\"",
+            "name": "enum",
+            "value": [
+              "nowrap",
+              "wrap",
+              "wrapReverse"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"nowrap\" | \"wrap\" | \"wrapReverse\""
+            }
+          }
+        },
+        "alignContent": {
+          "name": "alignContent",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"baseline\" | \"center\" | \"end\" | \"start\" | \"stretch\"",
+            "name": "enum",
+            "value": [
+              "baseline",
+              "center",
+              "end",
+              "start",
+              "stretch"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"baseline\" | \"center\" | \"end\" | \"start\" | \"stretch\""
+            }
+          }
+        },
+        "display": {
+          "name": "display",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"block\" | \"inline\"",
+            "name": "enum",
+            "value": [
+              "block",
+              "inline"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"block\" | \"inline\""
+            }
+          }
+        },
+        "role": {
+          "name": "role",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "relative": {
+          "name": "relative",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"100%\" | \"L\" | \"M\" | \"S\" | \"XS\" | \"XXS\" | \"XXXL\" | \"XXXS\"",
+            "name": "enum",
+            "value": [
+              "100%",
+              "L",
+              "M",
+              "S",
+              "XS",
+              "XXS",
+              "XXXL",
+              "XXXS"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"100%\" | \"L\" | \"M\" | \"S\" | \"XS\" | \"XXS\" | \"XXXL\" | \"XXXS\""
+            }
+          }
+        },
+        "isFullWidth": {
+          "name": "isFullWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "noShrink": {
+          "name": "noShrink",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "noGrow": {
+          "name": "noGrow",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "data-feature": {
+          "name": "data-feature",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "data-test": {
+          "name": "data-test",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "data-testid": {
+          "name": "data-testid",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

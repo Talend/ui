@@ -1,0 +1,189 @@
+{
+  "components": {
+    "design-system-feedback-skeleton": {
+      "id": "design-system-feedback-skeleton",
+      "name": "SkeletonPrimitive",
+      "path": "../design-system/src/stories/feedback/Skeleton.stories.tsx",
+      "import": "import {\n  Skeleton,\n  SkeletonButton,\n  SkeletonButtonIcon,\n  SkeletonHeading,\n  SkeletonInput,\n  SkeletonParagraph,\n  SkeletonPrimitive,\n  SkeletonSized,\n  StackHorizontal,\n  StackVertical,\n} from '@talend/design-system';",
+      "stories": {
+        "design-system-feedback-skeleton--skeleton-button-story": {
+          "id": "design-system-feedback-skeleton--skeleton-button-story",
+          "name": "Skeleton Button Story",
+          "snippet": "const SkeletonButtonStory = () => {\n\treturn <SkeletonButton size=\"M\" />;\n};",
+          "template": [
+            "const SkeletonButtonStory = () => {\n\treturn <SkeletonButton",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"M\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size"
+              ],
+              "text": ""
+            },
+            " />;\n};"
+          ]
+        },
+        "design-system-feedback-skeleton--skeleton-button-icon-story": {
+          "id": "design-system-feedback-skeleton--skeleton-button-icon-story",
+          "name": "Skeleton Button Icon Story",
+          "snippet": "const SkeletonButtonIconStory = () => {\n\treturn <SkeletonButtonIcon size=\"M\" />;\n};",
+          "template": [
+            "const SkeletonButtonIconStory = () => {\n\treturn <SkeletonButtonIcon",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"M\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size"
+              ],
+              "text": ""
+            },
+            " />;\n};"
+          ]
+        },
+        "design-system-feedback-skeleton--skeleton-heading-story": {
+          "id": "design-system-feedback-skeleton--skeleton-heading-story",
+          "name": "Skeleton Heading Story",
+          "snippet": "const SkeletonHeadingStory = () => {\n\treturn <SkeletonHeading size=\"L\" />;\n};",
+          "template": [
+            "const SkeletonHeadingStory = () => {\n\treturn <SkeletonHeading",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"L\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size"
+              ],
+              "text": ""
+            },
+            " />;\n};"
+          ]
+        },
+        "design-system-feedback-skeleton--skeleton-paragraph-story": {
+          "id": "design-system-feedback-skeleton--skeleton-paragraph-story",
+          "name": "Skeleton Paragraph Story",
+          "snippet": "const SkeletonParagraphStory = () => {\n\treturn <SkeletonParagraph size=\"M\" />;\n};",
+          "template": [
+            "const SkeletonParagraphStory = () => {\n\treturn <SkeletonParagraph",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"M\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size"
+              ],
+              "text": ""
+            },
+            " />;\n};"
+          ]
+        },
+        "design-system-feedback-skeleton--skeleton-sized-story": {
+          "id": "design-system-feedback-skeleton--skeleton-sized-story",
+          "name": "Skeleton Sized Story",
+          "snippet": "const SkeletonSizedStory = () => {\n\treturn <SkeletonSized isCircle height=\"3rem\" width=\"20%\" />;\n};",
+          "template": [
+            "const SkeletonSizedStory = () => {\n\treturn <SkeletonSized",
+            {
+              "kind": "attr",
+              "arg": "isCircle",
+              "text": " isCircle",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height=\"3rem\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width=\"20%\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isCircle",
+                "height",
+                "width"
+              ],
+              "text": ""
+            },
+            " />;\n};"
+          ]
+        },
+        "design-system-feedback-skeleton--skeleton-input-story": {
+          "id": "design-system-feedback-skeleton--skeleton-input-story",
+          "name": "Skeleton Input Story",
+          "snippet": "const SkeletonInputStory = () => {\n\treturn <SkeletonInput />;\n};",
+          "template": [
+            "const SkeletonInputStory = () => {\n\treturn <SkeletonInput",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "text": ""
+            },
+            " />;\n};"
+          ]
+        },
+        "design-system-feedback-skeleton--skeleton-buttons": {
+          "id": "design-system-feedback-skeleton--skeleton-buttons",
+          "name": "Skeleton Buttons",
+          "snippet": "const SkeletonButtons = () => (\n\t<StackHorizontal gap=\"XS\" align=\"center\">\n\t\t<SkeletonButton />\n\t\t<SkeletonButton size=\"S\" />\n\t</StackHorizontal>\n);",
+          "template": [
+            "const SkeletonButtons = () => (\n\t<StackHorizontal gap=\"XS\" align=\"center\">\n\t\t<SkeletonButton />\n\t\t<SkeletonButton size=\"S\" />\n\t</StackHorizontal>\n);"
+          ]
+        },
+        "design-system-feedback-skeleton--skeleton-button-icons": {
+          "id": "design-system-feedback-skeleton--skeleton-button-icons",
+          "name": "Skeleton Button Icons",
+          "snippet": "const SkeletonButtonIcons = () => (\n\t<StackHorizontal gap=\"XS\" align=\"center\">\n\t\t<SkeletonButtonIcon />\n\t\t<SkeletonButtonIcon size=\"S\" />\n\t\t<SkeletonButtonIcon size=\"XS\" />\n\t</StackHorizontal>\n);",
+          "template": [
+            "const SkeletonButtonIcons = () => (\n\t<StackHorizontal gap=\"XS\" align=\"center\">\n\t\t<SkeletonButtonIcon />\n\t\t<SkeletonButtonIcon size=\"S\" />\n\t\t<SkeletonButtonIcon size=\"XS\" />\n\t</StackHorizontal>\n);"
+          ]
+        },
+        "design-system-feedback-skeleton--button-variants": {
+          "id": "design-system-feedback-skeleton--button-variants",
+          "name": "Button Variants",
+          "snippet": "const ButtonVariants = () => (\n\t<StackVertical gap=\"XS\" align=\"stretch\">\n\t\t<Skeleton variant=\"heading\" />\n\t\t<Skeleton variant=\"paragraph\" />\n\t\t<StackVertical gap=\"XS\" padding={{ y: 'XS', x: 0 }}>\n\t\t\t<Skeleton variant=\"heading\" size=\"M\" />\n\t\t\t<Skeleton variant=\"paragraph\" />\n\t\t\t<Skeleton variant=\"paragraph\" />\n\t\t\t<Skeleton variant=\"button\" />\n\t\t</StackVertical>\n\t</StackVertical>\n);",
+          "template": [
+            "const ButtonVariants = () => (\n\t<StackVertical gap=\"XS\" align=\"stretch\">\n\t\t<Skeleton variant=\"heading\" />\n\t\t<Skeleton variant=\"paragraph\" />\n\t\t<StackVertical gap=\"XS\" padding={{ y: 'XS', x: 0 }}>\n\t\t\t<Skeleton variant=\"heading\" size=\"M\" />\n\t\t\t<Skeleton variant=\"paragraph\" />\n\t\t\t<Skeleton variant=\"paragraph\" />\n\t\t\t<Skeleton variant=\"button\" />\n\t\t</StackVertical>\n\t</StackVertical>\n);"
+          ]
+        },
+        "design-system-feedback-skeleton--composition-example": {
+          "id": "design-system-feedback-skeleton--composition-example",
+          "name": "Composition Example",
+          "snippet": "const CompositionExample = () => (\n\t<StackVertical gap=\"XS\" align=\"stretch\">\n\t\t<SkeletonHeading />\n\t\t<StackVertical gap=\"XXS\">\n\t\t\t<SkeletonParagraph />\n\t\t\t<SkeletonParagraph />\n\t\t\t<SkeletonParagraph />\n\t\t</StackVertical>\n\t\t<StackHorizontal gap=\"XS\" justify=\"end\">\n\t\t\t<div style={{ width: '50%' }} />\n\t\t\t<StackHorizontal gap=\"XS\" align=\"center\">\n\t\t\t\t<SkeletonParagraph size=\"S\" />\n\t\t\t\t<SkeletonButton />\n\t\t\t</StackHorizontal>\n\t\t</StackHorizontal>\n\t</StackVertical>\n);",
+          "template": [
+            "const CompositionExample = () => (\n\t<StackVertical gap=\"XS\" align=\"stretch\">\n\t\t<SkeletonHeading />\n\t\t<StackVertical gap=\"XXS\">\n\t\t\t<SkeletonParagraph />\n\t\t\t<SkeletonParagraph />\n\t\t\t<SkeletonParagraph />\n\t\t</StackVertical>\n\t\t<StackHorizontal gap=\"XS\" justify=\"end\">\n\t\t\t<div style={{ width: '50%' }} />\n\t\t\t<StackHorizontal gap=\"XS\" align=\"center\">\n\t\t\t\t<SkeletonParagraph size=\"S\" />\n\t\t\t\t<SkeletonButton />\n\t\t\t</StackHorizontal>\n\t\t</StackHorizontal>\n\t</StackVertical>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
