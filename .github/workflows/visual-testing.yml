@@ -46,7 +46,7 @@ jobs:
       - name: Publish PR to DS Chromatic
         if: github.ref != 'refs/heads/master'
         # https://github.com/chromaui/chromatic-cli/issues/739
-        uses: chromaui/action@eebcb78905f6b78acdca530daa021bce5502cb90 #v18.19.1
+        uses: chromaui/action@9aca33c55a08693ae01e4242ffb6b4c9dea27cbd #v19.0.1
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           projectToken: ${{ secrets.CHROMATIC_PROJECT_TOKEN }}
@@ -58,7 +58,7 @@ jobs:
       - name: Publish Master to DS Chromatic
         if: github.ref == 'refs/heads/master'
         # https://github.com/chromaui/chromatic-cli/issues/739
-        uses: chromaui/action@eebcb78905f6b78acdca530daa021bce5502cb90 #v18.19.1
+        uses: chromaui/action@9aca33c55a08693ae01e4242ffb6b4c9dea27cbd #v19.0.1
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           projectToken: ${{ secrets.CHROMATIC_PROJECT_TOKEN }}
