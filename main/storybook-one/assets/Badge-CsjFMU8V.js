@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{i as t,n,r,t as i}from"./Badge.component-BiXijjyN.js";var a;function o(){return(o=e((()=>{n(),t(),Object.entries(r).forEach(([e,t])=>{i[e]=t}),a=i})))()}export{o as n,a as t};
