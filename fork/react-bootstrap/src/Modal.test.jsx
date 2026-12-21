@@ -3,7 +3,7 @@ import React from 'react';
 import ReactDOM from 'react-dom';
 import ReactTestUtils from 'react-dom/test-utils';
 import { Modal as BaseModal } from 'react-overlays';
-import { render as renderInDocument } from '@testing-library/react';
+import { fireEvent, render as renderInDocument } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 
 import Modal from '../src/Modal';
@@ -40,6 +40,29 @@ describe('<Modal>', () => {
 		expect(onHide).not.toHaveBeenCalled();
 
 		container.remove();
+	});
+
+	it('ignores a drag onto the modal surface but dismisses on a click', async () => {
+		const onHide = vi.fn();
+		const user = userEvent.setup();
+		const modalRef = React.createRef();
+
+		renderInDocument(
+			<Modal ref={modalRef} show animation={false} backdrop onHide={onHide}>
+				<Modal.Body>Message</Modal.Body>
+			</Modal>,
+		);
+
+		const surface = document.body.querySelector('.modal');
+		expect(modalRef.current.dialogRef.current).toBe(surface);
+		fireEvent.mouseDown(surface.querySelector('.modal-dialog'));
+		fireEvent.mouseUp(surface);
+		fireEvent.click(surface);
+		expect(onHide).not.toHaveBeenCalled();
+
+		await user.click(surface);
+
+		expect(onHide).toHaveBeenCalledTimes(1);
 	});
 
 	xit('Should render the modal content', () => {

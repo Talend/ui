@@ -152,7 +152,7 @@ class Modal extends React.Component {
 		this.handleExited = this.handleExited.bind(this);
 		this.handleWindowResize = this.handleWindowResize.bind(this);
 		this.handleDialogClick = this.handleDialogClick.bind(this);
-		this.setModalRef = this.setModalRef.bind(this);
+		this.dialogRef = React.createRef();
 
 		this.state = {
 			style: {},
@@ -170,13 +170,6 @@ class Modal extends React.Component {
 	componentWillUnmount() {
 		// Clean up the listener if we need to.
 		this.handleExited();
-	}
-
-	setModalRef(ref) {
-		this._modal = ref;
-		if (ref && !ref.getDialogElement) {
-			ref.getDialogElement = () => ref.dialog;
-		}
 	}
 
 	handleDialogClick(e) {
@@ -208,7 +201,7 @@ class Modal extends React.Component {
 			return;
 		}
 
-		const dialogNode = this._modal && this._modal.dialog;
+		const dialogNode = this.dialogRef.current;
 		if (!dialogNode) {
 			return;
 		}
@@ -246,7 +239,7 @@ class Modal extends React.Component {
 	};
 
 	handleMouseUp = ev => {
-		const dialogNode = this._modal && this._modal.dialog;
+		const dialogNode = this.dialogRef.current;
 		if (!dialogNode) {
 			this._waitingForMouseUp = false;
 			return;
@@ -276,10 +269,21 @@ class Modal extends React.Component {
 
 		const inClassName = show && !animation && 'in';
 
+		const dialog = (
+			<Dialog
+				{...dialogProps}
+				style={{ ...this.state.style, ...style }}
+				className={classNames(className, inClassName)}
+				onClick={backdrop === true ? this.handleDialogClick : null}
+				onMouseDownDialog={this.handleDialogBackdropMouseDown}
+			>
+				{children}
+			</Dialog>
+		);
+
 		return (
 			<BaseModal
 				{...baseModalProps}
-				ref={this.setModalRef}
 				show={show}
 				containerClassName={prefix(props, 'open')}
 				transition={animation ? DialogTransition : undefined}
@@ -289,17 +293,26 @@ class Modal extends React.Component {
 				onEntering={createChainedFunction(onEntering, this.handleEntering)}
 				onExited={createChainedFunction(onExited, this.handleExited)}
 				onMouseUp={this.handleMouseUp}
-			>
-				<Dialog
-					{...dialogProps}
-					style={{ ...this.state.style, ...style }}
-					className={classNames(className, inClassName)}
-					onClick={backdrop === true ? this.handleDialogClick : null}
-					onMouseDownDialog={this.handleDialogBackdropMouseDown}
-				>
-					{children}
-				</Dialog>
-			</BaseModal>
+				renderDialog={dialogProps => {
+					const { ref, ...dialogContainerProps } = dialogProps;
+					return (
+						<div
+							{...dialogContainerProps}
+							ref={node => {
+								// The overlay owns the wrapper; the Dialog surface is its child.
+								this.dialogRef.current = node ? node.firstElementChild : null;
+								if (typeof ref === 'function') {
+									ref(node);
+								} else if (ref) {
+									ref.current = node;
+								}
+							}}
+						>
+							{React.cloneElement(dialog, { role: 'document' })}
+						</div>
+					);
+				}}
+			/>
 		);
 	}
 }
