@@ -1,0 +1,4 @@
+import{j as t}from"./index-DtpqkA6i.js";import{u as r,M as s}from"./blocks-C80Bny0D.js";import"./iframe-BKbu-a3j.js";import{D as m}from"./Dialog-CVmM_OPu.js";import"./index-CXxfuOr6.js";import"./useCopyToClipboard-CpF5MEHv.js";import"./TalendDesignTokens-JgHEBmOa.js";import{T as a}from"./TokenValue-BagE1EPO.js";import"./index-Dd5xOr0N.js";import"./preload-helper-PPVm8Dsz.js";import"./dictionary-CKKJDmnH.js";function o(n){const e={h1:"h1",...r(),...n.components};return t.jsxs(t.Fragment,{children:[t.jsx(s,{title:"Design Tokens/Gradients"}),`
+`,t.jsx(e.h1,{id:"gradients",children:"Gradients"}),`
+`,t.jsx(m,{}),`
+`,t.jsx(a,{style:i=>({background:i.value}),type:"gradient"})]})}function g(n={}){const{wrapper:e}={...r(),...n.components};return e?t.jsx(e,{...n,children:t.jsx(o,{...n})}):o(n)}export{g as default};

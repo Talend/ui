@@ -1,0 +1,18 @@
+{
+  "components": {
+    "feedback-loading": {
+      "id": "feedback-loading",
+      "name": "feedback-loading",
+      "docs": {
+        "feedback-loading--docs": {
+          "id": "feedback-loading--docs",
+          "name": "Docs",
+          "path": "../design-system/src/stories/feedback/Loading.mdx",
+          "title": "Feedback/Loading",
+          "content": "import { Canvas, Meta } from '@storybook/addon-docs/blocks';\n\nimport * as Stories from './Loading.stories';\nimport { Status } from '../Status.block';\n\n<Meta of={Stories} />\n<Status id=\"loading\" />\n\n# Loading\n\n## Style\n\n<Canvas of={Stories.Default} />\n\n## States\n\n## Content\n\n_Not applicable_\n\n## Interaction\n\n## Accessibility\n\n## Usage\n",
+          "summary": "# Loading ## Style ## States ## Content _Not applicable_ ## Interaction ## Accessibility #..."
+        }
+      }
+    }
+  }
+}

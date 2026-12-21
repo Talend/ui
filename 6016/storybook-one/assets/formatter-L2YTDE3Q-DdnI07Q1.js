@@ -1,0 +1,1 @@
+import{r as e}from"./Icon.stories-DVf-WaBU.js";import{aL as i,aK as m}from"./iframe-XPjYwjxs.js";import"./preload-helper-PPVm8Dsz.js";var o=m(e(),1),s=(0,o.default)(2)(async(a,r)=>a===!1?r:i(r));export{s as formatter};
