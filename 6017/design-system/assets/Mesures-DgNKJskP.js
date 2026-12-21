@@ -1,0 +1,7 @@
+import{n as e}from"./rolldown-runtime-CRPlNszT.js";import{i as t,r as n}from"./react-DLE7WleK.js";import{t as r}from"./jsx-runtime-L4tNkU3j.js";import{f as i,u as a}from"./blocks-xrC_G21t.js";import{t as o,v as s}from"./lib-esm-Cp8PnGvp.js";import{o as c,s as l}from"./react-transition-group-CsFt1Yk5.js";import{r as u,t as d}from"./TokenValue-CMlGRVqH.js";function f(e){let n={h1:`h1`,h2:`h2`,...t(),...e.components};return m.jsxs(m.Fragment,{children:[m.jsx(a,{title:`Design Tokens/Measures`}),`
+`,m.jsx(n.h1,{id:`measures`,children:`Measures`}),`
+`,m.jsx(s,{}),`
+`,m.jsx(n.h2,{id:`spacing`,children:`Spacing`}),`
+`,m.jsx(d,{style:e=>({padding:e.value,backgroundColor:l.coralColorAccentBackground,minHeight:`100%`}),type:`measure`,category:`spacing`,children:e=>m.jsx(`div`,{style:{border:`${l.coralBorderSDashed} ${l.coralColorAccentBorder}`,borderRadius:l.coralRadiusM,backgroundColor:l.coralColorNeutralBackground,display:`flex`,justifyContent:`center`,alignItems:`center`,width:`100%`,minHeight:`100%`},children:e.value})}),`
+`,m.jsx(n.h2,{id:`sizing`,children:`Sizing`}),`
+`,m.jsx(d,{style:e=>({minHeight:`100%`}),type:`measure`,category:`sizing`,children:e=>m.jsx(`div`,{style:{display:`flex`,justifyContent:`center`,alignItems:`center`,height:e.value},children:e.value})})]})}function p(e={}){let{wrapper:n}={...t(),...e.components};return n?m.jsx(n,{...e,children:m.jsx(f,{...e})}):f(e)}var m;function h(){return(h=e((()=>{m=r(),n(),i(),c(),o(),u()})))()}h();export{p as default};

@@ -1,0 +1,45 @@
+{
+  "components": {
+    "components-navigation-actionlist": {
+      "id": "components-navigation-actionlist",
+      "name": "ActionList",
+      "path": "../components/src/ActionList/ActionList.stories.jsx",
+      "import": "import { ActionList } from '@talend/react-components';",
+      "stories": {
+        "components-navigation-actionlist--default": {
+          "id": "components-navigation-actionlist--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n\t<div style={{ display: 'inline-table' }}>\n\t\t<ActionList\n\t\t\tid=\"context\"\n\t\t\tactions={actions}\n\t\t\tonSelect={() => console.log('onItemSelect')}\n\t\t\tonToggleDock={() => console.log('onToggleDock')}\n\t\t\ttooltipPlacement=\"top\"\n\t\t/>\n\t</div>\n);",
+          "template": [
+            "const Default = () => (\n\t<div style={{ display: 'inline-table' }}>\n\t\t<ActionList\n\t\t\tid=\"context\"\n\t\t\tactions={actions}\n\t\t\tonSelect={() => console.log('onItemSelect')}\n\t\t\tonToggleDock={() => console.log('onToggleDock')}\n\t\t\ttooltipPlacement=\"top\"\n\t\t/>\n\t</div>\n);"
+          ]
+        },
+        "components-navigation-actionlist--reverse": {
+          "id": "components-navigation-actionlist--reverse",
+          "name": "Reverse",
+          "snippet": "const Reverse = () => (\n\t<div style={{ display: 'inline-table' }}>\n\t\t<ActionList\n\t\t\tid=\"context\"\n\t\t\tactions={actions}\n\t\t\tonSelect={() => console.log('onItemSelect')}\n\t\t\tonToggleDock={() => console.log('onToggleDock')}\n\t\t\ttooltipPlacement=\"top\"\n\t\t\treverse\n\t\t/>\n\t</div>\n);",
+          "template": [
+            "const Reverse = () => (\n\t<div style={{ display: 'inline-table' }}>\n\t\t<ActionList\n\t\t\tid=\"context\"\n\t\t\tactions={actions}\n\t\t\tonSelect={() => console.log('onItemSelect')}\n\t\t\tonToggleDock={() => console.log('onToggleDock')}\n\t\t\ttooltipPlacement=\"top\"\n\t\t\treverse\n\t\t/>\n\t</div>\n);"
+          ]
+        },
+        "components-navigation-actionlist--with-custom-class-names": {
+          "id": "components-navigation-actionlist--with-custom-class-names",
+          "name": "With Custom Class Names",
+          "snippet": "const WithCustomClassNames = () => (\n\t<div>\n\t\t<p>You can add your custom classnames to the container and items</p>\n\t\t<pre>\n\t\t\t{`\n.custom-container-classname {\n    border: 5px solid turquoise;\n}\n\n.custom-item-classname {\n    background-color: pink;\n}\n                    `}\n\t\t</pre>\n\t\t<pre>\n\t\t\t{`\n<ActionList\n    className={'custom-container-classname'}\n    itemClassName={'custom-item-classname'}\n    {...otherProps}\n/>\n            `}\n\t\t</pre>\n\t\t<style>\n\t\t\t{`.custom-container-classname {\n                        border: 5px solid turquoise;\n                    }\n\n                    .custom-item-classname {\n                        background-color: pink;\n                    }`}\n\t\t</style>\n\t\t<div style={{ display: 'inline-table' }}>\n\t\t\t<ActionList\n\t\t\t\tid=\"context\"\n\t\t\t\tactions={actions}\n\t\t\t\tonSelect={() => console.log('onItemSelect')}\n\t\t\t\tonToggleDock={() => console.log('onToggleDock')}\n\t\t\t\ttooltipPlacement=\"top\"\n\t\t\t\tclassName=\"custom-container-classname\"\n\t\t\t\titemClassName=\"custom-item-classname\"\n\t\t\t/>\n\t\t</div>\n\t</div>\n);",
+          "template": [
+            "const WithCustomClassNames = () => (\n\t<div>\n\t\t<p>You can add your custom classnames to the container and items</p>\n\t\t<pre>\n\t\t\t{`\n.custom-container-classname {\n    border: 5px solid turquoise;\n}\n\n.custom-item-classname {\n    background-color: pink;\n}\n                    `}\n\t\t</pre>\n\t\t<pre>\n\t\t\t{`\n<ActionList\n    className={'custom-container-classname'}\n    itemClassName={'custom-item-classname'}\n    {...otherProps}\n/>\n            `}\n\t\t</pre>\n\t\t<style>\n\t\t\t{`.custom-container-classname {\n                        border: 5px solid turquoise;\n                    }\n\n                    .custom-item-classname {\n                        background-color: pink;\n                    }`}\n\t\t</style>\n\t\t<div style={{ display: 'inline-table' }}>\n\t\t\t<ActionList\n\t\t\t\tid=\"context\"\n\t\t\t\tactions={actions}\n\t\t\t\tonSelect={() => console.log('onItemSelect')}\n\t\t\t\tonToggleDock={() => console.log('onToggleDock')}\n\t\t\t\ttooltipPlacement=\"top\"\n\t\t\t\tclassName=\"custom-container-classname\"\n\t\t\t\titemClassName=\"custom-item-classname\"\n\t\t\t/>\n\t\t</div>\n\t</div>\n);"
+          ]
+        },
+        "components-navigation-actionlist--single": {
+          "id": "components-navigation-actionlist--single",
+          "name": "Single",
+          "snippet": "const Single = () => (\n\t<div style={{ display: 'inline-table' }}>\n\t\t<ActionList\n\t\t\tid=\"context\"\n\t\t\tactions={[actions[1]]}\n\t\t\tonSelect={() => console.log('onItemSelect')}\n\t\t\tonToggleDock={() => console.log('onToggleDock')}\n\t\t\ttooltipPlacement=\"top\"\n\t\t/>\n\t</div>\n);",
+          "template": [
+            "const Single = () => (\n\t<div style={{ display: 'inline-table' }}>\n\t\t<ActionList\n\t\t\tid=\"context\"\n\t\t\tactions={[actions[1]]}\n\t\t\tonSelect={() => console.log('onItemSelect')}\n\t\t\tonToggleDock={() => console.log('onToggleDock')}\n\t\t\ttooltipPlacement=\"top\"\n\t\t/>\n\t</div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

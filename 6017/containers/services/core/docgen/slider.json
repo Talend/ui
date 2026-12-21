@@ -1,0 +1,19 @@
+{
+  "components": {
+    "slider": {
+      "id": "slider",
+      "name": "Slider",
+      "path": "./src/Slider/Slider.stories.jsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Slider",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/containers/src/Slider/index.js",
+        "description": "",
+        "jsDocTags": {},
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

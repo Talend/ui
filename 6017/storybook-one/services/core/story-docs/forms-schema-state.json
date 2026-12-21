@@ -1,0 +1,448 @@
+{
+  "components": {
+    "forms-schema-state": {
+      "id": "forms-schema-state",
+      "name": "Template",
+      "path": "../forms/stories/SchemaState.stories.tsx",
+      "import": "import { UIForm } from '@talend/react-forms';\nimport { action } from 'storybook/actions';\nimport { updatingSchema } from './UIFormStoriesSchemas/updating.schema';\nimport { displayModeSchema } from './UIFormStoriesSchemas/displayMode.schema';\nimport { errorsSchema } from './UIFormStoriesSchemas/errors.schema';\nimport { hoverSubmitSchema } from './UIFormStoriesSchemas/hoverSubmit.schema';\nimport { customActionsSchema } from './UIFormStoriesSchemas/customActions.schema';\nimport { CustomArrayTemplate } from './CustomArrayTemplate.component';\nimport { customTemplateSchema } from './UIFormStoriesSchemas/customTemplate.schema';\nimport { customWidgetSchema } from './UIFormStoriesSchemas/customWidget.schema';",
+      "stories": {
+        "forms-schema-state--updating": {
+          "id": "forms-schema-state--updating",
+          "name": "Updating",
+          "snippet": "const Updating = () => <Template onChange={action('Change')} onSubmit={action('onSubmit')} onReset={action('onReset')} onTrigger={action('onTrigger')} introduction={<div>\n\t<h2>Updating status</h2>\n\t<p>\n\t\tForm can disable and add an animation feedback on the widgets. To do so, you need to pass\n\t\ta UIForm \"updating\" prop which is an array of the schema keys where to apply\n\t</p>\n</div>} data={updatingSchema} updating={updatingSchema.uiSchema.map(w => w.key)} />;",
+          "template": [
+            "const Updating = () => <Template",
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": " onChange={action('Change')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSubmit",
+              "text": " onSubmit={action('onSubmit')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onReset",
+              "text": " onReset={action('onReset')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onTrigger",
+              "text": " onTrigger={action('onTrigger')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "introduction",
+              "text": " introduction={<div>\n\t<h2>Updating status</h2>\n\t<p>\n\t\tForm can disable and add an animation feedback on the widgets. To do so, you need to pass\n\t\ta UIForm \"updating\" prop which is an array of the schema keys where to apply\n\t</p>\n</div>}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={updatingSchema}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "updating",
+              "text": " updating={updatingSchema.uiSchema.map(w => w.key)}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChange",
+                "onSubmit",
+                "onReset",
+                "onTrigger",
+                "introduction",
+                "data",
+                "updating"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        },
+        "forms-schema-state--display-mode": {
+          "id": "forms-schema-state--display-mode",
+          "name": "Display Mode",
+          "snippet": "const DisplayMode = () => <Template onChange={action('Change')} onSubmit={action('onSubmit')} onReset={action('onReset')} onTrigger={action('onTrigger')} data={displayModeSchema} displayMode=\"text\" introduction={<p style={{ marginBottom: '1.25rem' }}>Form can be used to display data in read only</p>} />;",
+          "template": [
+            "const DisplayMode = () => <Template",
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": " onChange={action('Change')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSubmit",
+              "text": " onSubmit={action('onSubmit')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onReset",
+              "text": " onReset={action('onReset')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onTrigger",
+              "text": " onTrigger={action('onTrigger')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={displayModeSchema}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "displayMode",
+              "text": " displayMode=\"text\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "introduction",
+              "text": " introduction={<p style={{ marginBottom: '1.25rem' }}>Form can be used to display data in read only</p>}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChange",
+                "onSubmit",
+                "onReset",
+                "onTrigger",
+                "data",
+                "displayMode",
+                "introduction"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        },
+        "forms-schema-state--errors": {
+          "id": "forms-schema-state--errors",
+          "name": "Errors",
+          "snippet": "const Errors = () => <Template onChange={action('Change')} onSubmit={action('onSubmit')} onReset={action('onReset')} onTrigger={action('onTrigger')} data={errorsSchema} errors={errorsSchema.uiSchema.reduce(\n\t(acc, current) => ({\n\t\t...acc,\n\t\t[current.key.split('.').join(',')]: 'There is an error',\n\t}),\n\t{\n\t\ttabConfiguration: 'There is an error',\n\t},\n)} />;",
+          "template": [
+            "const Errors = () => <Template",
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": " onChange={action('Change')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSubmit",
+              "text": " onSubmit={action('onSubmit')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onReset",
+              "text": " onReset={action('onReset')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onTrigger",
+              "text": " onTrigger={action('onTrigger')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={errorsSchema}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "errors",
+              "text": " errors={errorsSchema.uiSchema.reduce(\n\t(acc, current) => ({\n\t\t...acc,\n\t\t[current.key.split('.').join(',')]: 'There is an error',\n\t}),\n\t{\n\t\ttabConfiguration: 'There is an error',\n\t},\n)}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChange",
+                "onSubmit",
+                "onReset",
+                "onTrigger",
+                "data",
+                "errors"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        },
+        "forms-schema-state--hover-submit": {
+          "id": "forms-schema-state--hover-submit",
+          "name": "Hover Submit",
+          "snippet": "const HoverSubmit = () => <Template onChange={action('Change')} onSubmit={action('onSubmit')} onReset={action('onReset')} onTrigger={action('onTrigger')} data={hoverSubmitSchema} introduction={<>\n\t<h2>Hover submit handler</h2>\n\t<p style={{ marginBottom: '1.25rem' }}>\n\t\tSubmit can detect if mouse enters or leaves by using <code>onSubmitEnter</code> and{' '}\n\t\t<code>onSubmitLeave</code>\n\t</p>\n</>} onSubmitEnter={(...args: any) => {\n\taction('onSubmitEnter')(...args);\n}} onSubmitLeave={(...args: any) => {\n\taction('onSubmitLeave')(...args);\n}} />;",
+          "template": [
+            "const HoverSubmit = () => <Template",
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": " onChange={action('Change')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSubmit",
+              "text": " onSubmit={action('onSubmit')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onReset",
+              "text": " onReset={action('onReset')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onTrigger",
+              "text": " onTrigger={action('onTrigger')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={hoverSubmitSchema}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "introduction",
+              "text": " introduction={<>\n\t<h2>Hover submit handler</h2>\n\t<p style={{ marginBottom: '1.25rem' }}>\n\t\tSubmit can detect if mouse enters or leaves by using <code>onSubmitEnter</code> and{' '}\n\t\t<code>onSubmitLeave</code>\n\t</p>\n</>}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSubmitEnter",
+              "text": " onSubmitEnter={(...args: any) => {\n\taction('onSubmitEnter')(...args);\n}}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSubmitLeave",
+              "text": " onSubmitLeave={(...args: any) => {\n\taction('onSubmitLeave')(...args);\n}}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChange",
+                "onSubmit",
+                "onReset",
+                "onTrigger",
+                "data",
+                "introduction",
+                "onSubmitEnter",
+                "onSubmitLeave"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        },
+        "forms-schema-state--custom-actions": {
+          "id": "forms-schema-state--custom-actions",
+          "name": "Custom Actions",
+          "snippet": "const CustomActions = () => <Template onChange={action('Change')} onSubmit={action('onSubmit')} onReset={action('onReset')} onTrigger={action('onTrigger')} data={customActionsSchema} actions={[\n\t{\n\t\ttitle: 'Reset',\n\t\ttype: 'reset',\n\t\twidget: 'button',\n\t},\n\t{\n\t\tdisabled: true,\n\t\ttitle: 'Disabled',\n\t\ttype: 'button',\n\t\twidget: 'button',\n\t},\n\t{\n\t\tinProgress: true,\n\t\ttitle: 'In progress',\n\t\ttype: 'button',\n\t\twidget: 'button',\n\t},\n\t{\n\t\ttitle: 'Trigger',\n\t\ttriggers: ['test'],\n\t\ttype: 'button',\n\t\twidget: 'button',\n\t},\n\t{\n\t\tbsStyle: 'primary',\n\t\t'data-feature': 'form.feature',\n\t\ttitle: 'Submit',\n\t\ttype: 'submit',\n\t\twidget: 'button',\n\t},\n]} />;",
+          "template": [
+            "const CustomActions = () => <Template",
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": " onChange={action('Change')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSubmit",
+              "text": " onSubmit={action('onSubmit')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onReset",
+              "text": " onReset={action('onReset')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onTrigger",
+              "text": " onTrigger={action('onTrigger')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={customActionsSchema}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "actions",
+              "text": " actions={[\n\t{\n\t\ttitle: 'Reset',\n\t\ttype: 'reset',\n\t\twidget: 'button',\n\t},\n\t{\n\t\tdisabled: true,\n\t\ttitle: 'Disabled',\n\t\ttype: 'button',\n\t\twidget: 'button',\n\t},\n\t{\n\t\tinProgress: true,\n\t\ttitle: 'In progress',\n\t\ttype: 'button',\n\t\twidget: 'button',\n\t},\n\t{\n\t\ttitle: 'Trigger',\n\t\ttriggers: ['test'],\n\t\ttype: 'button',\n\t\twidget: 'button',\n\t},\n\t{\n\t\tbsStyle: 'primary',\n\t\t'data-feature': 'form.feature',\n\t\ttitle: 'Submit',\n\t\ttype: 'submit',\n\t\twidget: 'button',\n\t},\n]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChange",
+                "onSubmit",
+                "onReset",
+                "onTrigger",
+                "data",
+                "actions"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        },
+        "forms-schema-state--custom-template": {
+          "id": "forms-schema-state--custom-template",
+          "name": "Custom Template",
+          "snippet": "const CustomTemplate = () => <Template onChange={action('Change')} onSubmit={action('onSubmit')} onReset={action('onReset')} onTrigger={action('onTrigger')} templates={{ array: CustomArrayTemplate }} data={customTemplateSchema} />;",
+          "template": [
+            "const CustomTemplate = () => <Template",
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": " onChange={action('Change')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSubmit",
+              "text": " onSubmit={action('onSubmit')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onReset",
+              "text": " onReset={action('onReset')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onTrigger",
+              "text": " onTrigger={action('onTrigger')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "templates",
+              "text": " templates={{ array: CustomArrayTemplate }}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={customTemplateSchema}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChange",
+                "onSubmit",
+                "onReset",
+                "onTrigger",
+                "templates",
+                "data"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        },
+        "forms-schema-state--custom-widget": {
+          "id": "forms-schema-state--custom-widget",
+          "name": "Custom Widget",
+          "snippet": "const CustomWidget = () => <Template onChange={action('Change')} onSubmit={action('onSubmit')} onReset={action('onReset')} onTrigger={action('onTrigger')} widgets={{ custom: CustomWidgetComponent }} data={customWidgetSchema} />;",
+          "template": [
+            "const CustomWidget = () => <Template",
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": " onChange={action('Change')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSubmit",
+              "text": " onSubmit={action('onSubmit')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onReset",
+              "text": " onReset={action('onReset')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onTrigger",
+              "text": " onTrigger={action('onTrigger')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "widgets",
+              "text": " widgets={{ custom: CustomWidgetComponent }}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={customWidgetSchema}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChange",
+                "onSubmit",
+                "onReset",
+                "onTrigger",
+                "widgets",
+                "data"
+              ],
+              "text": ""
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `CustomWidgetComponent` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,83 @@
+{
+  "components": {
+    "feedback-loading": {
+      "id": "feedback-loading",
+      "name": "Loading",
+      "path": "../design-system/src/stories/feedback/Loading.stories.tsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Loading",
+        "exportName": "Loading",
+        "filePath": "/home/runner/work/ui/ui/packages/design-system/src/index.ts",
+        "description": "",
+        "jsDocTags": {},
+        "props": {
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"L\" | \"M\" | \"S\" | \"XS\" | \"XL\" | \"XXL\"",
+              "value": [
+                {
+                  "value": "\"L\""
+                },
+                {
+                  "value": "\"M\""
+                },
+                {
+                  "value": "\"S\""
+                },
+                {
+                  "value": "\"XS\""
+                },
+                {
+                  "value": "\"XL\""
+                },
+                {
+                  "value": "\"XXL\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LoadingProps",
+              "fileName": "../design-system/src/components/Loading/Loading.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Loading/Loading.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"L\" | \"M\" | \"S\" | \"XS\" | \"XL\" | \"XXL\"",
+            "name": "enum",
+            "value": [
+              "L",
+              "M",
+              "S",
+              "XS",
+              "XL",
+              "XXL"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"L\" | \"M\" | \"S\" | \"XS\" | \"XL\" | \"XXL\""
+            }
+          }
+        }
+      }
+    }
+  }
+}
