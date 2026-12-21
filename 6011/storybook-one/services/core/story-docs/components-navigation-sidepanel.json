@@ -1,0 +1,101 @@
+{
+  "components": {
+    "components-navigation-sidepanel": {
+      "id": "components-navigation-sidepanel",
+      "name": "SidePanel",
+      "path": "../components/src/SidePanel/SidePanel.stories.jsx",
+      "import": "import { Layout, SidePanel } from '@talend/react-components';",
+      "stories": {
+        "components-navigation-sidepanel--uncontrolled": {
+          "id": "components-navigation-sidepanel--uncontrolled",
+          "name": "Uncontrolled",
+          "snippet": "const Uncontrolled = () => (\n\t<SidePanel\n\t\tid=\"context\"\n\t\tactions={actions}\n\t\tonSelect={action('onItemSelect')}\n\t\ttooltipPlacement=\"top\"\n\t/>\n);",
+          "template": [
+            "const Uncontrolled = () => (\n\t<SidePanel\n\t\tid=\"context\"\n\t\tactions={actions}\n\t\tonSelect={action('onItemSelect')}\n\t\ttooltipPlacement=\"top\"\n\t/>\n);"
+          ]
+        },
+        "components-navigation-sidepanel--controlled": {
+          "id": "components-navigation-sidepanel--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = () => (\n\t<SidePanel\n\t\tid=\"context\"\n\t\tactions={actions}\n\t\tonSelect={action('onItemSelect')}\n\t\tonToggleDock={action('onToggleDock')}\n\t\ttooltipPlacement=\"top\"\n\t/>\n);",
+          "template": [
+            "const Controlled = () => (\n\t<SidePanel\n\t\tid=\"context\"\n\t\tactions={actions}\n\t\tonSelect={action('onItemSelect')}\n\t\tonToggleDock={action('onToggleDock')}\n\t\ttooltipPlacement=\"top\"\n\t/>\n);"
+          ]
+        },
+        "components-navigation-sidepanel--with-background-icon": {
+          "id": "components-navigation-sidepanel--with-background-icon",
+          "name": "With Background Icon",
+          "snippet": "const WithBackgroundIcon = (_, context) => (\n\t<Layout\n\t\tmode=\"TwoColumns\"\n\t\ttheme={context.globals.theme}\n\t\tone={\n\t\t\t<SidePanel\n\t\t\t\tid=\"context\"\n\t\t\t\tactions={actions}\n\t\t\t\tonSelect={action('onItemSelect')}\n\t\t\t\tonToggleDock={action('onToggleDock')}\n\t\t\t\ttooltipPlacement=\"top\"\n\t\t\t\tbackgroundIcon={tmcIcon}\n\t\t\t/>\n\t\t}\n\t>\n\t\t<article style={{ padding: 10 }}>\n\t\t\tThe props <strong>backgroundIcon</strong> let you support product icons. It is used as{' '}\n\t\t\t<pre>mask-image: url(backgroundIcon)</pre> so you have to provide URL. For this example we\n\t\t\thave imported the SVG directly:\n\t\t\t<pre>import tmcIcon from '@talend/icons/src/svg/products/tmc-negative.svg';</pre>\n\t\t</article>\n\t</Layout>\n);",
+          "template": [
+            "const WithBackgroundIcon = (_, context) => (\n\t<Layout\n\t\tmode=\"TwoColumns\"\n\t\ttheme={context.globals.theme}\n\t\tone={\n\t\t\t<SidePanel\n\t\t\t\tid=\"context\"\n\t\t\t\tactions={actions}\n\t\t\t\tonSelect={action('onItemSelect')}\n\t\t\t\tonToggleDock={action('onToggleDock')}\n\t\t\t\ttooltipPlacement=\"top\"\n\t\t\t\tbackgroundIcon={tmcIcon}\n\t\t\t/>\n\t\t}\n\t>\n\t\t<article style={{ padding: 10 }}>\n\t\t\tThe props <strong>backgroundIcon</strong> let you support product icons. It is used as{' '}\n\t\t\t<pre>mask-image: url(backgroundIcon)</pre> so you have to provide URL. For this example we\n\t\t\thave imported the SVG directly:\n\t\t\t<pre>import tmcIcon from '@talend/icons/src/svg/products/tmc-negative.svg';</pre>\n\t\t</article>\n\t</Layout>\n);"
+          ]
+        },
+        "components-navigation-sidepanel--links": {
+          "id": "components-navigation-sidepanel--links",
+          "name": "Links",
+          "snippet": "const Links = () => <SidePanel id=\"context\" actions={actionsLinks} tooltipPlacement=\"top\" />;",
+          "template": [
+            "const Links = () => <SidePanel id=\"context\" actions={actionsLinks} tooltipPlacement=\"top\" />;"
+          ]
+        },
+        "components-navigation-sidepanel--docked": {
+          "id": "components-navigation-sidepanel--docked",
+          "name": "Docked",
+          "snippet": "const Docked = () => <SidePanel actions={actions} docked tooltipPlacement=\"top\" />;",
+          "template": [
+            "const Docked = () => <SidePanel actions={actions} docked tooltipPlacement=\"top\" />;"
+          ]
+        },
+        "components-navigation-sidepanel--minimised": {
+          "id": "components-navigation-sidepanel--minimised",
+          "name": "Minimised",
+          "snippet": "const Minimised = () => (\n\t<SidePanel\n\t\tactions={actions}\n\t\tonToggleDock={action('Toggle dock clicked')}\n\t\tminimised\n\t\ttooltipPlacement=\"top\"\n\t/>\n);",
+          "template": [
+            "const Minimised = () => (\n\t<SidePanel\n\t\tactions={actions}\n\t\tonToggleDock={action('Toggle dock clicked')}\n\t\tminimised\n\t\ttooltipPlacement=\"top\"\n\t/>\n);"
+          ]
+        },
+        "components-navigation-sidepanel--with-a-large-amount-of-items": {
+          "id": "components-navigation-sidepanel--with-a-large-amount-of-items",
+          "name": "With A Large Amount Of Items",
+          "snippet": "const WithALargeAmountOfItems = () => (\n\t<SidePanel\n\t\tactions={[...items, ...other, ...other, ...other, ...other]}\n\t\tonSelect={action('onItemSelect')}\n\t\tselected={items[1]}\n\t\ttooltipPlacement=\"top\"\n\t/>\n);",
+          "template": [
+            "const WithALargeAmountOfItems = () => (\n\t<SidePanel\n\t\tactions={[...items, ...other, ...other, ...other, ...other]}\n\t\tonSelect={action('onItemSelect')}\n\t\tselected={items[1]}\n\t\ttooltipPlacement=\"top\"\n\t/>\n);"
+          ]
+        },
+        "components-navigation-sidepanel--reverse": {
+          "id": "components-navigation-sidepanel--reverse",
+          "name": "Reverse",
+          "snippet": "const Reverse = () => (\n\t<SidePanel\n\t\tactions={items}\n\t\tonSelect={action('onItemSelect')}\n\t\tselected={items[1]}\n\t\treverse\n\t\ttooltipPlacement=\"top\"\n\t/>\n);",
+          "template": [
+            "const Reverse = () => (\n\t<SidePanel\n\t\tactions={items}\n\t\tonSelect={action('onItemSelect')}\n\t\tselected={items[1]}\n\t\treverse\n\t\ttooltipPlacement=\"top\"\n\t/>\n);"
+          ]
+        },
+        "components-navigation-sidepanel--reverse-large-docked": {
+          "id": "components-navigation-sidepanel--reverse-large-docked",
+          "name": "Reverse Large Docked",
+          "snippet": "const ReverseLargeDocked = () => (\n\t<SidePanel\n\t\tactions={items}\n\t\tonSelect={action('onItemSelect')}\n\t\tselected={items[1]}\n\t\treverse\n\t\tlarge\n\t\tminimised\n\t\tdockable={false}\n\t\ttooltipPlacement=\"top\"\n\t/>\n);",
+          "template": [
+            "const ReverseLargeDocked = () => (\n\t<SidePanel\n\t\tactions={items}\n\t\tonSelect={action('onItemSelect')}\n\t\tselected={items[1]}\n\t\treverse\n\t\tlarge\n\t\tminimised\n\t\tdockable={false}\n\t\ttooltipPlacement=\"top\"\n\t/>\n);"
+          ]
+        },
+        "components-navigation-sidepanel--with-layout": {
+          "id": "components-navigation-sidepanel--with-layout",
+          "name": "With Layout",
+          "snippet": "const _WithLayout = (_, context) => {\n\tclass WithLayout extends Component {\n\t\tconstructor() {\n\t\t\tsuper();\n\t\t\tthis.state = { docked: false };\n\t\t}\n\n\t\trender() {\n\t\t\tconst panel = (\n\t\t\t\t<SidePanel\n\t\t\t\t\tactions={[...items, ...other, ...other, ...other]}\n\t\t\t\t\tonSelect={action('onItemSelect')}\n\t\t\t\t\tdocked={this.state.docked}\n\t\t\t\t\ttooltipPlacement=\"top\"\n\t\t\t\t/>\n\t\t\t);\n\t\t\treturn (\n\t\t\t\t<Layout mode=\"TwoColumns\" one={panel} theme={context.globals.theme}>\n\t\t\t\t\t<ol>\n\t\t\t\t\t\t{new Array(100).fill('This is some random content').map((item, num) => (\n\t\t\t\t\t\t\t<li key={num}>{item}</li>\n\t\t\t\t\t\t))}\n\t\t\t\t\t</ol>\n\t\t\t\t</Layout>\n\t\t\t);\n\t\t}\n\t}\n\n\treturn <WithLayout />;\n};",
+          "template": [
+            "const _WithLayout = (_, context) => {\n\tclass WithLayout extends Component {\n\t\tconstructor() {\n\t\t\tsuper();\n\t\t\tthis.state = { docked: false };\n\t\t}\n\n\t\trender() {\n\t\t\tconst panel = (\n\t\t\t\t<SidePanel\n\t\t\t\t\tactions={[...items, ...other, ...other, ...other]}\n\t\t\t\t\tonSelect={action('onItemSelect')}\n\t\t\t\t\tdocked={this.state.docked}\n\t\t\t\t\ttooltipPlacement=\"top\"\n\t\t\t\t/>\n\t\t\t);\n\t\t\treturn (\n\t\t\t\t<Layout mode=\"TwoColumns\" one={panel} theme={context.globals.theme}>\n\t\t\t\t\t<ol>\n\t\t\t\t\t\t{new Array(100).fill('This is some random content').map((item, num) => (\n\t\t\t\t\t\t\t<li key={num}>{item}</li>\n\t\t\t\t\t\t))}\n\t\t\t\t\t</ol>\n\t\t\t\t</Layout>\n\t\t\t);\n\t\t}\n\t}\n\n\treturn <WithLayout />;\n};"
+          ]
+        },
+        "components-navigation-sidepanel--reverse-with-layout": {
+          "id": "components-navigation-sidepanel--reverse-with-layout",
+          "name": "Reverse With Layout",
+          "snippet": "const ReverseWithLayout = (_, context) => {\n\tconst panelItems = items.concat([\n\t\t{\n\t\t\tkey: 'longname',\n\t\t\tlabel: 'Some super super super long name',\n\t\t\ticon: 'talend-world',\n\t\t},\n\t]);\n\tconst panel = (\n\t\t<SidePanel\n\t\t\tactions={panelItems}\n\t\t\tonSelect={action('onItemSelect')}\n\t\t\treverse\n\t\t\ttooltipPlacement=\"top\"\n\t\t/>\n\t);\n\treturn (\n\t\t<Layout mode=\"TwoColumns\" one={panel} theme={context.globals.theme}>\n\t\t\t<ol>\n\t\t\t\t{new Array(100).fill('This is some random content').map((item, num) => (\n\t\t\t\t\t<li key={num}>{item}</li>\n\t\t\t\t))}\n\t\t\t</ol>\n\t\t</Layout>\n\t);\n};",
+          "template": [
+            "const ReverseWithLayout = (_, context) => {\n\tconst panelItems = items.concat([\n\t\t{\n\t\t\tkey: 'longname',\n\t\t\tlabel: 'Some super super super long name',\n\t\t\ticon: 'talend-world',\n\t\t},\n\t]);\n\tconst panel = (\n\t\t<SidePanel\n\t\t\tactions={panelItems}\n\t\t\tonSelect={action('onItemSelect')}\n\t\t\treverse\n\t\t\ttooltipPlacement=\"top\"\n\t\t/>\n\t);\n\treturn (\n\t\t<Layout mode=\"TwoColumns\" one={panel} theme={context.globals.theme}>\n\t\t\t<ol>\n\t\t\t\t{new Array(100).fill('This is some random content').map((item, num) => (\n\t\t\t\t\t<li key={num}>{item}</li>\n\t\t\t\t))}\n\t\t\t</ol>\n\t\t</Layout>\n\t);\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

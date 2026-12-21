@@ -1,0 +1,21 @@
+{
+  "components": {
+    "components-design-principles-loading-feedback-skeleton": {
+      "id": "components-design-principles-loading-feedback-skeleton",
+      "name": "Skeleton",
+      "path": "../components/src/Skeleton/Skeleton.stories.jsx",
+      "import": "import { Skeleton } from '@talend/react-components';",
+      "stories": {
+        "components-design-principles-loading-feedback-skeleton--default": {
+          "id": "components-design-principles-loading-feedback-skeleton--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n\t<div>\n\t\t<h4>Circles :</h4>\n\t\t<div>small</div>\n\t\t<Skeleton type={Skeleton.TYPES.circle} size={Skeleton.SIZES.small} />\n\t\t<div>medium</div>\n\t\t<Skeleton type={Skeleton.TYPES.circle} size={Skeleton.SIZES.medium} />\n\t\t<div>large</div>\n\t\t<Skeleton type={Skeleton.TYPES.circle} size={Skeleton.SIZES.large} />\n\t\t<div>custom size override class definition </div>\n\t\t<Skeleton type={Skeleton.TYPES.circle} size={Skeleton.SIZES.small} width={50} height={50} />\n\n\t\t<h4>Texts :</h4>\n\t\t<div>small:</div>\n\t\t<Skeleton type={Skeleton.TYPES.text} size={Skeleton.SIZES.small} />\n\t\t<div>medium:</div>\n\t\t<Skeleton type={Skeleton.TYPES.text} size={Skeleton.SIZES.medium} />\n\t\t<div>large:</div>\n\t\t<Skeleton type={Skeleton.TYPES.text} size={Skeleton.SIZES.large} />\n\t\t<div>extra-large:</div>\n\t\t<Skeleton type={Skeleton.TYPES.text} size={Skeleton.SIZES.xlarge} />\n\t\t<div>custom width:</div>\n\t\t<Skeleton type={Skeleton.TYPES.text} size={Skeleton.SIZES.small} width={400} />\n\n\t\t<h4>Button: </h4>\n\t\t<Skeleton type={Skeleton.TYPES.button} />\n\n\t\t<h4>Icons :</h4>\n\t\t<Skeleton type={Skeleton.TYPES.icon} name=\"talend-locked\" />\n\t\t<h4>Icons with custom css:</h4>\n\t\t<Skeleton\n\t\t\ttype={Skeleton.TYPES.icon}\n\t\t\tname=\"talend-table\"\n\t\t\tstyle={{ width: '6rem', height: '6rem' }}\n\t\t/>\n\t</div>\n);",
+          "template": [
+            "const Default = () => (\n\t<div>\n\t\t<h4>Circles :</h4>\n\t\t<div>small</div>\n\t\t<Skeleton type={Skeleton.TYPES.circle} size={Skeleton.SIZES.small} />\n\t\t<div>medium</div>\n\t\t<Skeleton type={Skeleton.TYPES.circle} size={Skeleton.SIZES.medium} />\n\t\t<div>large</div>\n\t\t<Skeleton type={Skeleton.TYPES.circle} size={Skeleton.SIZES.large} />\n\t\t<div>custom size override class definition </div>\n\t\t<Skeleton type={Skeleton.TYPES.circle} size={Skeleton.SIZES.small} width={50} height={50} />\n\n\t\t<h4>Texts :</h4>\n\t\t<div>small:</div>\n\t\t<Skeleton type={Skeleton.TYPES.text} size={Skeleton.SIZES.small} />\n\t\t<div>medium:</div>\n\t\t<Skeleton type={Skeleton.TYPES.text} size={Skeleton.SIZES.medium} />\n\t\t<div>large:</div>\n\t\t<Skeleton type={Skeleton.TYPES.text} size={Skeleton.SIZES.large} />\n\t\t<div>extra-large:</div>\n\t\t<Skeleton type={Skeleton.TYPES.text} size={Skeleton.SIZES.xlarge} />\n\t\t<div>custom width:</div>\n\t\t<Skeleton type={Skeleton.TYPES.text} size={Skeleton.SIZES.small} width={400} />\n\n\t\t<h4>Button: </h4>\n\t\t<Skeleton type={Skeleton.TYPES.button} />\n\n\t\t<h4>Icons :</h4>\n\t\t<Skeleton type={Skeleton.TYPES.icon} name=\"talend-locked\" />\n\t\t<h4>Icons with custom css:</h4>\n\t\t<Skeleton\n\t\t\ttype={Skeleton.TYPES.icon}\n\t\t\tname=\"talend-table\"\n\t\t\tstyle={{ width: '6rem', height: '6rem' }}\n\t\t/>\n\t</div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

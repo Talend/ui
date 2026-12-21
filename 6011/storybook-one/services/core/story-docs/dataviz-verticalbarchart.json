@@ -1,0 +1,152 @@
+{
+  "components": {
+    "dataviz-verticalbarchart": {
+      "id": "dataviz-verticalbarchart",
+      "name": "VerticalBarChart",
+      "path": "../dataviz/src/components/BarChart/VerticalBarChart/VerticalBarChart.stories.tsx",
+      "import": "import { KeyValueTooltip, VerticalBarChart } from '@talend/react-dataviz';\nimport { action } from 'storybook/actions';\nimport { getVerticalBarChartTooltip } from '../barChart.tooltip';",
+      "stories": {
+        "dataviz-verticalbarchart--number-bar-chart": {
+          "id": "dataviz-verticalbarchart--number-bar-chart",
+          "name": "Number Bar Chart",
+          "snippet": "const NumberBarChart = () => <VerticalBarChart onBarClick={action('onClick')} dataFeature=\"my.data.feature\" data={[\n\t{\n\t\tkey: { min: 2000, max: 2100 },\n\t\tlabel: '[2000, 2100[',\n\t\tvalue: 200,\n\t\tfilteredValue: 100,\n\t},\n\t{\n\t\tkey: { min: 2100, max: 2200 },\n\t\tlabel: '[2100, 2200[',\n\t\tvalue: 400,\n\t\tfilteredValue: 100,\n\t},\n\t{\n\t\tkey: { min: 2200, max: 2300 },\n\t\tlabel: '[2200, 2300[',\n\t\tvalue: 400,\n\t\tfilteredValue: 100,\n\t},\n\t{\n\t\tkey: { min: 2300, max: 2400 },\n\t\tlabel: '[2300, 2400[',\n\t\tvalue: 400,\n\t},\n\t{\n\t\tkey: { min: 2400, max: 2500 },\n\t\tlabel: '[2400, 2500[',\n\t\tvalue: 400,\n\t\tfilteredValue: 100,\n\t},\n\t{\n\t\tkey: { min: 2500, max: 2600 },\n\t\tlabel: '[2500, 2600[',\n\t\tvalue: 400,\n\t\tfilteredValue: 400,\n\t},\n]} getTooltipContent={entry => <KeyValueTooltip entries={getVerticalBarChartTooltip(entry)} />} />;",
+          "template": [
+            "const NumberBarChart = () => <VerticalBarChart",
+            {
+              "kind": "attr",
+              "arg": "onBarClick",
+              "text": " onBarClick={action('onClick')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "dataFeature",
+              "text": " dataFeature=\"my.data.feature\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={[\n\t{\n\t\tkey: { min: 2000, max: 2100 },\n\t\tlabel: '[2000, 2100[',\n\t\tvalue: 200,\n\t\tfilteredValue: 100,\n\t},\n\t{\n\t\tkey: { min: 2100, max: 2200 },\n\t\tlabel: '[2100, 2200[',\n\t\tvalue: 400,\n\t\tfilteredValue: 100,\n\t},\n\t{\n\t\tkey: { min: 2200, max: 2300 },\n\t\tlabel: '[2200, 2300[',\n\t\tvalue: 400,\n\t\tfilteredValue: 100,\n\t},\n\t{\n\t\tkey: { min: 2300, max: 2400 },\n\t\tlabel: '[2300, 2400[',\n\t\tvalue: 400,\n\t},\n\t{\n\t\tkey: { min: 2400, max: 2500 },\n\t\tlabel: '[2400, 2500[',\n\t\tvalue: 400,\n\t\tfilteredValue: 100,\n\t},\n\t{\n\t\tkey: { min: 2500, max: 2600 },\n\t\tlabel: '[2500, 2600[',\n\t\tvalue: 400,\n\t\tfilteredValue: 400,\n\t},\n]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "getTooltipContent",
+              "text": " getTooltipContent={entry => <KeyValueTooltip entries={getVerticalBarChartTooltip(entry)} />}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onBarClick",
+                "dataFeature",
+                "data",
+                "getTooltipContent"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        },
+        "dataviz-verticalbarchart--date-bar-chart": {
+          "id": "dataviz-verticalbarchart--date-bar-chart",
+          "name": "Date Bar Chart",
+          "snippet": "const DateBarChart = () => <VerticalBarChart onBarClick={action('onClick')} dataFeature=\"my.data.feature\" data={[\n\t{\n\t\tkey: {\n\t\t\tmin: 946681200000,\n\t\t\tmax: 1262300400000,\n\t\t},\n\t\tlabel: '[2000, 2010[',\n\t\tvalue: 249,\n\t\tfilteredValue: 40,\n\t},\n\t{\n\t\tkey: {\n\t\t\tmin: 1577833200000,\n\t\t\tmax: 1262300400000,\n\t\t},\n\t\tlabel: '[2010, 2020[',\n\t\tvalue: 152,\n\t\tfilteredValue: 75,\n\t},\n\t{\n\t\tkey: { min: 1893452400000, max: 1577833200000 },\n\t\tlabel: '[2020, 2030[',\n\t\tvalue: 20,\n\t\tfilteredValue: 20,\n\t},\n]} showXAxis getTooltipContent={entry => <KeyValueTooltip entries={getVerticalBarChartTooltip(entry)} />} />;",
+          "template": [
+            "const DateBarChart = () => <VerticalBarChart",
+            {
+              "kind": "attr",
+              "arg": "onBarClick",
+              "text": " onBarClick={action('onClick')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "dataFeature",
+              "text": " dataFeature=\"my.data.feature\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={[\n\t{\n\t\tkey: {\n\t\t\tmin: 946681200000,\n\t\t\tmax: 1262300400000,\n\t\t},\n\t\tlabel: '[2000, 2010[',\n\t\tvalue: 249,\n\t\tfilteredValue: 40,\n\t},\n\t{\n\t\tkey: {\n\t\t\tmin: 1577833200000,\n\t\t\tmax: 1262300400000,\n\t\t},\n\t\tlabel: '[2010, 2020[',\n\t\tvalue: 152,\n\t\tfilteredValue: 75,\n\t},\n\t{\n\t\tkey: { min: 1893452400000, max: 1577833200000 },\n\t\tlabel: '[2020, 2030[',\n\t\tvalue: 20,\n\t\tfilteredValue: 20,\n\t},\n]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showXAxis",
+              "text": " showXAxis",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "getTooltipContent",
+              "text": " getTooltipContent={entry => <KeyValueTooltip entries={getVerticalBarChartTooltip(entry)} />}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onBarClick",
+                "dataFeature",
+                "data",
+                "showXAxis",
+                "getTooltipContent"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        },
+        "dataviz-verticalbarchart--min-bar-size": {
+          "id": "dataviz-verticalbarchart--min-bar-size",
+          "name": "Min Bar Size",
+          "snippet": "const MinBarSize = () => <VerticalBarChart onBarClick={action('onClick')} dataFeature=\"my.data.feature\" data={[\n\t{\n\t\tkey: {\n\t\t\tmin: 10,\n\t\t\tmax: 20,\n\t\t},\n\t\tlabel: '',\n\t\tvalue: 1,\n\t},\n\t{\n\t\tkey: {\n\t\t\tmin: 20,\n\t\t\tmax: 30,\n\t\t},\n\t\tlabel: '',\n\t\tvalue: 9999,\n\t},\n]} getTooltipContent={() => <div />} />;",
+          "template": [
+            "const MinBarSize = () => <VerticalBarChart",
+            {
+              "kind": "attr",
+              "arg": "onBarClick",
+              "text": " onBarClick={action('onClick')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "dataFeature",
+              "text": " dataFeature=\"my.data.feature\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={[\n\t{\n\t\tkey: {\n\t\t\tmin: 10,\n\t\t\tmax: 20,\n\t\t},\n\t\tlabel: '',\n\t\tvalue: 1,\n\t},\n\t{\n\t\tkey: {\n\t\t\tmin: 20,\n\t\t\tmax: 30,\n\t\t},\n\t\tlabel: '',\n\t\tvalue: 9999,\n\t},\n]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "getTooltipContent",
+              "text": " getTooltipContent={() => <div />}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onBarClick",
+                "dataFeature",
+                "data",
+                "getTooltipContent"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
