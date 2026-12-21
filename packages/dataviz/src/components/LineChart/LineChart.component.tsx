@@ -4,6 +4,7 @@ import {
 	Line,
 	CartesianGrid,
 	ResponsiveContainer,
+	ResponsiveContainerProps,
 	Tooltip,
 	XAxis,
 	YAxis,
@@ -129,7 +130,11 @@ function LineChart({
 
 	return (
 		<>
-			<ResponsiveContainer width={width || '100%'} height={height || '100%'} debounce={1}>
+			<ResponsiveContainer
+				width={(width || '100%') as ResponsiveContainerProps['width']}
+				height={(height || '100%') as ResponsiveContainerProps['height']}
+				debounce={1}
+			>
 				<RLineChart data={data} margin={margin || {}} className={style.container}>
 					{!!showGridLines && (
 						<CartesianGrid
@@ -154,7 +159,7 @@ function LineChart({
 						yAxisId="left"
 						type={leftYAxisOptions?.type}
 						domain={leftYAxisOptions?.domain}
-						unit={leftYAxisOptions?.hideUnitInAxis ? '' : leftYAxisOptions?.unit}
+						unit={leftYAxisOptions?.hideUnitInAxis ? '' : leftYAxisOptions?.unit?.toString()}
 						interval={leftYAxisOptions?.manualTicks ? undefined : 'preserveEnd'}
 						dx={leftYAxisOptions?.horizontalOffset}
 						dy={leftYAxisOptions?.verticalOffset}
@@ -170,7 +175,7 @@ function LineChart({
 						orientation="right"
 						type={rightYAxisOptions?.type}
 						domain={rightYAxisOptions?.domain}
-						unit={rightYAxisOptions?.hideUnitInAxis ? '' : rightYAxisOptions?.unit}
+						unit={rightYAxisOptions?.hideUnitInAxis ? '' : rightYAxisOptions?.unit?.toString()}
 						interval={rightYAxisOptions?.manualTicks ? undefined : 'preserveEnd'}
 						dx={rightYAxisOptions?.horizontalOffset}
 						dy={rightYAxisOptions?.verticalOffset}
