@@ -1,1 +1,0 @@
-import{c7 as t,bX as x}from"./iframe-BwyNGn-o.js";var r,p;function s(){if(p)return r;p=1;var E=t(),a=/[\\^$.*+?()[\]{}|]/g,c=RegExp(a.source);function o(e){return e=E(e),e&&c.test(e)?e.replace(a,"\\$&"):e}return r=o,r}var u=s();const g=x(u);export{g as e};
