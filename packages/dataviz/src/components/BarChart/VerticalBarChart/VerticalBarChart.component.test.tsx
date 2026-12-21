@@ -46,7 +46,9 @@ describe('Vertical bar chart', () => {
 		);
 
 		expect(
-			document.querySelectorAll('.xAxis .recharts-cartesian-axis-tick tspan')[0],
+			document.querySelectorAll(
+				'.recharts-xAxis-tick-labels .recharts-cartesian-axis-tick-value tspan',
+			)[0],
 		).toHaveTextContent('[2000, 2010[');
 	});
 
@@ -68,6 +70,10 @@ describe('Vertical bar chart', () => {
 			/>,
 		);
 
-		expect(document.querySelectorAll('.xAxis .recharts-cartesian-axis-tick tspan')).toHaveLength(0);
+		expect(
+			document.querySelectorAll(
+				'.recharts-xAxis-tick-labels .recharts-cartesian-axis-tick-value tspan',
+			),
+		).toHaveLength(0);
 	});
 });
