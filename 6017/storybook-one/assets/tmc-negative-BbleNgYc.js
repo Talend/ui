@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-DJdMvP4l.js";var t;function n(){return(n=e((()=>{t=new URL(`tmc-negative-C_gjujRL.svg`,import.meta.url).href})))()}export{t as n,n as t};

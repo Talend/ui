@@ -1,2 +1,0 @@
-import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{t}from"./jsx-runtime-_chWXb8c.js";import{n,t as r}from"./FormatValue.component-D33VDE6L.js";var i,a,o,s;function c(){return(c=e((()=>{n(),i=t(),a={title:`Components/Formatter/FormatValue`,component:r,tags:[`autodocs`]},o={render:()=>i.jsx(r,{value:`   Show special     chars and newline
-      `})},s=[`Default`]})))()}c();export{o as Default,s as __namedExportsOrder,a as default};
