@@ -295,22 +295,18 @@ class Modal extends React.Component {
 				onMouseUp={this.handleMouseUp}
 				renderDialog={dialogProps => {
 					const { ref, ...dialogContainerProps } = dialogProps;
-					return (
-						<div
-							{...dialogContainerProps}
-							ref={node => {
-								// The overlay owns the wrapper; the Dialog surface is its child.
-								this.dialogRef.current = node ? node.firstElementChild : null;
-								if (typeof ref === 'function') {
-									ref(node);
-								} else if (ref) {
-									ref.current = node;
-								}
-							}}
-						>
-							{React.cloneElement(dialog, { role: 'document' })}
-						</div>
-					);
+					return React.cloneElement(dialog, {
+						...dialogContainerProps,
+						ref: node => {
+							const dialogNode = ReactDOM.findDOMNode(node);
+							this.dialogRef.current = dialogNode;
+							if (typeof ref === 'function') {
+								ref(dialogNode);
+							} else if (ref) {
+								ref.current = dialogNode;
+							}
+						},
+					});
 				}}
 			/>
 		);
