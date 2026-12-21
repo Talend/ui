@@ -1,1 +1,0 @@
-import{l as g}from"./locale-BitrrxxB.js";import{bM as l}from"./iframe-BRyx5ou1.js";import{b as r}from"./translate-5mR91hWw.js";let n,t;function i(){const a=r();if(n!==a){let e=a;e==="en"?e="enUS":e==="zh_cn"?e="zhCN":e==="zh_tw"&&(e="zhTW"),t=g[e||l.language],n=a}return t}export{i as g};
