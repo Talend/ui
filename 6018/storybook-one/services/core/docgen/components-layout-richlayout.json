@@ -1,0 +1,58 @@
+{
+  "components": {
+    "components-layout-richlayout": {
+      "id": "components-layout-richlayout",
+      "name": "RichLayout",
+      "path": "../components/src/Rich/Layout/RichLayout.stories.jsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "RichLayout",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/components/src/Rich/Layout/RichLayout.component.jsx",
+        "description": "",
+        "jsDocTags": {},
+        "props": {
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "LegacyRef<any> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {}
+    }
+  }
+}

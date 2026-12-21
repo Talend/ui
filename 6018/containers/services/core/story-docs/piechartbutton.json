@@ -1,0 +1,21 @@
+{
+  "components": {
+    "piechartbutton": {
+      "id": "piechartbutton",
+      "name": "PieChartButton",
+      "path": "./src/PieChartButton/PieChartButton.stories.jsx",
+      "import": "import { PieChartButton } from '@talend/react-containers';",
+      "stories": {
+        "piechartbutton--default": {
+          "id": "piechartbutton--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n\t<div>\n\t\t<p>Loading :</p>\n\t\t<PieChartButton id=\"pieChart1\" initialState={initialStateInProgress} payload={payload} />\n\t\t<p>With Data :</p>\n\t\t<PieChartButton id=\"pieChart2\" initialState={initialState1} payload={payload} />\n\t\t<p>With Other data :</p>\n\t\t<PieChartButton id=\"pieChart3\" initialState={initialState2} display=\"large\" payload={payload} />\n\t</div>\n);",
+          "template": [
+            "const Default = () => (\n\t<div>\n\t\t<p>Loading :</p>\n\t\t<PieChartButton id=\"pieChart1\" initialState={initialStateInProgress} payload={payload} />\n\t\t<p>With Data :</p>\n\t\t<PieChartButton id=\"pieChart2\" initialState={initialState1} payload={payload} />\n\t\t<p>With Other data :</p>\n\t\t<PieChartButton id=\"pieChart3\" initialState={initialState2} display=\"large\" payload={payload} />\n\t</div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

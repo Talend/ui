@@ -1,0 +1,457 @@
+{
+  "components": {
+    "forms-schema-fields": {
+      "id": "forms-schema-fields",
+      "name": "UIForm",
+      "path": "../forms/stories/SchemaFields.stories.tsx",
+      "import": "import { UIForm } from '@talend/react-forms';\nimport { fields } from './json';",
+      "stories": {
+        "forms-schema-fields--core-buttons": {
+          "id": "forms-schema-fields--core-buttons",
+          "name": "Core Buttons",
+          "snippet": "const CoreButtons = () => <UIForm data={fields.coreButtons} />;",
+          "template": [
+            "const CoreButtons = () => <UIForm",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={fields.coreButtons}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        },
+        "forms-schema-fields--core-checkbox": {
+          "id": "forms-schema-fields--core-checkbox",
+          "name": "Core Checkbox",
+          "snippet": "const CoreCheckbox = () => <UIForm data={fields.coreCheckbox} />;",
+          "template": [
+            "const CoreCheckbox = () => <UIForm",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={fields.coreCheckbox}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        },
+        "forms-schema-fields--core-code": {
+          "id": "forms-schema-fields--core-code",
+          "name": "Core Code",
+          "snippet": "const CoreCode = () => <UIForm data={fields.coreCode} />;",
+          "template": [
+            "const CoreCode = () => <UIForm",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={fields.coreCode}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        },
+        "forms-schema-fields--core-comparator-input": {
+          "id": "forms-schema-fields--core-comparator-input",
+          "name": "Core Comparator Input",
+          "snippet": "const CoreComparatorInput = () => <UIForm data={fields.coreComparatorInput} />;",
+          "template": [
+            "const CoreComparatorInput = () => <UIForm",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={fields.coreComparatorInput}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        },
+        "forms-schema-fields--core-datalist": {
+          "id": "forms-schema-fields--core-datalist",
+          "name": "Core Datalist",
+          "snippet": "const CoreDatalist = () => <UIForm data={fields.coreDatalist} />;",
+          "template": [
+            "const CoreDatalist = () => <UIForm",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={fields.coreDatalist}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        },
+        "forms-schema-fields--core-date": {
+          "id": "forms-schema-fields--core-date",
+          "name": "Core Date",
+          "snippet": "const CoreDate = () => <UIForm data={fields.coreDate} />;",
+          "template": [
+            "const CoreDate = () => <UIForm",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={fields.coreDate}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        },
+        "forms-schema-fields--core-enumeration": {
+          "id": "forms-schema-fields--core-enumeration",
+          "name": "Core Enumeration",
+          "snippet": "const CoreEnumeration = () => <UIForm data={fields.coreEnumeration} />;",
+          "template": [
+            "const CoreEnumeration = () => <UIForm",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={fields.coreEnumeration}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        },
+        "forms-schema-fields--core-file": {
+          "id": "forms-schema-fields--core-file",
+          "name": "Core File",
+          "snippet": "const CoreFile = () => <UIForm data={fields.coreFile} />;",
+          "template": [
+            "const CoreFile = () => <UIForm",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={fields.coreFile}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        },
+        "forms-schema-fields--core-key-value": {
+          "id": "forms-schema-fields--core-key-value",
+          "name": "Core Key Value",
+          "snippet": "const CoreKeyValue = () => <UIForm data={fields.coreKeyValue} />;",
+          "template": [
+            "const CoreKeyValue = () => <UIForm",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={fields.coreKeyValue}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        },
+        "forms-schema-fields--core-list-view": {
+          "id": "forms-schema-fields--core-list-view",
+          "name": "Core List View",
+          "snippet": "const CoreListView = () => <UIForm data={fields.coreListView} />;",
+          "template": [
+            "const CoreListView = () => <UIForm",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={fields.coreListView}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        },
+        "forms-schema-fields--core-multi-select-tag": {
+          "id": "forms-schema-fields--core-multi-select-tag",
+          "name": "Core Multi Select Tag",
+          "snippet": "const CoreMultiSelectTag = () => <UIForm data={fields.coreMultiSelectTag} />;",
+          "template": [
+            "const CoreMultiSelectTag = () => <UIForm",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={fields.coreMultiSelectTag}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        },
+        "forms-schema-fields--core-nested-list-view": {
+          "id": "forms-schema-fields--core-nested-list-view",
+          "name": "Core Nested List View",
+          "snippet": "const CoreNestedListView = () => <UIForm data={fields.coreNestedListView} />;",
+          "template": [
+            "const CoreNestedListView = () => <UIForm",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={fields.coreNestedListView}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        },
+        "forms-schema-fields--core-radio-or-select": {
+          "id": "forms-schema-fields--core-radio-or-select",
+          "name": "Core Radio Or Select",
+          "snippet": "const CoreRadioOrSelect = () => <UIForm data={fields.coreRadiosOrSelect} />;",
+          "template": [
+            "const CoreRadioOrSelect = () => <UIForm",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={fields.coreRadiosOrSelect}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        },
+        "forms-schema-fields--core-radios": {
+          "id": "forms-schema-fields--core-radios",
+          "name": "Core Radios",
+          "snippet": "const CoreRadios = () => <UIForm data={fields.coreRadios} />;",
+          "template": [
+            "const CoreRadios = () => <UIForm",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={fields.coreRadios}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        },
+        "forms-schema-fields--core-resource-picker": {
+          "id": "forms-schema-fields--core-resource-picker",
+          "name": "Core Resource Picker",
+          "snippet": "const CoreResourcePicker = () => <UIForm data={fields.coreResourcePicker} onTrigger={() =>\n\tnew Promise(resolve => {\n\t\tsetTimeout(\n\t\t\t() =>\n\t\t\t\tresolve({\n\t\t\t\t\tcollection: [\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\tid: '0',\n\t\t\t\t\t\t\tname: 'Title with few actions',\n\t\t\t\t\t\t\tmodified: 1442880000000,\n\t\t\t\t\t\t\ticon: 'talend-file-xls-o',\n\t\t\t\t\t\t\tauthor: 'First Author',\n\t\t\t\t\t\t\tflags: ['CERTIFIED', 'FAVORITE'],\n\t\t\t\t\t\t},\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\tid: '1',\n\t\t\t\t\t\t\tname: 'Title with lot of actions',\n\t\t\t\t\t\t\tmodified: 1537574400000,\n\t\t\t\t\t\t\ticon: 'talend-file-xls-o',\n\t\t\t\t\t\t\tauthor: 'Second Author',\n\t\t\t\t\t\t},\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\tid: '2',\n\t\t\t\t\t\t\tname: 'Title with persistant actions',\n\t\t\t\t\t\t\tmodified: 1474502400000,\n\t\t\t\t\t\t\tauthor: 'Jean-Pierre DUPONT',\n\t\t\t\t\t\t\ticon: 'talend-file-xls-o',\n\t\t\t\t\t\t\tflags: ['FAVORITE'],\n\t\t\t\t\t\t},\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\tid: '3',\n\t\t\t\t\t\t\tname: 'Title with icon',\n\t\t\t\t\t\t\tmodified: 1506038400000,\n\t\t\t\t\t\t\tauthor: 'Third Author',\n\t\t\t\t\t\t\ticon: 'talend-file-xls-o',\n\t\t\t\t\t\t\tflags: ['CERTIFIED'],\n\t\t\t\t\t\t},\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\tid: '4',\n\t\t\t\t\t\t\tname: 'Title in input mode',\n\t\t\t\t\t\t\tmodified: 1506038400000,\n\t\t\t\t\t\t\tauthor: 'Jean-Pierre DUPONT',\n\t\t\t\t\t\t\ticon: 'talend-file-xls-o',\n\t\t\t\t\t\t},\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\tid: '5',\n\t\t\t\t\t\t\tname: 'Title with long long long long long long long long long long long text',\n\t\t\t\t\t\t\tmodified: 1547478328552,\n\t\t\t\t\t\t\tauthor: 'Jean-Pierre DUPONT with super super super long text',\n\t\t\t\t\t\t\ticon: 'talend-file-xls-o',\n\t\t\t\t\t\t\tflags: ['CERTIFIED', 'FAVORITE'],\n\t\t\t\t\t\t},\n\t\t\t\t\t],\n\t\t\t\t}),\n\t\t\t3000,\n\t\t);\n\t})} />;",
+          "template": [
+            "const CoreResourcePicker = () => <UIForm",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={fields.coreResourcePicker}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onTrigger",
+              "text": " onTrigger={() =>\n\tnew Promise(resolve => {\n\t\tsetTimeout(\n\t\t\t() =>\n\t\t\t\tresolve({\n\t\t\t\t\tcollection: [\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\tid: '0',\n\t\t\t\t\t\t\tname: 'Title with few actions',\n\t\t\t\t\t\t\tmodified: 1442880000000,\n\t\t\t\t\t\t\ticon: 'talend-file-xls-o',\n\t\t\t\t\t\t\tauthor: 'First Author',\n\t\t\t\t\t\t\tflags: ['CERTIFIED', 'FAVORITE'],\n\t\t\t\t\t\t},\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\tid: '1',\n\t\t\t\t\t\t\tname: 'Title with lot of actions',\n\t\t\t\t\t\t\tmodified: 1537574400000,\n\t\t\t\t\t\t\ticon: 'talend-file-xls-o',\n\t\t\t\t\t\t\tauthor: 'Second Author',\n\t\t\t\t\t\t},\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\tid: '2',\n\t\t\t\t\t\t\tname: 'Title with persistant actions',\n\t\t\t\t\t\t\tmodified: 1474502400000,\n\t\t\t\t\t\t\tauthor: 'Jean-Pierre DUPONT',\n\t\t\t\t\t\t\ticon: 'talend-file-xls-o',\n\t\t\t\t\t\t\tflags: ['FAVORITE'],\n\t\t\t\t\t\t},\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\tid: '3',\n\t\t\t\t\t\t\tname: 'Title with icon',\n\t\t\t\t\t\t\tmodified: 1506038400000,\n\t\t\t\t\t\t\tauthor: 'Third Author',\n\t\t\t\t\t\t\ticon: 'talend-file-xls-o',\n\t\t\t\t\t\t\tflags: ['CERTIFIED'],\n\t\t\t\t\t\t},\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\tid: '4',\n\t\t\t\t\t\t\tname: 'Title in input mode',\n\t\t\t\t\t\t\tmodified: 1506038400000,\n\t\t\t\t\t\t\tauthor: 'Jean-Pierre DUPONT',\n\t\t\t\t\t\t\ticon: 'talend-file-xls-o',\n\t\t\t\t\t\t},\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\tid: '5',\n\t\t\t\t\t\t\tname: 'Title with long long long long long long long long long long long text',\n\t\t\t\t\t\t\tmodified: 1547478328552,\n\t\t\t\t\t\t\tauthor: 'Jean-Pierre DUPONT with super super super long text',\n\t\t\t\t\t\t\ticon: 'talend-file-xls-o',\n\t\t\t\t\t\t\tflags: ['CERTIFIED', 'FAVORITE'],\n\t\t\t\t\t\t},\n\t\t\t\t\t],\n\t\t\t\t}),\n\t\t\t3000,\n\t\t);\n\t})}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "onTrigger"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        },
+        "forms-schema-fields--core-select": {
+          "id": "forms-schema-fields--core-select",
+          "name": "Core Select",
+          "snippet": "const CoreSelect = () => <UIForm data={fields.coreSelect} />;",
+          "template": [
+            "const CoreSelect = () => <UIForm",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={fields.coreSelect}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        },
+        "forms-schema-fields--core-text": {
+          "id": "forms-schema-fields--core-text",
+          "name": "Core Text",
+          "snippet": "const CoreText = () => <UIForm data={fields.coreText} />;",
+          "template": [
+            "const CoreText = () => <UIForm",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={fields.coreText}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        },
+        "forms-schema-fields--core-timezone-list": {
+          "id": "forms-schema-fields--core-timezone-list",
+          "name": "Core Timezone List",
+          "snippet": "const CoreTimezoneList = () => <UIForm data={fields.coreTimezoneList} />;",
+          "template": [
+            "const CoreTimezoneList = () => <UIForm",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={fields.coreTimezoneList}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        },
+        "forms-schema-fields--core-toggle": {
+          "id": "forms-schema-fields--core-toggle",
+          "name": "Core Toggle",
+          "snippet": "const CoreToggle = () => <UIForm data={fields.coreToggle} />;",
+          "template": [
+            "const CoreToggle = () => <UIForm",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={fields.coreToggle}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

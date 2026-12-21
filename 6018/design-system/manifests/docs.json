@@ -1,0 +1,284 @@
+{
+  "v": 1,
+  "docs": {
+    "welcome--docs": {
+      "id": "welcome--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/welcome--docs.json#/components/welcome--docs/docs/welcome--docs"
+      },
+      "title": "Welcome",
+      "summary": "Welcome Dive into the single source of truth for building [Talend](https://www.talend.com)..."
+    },
+    "getting-started--docs": {
+      "id": "getting-started--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/getting-started--docs.json#/components/getting-started--docs/docs/getting-started--docs"
+      },
+      "title": "Getting Started",
+      "summary": "# Getting Started ## For developers Use the package manager you want to install the packag..."
+    },
+    "principles--docs": {
+      "id": "principles--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/principles--docs.json#/components/principles--docs/docs/principles--docs"
+      },
+      "title": "Principles",
+      "summary": "# What's a design system at Talend? First, it is a collaborative in-house product. It has ..."
+    },
+    "component-status--docs": {
+      "id": "component-status--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/component-status--docs.json#/components/component-status--docs/docs/component-status--docs"
+      },
+      "title": "Component status",
+      "summary": "# Component status"
+    },
+    "content-voice-and-tone--docs": {
+      "id": "content-voice-and-tone--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/content-voice-and-tone--docs.json#/components/content-voice-and-tone--docs/docs/content-voice-and-tone--docs"
+      },
+      "title": "Content/Voice and Tone",
+      "summary": "# Voice and Tone Voice and tone arise from the relationship with users. Connecting with us..."
+    },
+    "content-internationalization--docs": {
+      "id": "content-internationalization--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/content-internationalization--docs.json#/components/content-internationalization--docs/docs/content-internationalization--docs"
+      },
+      "title": "Content/Internationalization",
+      "summary": "# Internationalization ## Naming conventions for string IDs Currently, not all string IDs ..."
+    },
+    "content-style-conventions--docs": {
+      "id": "content-style-conventions--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/content-style-conventions--docs.json#/components/content-style-conventions--docs/docs/content-style-conventions--docs"
+      },
+      "title": "Content/Style conventions",
+      "summary": "# Style conventions Style is made up of the rules that dictate how our content appear to c..."
+    },
+    "content-capitalization--docs": {
+      "id": "content-capitalization--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/content-capitalization--docs.json#/components/content-capitalization--docs/docs/content-capitalization--docs"
+      },
+      "title": "Content/Capitalization",
+      "summary": "# Capitalization ## Sentence case & title case There are two common forms of capitalizatio..."
+    },
+    "content-wording--docs": {
+      "id": "content-wording--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/content-wording--docs.json#/components/content-wording--docs/docs/content-wording--docs"
+      },
+      "title": "Content/Wording",
+      "summary": "# Wording ## Words/terms to avoid A - **approximately**: replace with \"about\" - **assist**..."
+    },
+    "design-tokens-about--docs": {
+      "id": "design-tokens-about--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/design-tokens-about--docs.json#/components/design-tokens-about--docs/docs/design-tokens-about--docs"
+      },
+      "title": "Design Tokens/About",
+      "summary": "# Design tokens Design tokens are the single source of truth to name and store a design de..."
+    },
+    "design-tokens-colors--docs": {
+      "id": "design-tokens-colors--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/design-tokens-colors--docs.json#/components/design-tokens-colors--docs/docs/design-tokens-colors--docs"
+      },
+      "title": "Design Tokens/Colors",
+      "summary": "# Colors"
+    },
+    "design-tokens-color-composition--docs": {
+      "id": "design-tokens-color-composition--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/design-tokens-color-composition--docs.json#/components/design-tokens-color-composition--docs/docs/design-tokens-color-composition--docs"
+      },
+      "title": "Design Tokens/Color composition",
+      "summary": "# Color composition This is our honest assessment of which color combinations are expected..."
+    },
+    "design-tokens-borders--docs": {
+      "id": "design-tokens-borders--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/design-tokens-borders--docs.json#/components/design-tokens-borders--docs/docs/design-tokens-borders--docs"
+      },
+      "title": "Design Tokens/Borders",
+      "summary": "# Borders"
+    },
+    "design-tokens-branding--docs": {
+      "id": "design-tokens-branding--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/design-tokens-branding--docs.json#/components/design-tokens-branding--docs/docs/design-tokens-branding--docs"
+      },
+      "title": "Design Tokens/Branding",
+      "summary": "# Branding"
+    },
+    "design-tokens-breakpoints--docs": {
+      "id": "design-tokens-breakpoints--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/design-tokens-breakpoints--docs.json#/components/design-tokens-breakpoints--docs/docs/design-tokens-breakpoints--docs"
+      },
+      "title": "Design Tokens/Breakpoints",
+      "summary": "# Breakpoints"
+    },
+    "design-tokens-elevations--docs": {
+      "id": "design-tokens-elevations--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/design-tokens-elevations--docs.json#/components/design-tokens-elevations--docs/docs/design-tokens-elevations--docs"
+      },
+      "title": "Design Tokens/Elevations",
+      "summary": "# Elevations"
+    },
+    "design-tokens-gradients--docs": {
+      "id": "design-tokens-gradients--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/design-tokens-gradients--docs.json#/components/design-tokens-gradients--docs/docs/design-tokens-gradients--docs"
+      },
+      "title": "Design Tokens/Gradients",
+      "summary": "# Gradients"
+    },
+    "design-tokens-measures--docs": {
+      "id": "design-tokens-measures--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/design-tokens-measures--docs.json#/components/design-tokens-measures--docs/docs/design-tokens-measures--docs"
+      },
+      "title": "Design Tokens/Measures",
+      "summary": "# Measures ## Spacing ## Sizing"
+    },
+    "design-tokens-opacity--docs": {
+      "id": "design-tokens-opacity--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/design-tokens-opacity--docs.json#/components/design-tokens-opacity--docs/docs/design-tokens-opacity--docs"
+      },
+      "title": "Design Tokens/Opacity",
+      "summary": "# Opacity"
+    },
+    "design-tokens-radius--docs": {
+      "id": "design-tokens-radius--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/design-tokens-radius--docs.json#/components/design-tokens-radius--docs/docs/design-tokens-radius--docs"
+      },
+      "title": "Design Tokens/Radius",
+      "summary": "# Radius"
+    },
+    "design-tokens-shadows--docs": {
+      "id": "design-tokens-shadows--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/design-tokens-shadows--docs.json#/components/design-tokens-shadows--docs/docs/design-tokens-shadows--docs"
+      },
+      "title": "Design Tokens/Shadows",
+      "summary": "# Shadows"
+    },
+    "design-tokens-transitions--docs": {
+      "id": "design-tokens-transitions--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/design-tokens-transitions--docs.json#/components/design-tokens-transitions--docs/docs/design-tokens-transitions--docs"
+      },
+      "title": "Design Tokens/Transitions",
+      "summary": "# Transitions"
+    },
+    "design-tokens-typography--docs": {
+      "id": "design-tokens-typography--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/design-tokens-typography--docs.json#/components/design-tokens-typography--docs/docs/design-tokens-typography--docs"
+      },
+      "title": "Design Tokens/Typography",
+      "summary": "# Typography ## Heading The quick brown dog jumps over the lazy fox ## Paragraph The quick..."
+    },
+    "clickable-about--docs": {
+      "id": "clickable-about--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/clickable-about--docs.json#/components/clickable-about--docs/docs/clickable-about--docs"
+      },
+      "title": "Clickable/About",
+      "summary": "# About Clickables Clickables are just the things that look like buttons. It's a UI patter..."
+    },
+    "clickable-button--docs": {
+      "id": "clickable-button--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/clickable-button--docs.json#/components/clickable-button--docs/docs/clickable-button--docs"
+      },
+      "title": "Clickable/Button",
+      "summary": "# Button Buttons are clickable items used for actions. They can have different styles depe..."
+    },
+    "clickable-buttonaslink--docs": {
+      "id": "clickable-buttonaslink--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/clickable-buttonaslink--docs.json#/components/clickable-buttonaslink--docs/docs/clickable-buttonaslink--docs"
+      },
+      "title": "Clickable/ButtonAsLink",
+      "summary": "# Button as links Despite your complete reliance on best practices, you may be forced into..."
+    },
+    "clickable-dropdown--docs": {
+      "id": "clickable-dropdown--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/clickable-dropdown--docs.json#/components/clickable-dropdown--docs/docs/clickable-dropdown--docs"
+      },
+      "title": "Clickable/Dropdown",
+      "summary": "# Dropdown A dropdown menu displays a list of available actions. ## Style ### Variations *..."
+    },
+    "clickable-link--docs": {
+      "id": "clickable-link--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/clickable-link--docs.json#/components/clickable-link--docs/docs/clickable-link--docs"
+      },
+      "title": "Clickable/Link",
+      "summary": "# Link Link is used for navigation. If you use a link for triggering an action on the page..."
+    },
+    "form-about--docs": {
+      "id": "form-about--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/form-about--docs.json#/components/form-about--docs/docs/form-about--docs"
+      },
+      "title": "Form/About",
+      "summary": "# About Form components The Design System provides a collection of elements built for web ..."
+    },
+    "icons-about--docs": {
+      "id": "icons-about--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/icons-about--docs.json#/components/icons-about--docs/docs/icons-about--docs"
+      },
+      "title": "Icons/About",
+      "summary": "# About Icons To date, Coral provides two `Icon` components. A legacy one and a new one. E..."
+    },
+    "layout-card--docs": {
+      "id": "layout-card--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/layout-card--docs.json#/components/layout-card--docs/docs/layout-card--docs"
+      },
+      "title": "Layout/Card",
+      "summary": "# Card `Card` is a basic box component providing the general \"rounded-borders container\" s..."
+    }
+  }
+}
