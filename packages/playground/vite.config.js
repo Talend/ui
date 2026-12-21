@@ -1,10 +1,28 @@
 /* eslint-disable import/no-extraneous-dependencies */
 import react from '@vitejs/plugin-react';
-import fixReactVirtualized from 'esbuild-plugin-react-virtualized';
 import fs from 'fs';
+import { readFile } from 'node:fs/promises';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { defineConfig } from 'vite';
+
+// Rolldown (vite 8) port of esbuild-plugin-react-virtualized: react-virtualized ships an ES build
+// whose WindowScroller/utils/onScroll.js imports a flow proptype that does not exist.
+const fixReactVirtualized = {
+	name: 'fix-react-virtualized',
+	load: {
+		filter: {
+			id: /react-virtualized[/\\]dist[/\\]es[/\\]WindowScroller[/\\]utils[/\\]onScroll\.js$/,
+		},
+		async handler(id) {
+			const code = await readFile(id, 'utf8');
+			return code.replace(
+				/import { bpfrpt_proptype_WindowScroller } from ['"]\.\.\/WindowScroller\.js['"];/,
+				'',
+			);
+		},
+	},
+};
 
 // https://vitejs.dev/config/
 export default defineConfig({
@@ -26,7 +44,7 @@ export default defineConfig({
 		},
 	],
 	optimizeDeps: {
-		esbuildOptions: {
+		rolldownOptions: {
 			plugins: [fixReactVirtualized],
 		},
 	},
