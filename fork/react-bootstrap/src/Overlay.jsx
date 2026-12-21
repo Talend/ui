@@ -76,16 +76,22 @@ class Overlay extends React.Component {
 		const { animation, children, ...props } = this.props;
 
 		const transition = animation === true ? Fade : animation || null;
+		const adaptedPlacement = popperProps =>
+			popperProps['data-popper-placement']?.split('-')[0] || props.placement;
 
 		return (
 			<BaseOverlay {...props} transition={transition}>
-				{({ props: popperProps }) =>
-					cloneElement(children, {
-						...popperProps,
+				{({ props: popperProps }) => {
+					const { ref: popperRef, ...elementProps } = popperProps;
+					return cloneElement(children, {
+						...elementProps,
+						popperRef,
+						placement: adaptedPlacement(popperProps),
+						...(typeof children.type === 'string' && { ref: popperRef }),
 						...(!transition && { className: classNames(children.props.className, 'in') }),
 						style: { ...children.props.style, ...popperProps.style },
-					})
-				}
+					});
+				}}
 			</BaseOverlay>
 		);
 	}

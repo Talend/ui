@@ -1,4 +1,4 @@
-import { render, screen } from '@testing-library/react';
+import { render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { vi } from 'vitest';
 
@@ -57,6 +57,9 @@ describe('OverlayTrigger', () => {
 			</OverlayTrigger>,
 		);
 		await user.click(screen.getByText('wrap me'));
+		await waitFor(() => {
+			expect(screen.getByRole('tooltip')).not.toHaveStyle({ pointerEvents: 'none' });
+		});
 		expect(screen.getByRole('tooltip')).toHaveClass('top');
 	});
 });

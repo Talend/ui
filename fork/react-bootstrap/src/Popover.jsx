@@ -40,6 +40,7 @@ const propTypes = {
 	 * Title content
 	 */
 	title: PropTypes.node,
+	popperRef: PropTypes.oneOfType([PropTypes.func, PropTypes.object]),
 };
 
 const defaultProps = {
@@ -58,6 +59,7 @@ class Popover extends React.Component {
 			className,
 			style,
 			children,
+			popperRef,
 			...props
 		} = this.props;
 
@@ -83,6 +85,7 @@ class Popover extends React.Component {
 		return (
 			<div
 				{...elementProps}
+				ref={popperRef}
 				role="tooltip"
 				className={classNames(className, classes)}
 				style={outerStyle}
