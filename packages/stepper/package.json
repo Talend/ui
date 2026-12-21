@@ -60,7 +60,7 @@
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-i18next": "^17.0.15",
-    "react-redux": "^7.2.9",
+    "react-redux": "^9.3.1",
     "react-transition-group": "^2.9.0"
   },
   "peerDependencies": {
