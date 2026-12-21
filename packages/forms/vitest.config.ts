@@ -3,15 +3,10 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
 	plugins: [react({ include: /\.[jt]sx?$/ })],
-	esbuild: {
-		loader: 'tsx',
+	oxc: {
+		lang: 'tsx',
 		include: /(src|__mocks__)\/.*\.[jt]sx?$/,
-		jsx: 'automatic',
-		tsconfigRaw: {
-			compilerOptions: {
-				jsx: 'react-jsx',
-			},
-		},
+		jsx: { runtime: 'automatic' },
 	},
 	test: {
 		globals: true,
