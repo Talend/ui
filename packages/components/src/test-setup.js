@@ -70,3 +70,12 @@ vi.spyOn(console, 'error').mockImplementation((...args) => {
 	}
 	originalConsoleError(...args);
 });
+
+// jsdom does not implement ResizeObserver (used by react-grid-layout 2.x for width measurement).
+if (typeof globalThis.ResizeObserver === 'undefined') {
+	globalThis.ResizeObserver = class ResizeObserver {
+		observe() {}
+		unobserve() {}
+		disconnect() {}
+	};
+}
