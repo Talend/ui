@@ -1,0 +1,72 @@
+{
+  "components": {
+    "components-dataviz-piechart": {
+      "id": "components-dataviz-piechart",
+      "name": "PieChart",
+      "path": "../components/src/PieChart/PieChart.stories.jsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PieChart",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/components/src/PieChart/PieChart.component.jsx",
+        "description": "",
+        "jsDocTags": {},
+        "props": {
+          "tooltip": {
+            "name": "tooltip",
+            "required": true,
+            "type": {
+              "name": "any"
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "tooltipPlacement": {
+            "name": "tooltipPlacement",
+            "required": true,
+            "type": {
+              "name": "any"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'top'"
+            }
+          }
+        }
+      },
+      "argTypes": {
+        "tooltip": {
+          "name": "tooltip",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "any"
+          },
+          "table": {
+            "type": {
+              "summary": "any"
+            }
+          }
+        },
+        "tooltipPlacement": {
+          "name": "tooltipPlacement",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "any"
+          },
+          "table": {
+            "type": {
+              "summary": "any"
+            },
+            "defaultValue": {
+              "summary": "'top'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "components": {
+    "forms-rhf-input": {
+      "id": "forms-rhf-input",
+      "name": "Input",
+      "path": "../forms/src/rhf/fields/Input/Input.stories.jsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "RHFInput",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/forms/src/rhf/fields/Input/index.js",
+        "description": "",
+        "jsDocTags": {},
+        "props": {
+          "rules": {
+            "name": "rules",
+            "required": false,
+            "type": {
+              "name": "{}"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "{}"
+            }
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "''"
+            }
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": true,
+            "type": {
+              "name": "any"
+            },
+            "description": "",
+            "defaultValue": null
+          }
+        }
+      },
+      "argTypes": {
+        "rules": {
+          "name": "rules",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{}"
+          },
+          "table": {
+            "type": {
+              "summary": "{}"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "any"
+          },
+          "table": {
+            "type": {
+              "summary": "any"
+            }
+          }
+        }
+      }
+    }
+  }
+}

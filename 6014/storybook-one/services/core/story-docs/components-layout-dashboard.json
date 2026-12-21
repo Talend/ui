@@ -1,0 +1,61 @@
+{
+  "components": {
+    "components-layout-dashboard": {
+      "id": "components-layout-dashboard",
+      "name": "Dashboard",
+      "path": "../components/src/GridLayout/Dashboard.stories.jsx",
+      "import": "import { Action, ActionIconToggle, GridLayout, InputDateTimePicker } from '@talend/react-components';\nimport { Fragment } from 'react';",
+      "stories": {
+        "components-layout-dashboard--default": {
+          "id": "components-layout-dashboard--default",
+          "name": "Default",
+          "snippet": "const Default = () => <GridContainer />;",
+          "template": [
+            "const Default = () => <GridContainer />;"
+          ]
+        },
+        "components-layout-dashboard--not-draggable": {
+          "id": "components-layout-dashboard--not-draggable",
+          "name": "Not Draggable",
+          "snippet": "const NotDraggable = () => <GridContainer isDraggable={false} />;",
+          "template": [
+            "const NotDraggable = () => <GridContainer isDraggable={false} />;"
+          ]
+        },
+        "components-layout-dashboard--not-resizable": {
+          "id": "components-layout-dashboard--not-resizable",
+          "name": "Not Resizable",
+          "snippet": "const NotResizable = () => <GridContainer isResizable={false} />;",
+          "template": [
+            "const NotResizable = () => <GridContainer isResizable={false} />;"
+          ]
+        },
+        "components-layout-dashboard--neither-draggable-nor-resizable": {
+          "id": "components-layout-dashboard--neither-draggable-nor-resizable",
+          "name": "Neither Draggable Nor Resizable",
+          "snippet": "const NeitherDraggableNorResizable = () => (\n\t<GridContainer isDraggable={false} isResizable={false} />\n);",
+          "template": [
+            "const NeitherDraggableNorResizable = () => (\n\t<GridContainer isDraggable={false} isResizable={false} />\n);"
+          ]
+        },
+        "components-layout-dashboard--is-loading": {
+          "id": "components-layout-dashboard--is-loading",
+          "name": "Is Loading",
+          "snippet": "const IsLoading = () => <GridContainer isLoading />;",
+          "template": [
+            "const IsLoading = () => <GridContainer isLoading />;"
+          ]
+        },
+        "components-layout-dashboard--is-loading-with-custom-grid": {
+          "id": "components-layout-dashboard--is-loading-with-custom-grid",
+          "name": "Is Loading With Custom Grid",
+          "snippet": "const IsLoadingWithCustomGrid = () => (\n\t<GridContainer isLoading skeletonConfiguration={customSkeletonConf} />\n);",
+          "template": [
+            "const IsLoadingWithCustomGrid = () => (\n\t<GridContainer isLoading skeletonConfiguration={customSkeletonConf} />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

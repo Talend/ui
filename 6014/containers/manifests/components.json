@@ -1,0 +1,279 @@
+{
+  "v": 1,
+  "components": {
+    "aboutdialog": {
+      "id": "aboutdialog",
+      "name": "AboutDialog",
+      "docgen": {
+        "$ref": "../services/core/docgen/aboutdialog.json#/components/aboutdialog"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/aboutdialog.json#/components/aboutdialog"
+      }
+    },
+    "action": {
+      "id": "action",
+      "name": "Action",
+      "docgen": {
+        "$ref": "../services/core/docgen/action.json#/components/action"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/action.json#/components/action"
+      }
+    },
+    "actionbar": {
+      "id": "actionbar",
+      "name": "ActionBar",
+      "docgen": {
+        "$ref": "../services/core/docgen/actionbar.json#/components/actionbar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/actionbar.json#/components/actionbar"
+      }
+    },
+    "aboutdropdown": {
+      "id": "aboutdropdown",
+      "name": "AboutDropdown",
+      "docgen": {
+        "$ref": "../services/core/docgen/aboutdropdown.json#/components/aboutdropdown"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/aboutdropdown.json#/components/aboutdropdown"
+      }
+    },
+    "actionicontoggle": {
+      "id": "actionicontoggle",
+      "name": "ActionIconToggle",
+      "docgen": {
+        "$ref": "../services/core/docgen/actionicontoggle.json#/components/actionicontoggle"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/actionicontoggle.json#/components/actionicontoggle"
+      }
+    },
+    "actionsplitdropdown": {
+      "id": "actionsplitdropdown",
+      "name": "ActionSplitDropdown",
+      "docgen": {
+        "$ref": "../services/core/docgen/actionsplitdropdown.json#/components/actionsplitdropdown"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/actionsplitdropdown.json#/components/actionsplitdropdown"
+      }
+    },
+    "actions": {
+      "id": "actions",
+      "name": "Actions",
+      "docgen": {
+        "$ref": "../services/core/docgen/actions.json#/components/actions"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/actions.json#/components/actions"
+      }
+    },
+    "apploader": {
+      "id": "apploader",
+      "name": "AppLoader",
+      "docgen": {
+        "$ref": "../services/core/docgen/apploader.json#/components/apploader"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/apploader.json#/components/apploader"
+      }
+    },
+    "breadcrumb": {
+      "id": "breadcrumb",
+      "name": "Breadcrumb",
+      "docgen": {
+        "$ref": "../services/core/docgen/breadcrumb.json#/components/breadcrumb"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/breadcrumb.json#/components/breadcrumb"
+      }
+    },
+    "confirmdialog": {
+      "id": "confirmdialog",
+      "name": "ConfirmDialog",
+      "docgen": {
+        "$ref": "../services/core/docgen/confirmdialog.json#/components/confirmdialog"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/confirmdialog.json#/components/confirmdialog"
+      }
+    },
+    "deleteresource": {
+      "id": "deleteresource",
+      "name": "DeleteResource",
+      "docgen": {
+        "$ref": "../services/core/docgen/deleteresource.json#/components/deleteresource"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/deleteresource.json#/components/deleteresource"
+      }
+    },
+    "editabletext": {
+      "id": "editabletext",
+      "name": "EditableText",
+      "docgen": {
+        "$ref": "../services/core/docgen/editabletext.json#/components/editabletext"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/editabletext.json#/components/editabletext"
+      }
+    },
+    "filterbar": {
+      "id": "filterbar",
+      "name": "FilterBar",
+      "docgen": {
+        "$ref": "../services/core/docgen/filterbar.json#/components/filterbar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/filterbar.json#/components/filterbar"
+      }
+    },
+    "form": {
+      "id": "form",
+      "name": "Form",
+      "docgen": {
+        "$ref": "../services/core/docgen/form.json#/components/form"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form.json#/components/form"
+      }
+    },
+    "guidedtour": {
+      "id": "guidedtour",
+      "name": "GuidedTour",
+      "docgen": {
+        "$ref": "../services/core/docgen/guidedtour.json#/components/guidedtour"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/guidedtour.json#/components/guidedtour"
+      }
+    },
+    "homelistview": {
+      "id": "homelistview",
+      "name": "HomeListView",
+      "docgen": {
+        "$ref": "../services/core/docgen/homelistview.json#/components/homelistview"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/homelistview.json#/components/homelistview"
+      }
+    },
+    "list": {
+      "id": "list",
+      "name": "List",
+      "docgen": {
+        "$ref": "../services/core/docgen/list.json#/components/list"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/list.json#/components/list"
+      }
+    },
+    "notification": {
+      "id": "notification",
+      "name": "Notification",
+      "docgen": {
+        "$ref": "../services/core/docgen/notification.json#/components/notification"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/notification.json#/components/notification"
+      }
+    },
+    "objectviewer": {
+      "id": "objectviewer",
+      "name": "ObjectViewer",
+      "docgen": {
+        "$ref": "../services/core/docgen/objectviewer.json#/components/objectviewer"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/objectviewer.json#/components/objectviewer"
+      }
+    },
+    "piechartbutton": {
+      "id": "piechartbutton",
+      "name": "PieChartButton",
+      "docgen": {
+        "$ref": "../services/core/docgen/piechartbutton.json#/components/piechartbutton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/piechartbutton.json#/components/piechartbutton"
+      }
+    },
+    "selectobject": {
+      "id": "selectobject",
+      "name": "SelectObject",
+      "docgen": {
+        "$ref": "../services/core/docgen/selectobject.json#/components/selectobject"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/selectobject.json#/components/selectobject"
+      }
+    },
+    "sidepanel": {
+      "id": "sidepanel",
+      "name": "SidePanel",
+      "docgen": {
+        "$ref": "../services/core/docgen/sidepanel.json#/components/sidepanel"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/sidepanel.json#/components/sidepanel"
+      }
+    },
+    "slider": {
+      "id": "slider",
+      "name": "Slider",
+      "docgen": {
+        "$ref": "../services/core/docgen/slider.json#/components/slider"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/slider.json#/components/slider"
+      }
+    },
+    "subheaderbar": {
+      "id": "subheaderbar",
+      "name": "SubHeaderBar",
+      "docgen": {
+        "$ref": "../services/core/docgen/subheaderbar.json#/components/subheaderbar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/subheaderbar.json#/components/subheaderbar"
+      }
+    },
+    "tabbar": {
+      "id": "tabbar",
+      "name": "TabBar",
+      "docgen": {
+        "$ref": "../services/core/docgen/tabbar.json#/components/tabbar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/tabbar.json#/components/tabbar"
+      }
+    },
+    "treeview": {
+      "id": "treeview",
+      "name": "TreeView",
+      "docgen": {
+        "$ref": "../services/core/docgen/treeview.json#/components/treeview"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/treeview.json#/components/treeview"
+      }
+    },
+    "typeahead": {
+      "id": "typeahead",
+      "name": "Typeahead",
+      "docgen": {
+        "$ref": "../services/core/docgen/typeahead.json#/components/typeahead"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/typeahead.json#/components/typeahead"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "react-component-meta",
+    "durationMs": 0
+  }
+}

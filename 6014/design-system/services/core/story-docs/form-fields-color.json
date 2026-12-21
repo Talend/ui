@@ -1,0 +1,21 @@
+{
+  "components": {
+    "form-fields-color": {
+      "id": "form-fields-color",
+      "name": "Form.Color",
+      "path": "../design-system/src/stories/form/Field/Input/Input.Color.stories.tsx",
+      "import": "import { Form, StackVertical } from '@talend/design-system';",
+      "stories": {
+        "form-fields-color--color-states": {
+          "id": "form-fields-color--color-states",
+          "name": "Color States",
+          "snippet": "const ColorStates = () => (\n\t<StackVertical gap=\"M\" justify=\"stretch\" align=\"stretch\">\n\t\t<Form.Color name=\"color\" label=\"Color field\" />\n\t\t<Form.Color name=\"color\" label=\"Color field disabled\" disabled />\n\t\t<Form.Color name=\"color\" label=\"Color field\" readOnly />\n\t\t<Form.Color name=\"color\" label=\"Color field filled\" defaultValue=\"#E884C0\" />\n\t\t<Form.Color name=\"color\" label=\"Color field filled disabled\" disabled defaultValue=\"#E884C0\" />\n\t\t<Form.Color name=\"color\" label=\"Color field filled read-only\" readOnly defaultValue=\"#E884C0\" />\n\t</StackVertical>\n);",
+          "template": [
+            "const ColorStates = () => (\n\t<StackVertical gap=\"M\" justify=\"stretch\" align=\"stretch\">\n\t\t<Form.Color name=\"color\" label=\"Color field\" />\n\t\t<Form.Color name=\"color\" label=\"Color field disabled\" disabled />\n\t\t<Form.Color name=\"color\" label=\"Color field\" readOnly />\n\t\t<Form.Color name=\"color\" label=\"Color field filled\" defaultValue=\"#E884C0\" />\n\t\t<Form.Color name=\"color\" label=\"Color field filled disabled\" disabled defaultValue=\"#E884C0\" />\n\t\t<Form.Color name=\"color\" label=\"Color field filled read-only\" readOnly defaultValue=\"#E884C0\" />\n\t</StackVertical>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

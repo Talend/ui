@@ -1,0 +1,255 @@
+{
+  "components": {
+    "dataviz-verticalbarchart": {
+      "id": "dataviz-verticalbarchart",
+      "name": "VerticalBarChart",
+      "path": "../dataviz/src/components/BarChart/VerticalBarChart/VerticalBarChart.stories.tsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "VerticalBarChart",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/dataviz/src/components/BarChart/VerticalBarChart/VerticalBarChart.component.tsx",
+        "description": "",
+        "jsDocTags": {},
+        "props": {
+          "data": {
+            "name": "data",
+            "required": true,
+            "type": {
+              "name": "VerticalBarChartEntry[]",
+              "element": {
+                "name": "VerticalBarChartEntry"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "VerticalBarChartProps",
+              "fileName": "../dataviz/src/components/BarChart/VerticalBarChart/VerticalBarChart.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "VerticalBarChartProps",
+                "fileName": "../dataviz/src/components/BarChart/VerticalBarChart/VerticalBarChart.component.tsx"
+              }
+            ]
+          },
+          "dataFeature": {
+            "name": "dataFeature",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "VerticalBarChartProps",
+              "fileName": "../dataviz/src/components/BarChart/VerticalBarChart/VerticalBarChart.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "VerticalBarChartProps",
+                "fileName": "../dataviz/src/components/BarChart/VerticalBarChart/VerticalBarChart.component.tsx"
+              }
+            ]
+          },
+          "onBarClick": {
+            "name": "onBarClick",
+            "required": true,
+            "type": {
+              "name": "(event: MouseEvent, entry: VerticalBarChartEntry) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "VerticalBarChartProps",
+              "fileName": "../dataviz/src/components/BarChart/VerticalBarChart/VerticalBarChart.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "VerticalBarChartProps",
+                "fileName": "../dataviz/src/components/BarChart/VerticalBarChart/VerticalBarChart.component.tsx"
+              }
+            ]
+          },
+          "getTooltipContent": {
+            "name": "getTooltipContent",
+            "required": true,
+            "type": {
+              "name": "(entry: VerticalBarChartEntry) => Element"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "VerticalBarChartProps",
+              "fileName": "../dataviz/src/components/BarChart/VerticalBarChart/VerticalBarChart.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "VerticalBarChartProps",
+                "fileName": "../dataviz/src/components/BarChart/VerticalBarChart/VerticalBarChart.component.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "VerticalBarChartProps",
+              "fileName": "../dataviz/src/components/BarChart/VerticalBarChart/VerticalBarChart.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "VerticalBarChartProps",
+                "fileName": "../dataviz/src/components/BarChart/VerticalBarChart/VerticalBarChart.component.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "VerticalBarChartProps",
+              "fileName": "../dataviz/src/components/BarChart/VerticalBarChart/VerticalBarChart.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "VerticalBarChartProps",
+                "fileName": "../dataviz/src/components/BarChart/VerticalBarChart/VerticalBarChart.component.tsx"
+              }
+            ]
+          },
+          "showXAxis": {
+            "name": "showXAxis",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "VerticalBarChartProps",
+              "fileName": "../dataviz/src/components/BarChart/VerticalBarChart/VerticalBarChart.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "VerticalBarChartProps",
+                "fileName": "../dataviz/src/components/BarChart/VerticalBarChart/VerticalBarChart.component.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "VerticalBarChartEntry[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "VerticalBarChartEntry"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "VerticalBarChartEntry[]"
+            }
+          }
+        },
+        "dataFeature": {
+          "name": "dataFeature",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onBarClick": {
+          "name": "onBarClick",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(event: MouseEvent, entry: VerticalBarChartEntry) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: MouseEvent, entry: VerticalBarChartEntry) => void"
+            }
+          }
+        },
+        "getTooltipContent": {
+          "name": "getTooltipContent",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(entry: VerticalBarChartEntry) => Element"
+          },
+          "table": {
+            "type": {
+              "summary": "(entry: VerticalBarChartEntry) => Element"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "showXAxis": {
+          "name": "showXAxis",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "components": {
+    "form-fields-checkbox": {
+      "id": "form-fields-checkbox",
+      "name": "Form.Checkbox",
+      "path": "../design-system/src/stories/form/Field/Input/Input.Checkbox.stories.tsx",
+      "import": "import { ButtonPrimary, Form, InlineMessageInformation, StackVertical } from '@talend/design-system';",
+      "stories": {
+        "form-fields-checkbox--checkbox-fill-states": {
+          "id": "form-fields-checkbox--checkbox-fill-states",
+          "name": "Checkbox Fill States",
+          "snippet": "const CheckboxFillStates = () => (\n\t<StackVertical gap=\"M\" justify=\"stretch\" align=\"stretch\">\n\t\t<Form.Checkbox name=\"checkbox\" label=\"Checkbox\" />\n\t\t<Form.Checkbox name=\"checkbox\" label=\"Indeterminate Checkbox\" indeterminate />\n\t\t<Form.Checkbox name=\"checkbox\" label=\"Checked Checkbox\" checked />\n\t</StackVertical>\n);",
+          "template": [
+            "const CheckboxFillStates = () => (\n\t<StackVertical gap=\"M\" justify=\"stretch\" align=\"stretch\">\n\t\t<Form.Checkbox name=\"checkbox\" label=\"Checkbox\" />\n\t\t<Form.Checkbox name=\"checkbox\" label=\"Indeterminate Checkbox\" indeterminate />\n\t\t<Form.Checkbox name=\"checkbox\" label=\"Checked Checkbox\" checked />\n\t</StackVertical>\n);"
+          ]
+        },
+        "form-fields-checkbox--checkbox-fill-states-disabled": {
+          "id": "form-fields-checkbox--checkbox-fill-states-disabled",
+          "name": "Checkbox Fill States Disabled",
+          "snippet": "const CheckboxFillStatesDisabled = () => (\n\t<StackVertical gap=\"M\" justify=\"stretch\" align=\"stretch\">\n\t\t<Form.Checkbox name=\"checkbox\" label=\"Checkbox\" disabled />\n\t\t<Form.Checkbox name=\"checkbox\" label=\"Indeterminate Checkbox\" indeterminate disabled />\n\t\t<Form.Checkbox name=\"checkbox\" label=\"Checked Checkbox\" checked disabled />\n\t</StackVertical>\n);",
+          "template": [
+            "const CheckboxFillStatesDisabled = () => (\n\t<StackVertical gap=\"M\" justify=\"stretch\" align=\"stretch\">\n\t\t<Form.Checkbox name=\"checkbox\" label=\"Checkbox\" disabled />\n\t\t<Form.Checkbox name=\"checkbox\" label=\"Indeterminate Checkbox\" indeterminate disabled />\n\t\t<Form.Checkbox name=\"checkbox\" label=\"Checked Checkbox\" checked disabled />\n\t</StackVertical>\n);"
+          ]
+        },
+        "form-fields-checkbox--checkbox-fill-states-readonly": {
+          "id": "form-fields-checkbox--checkbox-fill-states-readonly",
+          "name": "Checkbox Fill States Readonly",
+          "snippet": "const CheckboxFillStatesReadonly = () => (\n\t<StackVertical gap=\"M\" justify=\"stretch\" align=\"stretch\">\n\t\t<Form.Checkbox name=\"checkbox\" label=\"Checkbox\" readOnly />\n\t\t<Form.Checkbox name=\"checkbox\" label=\"Indeterminate Checkbox\" indeterminate readOnly />\n\t\t<Form.Checkbox name=\"checkbox\" label=\"Checked Checkbox\" checked readOnly />\n\t</StackVertical>\n);",
+          "template": [
+            "const CheckboxFillStatesReadonly = () => (\n\t<StackVertical gap=\"M\" justify=\"stretch\" align=\"stretch\">\n\t\t<Form.Checkbox name=\"checkbox\" label=\"Checkbox\" readOnly />\n\t\t<Form.Checkbox name=\"checkbox\" label=\"Indeterminate Checkbox\" indeterminate readOnly />\n\t\t<Form.Checkbox name=\"checkbox\" label=\"Checked Checkbox\" checked readOnly />\n\t</StackVertical>\n);"
+          ]
+        },
+        "form-fields-checkbox--checkbox-react-hooks-form": {
+          "id": "form-fields-checkbox--checkbox-react-hooks-form",
+          "name": "Checkbox React Hooks Form",
+          "snippet": "const CheckboxReactHooksForm = () => {\n\tconst { register, handleSubmit } = useForm();\n\tconst [formData, setFormData] = useState<Inputs>();\n\treturn (\n\t\t<Form onSubmit={handleSubmit(setFormData)}>\n\t\t\t{formData && (\n\t\t\t\t<InlineMessageInformation\n\t\t\t\t\ttitle=\"Form data\"\n\t\t\t\t\tdescription={JSON.stringify(formData, null, 2)}\n\t\t\t\t\twithBackground\n\t\t\t\t/>\n\t\t\t)}\n\t\t\t<Form.Fieldset legend=\"Pick one or multiple options\" required>\n\t\t\t\t<Form.Checkbox label=\"Option A\" {...register('option-a')} />\n\t\t\t\t<Form.Checkbox label=\"Option B\" checked {...register('option-b')} />\n\t\t\t</Form.Fieldset>\n\t\t\t<Form.Fieldset legend=\"Pick one or multiple inline options\" required>\n\t\t\t\t<Form.Row>\n\t\t\t\t\t<Form.Checkbox label=\"Inline option A\" {...register('inline-option-a')} />\n\t\t\t\t\t<Form.Checkbox label=\"Inline option B\" checked {...register('inline-option-b')} />\n\t\t\t\t</Form.Row>\n\t\t\t</Form.Fieldset>\n\t\t\t<Form.Fieldset legend=\"Read only are sent\" required readOnly>\n\t\t\t\t<Form.Checkbox label=\"Option C\" {...register('option-c')} />\n\t\t\t\t<Form.Checkbox label=\"Option D\" checked {...register('option-d')} />\n\t\t\t</Form.Fieldset>\n\t\t\t<Form.Fieldset legend=\"Disabled are not sent\" required disabled>\n\t\t\t\t{/* @see https://github.com/react-hook-form/react-hook-form/issues/6690 */}\n\t\t\t\t<Form.Checkbox label=\"Option E\" {...register('option-e', { disabled: true })} />\n\t\t\t\t<Form.Checkbox label=\"Option F\" checked {...register('option-f', { disabled: true })} />\n\t\t\t</Form.Fieldset>\n\t\t\t<Form.Buttons>\n\t\t\t\t<ButtonPrimary type=\"submit\" onClick={() => {}}>\n\t\t\t\t\tSubmit\n\t\t\t\t</ButtonPrimary>\n\t\t\t</Form.Buttons>\n\t\t</Form>\n\t);\n};",
+          "template": [
+            "const CheckboxReactHooksForm = () => {\n\tconst { register, handleSubmit } = useForm();\n\tconst [formData, setFormData] = useState<Inputs>();\n\treturn (\n\t\t<Form onSubmit={handleSubmit(setFormData)}>\n\t\t\t{formData && (\n\t\t\t\t<InlineMessageInformation\n\t\t\t\t\ttitle=\"Form data\"\n\t\t\t\t\tdescription={JSON.stringify(formData, null, 2)}\n\t\t\t\t\twithBackground\n\t\t\t\t/>\n\t\t\t)}\n\t\t\t<Form.Fieldset legend=\"Pick one or multiple options\" required>\n\t\t\t\t<Form.Checkbox label=\"Option A\" {...register('option-a')} />\n\t\t\t\t<Form.Checkbox label=\"Option B\" checked {...register('option-b')} />\n\t\t\t</Form.Fieldset>\n\t\t\t<Form.Fieldset legend=\"Pick one or multiple inline options\" required>\n\t\t\t\t<Form.Row>\n\t\t\t\t\t<Form.Checkbox label=\"Inline option A\" {...register('inline-option-a')} />\n\t\t\t\t\t<Form.Checkbox label=\"Inline option B\" checked {...register('inline-option-b')} />\n\t\t\t\t</Form.Row>\n\t\t\t</Form.Fieldset>\n\t\t\t<Form.Fieldset legend=\"Read only are sent\" required readOnly>\n\t\t\t\t<Form.Checkbox label=\"Option C\" {...register('option-c')} />\n\t\t\t\t<Form.Checkbox label=\"Option D\" checked {...register('option-d')} />\n\t\t\t</Form.Fieldset>\n\t\t\t<Form.Fieldset legend=\"Disabled are not sent\" required disabled>\n\t\t\t\t{/* @see https://github.com/react-hook-form/react-hook-form/issues/6690 */}\n\t\t\t\t<Form.Checkbox label=\"Option E\" {...register('option-e', { disabled: true })} />\n\t\t\t\t<Form.Checkbox label=\"Option F\" checked {...register('option-f', { disabled: true })} />\n\t\t\t</Form.Fieldset>\n\t\t\t<Form.Buttons>\n\t\t\t\t<ButtonPrimary type=\"submit\" onClick={() => {}}>\n\t\t\t\t\tSubmit\n\t\t\t\t</ButtonPrimary>\n\t\t\t</Form.Buttons>\n\t\t</Form>\n\t);\n};"
+          ]
+        },
+        "form-fields-checkbox--checkbox-controlled": {
+          "id": "form-fields-checkbox--checkbox-controlled",
+          "name": "Checkbox Controlled",
+          "snippet": "const CheckboxControlled = () => {\n\tconst { register, watch } = useForm();\n\tconst optionA = watch('option-a');\n\treturn (\n\t\t<Form>\n\t\t\t<Form.Fieldset legend=\"Control checkbox state\" required>\n\t\t\t\t<Form.Checkbox label=\"Toggle all\" {...register('option-a')} />\n\t\t\t\t<Form.Checkbox name=\"option-b\" label=\"Controlled checkbox\" checked={optionA} />\n\t\t\t</Form.Fieldset>\n\t\t\t<Form.Buttons>\n\t\t\t\t<ButtonPrimary type=\"submit\" onClick={() => {}}>\n\t\t\t\t\tSubmit\n\t\t\t\t</ButtonPrimary>\n\t\t\t</Form.Buttons>\n\t\t</Form>\n\t);\n};",
+          "template": [
+            "const CheckboxControlled = () => {\n\tconst { register, watch } = useForm();\n\tconst optionA = watch('option-a');\n\treturn (\n\t\t<Form>\n\t\t\t<Form.Fieldset legend=\"Control checkbox state\" required>\n\t\t\t\t<Form.Checkbox label=\"Toggle all\" {...register('option-a')} />\n\t\t\t\t<Form.Checkbox name=\"option-b\" label=\"Controlled checkbox\" checked={optionA} />\n\t\t\t</Form.Fieldset>\n\t\t\t<Form.Buttons>\n\t\t\t\t<ButtonPrimary type=\"submit\" onClick={() => {}}>\n\t\t\t\t\tSubmit\n\t\t\t\t</ButtonPrimary>\n\t\t\t</Form.Buttons>\n\t\t</Form>\n\t);\n};"
+          ]
+        },
+        "form-fields-checkbox--basic": {
+          "id": "form-fields-checkbox--basic",
+          "name": "Basic",
+          "snippet": "const Basic = () => <Form.Checkbox label=\"Checkbox\" indeterminate={false} readOnly={false} disabled={false} />;",
+          "template": [
+            "const Basic = () => <Form.Checkbox",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Checkbox\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "indeterminate",
+              "text": " indeterminate={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": " readOnly={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "indeterminate",
+                "readOnly",
+                "disabled"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
