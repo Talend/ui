@@ -45,7 +45,14 @@ vi.mock('@talend/utils', async () => {
 });
 
 describe('CellDatetime', () => {
+	beforeAll(() => {
+		// snapshots contain relative dates: pin the clock so they don't drift over time
+		vi.useFakeTimers({ toFake: ['Date'] });
+		vi.setSystemTime(new Date('2026-09-22T00:00:00Z'));
+	});
+
 	afterAll(() => {
+		vi.useRealTimers();
 		vi.unmock('date-fns/formatDistanceToNow');
 		vi.unmock('date-fns/format');
 	});
