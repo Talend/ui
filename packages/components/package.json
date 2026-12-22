@@ -55,7 +55,7 @@
     "classnames": "^2.5.1",
     "d3": "^7.9.0",
     "date-fns": "^3.6.0",
-    "dom-helpers": "^3.4.0",
+    "dom-helpers": "^6.0.1",
     "focus-outline-manager": "^1.0.2",
     "immutable": "^5.1.5",
     "invariant": "^2.2.4",
@@ -102,7 +102,6 @@
     "react-i18next": "^17.0.15",
     "react-router": "^7.18.5",
     "react-test-renderer": "^18.3.1",
-    "esbuild-plugin-react-virtualized": "^1.0.6",
     "storybook": "11.0.0-rc.1"
   },
   "peerDependencies": {

@@ -1,5 +1,4 @@
 import react from '@vitejs/plugin-react';
-import fixReactVirtualized from 'esbuild-plugin-react-virtualized';
 import { defineConfig } from 'vitest/config';
 
 export default defineConfig({
@@ -9,21 +8,11 @@ export default defineConfig({
 			generateScopedName: '[local]',
 		},
 	},
-	esbuild: {
-		loader: 'tsx',
+	oxc: {
+		lang: 'tsx',
 		include: /src\/.*\.[jt]sx?$/,
 		exclude: [],
-		jsx: 'automatic',
-		tsconfigRaw: {
-			compilerOptions: {
-				jsx: 'react-jsx',
-			},
-		},
-	},
-	optimizeDeps: {
-		esbuildOptions: {
-			plugins: [fixReactVirtualized],
-		},
+		jsx: { runtime: 'automatic' },
 	},
 	test: {
 		globals: true,

@@ -1,6 +1,5 @@
 /* eslint-disable import/no-extraneous-dependencies */
 import react from '@vitejs/plugin-react';
-import fixReactVirtualized from 'esbuild-plugin-react-virtualized';
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -25,11 +24,6 @@ export default defineConfig({
 			},
 		},
 	],
-	optimizeDeps: {
-		esbuildOptions: {
-			plugins: [fixReactVirtualized],
-		},
-	},
 	resolve: {
 		alias: {
 			'~@talend/bootstrap-sass/assets/stylesheets/bootstrap/mixins': fileURLToPath(

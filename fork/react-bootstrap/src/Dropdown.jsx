@@ -3,7 +3,7 @@ import ReactDOM from 'react-dom';
 
 import classNames from 'classnames';
 import activeElement from 'dom-helpers/activeElement';
-import contains from 'dom-helpers/query/contains';
+import contains from 'dom-helpers/contains';
 import PropTypes from 'prop-types';
 import all from 'prop-types-extra/lib/all';
 import elementType from 'prop-types-extra/lib/elementType';

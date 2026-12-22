@@ -29,9 +29,9 @@ export default defineConfig({
 		// Optimization settings
 		minify: false,
 		target: 'ES2020',
-		rollupOptions: {
+		rolldownOptions: {
 			// `src/extract.ts` is a Node-only helper used by the package entry.
-			// Keep Node builtins external so Vite/Rollup doesn't rewrite them to
+			// Keep Node builtins external so Vite/Rolldown doesn't rewrite them to
 			// browser shims during the library build.
 			external: id => id === 'react' || nodeBuiltins.has(id),
 			output: {

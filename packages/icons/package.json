@@ -68,7 +68,7 @@
     "react-use": "^17.6.1",
     "storybook": "11.0.0-rc.1",
     "svgo": "^4.1.0",
-    "vite": "^7.3.8",
+    "vite": "^8.4.4",
     "webfont": "^12.7.0"
   },
   "publishConfig": {
