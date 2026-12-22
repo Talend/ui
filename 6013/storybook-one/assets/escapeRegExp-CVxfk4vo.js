@@ -1,1 +1,0 @@
-import{t as e}from"./rolldown-runtime-DJdMvP4l.js";import{a as t}from"./isArguments-BtJHAdac.js";var n=e(((e,n)=>{var r=t(),i=/[\\^$.*+?()[\]{}|]/g,a=RegExp(i.source);n.exports=function(e){return(e=r(e))&&a.test(e)?e.replace(i,`\\$&`):e}}));export{n as t};
