@@ -228,13 +228,13 @@ in your package.json
 
 -  "@storybook/addon-actions": "^7.6.21",
 -  "@storybook/.*": "^7.6.21",
-+  "@storybook/addon-a11y": "^10.1.11",
-+  "@storybook/addon-links": "^10.1.11",
-+  "@storybook/react": "^10.1.11",
-+  "@storybook/react-vite": "^10.1.11",
++  "@storybook/addon-a11y": "11.0.0-rc.1",
++  "@storybook/addon-links": "11.0.0-rc.1",
++  "@storybook/react": "11.0.0-rc.1",
++  "@storybook/react-vite": "11.0.0-rc.1",
 -  "@talend/scripts-config-storybook-lib": "^5.8.0",
 +  "@talend/scripts-config-storybook-lib": "^6.0.0",
-+  "storybook": "^10.1.11"
++  "storybook": "11.0.0-rc.1"
 }
 ```
 

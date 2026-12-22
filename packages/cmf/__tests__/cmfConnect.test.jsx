@@ -748,20 +748,20 @@ describe('cmfConnect', () => {
 		it('should spread cmf state when onEventSetState is set', () => {
 			const context = mock.store.context();
 			const state = mock.store.state();
-			context.store.getState = () => {
-				return {
-					cmf: {
-						...state.cmf,
-						components: fromJS({
-							Button: {
-								default: {
-									inProgress: false,
-								},
+			// react-redux 9 relies on useSyncExternalStore: getState must return a stable snapshot
+			const stableState = {
+				cmf: {
+					...state.cmf,
+					components: fromJS({
+						Button: {
+							default: {
+								inProgress: false,
 							},
-						}),
-					},
-				};
+						},
+					}),
+				},
 			};
+			context.store.getState = () => stableState;
 			context.store.dispatch = vi.fn();
 
 			render(

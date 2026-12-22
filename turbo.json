@@ -1,5 +1,6 @@
 {
   "$schema": "https://turbo.build/schema.json",
+  "globalDependencies": ["tools/scripts-core/src/**"],
   "tasks": {
     "build:lib": {
       "dependsOn": ["^build:lib"],
@@ -34,7 +35,7 @@
       "outputs": ["lib/**", "dist/**"]
     },
     "build:lib:esm": {
-      "dependsOn": ["^build:lib:esm"],
+      "dependsOn": ["^build:lib", "^build:lib:esm"],
       "outputs": ["lib-esm/**"]
     },
     "oxlint:run": {

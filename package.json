@@ -51,12 +51,12 @@
     "@talend/scripts-core": "workspace:^",
     "@testing-library/react": "^16.3.3",
     "@testing-library/user-event": "^14.6.7",
-    "@vitejs/plugin-react": "^5.2.0",
+    "@vitejs/plugin-react": "^6.3.1",
     "@vitest/coverage-v8": "^4.1.11",
     "baseline-browser-mapping": "^2.11.28",
     "cpx2": "^8.0.2",
     "cross-env": "^10.1.0",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^7.1.0",
     "husky": "^8.0.3",
     "i18next-scanner": "^4.6.0",
     "jsdom": "26.1.0",
@@ -84,6 +84,6 @@
   "dependencies": {
     "@types/react": "^18.3.31",
     "@types/react-dom": "^18.3.7",
-    "tar": "^7.5.22"
+    "tar": "^8.1.9"
   }
 }

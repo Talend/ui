@@ -1,7 +1,7 @@
 {
   "name": "@talend/react-storybook-cmf",
   "description": "react-storybook-cmf library.",
-  "version": "13.0.0",
+  "version": "14.0.0",
   "license": "Apache-2.0",
   "author": "Talend Frontend <frontend@talend.com>",
   "repository": {
@@ -38,9 +38,9 @@
     "@testing-library/react": "^16.3.3",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "react-redux": "^7.2.9",
+    "react-redux": "^9.3.1",
     "redux-saga": "^1.5.1",
-    "storybook": "^10.6.1"
+    "storybook": "11.0.0-rc.1"
   },
   "dependencies": {
     "prop-types": "^15.8.1"
@@ -49,8 +49,8 @@
     "@talend/react-cmf": "workspace:^",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "react-redux": "^7.2.9",
-    "storybook": "^10.6.1",
+    "react-redux": "^9.3.1",
+    "storybook": "11.0.0-rc.1",
     "redux-saga": "^1.5.1"
   }
 }

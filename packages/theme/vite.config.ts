@@ -70,7 +70,7 @@ export default defineConfig(({ command }) => ({
 			fileName: () => 'bootstrap.js',
 			cssFileName: 'bootstrap',
 		},
-		rollupOptions: {
+		rolldownOptions: {
 			output: {
 				// flatten font files into dist/fonts, like the previous
 				// webpack `asset/resource` generator config did

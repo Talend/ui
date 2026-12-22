@@ -3,10 +3,10 @@ import { defineConfig } from 'vitest/config';
 
 export default defineConfig({
 	plugins: [react({ include: /\.[jt]sx?$/ })],
-	esbuild: {
-		loader: 'jsx',
+	oxc: {
+		lang: 'jsx',
 		include: /src\/.*\.[jt]sx?$/,
-		jsx: 'automatic',
+		jsx: { runtime: 'automatic' },
 	},
 	test: {
 		globals: true,
