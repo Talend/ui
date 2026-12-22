@@ -36,7 +36,9 @@ describe('<Modal>', () => {
 		);
 
 		expect(container.querySelector('[role="dialog"]')).not.toBeNull();
-		await user.click(container.querySelector('.modal-backdrop'));
+		const backdropElement = container.querySelector('.modal-backdrop');
+		expect(backdropElement).toBeInTheDocument();
+		await user.click(backdropElement);
 		expect(onHide).not.toHaveBeenCalled();
 
 		container.remove();
@@ -63,6 +65,53 @@ describe('<Modal>', () => {
 		await user.click(surface);
 
 		expect(onHide).toHaveBeenCalledTimes(1);
+	});
+
+	it('applies className, style and backdrop props', () => {
+		renderInDocument(
+			<Modal
+				show
+				animation={false}
+				className="my-modal"
+				style={{ color: 'red' }}
+				backdropClassName="my-backdrop"
+				backdropStyle={{ opacity: 0.2 }}
+			>
+				<Modal.Body>Message</Modal.Body>
+			</Modal>,
+		);
+
+		const dialog = document.body.querySelector('.modal');
+		expect(dialog).toHaveClass('my-modal', 'in');
+		expect(dialog.style.color).toBe('red');
+		const backdropElement = document.body.querySelector('.modal-backdrop');
+		expect(backdropElement).toHaveClass('my-backdrop', 'in');
+		expect(backdropElement).toHaveStyle({ opacity: 0.2 });
+	});
+
+	it('dismisses when clicking the modal surface by default', async () => {
+		const onHide = vi.fn();
+		const user = userEvent.setup();
+		renderInDocument(
+			<Modal show onHide={onHide}>
+				<Modal.Body>Message</Modal.Body>
+			</Modal>,
+		);
+
+		await user.click(document.body.querySelector('.modal'));
+		expect(onHide).toHaveBeenCalledTimes(1);
+	});
+
+	it('supports a function component as dialogComponentClass', () => {
+		const modalRef = React.createRef();
+		const CustomDialog = ({ children }) => <div data-testid="custom">{children}</div>;
+		const { getByTestId } = renderInDocument(
+			<Modal ref={modalRef} show dialogComponentClass={CustomDialog}>
+				Message
+			</Modal>,
+		);
+
+		expect(modalRef.current.dialogRef.current).toBe(getByTestId('custom'));
 	});
 
 	xit('Should render the modal content', () => {

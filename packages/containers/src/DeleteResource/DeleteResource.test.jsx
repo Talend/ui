@@ -35,12 +35,13 @@ describe('Container DeleteResource', () => {
 			'validate-action': 'dialog:delete:validate',
 			'cancel-action': 'dialog:delete:cancel',
 		};
-		const { container } = render(
+		render(
 			<App {...mock.store.context(state)}>
 				<DeleteResource {...props} />
 			</App>,
 		);
-		expect(container.nextSibling).toMatchSnapshot();
+		expect(document.querySelector('.modal-backdrop')).toBeInTheDocument();
+		expect(screen.getByRole('dialog')).toMatchSnapshot();
 	});
 	it('should render with wrong resourceInfo params', () => {
 		const props = {

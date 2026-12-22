@@ -82,7 +82,7 @@ const propTypes = {
 	/**
 	 * @private
 	 */
-	target: PropTypes.func,
+	target: PropTypes.oneOf([null]),
 	/**
 	 * @private
 	 */
@@ -203,18 +203,7 @@ class OverlayTrigger extends Component {
 
 	makeOverlay(overlay, props) {
 		return (
-			<Overlay
-				{...props}
-				show={this.state.show}
-				onHide={this.handleHide}
-				target={
-					props.target ||
-					(() => {
-						const trigger = this._triggerNode || ReactDOM.findDOMNode(this);
-						return trigger ? ReactDOM.findDOMNode(trigger) : null;
-					})
-				}
-			>
+			<Overlay {...props} show={this.state.show} onHide={this.handleHide} target={this}>
 				{overlay}
 			</Overlay>
 		);
@@ -249,15 +238,6 @@ class OverlayTrigger extends Component {
 		const child = Children.only(children);
 		const childProps = child.props;
 		const triggerProps = {};
-		const childRef = child.ref;
-		triggerProps.ref = node => {
-			this._triggerNode = node;
-			if (typeof childRef === 'function') {
-				childRef(node);
-			} else if (childRef) {
-				childRef.current = node;
-			}
-		};
 
 		if (this.state.show) {
 			triggerProps['aria-describedby'] = overlay.props.id;

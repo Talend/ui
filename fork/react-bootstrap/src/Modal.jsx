@@ -18,6 +18,7 @@ import Header from './ModalHeader';
 import Title from './ModalTitle';
 import { bsClass, bsSizes, prefix } from './utils/bootstrapUtils';
 import createChainedFunction from './utils/createChainedFunction';
+import resolveElement from './utils/resolveElement';
 import splitComponentProps from './utils/splitComponentProps';
 import { Size } from './utils/StyleConfig';
 
@@ -36,6 +37,11 @@ const propTypes = {
 	 * It could end up looking like class="modal-backdrop foo-modal-backdrop in".
 	 */
 	backdropClassName: PropTypes.string,
+
+	/**
+	 * Inline styles applied to .modal-backdrop
+	 */
+	backdropStyle: PropTypes.object,
 
 	/**
 	 * Close the modal when escape key is pressed
@@ -123,7 +129,13 @@ const propTypes = {
 };
 
 const defaultProps = {
-	...BaseModal.defaultProps,
+	show: false,
+	backdrop: true,
+	keyboard: true,
+	autoFocus: true,
+	enforceFocus: true,
+	restoreFocus: true,
+	onHide: () => {},
 	animation: true,
 	dialogComponentClass: ModalDialog,
 };
@@ -144,6 +156,20 @@ function BackdropTransition(props) {
 }
 
 /* eslint-enable no-use-before-define */
+
+/**
+ * Gives access to the DOM node of any `dialogComponentClass`, whether or not it accepts refs.
+ */
+class DialogHolder extends React.Component {
+	render() {
+		const { component: Dialog, ...props } = this.props;
+		return <Dialog {...props} />;
+	}
+}
+
+DialogHolder.propTypes = {
+	component: elementType.isRequired,
+};
 
 class Modal extends React.Component {
 	constructor(props, context) {
@@ -209,21 +235,11 @@ class Modal extends React.Component {
 		const dialogHeight = dialogNode.scrollHeight;
 
 		const document = ownerDocument(dialogNode);
-		let container = this.props.container || document.body;
-		if (typeof container === 'function') {
-			container = container();
-		} else if (container && 'current' in container) {
-			container = container.current;
-		}
-		if (!container) {
-			container = document.body;
-		}
-		if (typeof ReactDOM.findDOMNode === 'function' && !container.nodeType) {
-			container = ReactDOM.findDOMNode(container);
-		}
+		const container = resolveElement(this.props.container) || document.body;
+		// The body overflows when its scrollbar takes some of the window width.
 		const bodyIsOverflowing =
 			container === document.body
-				? document.body.scrollWidth > document.documentElement.clientWidth
+				? container.clientWidth < window.innerWidth
 				: container.scrollHeight > container.clientHeight;
 		const modalIsOverflowing = dialogHeight > document.documentElement.clientHeight;
 
@@ -255,7 +271,9 @@ class Modal extends React.Component {
 		const {
 			backdrop,
 			backdropClassName,
+			backdropStyle,
 			animation,
+			container,
 			show,
 			dialogComponentClass: Dialog,
 			className,
@@ -270,45 +288,44 @@ class Modal extends React.Component {
 
 		const inClassName = show && !animation && 'in';
 
-		const dialog = (
-			<Dialog
-				{...dialogProps}
-				style={{ ...this.state.style, ...style }}
-				className={classNames(className, inClassName)}
-				onClick={backdrop === true ? this.handleDialogClick : null}
-				onMouseDownDialog={this.handleDialogBackdropMouseDown}
-			>
-				{children}
-			</Dialog>
-		);
+		const renderBackdrop = baseModalProps.renderBackdrop || (p => <div {...p} />);
 
 		return (
 			<BaseModal
 				{...baseModalProps}
+				container={container ? () => resolveElement(container) : undefined}
 				show={show}
 				containerClassName={prefix(props, 'open')}
 				transition={animation ? DialogTransition : undefined}
 				backdrop={backdrop}
 				backdropTransition={animation ? BackdropTransition : undefined}
-				backdropClassName={classNames(prefix(props, 'backdrop'), backdropClassName, inClassName)}
 				onEntering={createChainedFunction(onEntering, this.handleEntering)}
 				onExited={createChainedFunction(onExited, this.handleExited)}
-				onMouseUp={this.handleMouseUp}
-				renderDialog={dialogProps => {
-					const { ref, ...dialogContainerProps } = dialogProps;
-					return React.cloneElement(dialog, {
-						...dialogContainerProps,
-						ref: node => {
-							const dialogNode = ReactDOM.findDOMNode(node);
-							this.dialogRef.current = dialogNode;
-							if (typeof ref === 'function') {
-								ref(dialogNode);
-							} else if (ref) {
-								ref.current = dialogNode;
-							}
-						},
-					});
-				}}
+				renderBackdrop={backdropProps =>
+					renderBackdrop({
+						...backdropProps,
+						style: backdropStyle,
+						className: classNames(prefix(props, 'backdrop'), backdropClassName, inClassName),
+					})
+				}
+				renderDialog={({ ref, ...containerProps }) => (
+					<DialogHolder
+						{...containerProps}
+						{...dialogProps}
+						component={Dialog}
+						ref={holder => {
+							this.dialogRef.current = holder && ReactDOM.findDOMNode(holder);
+							ref(this.dialogRef.current);
+						}}
+						style={{ ...this.state.style, ...style }}
+						className={classNames(className, inClassName)}
+						onClick={backdrop === true ? this.handleDialogClick : null}
+						onMouseDownDialog={this.handleDialogBackdropMouseDown}
+						onMouseUp={createChainedFunction(dialogProps.onMouseUp, this.handleMouseUp)}
+					>
+						{children}
+					</DialogHolder>
+				)}
 			/>
 		);
 	}

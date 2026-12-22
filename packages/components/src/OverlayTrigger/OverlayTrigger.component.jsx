@@ -74,7 +74,6 @@ export default class OverlayTrigger extends Component {
 			: this.props.overlayComponent;
 		const props = {
 			placement: this.state.placement,
-			target: () => this.triggerElement,
 			onClick: this.props.onClick,
 			onEntering: this.onEntering,
 			onExited: this.onExited,
