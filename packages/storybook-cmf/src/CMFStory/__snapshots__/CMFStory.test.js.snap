@@ -1,7 +1,0 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
-
-exports[`CMFStory should render its name 1`] = `
-<div>
-  My Story
-</div>
-`;

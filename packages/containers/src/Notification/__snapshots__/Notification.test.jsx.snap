@@ -1,0 +1,8 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Container Notification > should render 1`] = `
+<div
+  class="tc-notifications"
+  notifications=""
+/>
+`;

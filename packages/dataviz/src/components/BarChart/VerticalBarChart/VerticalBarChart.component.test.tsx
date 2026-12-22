@@ -1,9 +1,10 @@
 import { render } from '@testing-library/react';
+
 import VerticalBarChart from './VerticalBarChart.component';
 
 describe('Vertical bar chart', () => {
 	it('Should render', () => {
-		const onBarClick = jest.fn();
+		const onBarClick = vi.fn();
 		const { container } = render(
 			<VerticalBarChart
 				data={[
@@ -17,7 +18,7 @@ describe('Vertical bar chart', () => {
 				height={300}
 				width={300}
 				onBarClick={onBarClick}
-				getTooltipContent={jest.fn().mockImplementation(() => 'tooltip')}
+				getTooltipContent={vi.fn().mockImplementation(() => 'tooltip')}
 			/>,
 		);
 		expect(container.firstChild).toMatchSnapshot();
@@ -39,13 +40,15 @@ describe('Vertical bar chart', () => {
 				showXAxis
 				height={300}
 				width={300}
-				onBarClick={jest.fn()}
-				getTooltipContent={jest.fn()}
+				onBarClick={vi.fn()}
+				getTooltipContent={vi.fn()}
 			/>,
 		);
 
 		expect(
-			document.querySelectorAll('.xAxis .recharts-cartesian-axis-tick tspan')[0],
+			document.querySelectorAll(
+				'.recharts-xAxis-tick-labels .recharts-cartesian-axis-tick-value tspan',
+			)[0],
 		).toHaveTextContent('[2000, 2010[');
 	});
 
@@ -62,11 +65,15 @@ describe('Vertical bar chart', () => {
 				]}
 				height={300}
 				width={300}
-				onBarClick={jest.fn()}
-				getTooltipContent={jest.fn()}
+				onBarClick={vi.fn()}
+				getTooltipContent={vi.fn()}
 			/>,
 		);
 
-		expect(document.querySelectorAll('.xAxis .recharts-cartesian-axis-tick tspan')).toHaveLength(0);
+		expect(
+			document.querySelectorAll(
+				'.recharts-xAxis-tick-labels .recharts-cartesian-axis-tick-value tspan',
+			),
+		).toHaveLength(0);
 	});
 });

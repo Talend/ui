@@ -1,19 +1,41 @@
 {
   "name": "@talend/design-tokens",
-  "version": "2.9.0",
+  "version": "4.1.7",
   "description": "Talend Design Tokens",
   "main": "lib/index.js",
   "types": "lib/index.d.ts",
-  "mainSrc": "src/index.ts",
+  "module": "./lib-esm/index.js",
+  "exports": {
+    "./lib/tokens": {
+      "import": "./lib-esm/_tokens.scss",
+      "require": "./lib/_tokens.scss"
+    },
+    "./lib/_tokens": {
+      "import": "./lib-esm/_tokens.scss",
+      "require": "./lib/_tokens.scss"
+    },
+    "./lib/*": {
+      "types": "./lib/*.d.ts",
+      "import": "./lib-esm/*.js",
+      "require": "./lib/*.js"
+    },
+    "./dist/*": {
+      "import": "./dist/*",
+      "require": "./dist/*"
+    },
+    ".": {
+      "import": "./lib-esm/index.js",
+      "require": "./lib/index.js"
+    }
+  },
   "scripts": {
-    "pre-release": "echo nothing",
-    "build:umd:dev": "talend-scripts build --umd --dev",
-    "build:umd:prod": "talend-scripts build --umd",
-    "build:lib": "talend-scripts build && yarn build:umd:dev && yarn build:umd:prod && yarn test:umd",
-    "test": "echo no test for @talend/design-tokens",
-    "test:cov": "echo no test for @talend/design-tokens",
-    "test:umd": "jest scripts/umd.test.js",
-    "lint": "talend-scripts lint"
+    "build:lib": "talend-scripts build && npm run build:css",
+    "build:lib:esm": "talend-scripts build --esm",
+    "build:css": "sass src/index.scss dist/TalendDesignTokens.css --no-source-map --style=compressed",
+    "oxlint:run": "oxlint --format=json > oxlint-report.json",
+    "vitest:run": "vitest run",
+    "vitest:cov": "vitest run --coverage",
+    "vitest:update": "vitest run --update"
   },
   "keywords": [
     "talend",
@@ -34,8 +56,7 @@
     "access": "public"
   },
   "devDependencies": {
-    "@talend/scripts-core": "^16.0.0",
-    "@talend/scripts-config-react-webpack": "^16.0.0",
+    "sass": "^1.102.0",
     "typeface-source-sans-pro": "^1.1.13"
   },
   "dependencies": {}

@@ -1,0 +1,15 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Container SelectObject > should render 1`] = `
+<div
+  class="mock-provider"
+>
+  <div
+    data-testid="SelectObject"
+  >
+    <button>
+      getProps
+    </button>
+  </div>
+</div>
+`;

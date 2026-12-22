@@ -1,43 +1,47 @@
 {
   "name": "@talend/react-cmf-router",
-  "version": "6.0.0",
+  "version": "11.0.2",
   "description": "",
   "main": "lib/index.js",
+  "module": "./lib-esm/index.js",
+  "exports": {
+    ".": {
+      "import": "./lib-esm/index.js",
+      "require": "./lib/index.js"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Talend/ui.git"
+  },
   "author": "Talend Frontend <frontend@talend.com> (http://www.talend.com)",
   "license": "Apache-2.0",
   "scripts": {
-    "build:dev": "talend-scripts build --umd --dev",
-    "build:prod": "talend-scripts build --umd --prod",
-    "pre-release": "yarn build:dev && yarn build:prod",
+    "build:lib:esm": "talend-scripts build --esm",
     "build:lib": "talend-scripts build",
-    "start": "echo nothing to start",
-    "test": "talend-scripts test",
-    "test:watch": "talend-scripts test --watch",
-    "test:cov": "talend-scripts test --coverage",
-    "lint": "talend-scripts lint"
+    "vitest:run": "vitest run",
+    "test:watch": "vitest",
+    "vitest:cov": "vitest run --coverage",
+    "oxlint:run": "oxlint --format=json > oxlint-report.json",
+    "vitest:update": "vitest run --update"
   },
   "dependencies": {
-    "@talend/react-cmf": "^8.0.0",
-    "connected-react-router": "^6.9.3",
-    "history": "^5.3.0",
-    "lodash": "^4.17.21",
-    "path-to-regexp": "^6.2.1",
+    "@talend/react-cmf": "workspace:^",
+    "@talend/connected-react-router": "workspace:^",
+    "lodash": "^4.18.1",
     "prop-types": "^15.8.1",
-    "react-redux": "^7.2.9",
-    "react-router": "~6.3.0",
-    "react-router-dom": "~6.3.0",
-    "redux-saga": "^1.2.3"
+    "react-redux": "^9.3.1",
+    "react-router": "^7.18.5",
+    "redux-saga": "^1.5.1"
   },
   "peerDependencies": {
-    "react": ">= 16.14.0",
-    "react-dom": ">= 16.14.0"
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
   },
   "devDependencies": {
-    "@redux-saga/testing-utils": "^1.1.5",
-    "@talend/scripts-core": "^16.0.0",
-    "@talend/scripts-config-react-webpack": "^16.0.0",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
+    "@redux-saga/testing-utils": "^1.2.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
     "redux-saga-tester": "^1.0.874"
   },
   "publishConfig": {

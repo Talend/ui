@@ -1,11 +1,439 @@
 # @talend/scripts-core
 
+## 21.0.3
+
+### Patch Changes
+
+- 99c6b24: fix: propagate declaration build errors and restore affected packages
+
+## 21.0.2
+
+### Patch Changes
+
+- a4c88c6: chore: drop unused babel-loader dep
+
+## 21.0.1
+
+### Patch Changes
+
+- 38153a0: chore: Use `oxlint` instead of `eslint`
+- Updated dependencies [38153a0]
+- Updated dependencies [47c6a81]
+  - @talend/eslint-plugin@2.0.1
+  - @talend/scripts-config-babel@14.0.1
+  - @talend/eslint-config@14.2.1
+  - @talend/scripts-config-prettier@12.7.3
+  - @talend/scripts-config-stylelint@5.0.2
+  - @talend/scripts-config-typescript@12.1.3
+  - @talend/scripts-utils@2.8.3
+
+## 21.0.0
+
+### Major Changes
+
+- 0363133: feat: drop build of app which was using webpack
+
+### Minor Changes
+
+- ce6a03c: Declare `@talend/scripts-config-prettier` and `@talend/scripts-config-stylelint` as real dependencies instead of phantom deps that only resolved because yarn's flat hoist happened to expose them (pnpm's isolated linker doesn't hoist, so they'd otherwise be missing). Also drop the `extends` command's jest-config-file generation, which relied on `@talend/scripts-config-jest` and is no longer relevant now that jest is being phased out.
+
+### Patch Changes
+
+- Updated dependencies [661d925]
+- Updated dependencies [9b87959]
+  - @talend/eslint-plugin@2.0.0
+  - @talend/eslint-config@14.2.0
+  - @talend/scripts-config-babel@14.0.0
+
+## 20.0.1
+
+### Patch Changes
+
+- 1b28ef5: chore: move devDeps at the repository level, review build, test lint.\
+- Updated dependencies [1b28ef5]
+  - @talend/scripts-config-typescript@12.1.2
+  - @talend/eslint-config@14.1.4
+  - @talend/scripts-config-babel@13.10.2
+  - @talend/eslint-plugin@1.8.2
+  - @talend/scripts-utils@2.8.2
+
+## 20.0.0
+
+### Major Changes
+
+- 64e2fd5: feat: drop lint command from talend-scripts
+
+### Minor Changes
+
+- 8c98cb7: feat: update stylelint to 17
+
+### Patch Changes
+
+- Updated dependencies [64e2fd5]
+  - @talend/eslint-config@14.1.2
+
+## 19.0.0
+
+### Major Changes
+
+- 1677e09: Drop test command (jest). You should migrate to vitest
+
+### Patch Changes
+
+- 6181519: chore: update eslint 10
+- Updated dependencies [6181519]
+  - @talend/scripts-config-typescript@12.1.1
+  - @talend/scripts-config-stylelint@4.5.1
+  - @talend/eslint-config@14.1.1
+  - @talend/scripts-config-babel@13.10.1
+  - @talend/eslint-plugin@1.8.1
+  - @talend/scripts-utils@2.8.1
+
+## 18.0.0
+
+### Major Changes
+
+- c1eae85: BREAKING CHANGE: The "lint" command has been removed. Please use "eslint ." directly with @talend/eslint-config
+
+### Minor Changes
+
+- c1eae85: Update eslint to v9 + update config
+
+### Patch Changes
+
+- 6df71c4: chore: update cpx2
+- Updated dependencies [c1eae85]
+- Updated dependencies [c1eae85]
+  - @talend/scripts-config-typescript@12.1.0
+  - @talend/scripts-config-stylelint@4.5.0
+  - @talend/scripts-config-babel@13.10.0
+  - @talend/scripts-config-jest@14.7.0
+  - @talend/eslint-plugin@1.8.0
+  - @talend/scripts-utils@2.8.0
+  - @talend/eslint-config@14.1.0
+
+## 17.0.0
+
+### Major Changes
+
+- ecbfee8: chore: remove storybook commands and integration
+
+  You should do the following to migrate:
+
+  in your package.json
+
+  ```diff
+
+  "scripts": {
+  -  "start": "talend-scripts start"
+  +  "start": "storybook dev"
+  -  "build-storybook": "talend-scripts build-storybook"
+  +  "build-storybook": "storybook build"
+  }
+
+  "dependencies": {
+  -  "@talend/scripts-core": "^16.8.0",
+  +  "@talend/scripts-core": "^17.0.0",
+
+  -  "@storybook/addon-actions": "^7.6.21",
+  -  "@storybook/.*": "^7.6.21",
+  +  "@storybook/addon-a11y": "^10.1.11",
+  +  "@storybook/addon-links": "^10.1.11",
+  +  "@storybook/react": "^10.1.11",
+  +  "@storybook/react-vite": "^10.1.11",
+  -  "@talend/scripts-config-storybook-lib": "^5.8.0",
+  +  "@talend/scripts-config-storybook-lib": "^6.0.0",
+  +  "storybook": "^10.1.11"
+  }
+  ```
+
+  Then ensure you have update your `.storybook/main.js` and `.storybook/preview` files like this:
+  - rename to main.mjs to use ESM
+  - keep main.ts if it was already in TS.
+
+  ```js
+  // .storybook/main.mjs
+  import { createMainConfig } from '@talend/scripts-config-storybook-lib/main';
+
+  export default createMainConfig({});
+  ```
+
+  ```js
+  // .storybook/preview.mjs
+  import { createPreviewConfig } from '@talend/scripts-config-storybook-lib/main';
+
+  const preview = createPreviewConfig({
+  	parameters: {},
+  	i18n: {
+  		namespaces: [...tuiContainersNamespaces, ...tuiComponentsNamespaces, ...dsNamespaces],
+  		remoteLocalesMap: {
+  			'tui-containers':
+  				'https://statics.cloud.talend.com/@talend/locales-tui-containers/9.1.3/locales/{{lng}}/{{ns}}.json',
+  			'tui-components':
+  				'https://statics.cloud.talend.com/@talend/locales-tui-components/16.0.1/locales/{{lng}}/{{ns}}.json',
+  			'design-system':
+  				'https://statics.cloud.talend.com/@talend/locales-design-system/7.15.1/locales/{{lng}}/{{ns}}.json',
+  		},
+  	},
+  	cmf: {
+  		modules: [cmfModule],
+  		settings: settings,
+  	},
+  });
+  ```
+
+### Minor Changes
+
+- bb95e38: Fix CVE's by upgrading sq to v6.14.1, tar to 7.5.4 and eslint to 9.39.2
+
+### Patch Changes
+
+- Updated dependencies [bb95e38]
+- Updated dependencies [a525026]
+- Updated dependencies [ecbfee8]
+- Updated dependencies [ecbfee8]
+  - @talend/scripts-config-typescript@12.0.0
+  - @talend/scripts-config-stylelint@4.4.0
+  - @talend/eslint-config@14.0.0
+  - @talend/scripts-config-babel@13.9.0
+  - @talend/scripts-config-jest@14.6.0
+  - @talend/eslint-plugin@1.7.0
+  - @talend/scripts-utils@2.7.0
+
+## 16.8.0
+
+### Minor Changes
+
+- ed37213: Update dependencies
+
+### Patch Changes
+
+- Updated dependencies [ed37213]
+  - @talend/scripts-config-typescript@11.4.0
+  - @talend/scripts-config-stylelint@4.3.0
+  - @talend/eslint-config@13.5.0
+  - @talend/scripts-config-babel@13.8.0
+  - @talend/scripts-config-jest@14.5.0
+  - @talend/eslint-plugin@1.6.0
+  - @talend/scripts-utils@2.6.0
+
+## 16.7.0
+
+### Minor Changes
+
+- 3a513cb: Update deps
+
+### Patch Changes
+
+- Updated dependencies [3a513cb]
+  - @talend/eslint-config@13.4.0
+  - @talend/scripts-config-babel@13.7.0
+  - @talend/scripts-config-jest@14.4.0
+  - @talend/eslint-plugin@1.5.0
+  - @talend/scripts-utils@2.5.0
+
+## 16.6.0
+
+### Minor Changes
+
+- 00e4dde: Bump deps and set RHF to latest with caret
+
+### Patch Changes
+
+- Updated dependencies [00e4dde]
+  - @talend/eslint-config@13.3.0
+  - @talend/scripts-config-babel@13.6.0
+  - @talend/scripts-config-jest@14.3.0
+  - @talend/eslint-plugin@1.4.0
+  - @talend/scripts-utils@2.4.0
+
+## 16.5.4
+
+### Patch Changes
+
+- de6ae38: Bump dependencies
+- Updated dependencies [de6ae38]
+  - @talend/scripts-config-typescript@11.3.2
+  - @talend/scripts-config-stylelint@4.2.2
+  - @talend/eslint-config@13.2.4
+  - @talend/scripts-config-babel@13.5.2
+  - @talend/scripts-config-jest@14.2.2
+  - @talend/scripts-utils@2.3.4
+
+## 16.5.3
+
+### Patch Changes
+
+- ae979f0: Bump dependencies
+- Updated dependencies [ae979f0]
+  - @talend/eslint-config@13.2.3
+
+## 16.5.2
+
+### Patch Changes
+
+- 4f5cc5c: Bump security CVE
+- Updated dependencies [4f5cc5c]
+  - @talend/eslint-plugin@1.3.2
+  - @talend/scripts-config-babel@13.5.1
+  - @talend/eslint-config@13.2.2
+  - @talend/scripts-config-jest@14.2.1
+  - @talend/scripts-config-stylelint@4.2.1
+  - @talend/scripts-config-typescript@11.3.1
+  - @talend/scripts-utils@2.3.2
+
+## 16.5.1
+
+### Patch Changes
+
+- 4f8ac2d: TMC-28977 - Allow Talend scripts to copy .css files on build
+
+## 16.5.0
+
+### Minor Changes
+
+- c3750a1: chore: upgrade dependencies
+
+  Major upgrade for all packages that have a peerDependency on react or react-dom. Those packages now ask for react@18 and react-dom@18.
+
+### Patch Changes
+
+- Updated dependencies [c3750a1]
+  - @talend/scripts-config-typescript@11.3.0
+  - @talend/scripts-config-stylelint@4.2.0
+  - @talend/eslint-config@13.2.0
+  - @talend/scripts-config-babel@13.5.0
+  - @talend/scripts-config-jest@14.1.0
+  - @talend/eslint-plugin@1.3.0
+  - @talend/scripts-utils@2.3.0
+
+## 16.4.0
+
+### Minor Changes
+
+- 3bd16fc: feat: add --esm option to talend-scripts build:lib
+
+### Patch Changes
+
+- Updated dependencies [3bd16fc]
+  - @talend/scripts-config-babel@13.4.0
+
+## 16.3.6
+
+### Patch Changes
+
+- af0ac2d: Upgrade rimraf to version 5.0.5
+
+## 16.3.5
+
+### Patch Changes
+
+- 1abc22f: chore: upgrade dependencies
+- Updated dependencies [1abc22f]
+  - @talend/scripts-config-typescript@11.2.1
+  - @talend/scripts-config-stylelint@4.1.1
+  - @talend/eslint-config@13.0.3
+  - @talend/scripts-config-babel@13.3.1
+  - @talend/scripts-config-jest@14.0.2
+  - @talend/eslint-plugin@1.1.1
+  - @talend/scripts-utils@2.2.1
+
+## 16.3.4
+
+### Patch Changes
+
+- 6e85e98: Fix: make lint working in jenkins
+
+## 16.3.3
+
+### Patch Changes
+
+- 55f1d54: fix(script-core): make a solution compatible with windows and pnpm
+
+## 16.3.2
+
+### Patch Changes
+
+- f69c72b: Fixed issue with scripts that could not resolve bin path on windows
+- c468f2f: chore: upgrade dependencies
+- Updated dependencies [c468f2f]
+- Updated dependencies [6c2df2b]
+  - @talend/eslint-config@13.0.2
+  - @talend/scripts-config-babel@13.2.1
+  - @talend/scripts-config-jest@14.0.1
+
+## 16.3.1
+
+### Patch Changes
+
+- Updated dependencies [24bcb177f]
+  - @talend/scripts-config-jest@14.0.0
+
+## 16.3.0
+
+### Minor Changes
+
+- e77b32c35: Add option lint-merge-report
+
+### Patch Changes
+
+- Updated dependencies [f14ebbe23]
+  - @talend/eslint-config@13.0.1
+
+## 16.2.0
+
+### Minor Changes
+
+- 673984929: Improve peerDependencies and add missing deps to not have circular dependency, adapt code to be compatible with PNPM and fix tests
+
+### Patch Changes
+
+- f2ef85811: Fix script for lint
+- Updated dependencies [f2ef85811]
+- Updated dependencies [673984929]
+- Updated dependencies [f2ef85811]
+- Updated dependencies [f2ef85811]
+- Updated dependencies [f2ef85811]
+- Updated dependencies [673984929]
+- Updated dependencies [673984929]
+- Updated dependencies [673984929]
+- Updated dependencies [673984929]
+- Updated dependencies [673984929]
+  - @talend/scripts-utils@2.2.0
+  - @talend/eslint-plugin@1.1.0
+  - @talend/scripts-config-jest@13.1.0
+  - @talend/scripts-config-stylelint@4.1.0
+  - @talend/scripts-config-typescript@11.2.0
+  - @talend/scripts-config-babel@13.2.0
+
+## 16.1.1
+
+### Patch Changes
+
+- Updated dependencies [e82cc7f30]
+  - @talend/eslint-config@13.0.0
+
+## 16.1.0
+
+### Minor Changes
+
+- 3f9c8a7bb: update babel config to use babel.config.js instead of .babelrc.json
+  update scripts following changes made in scripts-config-babel
+
+### Patch Changes
+
+- Updated dependencies [3f9c8a7bb]
+- Updated dependencies [3f9c8a7bb]
+- Updated dependencies [3f9c8a7bb]
+  - @talend/scripts-config-babel@13.1.0
+  - @talend/eslint-config@12.2.0
+  - @talend/scripts-utils@2.1.0
+
 ## 16.0.0
 
 ### Major Changes
 
 - 9a0732ec5: - fix: enforce timer at the end of all tests.
-
   - feat: mock ally.js has it uses unsupported dom method from jsdom.
   - feat: add jest-axe configuration
 
@@ -186,7 +614,6 @@
   ```
 
   No more polyfills loaded for you. We have removed the folliwng packages:
-
   - `regenerator-runtime`
   - `core-js-bundle`
 

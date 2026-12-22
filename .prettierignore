@@ -7,3 +7,12 @@ build
 dist
 node_modules
 __fixtures__
+tools/scripts-config-storybook-lib/.storybook-templates/main.js
+
+# TMP
+_bmad
+_bmad-output
+.github/agents/bmad-*
+.github/prompts/bmad_*
+.github/prompts/bmad-*
+.agents/skills

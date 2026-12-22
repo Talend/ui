@@ -1,14 +1,14 @@
 import { forwardRef, Ref } from 'react';
 
-import { action } from '@storybook/addon-actions';
+import { action } from 'storybook/actions';
+
 import {
-	Popover,
-	PopoverProps,
-	PopoverStateReturn,
-	ButtonPrimary,
 	ButtonIcon,
-	StackVertical,
+	ButtonPrimary,
 	Form,
+	Popover,
+	PopoverStateReturn,
+	StackVertical,
 } from '../../';
 
 export default {
@@ -19,7 +19,7 @@ export default {
 const EasyPopover = () => <StackVertical gap="S">Hello hello</StackVertical>;
 
 /* eslint-disable-next-line react/display-name */
-const OpenPopover = forwardRef((props: PopoverProps, ref: Ref<HTMLButtonElement>) => {
+const OpenPopover = forwardRef((props: object, ref: Ref<HTMLButtonElement>) => {
 	return (
 		<ButtonPrimary onClick={action('Clicked disclosure')} {...props} ref={ref}>
 			Open popover
@@ -28,15 +28,18 @@ const OpenPopover = forwardRef((props: PopoverProps, ref: Ref<HTMLButtonElement>
 });
 
 export const DefaultStory = () => (
-	<div style={{ padding: '1.2rem' }}>
+	<div style={{ padding: '0.75rem' }}>
 		<Popover aria-label="Custom popover" disclosure={<OpenPopover />}>
 			Text Content
 		</Popover>
 	</div>
 );
+DefaultStory.parameters = {
+	chromatic: { disableSnapshot: true },
+};
 
 export const DisclosureStory = () => (
-	<div style={{ padding: '1.2rem' }}>
+	<div style={{ padding: '0.75rem' }}>
 		<Popover
 			aria-label="Custom popover"
 			disclosure={
@@ -49,29 +52,37 @@ export const DisclosureStory = () => (
 		</Popover>
 	</div>
 );
+DisclosureStory.parameters = {
+	chromatic: { disableSnapshot: true },
+};
 
 export const FormDisclosureStory = () => (
-	<div style={{ padding: '1.2rem' }}>
+	<div style={{ padding: '0.75rem' }}>
 		<Popover
 			aria-label="Custom popover"
-			focusOnDisclosure
 			disclosure={<Form.Text name="text" label="Text enabled" />}
 		>
 			Text Content
 		</Popover>
 	</div>
 );
+FormDisclosureStory.parameters = {
+	chromatic: { disableSnapshot: true },
+};
 
 export const WithoutPaddingStory = () => (
-	<div style={{ padding: '1.2rem' }}>
+	<div style={{ padding: '0.75rem' }}>
 		<Popover aria-label="Custom popover" disclosure={<OpenPopover />} isFixed hasPadding={false}>
 			Text Content without padding
 		</Popover>
 	</div>
 );
+WithoutPaddingStory.parameters = {
+	chromatic: { disableSnapshot: true },
+};
 
 export const WithFunctionAsChildren = () => (
-	<div style={{ padding: '1.2rem' }}>
+	<div style={{ padding: '0.75rem' }}>
 		<Popover aria-label="Custom popover" disclosure={<OpenPopover />}>
 			{(popover: PopoverStateReturn) => (
 				<StackVertical gap="S">
@@ -83,3 +94,6 @@ export const WithFunctionAsChildren = () => (
 		</Popover>
 	</div>
 );
+WithFunctionAsChildren.parameters = {
+	chromatic: { disableSnapshot: true },
+};

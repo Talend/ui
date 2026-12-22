@@ -56,7 +56,7 @@ It's probably the most important part of the collaboration process. Ensure the s
 
 **Things you need to contribute during design:**
 
-- Feasibility feedback (browser vs Figma. ie: "The library we use for charts cannot support the target design's behavior" or a11y concerns.)
+- Feasibility feedback (browser vs design tool. ie: "The library we use for charts cannot support the target design's behavior" or a11y concerns.)
 - State requirements ("how does it look when hovered?" etc...)
 - Behaviour requirements ("how should I display in error in this case?" etc...)
 - Human linting ("This text is not using a design token, I can't code it!" etc...)
@@ -128,7 +128,6 @@ Your API has been approved? It's time to build.
 - Name your variables explicitly (no `const v = 'toto'`)
 - Use exclusively design tokens for styles (color, spacing, fonts, border-radiuses, box-shadows, border styles and sizes, breakpoints, transitions, backgrounds, text colors etc...)
 - Write exhaustive explicit stories in TS to showcase actual use cases (in `ComponentName.stories.tsx`) and call those stories in the doc file (in `/ComponentName/ComponentName.stories.mdx`)
-- Write tests with Cypress for your component and its logic if it must have logic (`ComponentName.spec.tsx`)
 - Make sure your component allows for `refs` passing through (`ForwardRef`)
 - Make your component's types match the native HTML element it features (ie: it should able to support data attributes etc...)
 - Make sure your component is exported in the index.ts to be available in the UMD

@@ -1,6 +1,12 @@
 import { getTimezones } from './TimezoneList.utils';
 
 describe('getTimezones', () => {
+	beforeEach(() => {
+		vi.useFakeTimers();
+	});
+	afterEach(() => {
+		vi.useRealTimers();
+	});
 	const cldrTimezones = {
 		en: {
 			main: {
@@ -14,6 +20,7 @@ describe('getTimezones', () => {
 								},
 								Europe: {
 									Istanbul: { exemplarCity: '[EN] Istanbul' },
+									Berlin: { long: { daylight: 'Irish Standard Time' } },
 								},
 							},
 						},
@@ -44,6 +51,8 @@ describe('getTimezones', () => {
 
 	it('should return the list of timezones ready to be used by the DataList', () => {
 		// when
+		const date = new Date(2025, 10, 10);
+		vi.setSystemTime(date);
 		const timezones = getTimezones('fr', cldrTimezones);
 
 		// then
@@ -71,6 +80,8 @@ describe('getTimezones', () => {
 
 	it('should fallback to English language if specified language has no translation provided', () => {
 		// when
+		const date = new Date(2025, 10, 10);
+		vi.setSystemTime(date);
 		const timezones = getTimezones('es', cldrTimezones);
 
 		// then
@@ -86,6 +97,12 @@ describe('getTimezones', () => {
 				timezoneName: '[EN] Freetown',
 				offset: 0,
 				value: 'Africa/Freetown',
+			},
+			{
+				name: '(UTC +01:00) Europe/Berlin',
+				offset: 60,
+				timezoneName: 'Europe/Berlin',
+				value: 'Europe/Berlin',
 			},
 			{
 				name: '(UTC +03:00) [EN] Istanbul',

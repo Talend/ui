@@ -1,10 +1,12 @@
-import { Fragment, forwardRef, Ref } from 'react';
-import BadgePrimitive, { BadgePrimitiveProps } from '../primitive/BadgePrimitive';
+import { forwardRef, Fragment } from 'react';
 
 import classnames from 'classnames';
-import styles from './BadgeValue.module.scss';
-import { StackHorizontal } from '../../Stack';
+
 import { Divider } from '../../Divider';
+import { StackHorizontal } from '../../Stack';
+import BadgePrimitive, { BadgePrimitiveProps } from '../primitive/BadgePrimitive';
+
+import styles from './BadgeValue.module.css';
 
 export type BadgeValueProps = BadgePrimitiveProps & {
 	/**
@@ -13,7 +15,7 @@ export type BadgeValueProps = BadgePrimitiveProps & {
 	value: string[];
 };
 
-const BadgeValue = forwardRef((props: BadgeValueProps, ref: Ref<HTMLSpanElement>) => {
+const BadgeValue = forwardRef<HTMLSpanElement, BadgeValueProps>((props, ref) => {
 	const { value } = props;
 
 	return (

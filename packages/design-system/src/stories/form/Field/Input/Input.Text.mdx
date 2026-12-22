@@ -1,7 +1,7 @@
-import { Canvas, Meta, Story } from '@storybook/blocks';
-import { FigmaImage } from '@talend/storybook-docs';
-import { Status } from '../../../Status.block';
+import { Canvas, Meta } from '@storybook/addon-docs/blocks';
+
 import * as Stories from './Input.Text.stories';
+import { Status } from '../../../Status.block';
 
 <Meta of={Stories} />
 <Status id="formFieldInputText" />
@@ -10,25 +10,11 @@ import * as Stories from './Input.Text.stories';
 
 `Form.Text` is a user input for short content and data.
 
-## Zoning
-
-<FigmaImage
-	src="https://www.figma.com/file/qc8oUSyVJM67gSsbTShftt/%F0%9F%93%90-Zoning?node-id=245%3A219"
-	alt="zoning image for inputs"
-/>
-
 ## Style
-
-<FigmaImage
-	src="https://www.figma.com/file/610Qgbz9dEHyTTkGeYHZh4/Inputs?node-id=0%3A132"
-	alt="Mockup for form inputs"
-/>
 
 ## States
 
-<Canvas>
-	<Story of={Stories.Text} />
-</Canvas>
+<Canvas of={Stories.Text} />
 
 ## Content
 

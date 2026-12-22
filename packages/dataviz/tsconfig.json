@@ -5,10 +5,12 @@
     "baseUrl": ".",
     "declaration": true,
     "module": "CommonJs",
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
 
-    "rootDirs": ["cypress", "@testing-library/cypress", "src"],
+    "rootDirs": ["src"],
     "target": "es5",
-    "lib": ["es5", "dom"],
-    "types": ["cypress", "node"]
+    "lib": ["es6", "dom", "ES2017"],
+    "types": ["node", "vitest/globals"]
   }
 }

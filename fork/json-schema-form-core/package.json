@@ -1,0 +1,59 @@
+{
+  "name": "@talend/json-schema-form-core",
+  "version": "3.0.0",
+  "description": "JSON-Schema and JSON-UI-Schema utilities for form generation.",
+  "main": "dist/index.js",
+  "module": "./lib-esm/index.js",
+  "exports": {
+    ".": {
+      "import": "./lib-esm/index.js",
+      "require": "./lib/index.js"
+    }
+  },
+  "scripts": {
+    "build:lib": "talend-scripts build",
+    "build:lib:esm": "talend-scripts build --esm",
+    "oxlint:run": "oxlint --format=json > oxlint-report.json",
+    "vitest:cov": "vitest run --coverage",
+    "vitest:run": "vitest run",
+    "vitest:update": "vitest run --update"
+  },
+  "author": "json-schema-form",
+  "contributors": [
+    "David Jensen <david.lgj@gmail.com> (https://github.com/davidlgj)",
+    "Marcel J Bennett <iamanthropic@gmail.com> (https://github.com/Anthropic)"
+  ],
+  "license": "MIT",
+  "licenses": [
+    {
+      "type": "MIT",
+      "url": "https://raw.githubusercontent.com/Talend/ui/master/LICENSE"
+    }
+  ],
+  "homepage": "https://github.com/Talend/ui#readme",
+  "bugs": {
+    "url": "https://github.com/Talend/ui/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Talend/ui.git"
+  },
+  "keywords": [
+    "angular-schema-form",
+    "json-schema-form-core",
+    "json-schema-form",
+    "json-ui-schema",
+    "json-schema"
+  ],
+  "devDependencies": {
+    "@types/chai": "^3.5.2",
+    "@types/node": "^6.14.13"
+  },
+  "dependencies": {
+    "objectpath": "^1.2.2",
+    "tv4": "^1.3.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

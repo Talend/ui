@@ -1,30 +1,52 @@
-import { VisuallyHidden } from '../VisuallyHidden';
-import assetsAPI from '@talend/assets-api';
-import { ReactElement, RefObject, useState, useEffect, useRef } from 'react';
+import { ReactElement, useCallback, useEffect, useRef, useState } from 'react';
 
-const DEFAULT_BUNDLES = [
-	assetsAPI.getURL('/dist/svg-bundle/all.svg', '@talend/icons'),
-	assetsAPI.getURL('/dist/svg-bundle/XS.svg', '@talend/icons'),
-	assetsAPI.getURL('/dist/svg-bundle/S.svg', '@talend/icons'),
-	assetsAPI.getURL('/dist/svg-bundle/M.svg', '@talend/icons'),
-	assetsAPI.getURL('/dist/svg-bundle/L.svg', '@talend/icons'),
-];
+import classNames from 'classnames';
+
+import allBundle from '@talend/icons/dist/svg-bundle/all.svg?url';
+import extraSmallBundle from '@talend/icons/dist/svg-bundle/XS.svg?url';
+import smallBundle from '@talend/icons/dist/svg-bundle/S.svg?url';
+import mediumBundle from '@talend/icons/dist/svg-bundle/M.svg?url';
+import largeBundle from '@talend/icons/dist/svg-bundle/L.svg?url';
+
+import style from './IconsProvider.module.css';
+
+const DEFAULT_BUNDLES = [allBundle, extraSmallBundle, smallBundle, mediumBundle, largeBundle];
 
 const FETCHING_BUNDLES: { [url: string]: Promise<Response> } = {};
 
-const ICONS_PROVIDER_CLASS = '.tc-iconsprovider';
+/**
+ * Icon sources are tracked by reference and never matched by class or id in the document:
+ * remote (user provided) content can carry any class or id, it must not be able to register
+ * itself as an icon source.
+ */
+const PROVIDER_ELEMENTS = new Set<Element>();
+const BUNDLE_CONTAINERS = new Set<Element>();
+
+function getBundleContainers() {
+	BUNDLE_CONTAINERS.forEach(container => {
+		if (!container.isConnected) {
+			BUNDLE_CONTAINERS.delete(container);
+		}
+	});
+	return Array.from(BUNDLE_CONTAINERS);
+}
+
+/**
+ * Containers created by IconsProvider that hold icons: rendered providers then loaded bundles
+ */
+function getIconContainers() {
+	return [...Array.from(PROVIDER_ELEMENTS), ...getBundleContainers()];
+}
+
+function queryIconContainers(selector: string) {
+	return getIconContainers().flatMap(container => Array.from(container.querySelectorAll(selector)));
+}
 
 function hasBundle(url: string) {
 	if (Object.prototype.hasOwnProperty.call(FETCHING_BUNDLES, url)) {
 		return true;
 	}
-
-	const results = document.querySelectorAll(ICONS_PROVIDER_CLASS);
-	return (
-		Array.prototype.slice.call(results).filter(e => {
-			return e.getAttribute('data-url') === url;
-		}).length >= 1
-	);
+	return getBundleContainers().some(container => container.getAttribute('data-url') === url);
 }
 
 /**
@@ -32,8 +54,7 @@ function hasBundle(url: string) {
  * @returns <Array<string>> Array of id if available icons
  */
 function getCurrentIconIds() {
-	const symbols = document.querySelectorAll(`${ICONS_PROVIDER_CLASS} symbol`);
-	return Array.from(symbols)
+	return queryIconContainers('symbol')
 		.map(symbol => symbol.getAttribute('id'))
 		.filter(Boolean);
 }
@@ -51,8 +72,7 @@ function getAllIconIds() {
  * @returns {Array<string>} Array of id if available filters
  */
 function getAllFilterIds() {
-	const symbols = document.querySelectorAll(`${ICONS_PROVIDER_CLASS} filter`);
-	return Array.from(symbols)
+	return queryIconContainers('filter')
 		.map(symbol => symbol.getAttribute('id'))
 		.filter(Boolean);
 }
@@ -63,7 +83,10 @@ function getAllFilterIds() {
  * @param {Element} container
  */
 function injectIcon(id: string, container: Element) {
-	const element = document.querySelector(`${ICONS_PROVIDER_CLASS} #${id}`);
+	// do not interpolate the id in a selector: it may not be a valid css identifier (ex: 1password)
+	const element = queryIconContainers('[id]').find(
+		candidate => candidate.getAttribute('id') === id,
+	);
 	if (element) {
 		while (container.hasChildNodes()) {
 			const lastChild = container.lastChild;
@@ -85,13 +108,14 @@ function addBundle(response: Response, url: string) {
 		return response.text().then(content => {
 			if (content.startsWith('<svg')) {
 				const container = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-				container.setAttribute('class', 'tc-iconsprovider sr-only');
+				container.setAttribute('class', classNames('tc-iconsprovider', style.hidden));
 				container.setAttribute('aria-hidden', 'true');
 				container.setAttribute('focusable', 'false');
 				container.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
 				container.setAttribute('data-url', url);
 				container.innerHTML = content;
 				document.body.appendChild(container);
+				BUNDLE_CONTAINERS.add(container);
 			}
 			return response;
 		});
@@ -101,10 +125,10 @@ function addBundle(response: Response, url: string) {
 
 type IconSet = Record<string, ReactElement>;
 
-function isRootProvider(ref: RefObject<any>) {
-	const providers = document.querySelectorAll(ICONS_PROVIDER_CLASS);
-	if (ref !== null && ref.current && providers.length > 0) {
-		return providers[0] === ref.current;
+function isRootProvider(element: Element | null) {
+	const providers = Array.from(PROVIDER_ELEMENTS);
+	if (element && providers.length > 0) {
+		return providers[0] === element;
 	}
 	return providers.length === 1;
 }
@@ -130,7 +154,16 @@ export function IconsProvider({
 	icons?: Record<string, ReactElement>;
 }) {
 	const iconset: IconSet = { ...defaultIcons, ...icons };
-	const ref = useRef<SVGSVGElement>(null);
+	const element = useRef<SVGSVGElement | null>(null);
+	const ref = useCallback((node: SVGSVGElement | null) => {
+		if (node) {
+			element.current = node;
+			PROVIDER_ELEMENTS.add(node);
+		} else if (element.current) {
+			PROVIDER_ELEMENTS.delete(element.current);
+			element.current = null;
+		}
+	}, []);
 	const [shouldRender, setShouldRender] = useState(true);
 
 	useEffect(() => {
@@ -151,28 +184,26 @@ export function IconsProvider({
 	}, [bundles, additionalBundles]);
 
 	useEffect(() => {
-		if (!isRootProvider(ref)) {
+		if (!isRootProvider(element.current)) {
 			console.warn('IconsProvider Error: multiple instance escape');
 			setShouldRender(false);
 		}
-	}, [ref]);
+	}, []);
 
 	return (
 		(shouldRender && (
-			<VisuallyHidden>
-				<svg
-					xmlns="http://www.w3.org/2000/svg"
-					focusable="false"
-					className="tc-iconsprovider"
-					ref={ref}
-				>
-					{Object.keys(iconset).map((id, index) => (
-						<symbol key={index} id={id}>
-							{iconset[id]}
-						</symbol>
-					))}
-				</svg>
-			</VisuallyHidden>
+			<svg
+				xmlns="http://www.w3.org/2000/svg"
+				focusable="false"
+				className={classNames('tc-iconsprovider', style.hidden)}
+				ref={ref}
+			>
+				{Object.keys(iconset).map((id, index) => (
+					<symbol key={index} id={id}>
+						{iconset[id]}
+					</symbol>
+				))}
+			</svg>
 		)) ||
 		null
 	);

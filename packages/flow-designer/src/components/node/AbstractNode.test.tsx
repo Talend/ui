@@ -1,11 +1,15 @@
+import '@testing-library/jest-dom';
 import { fireEvent, render, screen } from '@testing-library/react';
+import { Map } from 'immutable';
 
 import {
 	NodeGraphicalAttributes,
 	NodeRecord,
+	PortRecord,
 	PositionRecord,
 	SizeRecord,
 } from '../../constants/flowdesigner.model';
+import { PORT_SOURCE } from '../../constants/flowdesigner.constants';
 import AbstractNode, { ABSTRACT_NODE_INVARIANT } from './AbstractNode.component';
 
 const node = new NodeRecord({
@@ -29,8 +33,26 @@ describe('Testing <AbstractNode>', () => {
 		expect(rect).toHaveAttribute('transform', 'translate(100, 50)');
 	});
 
+	it('updates source port positions from node geometry', () => {
+		const port = new PortRecord({
+			id: 'port-id',
+			nodeId: 'node-id',
+			graphicalAttributes: Map({ properties: Map({ type: PORT_SOURCE, index: 0 }) }),
+		});
+
+		const positionedPorts = AbstractNode.calculatePortPosition(
+			Map({ 'port-id': port }),
+			new PositionRecord({ x: 100, y: 50 }),
+			new SizeRecord({ width: 125, height: 75 }),
+		);
+		const position = positionedPorts.get('port-id')?.getPosition();
+
+		expect(position?.get('x')).toBe(225);
+		expect(position?.get('y')).toBe(87.5);
+	});
+
 	it('call the injected onClick action when clicked', () => {
-		const onClick = jest.fn();
+		const onClick = vi.fn();
 		render(
 			<AbstractNode
 				node={node}
@@ -50,7 +72,7 @@ describe('Testing <AbstractNode>', () => {
 	});
 
 	it('call the onDoubleClick props when double clicked', async () => {
-		const onDoubleClick = jest.fn();
+		const onDoubleClick = vi.fn();
 		render(
 			<AbstractNode
 				node={node}
@@ -73,7 +95,7 @@ describe('Testing <AbstractNode>', () => {
 	xit('call the injected onDragStart action when drag action start', done => {
 		const evt = document.createEvent('HTMLEvents');
 		evt.initEvent('click', false, true);
-		const onDragStart = jest.fn();
+		const onDragStart = vi.fn();
 		render(
 			<AbstractNode
 				node={node}

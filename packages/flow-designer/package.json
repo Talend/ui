@@ -1,15 +1,27 @@
 {
   "name": "@talend/react-flow-designer",
   "description": "Flow designer for react and redux",
-  "version": "6.0.0",
+  "version": "9.0.2",
   "types": "lib/index.d.ts",
   "main": "lib/index.js",
   "mainSrc": "src/index.js",
+  "exports": {
+    ".": {
+      "import": "./lib-esm/index.js",
+      "require": "./lib/index.js"
+    },
+    "./lib/*": {
+      "import": "./lib-esm/*",
+      "require": "./lib/*"
+    }
+  },
   "scripts": {
     "build:lib": "talend-scripts build",
-    "lint": "talend-scripts lint",
-    "test": "talend-scripts test",
-    "pre-release": "talend-scripts build --umd"
+    "build:lib:esm": "talend-scripts build --esm",
+    "oxlint:run": "oxlint --format=json > oxlint-report.json",
+    "vitest:run": "vitest run",
+    "vitest:update": "vitest run --update",
+    "vitest:cov": "vitest run --coverage"
   },
   "repository": {
     "type": "git",
@@ -18,52 +30,52 @@
   "author": "Talend <frontend@talend.com>",
   "license": "Apache-2.0",
   "devDependencies": {
-    "@talend/scripts-config-jest": "^13.0.0",
-    "@talend/scripts-core": "^16.0.0",
-    "@talend/scripts-config-react-webpack": "^16.0.0",
-    "@types/d3": "^7.4.0",
-    "@types/enzyme": "^3.10.13",
-    "@types/invariant": "^2.2.35",
-    "@types/lodash": "^4.14.198",
-    "@types/react-redux": "^7.1.26",
-    "@types/react-test-renderer": "^18.0.0",
-    "@types/react": "^18.2.8",
-    "@types/redux-mock-store": "^1.0.3",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/jest-dom": "^7.0.1",
+    "@types/d3": "^7.4.3",
+    "@types/invariant": "^2.2.37",
+    "@types/lodash": "^4.17.24",
+    "@types/node": "^6.14.13",
+    "@types/prop-types": "^15.7.15",
+    "@types/react": "^18.3.31",
+    "@types/react-redux": "^7.1.34",
+    "@types/react-test-renderer": "^18.3.1",
+    "@types/redux-mock-store": "^1.5.0",
     "@types/redux-thunk": "^2.1.0",
-    "i18next": "^23.5.1",
-    "immutable": "^3.8.2",
-    "lodash": "^4.17.21",
+    "i18next": "^26.4.2",
+    "immutable": "^5.1.5",
+    "lodash": "^4.18.1",
     "prop-types": "^15.8.1",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "react-i18next": "^13.3.0",
-    "react-redux": "^7.2.9",
-    "react-test-renderer": "^18.2.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-i18next": "^17.0.15",
+    "react-redux": "^9.3.1",
+    "react-test-renderer": "^18.3.1",
     "redux": "^4.2.1",
-    "redux-mock-store": "^1.5.4",
+    "redux-mock-store": "^1.5.5",
     "redux-thunk": "^2.4.2",
     "reselect": "^4.1.8"
   },
   "peerDependencies": {
-    "immutable": "3",
-    "lodash": "4",
-    "react": ">= 16.14.0",
-    "react-dom": ">= 16.14.0",
-    "react-redux": "^7.2.9",
+    "immutable": "^5.0.0",
+    "lodash": "^4.17.23",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-redux": "^9.3.1",
     "redux": "^4.2.1",
     "reselect": "^4.1.8"
   },
   "dependencies": {
-    "@talend/design-tokens": "^2.9.0",
-    "classnames": "^2.3.2",
-    "d3": "^7.8.5",
+    "@talend/design-tokens": "workspace:^",
+    "classnames": "^2.5.1",
+    "d3": "^7.9.0",
     "invariant": "^2.2.4",
-    "prop-types": "^15.8.1",
-    "react-immutable-proptypes": "^2.2.0"
+    "prop-types": "^15.8.1"
   },
   "files": [
     "/dist",
     "/lib",
+    "/lib-esm",
     "/src"
   ],
   "publishConfig": {

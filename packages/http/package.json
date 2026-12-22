@@ -1,6 +1,6 @@
 {
   "name": "@talend/http",
-  "version": "3.0.0",
+  "version": "4.2.5",
   "description": "HTTP helper",
   "license": "Apache-2.0",
   "repository": {
@@ -17,40 +17,33 @@
   "types": "lib/index.d.ts",
   "main": "lib/index.js",
   "mainSrc": "src/index.ts",
+  "exports": {
+    ".": {
+      "import": "./lib-esm/index.js",
+      "require": "./lib/index.js"
+    },
+    "./lib/*": {
+      "import": "./lib-esm/*",
+      "require": "./lib/*"
+    }
+  },
   "scripts": {
     "build:lib": "talend-scripts build",
-    "build:dev": "talend-scripts build --umd --dev",
-    "build:prod": "talend-scripts build --umd --prod",
-    "pre-release": "yarn build:dev && yarn build:prod",
-    "start": "echo nothing to start",
-    "test": "talend-scripts test",
-    "lint": "talend-scripts lint"
+    "build:lib:esm": "talend-scripts build --esm",
+    "vitest:run": "vitest run",
+    "oxlint:run": "oxlint --format=json > oxlint-report.json",
+    "vitest:update": "vitest run --update",
+    "vitest:cov": "vitest run --coverage"
   },
   "devDependencies": {
-    "@talend/scripts-core": "^16.0.0",
-    "@talend/scripts-config-react-webpack": "^16.0.0",
-    "fetch-mock": "^9.11.0",
+    "@types/node-fetch": "^2.6.13",
     "node-fetch": "^2.7.0",
-    "react-dom": "^18.2.0",
-    "react": "^18.2.0"
-  },
-  "jest": {
-    "collectCoverageFrom": [
-      "src/**/*.{js,jsx}",
-      "!**/node_modules/**",
-      "!**/__snapshots__/**"
-    ],
-    "roots": [
-      "src",
-      "scripts",
-      "__tests__"
-    ],
-    "setupFilesAfterEnv": [
-      "<rootDir>/../../test-setup.js"
-    ]
+    "react-dom": "^18.3.1",
+    "react": "^18.3.1"
   },
   "files": [
     "/lib",
+    "/lib-esm",
     "/src"
   ]
 }

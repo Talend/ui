@@ -1,17 +1,21 @@
 {
   "name": "@talend/scripts-locales",
-  "version": "1.0.2",
+  "version": "1.6.3",
   "description": "manage locales in the project",
   "type": "module",
   "bin": {
     "talend-locales": "src/index.js"
   },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Talend/ui.git"
+  },
   "scripts": {
-    "lint": "talend-scripts lint"
+    "oxlint:run": "oxlint --format=json > oxlint-report.json"
   },
   "dependencies": {
-    "cross-spawn": "^7.0.3",
-    "@talend/scripts-utils": "^2.0.2"
+    "@talend/scripts-utils": "workspace:^",
+    "cross-spawn": "^7.1.0"
   },
   "keywords": [
     "i18next",

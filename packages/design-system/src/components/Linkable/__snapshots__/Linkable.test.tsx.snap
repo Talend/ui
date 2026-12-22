@@ -1,20 +1,20 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`Linkable should render a11y html 1`] = `
+exports[`Linkable > should render a11y html 1`] = `
 <main>
   <a
-    class="theme-linkable"
+    class="_linkable_4927c6"
     data-testid="my.Linkable"
     href="#"
   >
     Linkable example
   </a>
   <a
-    class="theme-linkable"
+    class="_linkable_4927c6"
     href="#"
   >
     <span
-      class="theme-link__icon"
+      class="_link__icon_4927c6"
     >
       <svg
         aria-hidden="true"
@@ -22,7 +22,7 @@ exports[`Linkable should render a11y html 1`] = `
         data-testid="link.icon.before"
         pointer-events="none"
         shape-rendering="geometricPrecision"
-        style="width: 1.6rem; height: 1.6rem;"
+        style="width: 1rem; height: 1rem;"
       >
         <use
           xlink:href="#information-filled:M"
@@ -32,12 +32,12 @@ exports[`Linkable should render a11y html 1`] = `
     Linkable example
   </a>
   <a
-    class="theme-linkable"
+    class="_linkable_4927c6"
     href="https://www.talend.com"
   >
     Linkable example
     <span
-      class="theme-link__iconExternal"
+      class="_link__iconExternal_4927c6"
       data-test="link.icon.external"
       data-testid="link.icon.external"
     >
@@ -45,7 +45,7 @@ exports[`Linkable should render a11y html 1`] = `
         aria-hidden="true"
         pointer-events="none"
         shape-rendering="geometricPrecision"
-        style="width: 1.2rem; height: 1.2rem;"
+        style="width: 0.75rem; height: 0.75rem;"
       >
         <use
           xlink:href="#external-link:S"

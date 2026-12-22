@@ -5,11 +5,10 @@
   "mainSrc": "src/index.js",
   "license": "Apache-2.0",
   "scripts": {
-    "build:lib": "rimraf ./dist && webpack",
-    "start": "webpack serve --mode=development",
-    "test": "echo no test for @talend/bootstrap-theme",
-    "test:cov": "echo no test for @talend/bootstrap-theme",
-    "lint": "talend-scripts lint"
+    "build:lib": "vite build",
+    "start": "vite",
+    "oxlint:run": "oxlint --format=json > oxlint-report.json",
+    "stylelint:run": "stylelint --config .stylelintrc.js --formatter json -o stylelint-report.json 'src/**/*.{css,scss}'"
   },
   "keywords": [
     "talend",
@@ -27,32 +26,19 @@
     "url": "https://github.com/Talend/ui.git"
   },
   "dependencies": {
-    "@talend/bootstrap-sass": "^3.5.0",
-    "@talend/design-tokens": "^2.9.0",
-    "@talend/icons": "^7.0.0"
+    "@talend/bootstrap-sass": "workspace:^",
+    "@talend/design-tokens": "workspace:^"
   },
   "devDependencies": {
-    "@talend/icons": "^7.0.0",
-    "@talend/scripts-core": "^16.0.0",
-    "copy-webpack-plugin": "^10.2.4",
-    "css-minimizer-webpack-plugin": "^4.2.2",
-    "css-loader": "^4.3.0",
-    "file-loader": "^6.2.0",
-    "html-webpack-plugin": "^5.5.3",
-    "mini-css-extract-plugin": "^2.7.6",
-    "postcss": "^8.4.31",
-    "postcss-loader": "^7.3.3",
-    "postcss-preset-env": "^7.8.3",
-    "rimraf": "^3.0.2",
-    "sass": "^1.68.0",
-    "sass-loader": "^13.3.2",
-    "style-loader": "^3.3.3",
-    "webpack": "^5.88.2",
-    "webpack-cli": "^4.10.0"
+    "@types/node": "^20.19.43",
+    "postcss": "^8.5.25",
+    "postcss-preset-env": "^11.6.1",
+    "sass": "^1.102.0",
+    "vite": "^8.4.4"
   },
   "peerDependencies": {},
   "publishConfig": {
     "access": "public"
   },
-  "version": "8.2.1"
+  "version": "10.1.5"
 }

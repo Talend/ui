@@ -1,7 +1,8 @@
-import { ArgTypes, IconItem, Canvas, Meta, Story } from '@storybook/blocks';
-import { IconsProvider, InlineMessageWarning, Icon } from '../../';
-import { Status } from '../Status.block';
+import { Canvas, IconItem, Meta } from '@storybook/addon-docs/blocks';
+
 import * as Stories from './Icon.stories';
+import { Icon } from '../../';
+import { Status } from '../Status.block';
 import { AllIconsDocs } from './Icons';
 
 <Meta of={Stories} />
@@ -11,20 +12,18 @@ import { AllIconsDocs } from './Icons';
 
 This component is generic and can be seens as a Primitive to display SVG, img, remote or not.
 
-<Canvas>
-	<Story of={Stories.Usage} />
-</Canvas>
+<Canvas of={Stories.Usage} />
 
 ## Remote icon
 
 Icon can accept a URL as `name` but it must be prefixed by "remote-"
 
 <IconItem name="remote-url as svg">
-	<Icon name="remote-https://unpkg.com/@talend/icons@6.1.5/src/svg/core/abc.svg" />
+	<Icon name="remote-https://statics.cloud.talend.com/@talend/icons/6.1.5/src/svg/core/abc.svg" />
 </IconItem>
 
 ```javascript
-<Icon name="remote-https://unpkg.com/@talend/icons@6.1.5/src/svg/core/abc.svg" />
+<Icon name="remote-https://statics.cloud.talend.com/@talend/icons/6.1.5/src/svg/core/abc.svg" />
 ```
 
 ## Icon as image

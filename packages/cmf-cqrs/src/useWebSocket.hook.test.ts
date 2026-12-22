@@ -1,4 +1,4 @@
-import { renderHook, act } from '@testing-library/react-hooks';
+import { renderHook, act } from '@testing-library/react';
 
 import { addWebsocketToRegistry, removeWebSocketFromRegistry } from './registry';
 import { useWebSocket } from './useWebSocket.hook';
@@ -20,11 +20,11 @@ describe('hooks', () => {
 	let eventListener: any;
 
 	beforeEach(() => {
-		removeEventListener = jest.fn();
-		addEventListener = (event: string, cb: Function) => {
+		removeEventListener = vi.fn();
+		addEventListener = (event: string, cb: (...args: any[]) => void) => {
 			eventListener = cb;
 		};
-		send = jest.fn();
+		send = vi.fn();
 
 		mockedWebSocket = {
 			removeEventListener,

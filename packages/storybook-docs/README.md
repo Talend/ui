@@ -15,13 +15,13 @@ $> git clone git@github.com:Talend/ui.git
 Install the dependencies
 
 ```sh
-$> yarn
+$> pnpm install
 ```
 
 Start Storybook and start editing
 
 ```sh
-$> yarn workspace @talend/storybook-docs run start
+$> pnpm --filter @talend/storybook-docs run start
 ```
 
 ## How to integrate the shared theme in your storybook
@@ -31,8 +31,8 @@ In your `.storybook` directory you'll need to edit or create three files:
 ### manager.js
 
 ```js
-import { addons } from '@storybook/addons';
-import { create } from '@storybook/theming';
+import { addons } from 'storybook/manager-api';
+import { create } from 'storybook/theming';
 import { light } from '@talend/storybook-docs/lib/themes';
 import '@talend/storybook-docs/dist/managerStyles.min.css';
 

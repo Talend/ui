@@ -1,0 +1,14 @@
+{
+  "extends": "@talend/scripts-config-typescript/tsconfig.json",
+  "compilerOptions": {
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "types": ["node"],
+    "jsx": "react-jsx",
+    "noEmit": false,
+    "module": "Node16",
+    "moduleResolution": "node16",
+    "verbatimModuleSyntax": true
+  },
+  "include": ["src/**/*"]
+}

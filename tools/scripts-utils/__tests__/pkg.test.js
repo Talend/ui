@@ -1,14 +1,14 @@
 /* eslint-disable no-console */
-import path from 'path';
-import utils from '../src';
+const path = require('path');
+const utils = require('../src');
 
 describe('utils.pkg', () => {
 	const globalProcessCwd = global.process.cwd;
 	const globalConsoleLog = console.log;
 	const globalConsoleError = console.error;
 	beforeEach(() => {
-		global.console.log = jest.fn();
-		global.console.error = jest.fn();
+		global.console.log = vi.fn();
+		global.console.error = vi.fn();
 	});
 	afterEach(() => {
 		global.process.cwd = globalProcessCwd;
@@ -36,7 +36,7 @@ describe('utils.pkg', () => {
 	});
 	describe('checkPackageIsInstalled', () => {
 		it('should no throw if pkg is installed', () => {
-			expect(utils.pkg.checkPackageIsInstalled('jest'));
+			expect(utils.pkg.checkPackageIsInstalled('vitest'));
 		});
 		it('should throw if pkg is not installed', () => {
 			const shouldThrow = () => utils.pkg.checkPackageIsInstalled('do-not-exists');

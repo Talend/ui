@@ -1,1 +1,2 @@
-require('./theme/bootstrap.scss');
+import './theme/bootstrap.scss';
+import './variables.css';

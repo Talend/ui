@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`Guided Tour Container should render 1`] = `
+exports[`Guided Tour Container > should render 1`] = `
 <div
   id="___reactour"
 >
@@ -147,20 +147,15 @@ exports[`Guided Tour Container should render 1`] = `
     tabindex="0"
   />
   <div
-    data-focus-guard="true"
-    style="width: 1px; height: 0px; padding: 0px; overflow: hidden; position: fixed; top: 1px; left: 1px;"
-    tabindex="1"
-  />
-  <div
     data-focus-lock-disabled="false"
   >
     <div
-      class="sc-dcJsrY djpCVG reactour__helper theme-tc-guided-tour tc-guided-tour reactour__helper--is-open"
+      class="sc-dcJsrY djpCVG reactour__helper _tc-guided-tour_7c2679 tc-guided-tour reactour__helper--is-open"
       role="dialog"
       tabindex="-1"
     >
       <div
-        class="theme-body tc-guided-tour__body"
+        class="_body_7c2679 tc-guided-tour__body"
       >
         <p>
           Text A
@@ -171,22 +166,37 @@ exports[`Guided Tour Container should render 1`] = `
         data-tour-elem="controls"
       >
         <button
-          class="sc-aXZVg cdorhc sc-eqUAAy cTnNMO"
+          class="sc-aXZVg cdorhc sc-eqUAAy jLJOIm"
           data-tour-elem="left-arrow"
           disabled=""
         >
-          <svg
-            viewBox="0 0 18.4 14.4"
+          <span
+            class="sc-gEvEer fZNxWp"
           >
-            <path
-              d="M1.4 7.2h16M7.6 1L1.4 7.2l6.2 6.2"
-              fill="none"
-              stroke="currentColor"
-              stroke-linecap="round"
-              stroke-miterlimit="10"
-              stroke-width="2"
-            />
-          </svg>
+            <button
+              aria-describedby="id-00000000-0000-4000-8000-000000000000"
+              aria-label="Previous"
+              class="_clickable_5222c6 _buttonIcon_5aa719 _size_S_5aa719"
+              tabindex="0"
+              type="button"
+            >
+              <span
+                aria-hidden="true"
+                class="_buttonIcon__icon_5aa719"
+              >
+                <svg
+                  aria-hidden="true"
+                  pointer-events="none"
+                  shape-rendering="geometricPrecision"
+                  style="width: 1rem; height: 1rem;"
+                >
+                  <use
+                    xlink:href="#arrow-left:M"
+                  />
+                </svg>
+              </span>
+            </button>
+          </span>
         </button>
         <nav
           class="sc-kAyceB cIhnUi"
@@ -209,21 +219,36 @@ exports[`Guided Tour Container should render 1`] = `
           />
         </nav>
         <button
-          class="sc-aXZVg dbJwZj sc-eqUAAy eqHGdD"
+          class="sc-aXZVg dbJwZj sc-eqUAAy gcKufz"
           data-tour-elem="right-arrow"
         >
-          <svg
-            viewBox="0 0 18.4 14.4"
+          <span
+            class="sc-gEvEer fZNxWp"
           >
-            <path
-              d="M17 7.2H1M10.8 1L17 7.2l-6.2 6.2"
-              fill="none"
-              stroke="currentColor"
-              stroke-linecap="round"
-              stroke-miterlimit="10"
-              stroke-width="2"
-            />
-          </svg>
+            <button
+              aria-describedby="id-00000000-0000-4000-8000-000000000000"
+              aria-label="Next"
+              class="_clickable_5222c6 _buttonIcon_5aa719 _size_S_5aa719"
+              tabindex="0"
+              type="button"
+            >
+              <span
+                aria-hidden="true"
+                class="_buttonIcon__icon_5aa719"
+              >
+                <svg
+                  aria-hidden="true"
+                  pointer-events="none"
+                  shape-rendering="geometricPrecision"
+                  style="width: 1rem; height: 1rem;"
+                >
+                  <use
+                    xlink:href="#arrow-right:M"
+                  />
+                </svg>
+              </span>
+            </button>
+          </span>
         </button>
       </div>
       <button

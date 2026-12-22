@@ -1,8 +1,10 @@
 import { Suspense } from 'react';
-// eslint-disable-next-line @talend/import-depth
-import statuses from '@talend/design-system/src/stories/status.json';
-import { Statuses, ComponentStatuses } from '@talend/storybook-docs';
-import theme from './StatusTable.module.scss';
+
+import { ComponentStatuses, Statuses } from '@talend/storybook-docs';
+
+import statuses from './status.json';
+
+import theme from './StatusTable.module.css';
 
 function toTitleCase(value: string) {
 	return value
@@ -16,10 +18,6 @@ export function StatusTable() {
 		<>
 			<div className={theme.legend}>
 				<dl className={theme.dl}>
-					<dt>Figma</dt>
-					<dd>
-						All use cases have been designed, Figma library is ready to be consumed by designers.
-					</dd>
 					<dt>Storybook</dt>
 					<dd>The guidelines are exhaustive and all sections have been completed.</dd>
 					<dt>React</dt>

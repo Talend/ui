@@ -1,4 +1,205 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`InputDateTimeRangePicker > should render 1`] = `
+<div
+  class="range-picker _range-picker_4d99f3"
+>
+  <div
+    class="range-input"
+    data-testid="range-start"
+  >
+    <label
+      class="_label_048b2f"
+      for="my-picker"
+    >
+      From
+    </label>
+    <div
+      class="_date-time-picker_85a5de"
+    >
+      <div
+        class="_date-picker_c8776c date-picker"
+        tabindex="-1"
+      >
+        <div
+          class="_stack_dbc270 _justify-start_dbc270 _align-stretch_dbc270 _nowrap_dbc270 _column_dbc270 _block_dbc270 _noShrink_dbc270 _gap-x-XXS_dbc270 _gap-y-XXS_dbc270"
+        >
+          <span
+            class="_hidden_91f55b"
+          >
+            <label
+              class="_label_048b2f"
+              for="my-picker-start-date-picker-input"
+            />
+          </span>
+          <div
+            class="_inputShell_bca7b9"
+          >
+            <input
+              autocomplete="off"
+              class="_input_876932"
+              data-testid="date-picker"
+              id="my-picker-start-date-picker-input"
+              placeholder="YYYY-MM-DD"
+              style="width: 47px;"
+              type="text"
+              value="2019-12-01"
+            />
+          </div>
+        </div>
+        <span
+          data-testid="InputSizer"
+          style="padding: 0px 0.625rem; font-size: 0.875rem; visibility: hidden; position: absolute;"
+        >
+          YYYY-MM-DD
+        </span>
+      </div>
+      <div
+        class="_time-picker_78da7e time-picker"
+        tabindex="-1"
+      >
+        <div
+          class="_stack_dbc270 _justify-start_dbc270 _align-stretch_dbc270 _nowrap_dbc270 _column_dbc270 _block_dbc270 _noShrink_dbc270 _gap-x-XXS_dbc270 _gap-y-XXS_dbc270"
+        >
+          <span
+            class="_hidden_91f55b"
+          >
+            <label
+              class="_label_048b2f"
+              for="my-picker-start-time-picker-input"
+            />
+          </span>
+          <div
+            class="_inputShell_bca7b9"
+          >
+            <input
+              autocomplete="off"
+              class="_input_876932"
+              data-testid="time-picker"
+              id="my-picker-start-time-picker-input"
+              maxlength="8"
+              placeholder="HH:mm:ss"
+              style="width: 47px;"
+              type="text"
+              value="00:00:00"
+            />
+          </div>
+        </div>
+        <span
+          data-testid="InputSizer"
+          style="padding: 0px 0.625rem; font-size: 0.875rem; visibility: hidden; position: absolute;"
+        >
+          HH:mm:ss
+        </span>
+      </div>
+    </div>
+  </div>
+  <span
+    class="_arrow_4d99f3 arrow"
+  >
+    <svg
+      aria-hidden="true"
+      pointer-events="none"
+      shape-rendering="geometricPrecision"
+      style="width: 0.75rem; height: 0.75rem;"
+    >
+      <use
+        xlink:href="#arrow-right:S"
+      />
+    </svg>
+  </span>
+  <div
+    class="range-input"
+    data-testid="range-end"
+  >
+    <label
+      class="_label_048b2f"
+      for="my-picker"
+    >
+      To
+    </label>
+    <div
+      class="_date-time-picker_85a5de"
+    >
+      <div
+        class="_date-picker_c8776c date-picker"
+        tabindex="-1"
+      >
+        <div
+          class="_stack_dbc270 _justify-start_dbc270 _align-stretch_dbc270 _nowrap_dbc270 _column_dbc270 _block_dbc270 _noShrink_dbc270 _gap-x-XXS_dbc270 _gap-y-XXS_dbc270"
+        >
+          <span
+            class="_hidden_91f55b"
+          >
+            <label
+              class="_label_048b2f"
+              for="my-picker-end-date-picker-input"
+            />
+          </span>
+          <div
+            class="_inputShell_bca7b9"
+          >
+            <input
+              autocomplete="off"
+              class="_input_876932"
+              data-testid="date-picker"
+              id="my-picker-end-date-picker-input"
+              placeholder="YYYY-MM-DD"
+              style="width: 47px;"
+              type="text"
+              value="2019-12-11"
+            />
+          </div>
+        </div>
+        <span
+          data-testid="InputSizer"
+          style="padding: 0px 0.625rem; font-size: 0.875rem; visibility: hidden; position: absolute;"
+        >
+          YYYY-MM-DD
+        </span>
+      </div>
+      <div
+        class="_time-picker_78da7e time-picker"
+        tabindex="-1"
+      >
+        <div
+          class="_stack_dbc270 _justify-start_dbc270 _align-stretch_dbc270 _nowrap_dbc270 _column_dbc270 _block_dbc270 _noShrink_dbc270 _gap-x-XXS_dbc270 _gap-y-XXS_dbc270"
+        >
+          <span
+            class="_hidden_91f55b"
+          >
+            <label
+              class="_label_048b2f"
+              for="my-picker-end-time-picker-input"
+            />
+          </span>
+          <div
+            class="_inputShell_bca7b9"
+          >
+            <input
+              autocomplete="off"
+              class="_input_876932"
+              data-testid="time-picker"
+              id="my-picker-end-time-picker-input"
+              maxlength="8"
+              placeholder="HH:mm:ss"
+              style="width: 47px;"
+              type="text"
+              value="23:59:59"
+            />
+          </div>
+        </div>
+        <span
+          data-testid="InputSizer"
+          style="padding: 0px 0.625rem; font-size: 0.875rem; visibility: hidden; position: absolute;"
+        >
+          HH:mm:ss
+        </span>
+      </div>
+    </div>
+  </div>
+</div>
+`;
 
 exports[`InputDateTimeRangePicker should render 1`] = `
 <div
@@ -9,7 +210,7 @@ exports[`InputDateTimeRangePicker should render 1`] = `
     data-testid="range-start"
   >
     <label
-      class="control-label"
+      class="theme-label"
       for="my-picker"
     >
       From
@@ -21,19 +222,35 @@ exports[`InputDateTimeRangePicker should render 1`] = `
         class="theme-date-picker date-picker"
         tabindex="-1"
       >
-        <input
-          autocomplete="off"
-          class="form-control"
-          data-testid="date-picker"
-          id="my-picker-start-date-picker-input"
-          placeholder="YYYY-MM-DD"
-          style="width: 47px;"
-          type="text"
-          value="2019-12-01"
-        />
+        <div
+          class="theme-stack theme-justify-start theme-align-stretch theme-nowrap theme-column theme-block theme-noShrink theme-gap-x-XXS theme-gap-y-XXS"
+        >
+          <span
+            class="theme-hidden"
+          >
+            <label
+              class="theme-label"
+              for="my-picker-start-date-picker-input"
+            />
+          </span>
+          <div
+            class="theme-inputShell"
+          >
+            <input
+              autocomplete="off"
+              class="theme-input"
+              data-testid="date-picker"
+              id="my-picker-start-date-picker-input"
+              placeholder="YYYY-MM-DD"
+              style="width: 47px;"
+              type="text"
+              value="2019-12-01"
+            />
+          </div>
+        </div>
         <span
           data-testid="InputSizer"
-          style="padding: 0px 1rem; font-size: 1.4rem; visibility: hidden; position: absolute;"
+          style="padding: 0px 0.625rem; font-size: 0.875rem; visibility: hidden; position: absolute;"
         >
           YYYY-MM-DD
         </span>
@@ -42,20 +259,36 @@ exports[`InputDateTimeRangePicker should render 1`] = `
         class="theme-time-picker time-picker"
         tabindex="-1"
       >
-        <input
-          autocomplete="off"
-          class="form-control theme-time-picker-input"
-          data-testid="time-picker"
-          id="my-picker-start-time-picker-input"
-          maxlength="8"
-          placeholder="HH:mm:ss"
-          style="width: 47px;"
-          type="text"
-          value="00:00:00"
-        />
+        <div
+          class="theme-stack theme-justify-start theme-align-stretch theme-nowrap theme-column theme-block theme-noShrink theme-gap-x-XXS theme-gap-y-XXS"
+        >
+          <span
+            class="theme-hidden"
+          >
+            <label
+              class="theme-label"
+              for="my-picker-start-time-picker-input"
+            />
+          </span>
+          <div
+            class="theme-inputShell"
+          >
+            <input
+              autocomplete="off"
+              class="theme-input"
+              data-testid="time-picker"
+              id="my-picker-start-time-picker-input"
+              maxlength="8"
+              placeholder="HH:mm:ss"
+              style="width: 47px;"
+              type="text"
+              value="00:00:00"
+            />
+          </div>
+        </div>
         <span
           data-testid="InputSizer"
-          style="padding: 0px 1rem; font-size: 1.4rem; visibility: hidden; position: absolute;"
+          style="padding: 0px 0.625rem; font-size: 0.875rem; visibility: hidden; position: absolute;"
         >
           HH:mm:ss
         </span>
@@ -67,19 +300,21 @@ exports[`InputDateTimeRangePicker should render 1`] = `
   >
     <svg
       aria-hidden="true"
-      class="tc-svg-icon tc-icon theme-svg theme-icon icon tc-icon-name-talend-arrow-right"
-      focusable="false"
-      name="talend-arrow-right"
       pointer-events="none"
       shape-rendering="geometricPrecision"
-    />
+      style="width: 0.75rem; height: 0.75rem;"
+    >
+      <use
+        xlink:href="#arrow-right:S"
+      />
+    </svg>
   </span>
   <div
     class="range-input"
     data-testid="range-end"
   >
     <label
-      class="control-label"
+      class="theme-label"
       for="my-picker"
     >
       To
@@ -91,19 +326,35 @@ exports[`InputDateTimeRangePicker should render 1`] = `
         class="theme-date-picker date-picker"
         tabindex="-1"
       >
-        <input
-          autocomplete="off"
-          class="form-control"
-          data-testid="date-picker"
-          id="my-picker-end-date-picker-input"
-          placeholder="YYYY-MM-DD"
-          style="width: 47px;"
-          type="text"
-          value="2019-12-11"
-        />
+        <div
+          class="theme-stack theme-justify-start theme-align-stretch theme-nowrap theme-column theme-block theme-noShrink theme-gap-x-XXS theme-gap-y-XXS"
+        >
+          <span
+            class="theme-hidden"
+          >
+            <label
+              class="theme-label"
+              for="my-picker-end-date-picker-input"
+            />
+          </span>
+          <div
+            class="theme-inputShell"
+          >
+            <input
+              autocomplete="off"
+              class="theme-input"
+              data-testid="date-picker"
+              id="my-picker-end-date-picker-input"
+              placeholder="YYYY-MM-DD"
+              style="width: 47px;"
+              type="text"
+              value="2019-12-11"
+            />
+          </div>
+        </div>
         <span
           data-testid="InputSizer"
-          style="padding: 0px 1rem; font-size: 1.4rem; visibility: hidden; position: absolute;"
+          style="padding: 0px 0.625rem; font-size: 0.875rem; visibility: hidden; position: absolute;"
         >
           YYYY-MM-DD
         </span>
@@ -112,20 +363,36 @@ exports[`InputDateTimeRangePicker should render 1`] = `
         class="theme-time-picker time-picker"
         tabindex="-1"
       >
-        <input
-          autocomplete="off"
-          class="form-control theme-time-picker-input"
-          data-testid="time-picker"
-          id="my-picker-end-time-picker-input"
-          maxlength="8"
-          placeholder="HH:mm:ss"
-          style="width: 47px;"
-          type="text"
-          value="23:59:59"
-        />
+        <div
+          class="theme-stack theme-justify-start theme-align-stretch theme-nowrap theme-column theme-block theme-noShrink theme-gap-x-XXS theme-gap-y-XXS"
+        >
+          <span
+            class="theme-hidden"
+          >
+            <label
+              class="theme-label"
+              for="my-picker-end-time-picker-input"
+            />
+          </span>
+          <div
+            class="theme-inputShell"
+          >
+            <input
+              autocomplete="off"
+              class="theme-input"
+              data-testid="time-picker"
+              id="my-picker-end-time-picker-input"
+              maxlength="8"
+              placeholder="HH:mm:ss"
+              style="width: 47px;"
+              type="text"
+              value="23:59:59"
+            />
+          </div>
+        </div>
         <span
           data-testid="InputSizer"
-          style="padding: 0px 1rem; font-size: 1.4rem; visibility: hidden; position: absolute;"
+          style="padding: 0px 0.625rem; font-size: 0.875rem; visibility: hidden; position: absolute;"
         >
           HH:mm:ss
         </span>

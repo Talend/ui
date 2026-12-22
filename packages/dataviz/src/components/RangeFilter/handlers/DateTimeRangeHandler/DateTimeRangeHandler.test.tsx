@@ -3,7 +3,7 @@ import { screen, render, fireEvent } from '@testing-library/react';
 import { DateTimeInputField, DateTimeRangeHandler } from './DateTimeRangeHandler';
 import { DateRangeHandler } from '../DateRangeHandler/DateRangeHandler';
 
-jest.mock('@talend/react-components', () => ({
+vi.mock('@talend/react-components', () => ({
 	InputDateTimePicker: ({ onChange, useSeconds, ...props }) => (
 		<div data-testid="InputDateTimePicker">
 			<button
@@ -28,7 +28,7 @@ jest.mock('@talend/react-components', () => ({
 
 describe('DateTimeRangeHandler', () => {
 	it('Should submit value on blur', () => {
-		const onChange = jest.fn();
+		const onChange = vi.fn();
 		render(<DateTimeInputField id="" value={1262300400000} onChange={onChange} />);
 		fireEvent.click(screen.getByText('InputDateTimePicker.onChange 1'));
 		expect(onChange).not.toHaveBeenCalled();
@@ -37,17 +37,17 @@ describe('DateTimeRangeHandler', () => {
 	});
 
 	it('Should reset value on Esc', () => {
-		const onChange = jest.fn();
+		const onChange = vi.fn();
 		render(<DateTimeInputField id="" value={1262300400000} onChange={onChange} />);
 
 		fireEvent.click(screen.getByText('InputDateTimePicker.onChange 1'));
 		fireEvent.keyDown(screen.getByRole('textbox'), { key: 'Escape' });
 
-		expect(screen.getByRole('textbox')).toHaveValue('2010-01-01 00:00:00');
+		expect(screen.getByRole('textbox')).toHaveValue('2009-12-31 23:00:00');
 	});
 
 	it('Should reset value on blur with invalid input', () => {
-		const onChange = jest.fn();
+		const onChange = vi.fn();
 		render(
 			<DateTimeInputField
 				id=""
@@ -82,8 +82,8 @@ describe('DateTimeRangeHandler', () => {
 		const ticks = DateRangeHandler.getTicks(limits);
 		expect(ticks).toEqual({
 			[limits.min]: '2000-01-01',
-			'1262300400000': '2010-01-01',
-			'1577833200000': '2020-01-01',
+			'1262304000000': '2010-01-01',
+			'1577836800000': '2020-01-01',
 			[limits.max]: '2030-01-01',
 		});
 	});

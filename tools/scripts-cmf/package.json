@@ -1,7 +1,7 @@
 {
   "name": "@talend/scripts-cmf",
   "description": "@talend/react-cmf scripts to manage CMF settings",
-  "version": "1.1.0",
+  "version": "1.8.4",
   "main": "cmf-settings.js",
   "publishConfig": {
     "access": "public"
@@ -10,12 +10,13 @@
     "cmf-settings": "./cmf-settings.js"
   },
   "scripts": {
-    "lint": "talend-scripts lint ./"
+    "oxlint:run": "oxlint --format=json > oxlint-report.json"
   },
   "dependencies": {
+    "commander": "^6.2.1",
     "deepmerge": "^1.5.2",
-    "jsonpath": "^1.1.1",
-    "lodash": "^4.17.21",
+    "i18next": "^26.4.2",
+    "lodash": "^4.18.1",
     "mkdirp": "^1.0.4"
   },
   "repository": {

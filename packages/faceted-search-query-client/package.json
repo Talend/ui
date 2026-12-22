@@ -1,0 +1,55 @@
+{
+  "name": "@talend/react-faceted-search-query-client",
+  "version": "5.0.0",
+  "description": "Faceted search Query client",
+  "main": "lib/index.js",
+  "module": "./lib-esm/index.js",
+  "exports": {
+    "./lib/*": {
+      "import": "./lib-esm/*",
+      "require": "./lib/*"
+    },
+    ".": {
+      "import": "./lib-esm/index.js",
+      "require": "./lib/index.js"
+    }
+  },
+  "license": "Apache-2.0",
+  "scripts": {
+    "build:lib": "talend-scripts build",
+    "build:lib:esm": "talend-scripts build --esm",
+    "vitest:run": "vitest run",
+    "test:watch": "vitest --watch",
+    "vitest:cov": "vitest run --coverage",
+    "oxlint:run": "oxlint --format=json > oxlint-report.json",
+    "extract-i18n": "i18next-scanner --config i18next-scanner.config.js",
+    "vitest:update": "vitest run --update"
+  },
+  "keywords": [
+    "react",
+    "talend",
+    "faceted-search",
+    "query-client",
+    "tql"
+  ],
+  "author": "Talend Frontend <frontend@talend.com>",
+  "homepage": "https://github.com/Talend/ui/tree/master/packages/faceted-search-query-client#readme",
+  "bugs": {
+    "url": "https://github.com/Talend/ui/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Talend/ui.git"
+  },
+  "dependencies": {
+    "@talend/daikon-tql-client": "^1.3.1",
+    "lodash": "^4.18.1"
+  },
+  "devDependencies": {},
+  "peerDependencies": {
+    "@talend/react-faceted-search": "workspace:^"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

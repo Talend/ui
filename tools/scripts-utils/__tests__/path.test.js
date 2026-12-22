@@ -1,6 +1,5 @@
 /* eslint-disable no-console */
-import path from 'path';
-import utils from '../src';
+const utils = require('../src');
 
 describe('utils.path', () => {
 	describe('hereRelative', () => {
@@ -10,8 +9,8 @@ describe('utils.path', () => {
 	});
 	describe('getPkgRootPath', () => {
 		it('should', () => {
-			expect(utils.path.getPkgRootPath('@talend/scripts-utils')).toMatch(
-				/ui\/tools\/scripts-utils/,
+			expect(utils.path.getPkgRootPath('@talend/scripts-config-babel')).toMatch(
+				/.*\/tools\/scripts-config-babel$/,
 			);
 		});
 	});
@@ -35,12 +34,12 @@ describe('utils.path', () => {
 	});
 	describe('resolveBin', () => {
 		it('should return the global executable if found', () => {
-			const jest = utils.path.resolveBin('jest');
-			expect(jest).toBe('jest');
+			const vitest = utils.path.resolveBin('vitest');
+			expect(vitest).toBe('vitest');
 		});
 		it('should return the global executable if not found', () => {
-			const jest = utils.path.resolveBin('foobar');
-			expect(jest).toBe();
+			const vitest = utils.path.resolveBin('foobar');
+			expect(vitest).toBe();
 		});
 	});
 });

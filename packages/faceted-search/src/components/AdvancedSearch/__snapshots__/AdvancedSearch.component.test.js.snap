@@ -1,39 +1,59 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`AdvancedSearch should render by default 1`] = `
+exports[`AdvancedSearch > should render by default 1`] = `
 <div
-  class="adv-search theme-adv-search"
+  class="_adv-search_fb9c38"
   id="some-id-adv-search"
 >
   <form
     id="some-id-adv-search-form"
+    role="search"
   >
-    <svg
-      aria-hidden="true"
-      class="tc-svg-icon tc-icon theme-svg adv-search-filter-icon theme-adv-search-filter-icon tc-icon-name-talend-filter"
-      focusable="false"
-      name="talend-filter"
-      pointer-events="none"
-      shape-rendering="geometricPrecision"
-    />
-    <input
-      aria-label="Advanced Faceted Search"
-      autocomplete="off"
-      class="adv-search-input theme-adv-search-input form-control"
-      id="some-id-form"
-      name="advanced-search-faceted"
-      placeholder="Enter your query"
-      role="search"
-      type="search"
-      value=""
-    />
     <div
-      class="adv-search-buttons theme-adv-search-buttons"
+      class="_adv-search-filter-icon_fb9c38"
+    >
+      <svg
+        aria-hidden="true"
+        color="var(--coral-color-neutral-icon-weak, hsla(0, 0%, 38%, 1))"
+        pointer-events="none"
+        shape-rendering="geometricPrecision"
+        style="width: 1rem; height: 1rem;"
+      >
+        <use
+          xlink:href="#filter:M"
+        />
+      </svg>
+    </div>
+    <div
+      class="_stack_dbc270 _justify-start_dbc270 _align-stretch_dbc270 _nowrap_dbc270 _column_dbc270 _block_dbc270 _noShrink_dbc270 _gap-x-XXS_dbc270 _gap-y-XXS_dbc270"
+    >
+      <label
+        class="_label_048b2f"
+        for="some-id-form"
+      />
+      <div
+        class="_inputShell_bca7b9"
+      >
+        <input
+          aria-label="Advanced Faceted Search"
+          autocomplete="off"
+          class="_input_876932 _adv-search-input_fb9c38"
+          id="some-id-form"
+          name="advanced-search-faceted"
+          placeholder="Enter your query"
+          role="searchbox"
+          type="text"
+          value=""
+        />
+      </div>
+    </div>
+    <div
+      class="_adv-search-buttons_fb9c38"
     >
       <button
-        aria-describedby="id-42"
+        aria-describedby="id-mocked-uuid-0"
         aria-label="Cancel"
-        class="theme-clickable theme-buttonIcon theme-size_S"
+        class="_clickable_5222c6 _buttonIcon_5aa719 _size_S_5aa719"
         data-feature="filter.advanced.clear"
         name="action-cancel-title"
         tabindex="0"
@@ -41,13 +61,13 @@ exports[`AdvancedSearch should render by default 1`] = `
       >
         <span
           aria-hidden="true"
-          class="theme-buttonIcon__icon"
+          class="_buttonIcon__icon_5aa719"
         >
           <svg
             aria-hidden="true"
             pointer-events="none"
             shape-rendering="geometricPrecision"
-            style="width: 1.6rem; height: 1.6rem;"
+            style="width: 1rem; height: 1rem;"
           >
             <use
               xlink:href="#cross-filled:M"
@@ -56,9 +76,9 @@ exports[`AdvancedSearch should render by default 1`] = `
         </span>
       </button>
       <button
-        aria-describedby="id-42"
+        aria-describedby="id-mocked-uuid-1"
         aria-label="Submit"
-        class="theme-clickable theme-buttonIcon theme-size_S"
+        class="_clickable_5222c6 _buttonIcon_5aa719 _size_S_5aa719"
         data-feature="filter.advanced.apply"
         name="action-submit-title"
         tabindex="0"
@@ -66,13 +86,13 @@ exports[`AdvancedSearch should render by default 1`] = `
       >
         <span
           aria-hidden="true"
-          class="theme-buttonIcon__icon"
+          class="_buttonIcon__icon_5aa719"
         >
           <svg
             aria-hidden="true"
             pointer-events="none"
             shape-rendering="geometricPrecision"
-            style="width: 1.6rem; height: 1.6rem;"
+            style="width: 1rem; height: 1rem;"
           >
             <use
               xlink:href="#check-filled:M"

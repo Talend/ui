@@ -1,10 +1,12 @@
-import { describe, it, expect } from '@jest/globals';
-import { axe } from 'jest-axe';
-import { render } from '@testing-library/react';
-import { Dropdown } from './';
-import { ButtonTertiary } from '../Button';
+import { BrowserRouter, Link as RouterLink } from 'react-router';
 
-jest.mock('@talend/utils', () => {
+import { render } from '@testing-library/react';
+import { axe } from 'jest-axe';
+
+import { ButtonTertiary } from '../Button';
+import { Dropdown } from './';
+
+vi.mock('@talend/utils', () => {
 	let i = 0;
 	return {
 		// we need stable but different uuid (is fixed to 42 by current mock)
@@ -15,39 +17,48 @@ jest.mock('@talend/utils', () => {
 describe('Dropdown', () => {
 	it('should render a11y html', async () => {
 		const { container } = render(
-			<main>
-				<Dropdown
-					aria-label="Custom menu"
-					items={[
-						{
-							label: 'External link',
-							href: 'https://community.talend.com/s/?language=en_US',
-							target: '_blank',
-							type: 'link',
-						},
-						{
-							type: 'divider',
-						},
-						{
-							label: 'Link',
-							href: '/download',
-							type: 'link',
-						},
-						{
-							type: 'divider',
-						},
-						{
-							label: 'Button',
-							onClick: jest.fn(),
-							type: 'button',
-						},
-					]}
-				>
-					<ButtonTertiary isDropdown onClick={() => {}}>
-						Dropdown
-					</ButtonTertiary>
-				</Dropdown>
-			</main>,
+			<BrowserRouter>
+				<main>
+					<Dropdown
+						aria-label="Custom menu"
+						items={[
+							{
+								label: 'External link',
+								href: 'https://community.talend.com/s/?language=en_US',
+								target: '_blank',
+								type: 'link',
+							},
+							{
+								type: 'divider',
+							},
+							{
+								label: 'Link',
+								href: '/download',
+								type: 'link',
+							},
+							{
+								type: 'divider',
+							},
+							{
+								label: 'Button',
+								onClick: vi.fn(),
+								type: 'button',
+							},
+							{
+								label: 'Link as',
+								type: 'link',
+								'data-testid': 'link-as',
+								'data-test': 'link-as',
+								as: <RouterLink to="/route" />,
+							},
+						]}
+					>
+						<ButtonTertiary isDropdown onClick={() => {}}>
+							Dropdown
+						</ButtonTertiary>
+					</Dropdown>
+				</main>
+			</BrowserRouter>,
 		);
 		expect(container.firstChild).toMatchSnapshot();
 		const results = await axe(document.body);

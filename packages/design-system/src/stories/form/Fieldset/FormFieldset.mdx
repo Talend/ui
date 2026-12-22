@@ -1,5 +1,5 @@
-import { Canvas, Meta, Story } from '@storybook/blocks';
-import { FigmaImage } from '@talend/storybook-docs';
+import { Canvas, Meta } from '@storybook/addon-docs/blocks';
+
 import { Status } from '../../Status.block';
 
 import * as Stories from './Fieldset.stories';
@@ -13,27 +13,13 @@ Fieldsets group together fields within a form.
 
 It's a semantic group, not necessarily a visual one. This component however provides a `legend` prop to help visually segment fieldsets.
 
-## Zoning
-
-<FigmaImage
-	src="https://www.figma.com/file/qc8oUSyVJM67gSsbTShftt/%F0%9F%93%90-Zoning?node-id=349%3A227"
-	alt="zoning image for form fieldset"
-/>
-
 ## Style
 
 Group logical blocks into a fieldset.
 
 If the fields are even more closely related, display them on the same line using `Row`.
 
-<FigmaImage
-	src="https://www.figma.com/file/FaYIWpJeP6LwjWr78L8eAr/Forms?node-id=191%3A352"
-	alt="Fieldset mockup"
-/>
-
-<Canvas>
-	<Story of={Stories.Default} />
-</Canvas>
+<Canvas of={Stories.Default} />
 
 ## States
 
@@ -41,25 +27,11 @@ If the fields are even more closely related, display them on the same line using
 
 A fieldset usually does not carry error state. Its individual fields do.
 
-<FigmaImage
-	src="https://www.figma.com/file/FaYIWpJeP6LwjWr78L8eAr/Forms?node-id=224%3A13927"
-	alt="Fieldset mockup with state"
-/>
-
-<Canvas>
-	<Story of={Stories.Error} />
-</Canvas>
+<Canvas of={Stories.Error} />
 
 In case of more than one error or a horizontal fieldset, display the errors under each affected field.
 
-<FigmaImage
-	src="https://www.figma.com/file/FaYIWpJeP6LwjWr78L8eAr/Forms?node-id=227%3A0"
-	alt="Fieldset mockup with errors in two fields"
-/>
-
-<Canvas>
-	<Story of={Stories.Errors} />
-</Canvas>
+<Canvas of={Stories.Errors} />
 
 ## Content
 
@@ -74,11 +46,6 @@ Field validation may sometime be more complex than on a single field.
 If the broken validation rule benefits from a single point of explanation, use an `InlineMessage` within the affected `Fieldset` instead.
 
 This is the only exception to the rule. Errors must otherwise be displayed under each field.
-
-<FigmaImage
-	src="https://www.figma.com/file/FaYIWpJeP6LwjWr78L8eAr/Forms?node-id=141%3A11352"
-	alt="inline message position for form fieldset"
-/>
 
 ## Interactions
 
@@ -96,9 +63,7 @@ The trigger can be any "on / off" interactions available in a form:
 
 Use sparingly as it makes a form harder to predict and understand at a glance.
 
-<Canvas>
-	<Story of={Stories.ConditionalFieldset} />
-</Canvas>
+<Canvas of={Stories.ConditionalFieldset} />
 
 ## Usage
 

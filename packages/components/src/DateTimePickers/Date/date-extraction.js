@@ -1,7 +1,8 @@
-import format from 'date-fns/format';
-import getDate from 'date-fns/get_date';
-import lastDayOfMonth from 'date-fns/last_day_of_month';
-import setDate from 'date-fns/set_date';
+import { format } from 'date-fns/format';
+import { getDate } from 'date-fns/getDate';
+import { lastDayOfMonth } from 'date-fns/lastDayOfMonth';
+import { setDate } from 'date-fns/setDate';
+
 import { date as dateUtils } from '@talend/utils';
 
 import getErrorMessage from '../shared/error-messages';
@@ -21,9 +22,19 @@ export function DatePickerException(code, message) {
  */
 function getDateRegexp(dateFormat) {
 	const partsOrder = dateFormat.split(/[^A-Za-z]/);
-	const dateFormatAsRegexp = dateFormat
-		.replace(/[A-Za-z]{4}/g, '([0-9]{4})')
-		.replace(/[A-Za-z]{2}/g, '([0-9]{2})');
+	// every character that is not a YYYY / MM token is escaped, so the format can't inject regexp syntax
+	const dateFormatAsRegexp = dateFormat.replace(
+		/([A-Za-z]{4})|([A-Za-z]{2})|([\s\S])/g,
+		(match, four, two) => {
+			if (four) {
+				return '([0-9]{4})';
+			}
+			if (two) {
+				return '([0-9]{2})';
+			}
+			return match.replace(/[.*+?^${}()|[\]\\\/-]/g, '\\$&');
+		},
+	);
 	return {
 		partsOrder,
 		regexp: new RegExp(`^\\s*${dateFormatAsRegexp}\\s*$`),
@@ -47,7 +58,7 @@ function isDateValid(date, options) {
  * @param {Object} options
  */
 function dateToStr(date, { dateFormat }) {
-	return format(date, dateFormat);
+	return format(date, dateUtils.formatToUnicode(dateFormat));
 }
 
 function convertDateToTimezone(date, { useUTC, timezone }) {
@@ -248,7 +259,7 @@ function extractFromDate(date, options) {
 	return {
 		localDate: date,
 		date: convertDateToTimezone(date, options),
-		textInput: format(date, options.dateFormat),
+		textInput: format(date, dateUtils.formatToUnicode(options.dateFormat)),
 		errors: [],
 		errorMessage: null,
 	};

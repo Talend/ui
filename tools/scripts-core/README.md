@@ -2,7 +2,10 @@
 
 ## Description
 
-This project, inspired by `react-scripts` and `kcd-scripts`, aims to abstract all tools and configuration from your project.
+THIS PROJECT IS DEPRECATED ! Please plan to move away from talend-scripts tool.
+
+This project was inspired by `react-scripts` and `kcd-scripts`, aims to abstract all tools and configuration from your project.
+Nowdays tools like vite / vitest comes with great zero config approach if the code is standard.
 
 It will expose basic scripts:
 
@@ -10,8 +13,9 @@ It will expose basic scripts:
 - test
 - build
 - lint
+- lint-merge-report
 
-By default no configuration is needed but you can at any time create a configuration file and extends from the default config.
+By default no configuration is needed (except for lint-merge-report) but you can at any time create a configuration file and extends from the default config.
 
 `talend-scripts` will detect the kind of package you are in.
 

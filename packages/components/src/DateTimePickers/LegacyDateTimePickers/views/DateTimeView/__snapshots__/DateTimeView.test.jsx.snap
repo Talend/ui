@@ -1,0 +1,104 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`DateTimeView > should render 1`] = `
+<div
+  class="_container_bd3dff"
+>
+  <div
+    class="_header_bd3dff"
+  >
+    <div
+      class="_element-container_bd3dff _left_bd3dff"
+    >
+      <button
+        aria-describedby="id-00000000-0000-4000-8000-000000000000"
+        aria-label="Go to previous month"
+        class="_clickable_5222c6 _buttonIcon_5aa719 _size_S_5aa719"
+        tabindex="-1"
+        type="button"
+      >
+        <span
+          aria-hidden="true"
+          class="_buttonIcon__icon_5aa719"
+        >
+          <svg
+            aria-hidden="true"
+            pointer-events="none"
+            shape-rendering="geometricPrecision"
+            style="width: 1rem; height: 1rem;"
+          >
+            <use
+              xlink:href="#arrow-left:M"
+            />
+          </svg>
+        </span>
+      </button>
+    </div>
+    <div
+      class="_element-container_bd3dff _middle_bd3dff"
+    >
+      <button
+        aria-label="Switch to month-and-year view"
+        class="_common_5e34f4 _button_5e34f4 btn-tertiary btn-info btn btn-default"
+        tabindex="0"
+        type="button"
+      >
+        <span>
+          June 2006
+        </span>
+      </button>
+    </div>
+    <div
+      class="_element-container_bd3dff _right_bd3dff"
+    >
+      <button
+        aria-describedby="id-00000000-0000-4000-8000-000000000000"
+        aria-label="Go to next month"
+        class="_clickable_5222c6 _buttonIcon_5aa719 _size_S_5aa719"
+        tabindex="-1"
+        type="button"
+      >
+        <span
+          aria-hidden="true"
+          class="_buttonIcon__icon_5aa719"
+        >
+          <svg
+            aria-hidden="true"
+            pointer-events="none"
+            shape-rendering="geometricPrecision"
+            style="width: 1rem; height: 1rem;"
+          >
+            <use
+              xlink:href="#arrow-right:M"
+            />
+          </svg>
+        </span>
+      </button>
+    </div>
+  </div>
+  <div
+    class="_element-container_bd3dff _body_bd3dff"
+  >
+    <div
+      class="_body_bd90e9"
+    >
+      <div
+        class="_date_bd90e9"
+      >
+        <div
+          data-props="{"allowFocus":true,"calendar":{"monthIndex":5,"year":2006}}"
+          data-testid="DatePicker"
+        />
+      </div>
+      <div
+        class="_time_bd90e9"
+      >
+        <div
+          data-props="{"allowFocus":true,"value":{"hours":"15","minutes":"45"}}"
+          data-testid="TimePicker"
+        />
+      </div>
+    </div>
+  </div>
+</div>
+`;

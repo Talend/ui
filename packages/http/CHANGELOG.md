@@ -1,5 +1,126 @@
 # @talend/http
 
+## 4.2.5
+
+### Patch Changes
+
+- 99c6b24: fix: propagate declaration build errors and restore affected packages
+
+## 4.2.4
+
+### Patch Changes
+
+- 70afc3b: fix(http): only attach the CSRF token header to same-origin requests (compared with window.location.origin, so a cross-origin <base> element cannot make requests look trusted). Cross-origin APIs that need the token can be listed in `security.CSRFTokenAllowedOrigins` of `setDefaultConfig`.
+
+## 4.2.3
+
+### Patch Changes
+
+- 38153a0: chore: Use `oxlint` instead of `eslint`
+
+## 4.2.2
+
+### Patch Changes
+
+- ce6a03c: Remove the orphaned `jest` config block from `package.json` (dead config left over after tests moved off this in-package jest setup).
+
+## 4.2.1
+
+### Patch Changes
+
+- 1b28ef5: chore: move devDeps at the repository level, review build, test lint.\
+
+## 4.2.0
+
+### Minor Changes
+
+- 671e2a3: Add `httpDeleteWithPayload` function to allow sending HTTP DELETE with request body
+
+### Patch Changes
+
+- 4408b98: chore: upgrade dependencies
+
+## 4.1.1
+
+### Patch Changes
+
+- 6181519: chore: update eslint 10
+
+## 4.1.0
+
+### Minor Changes
+
+- c1eae85: Update eslint to v9 + update config
+
+## 4.0.1
+
+### Patch Changes
+
+- 6dcb1da: fix: add missing lib-esm folder
+
+## 4.0.0
+
+### Major Changes
+
+- 18e73d1: chore: move from sass to css
+- 16703c7: chore: drop UMD format
+
+### Minor Changes
+
+- bb95e38: Fix CVE's by upgrading sq to v6.14.1, tar to 7.5.4 and eslint to 9.39.2
+
+## 3.4.0
+
+### Minor Changes
+
+- ed37213: Update dependencies
+
+## 3.3.2
+
+### Patch Changes
+
+- de6ae38: Bump dependencies
+
+## 3.3.1
+
+### Patch Changes
+
+- 4f5cc5c: Bump security CVE
+
+## 3.3.0
+
+### Minor Changes
+
+- d80737c: Fix remaining dependabot alerts
+
+## 3.2.0
+
+### Minor Changes
+
+- c3750a1: chore: upgrade dependencies
+
+  Major upgrade for all packages that have a peerDependency on react or react-dom. Those packages now ask for react@18 and react-dom@18.
+
+## 3.1.2
+
+### Patch Changes
+
+- 1abc22f: chore: upgrade dependencies
+
+## 3.1.1
+
+### Patch Changes
+
+- c468f2f: chore: upgrade dependencies
+
+## 3.1.0
+
+### Minor Changes
+
+- 3f9c8a7bb: update babel config to use babel.config.js instead of .babelrc.json
+  add missing deps
+  fix tsconfig
+
 ## 3.0.0
 
 ### Major Changes

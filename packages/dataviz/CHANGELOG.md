@@ -1,5 +1,397 @@
 # Changelog
 
+## 11.0.1
+
+### Patch Changes
+
+- 78ffaec: Upgrade the repository Storybook configuration and development dependencies to the published Storybook 11 release candidate.
+
+  `@talend/react-storybook-cmf` now requires Storybook `11.0.0-rc.1` in its peer dependencies instead of Storybook 10. This is a breaking compatibility change for consumers that still use Storybook 10. Other published packages in this migration only update Storybook development tooling and do not change public Storybook peer requirements.
+
+- Updated dependencies [46e0978]
+- Updated dependencies [57bcb30]
+- Updated dependencies [0377fb0]
+- Updated dependencies [297e352]
+- Updated dependencies [acc6daf]
+- Updated dependencies [78ffaec]
+  - @talend/react-components@21.0.2
+
+## 11.0.0
+
+### Major Changes
+
+- 9eac725: chore: bump react-router to v7 from transitive dependencies
+
+### Patch Changes
+
+- Updated dependencies [b9468a0]
+  - @talend/react-components@21.0.0
+
+## 10.0.0
+
+### Major Changes
+
+- 1065a4a: Bump major: depends on @talend/react-components which upgrades Immutable.js to v5 (breaking change).
+
+  See the [migration guide](../docs/breaking-change-immutable-v5.md) for full details and upgrade instructions.
+
+### Patch Changes
+
+- Updated dependencies [1065a4a]
+  - @talend/react-components@20.0.0
+
+## 9.0.0
+
+### Major Changes
+
+- 7fe814a: feat: upgrade i18next to ^26.4.2 and react-i18next to ^17.0.15
+
+  Peer dependencies are updated accordingly: consumers must now provide `i18next` `^26.4.2` and `react-i18next` `^17.0.15`.
+
+### Patch Changes
+
+- Updated dependencies [7fe814a]
+  - @talend/react-components@19.0.0
+
+## 8.1.5
+
+### Patch Changes
+
+- 38153a0: chore: Use `oxlint` instead of `eslint`
+- Updated dependencies [38153a0]
+  - @talend/react-components@18.1.5
+  - @talend/design-tokens@4.1.5
+
+## 8.1.4
+
+### Patch Changes
+
+- 9b87959: chore: drop custom babel plugins
+- Updated dependencies [e52b3e1]
+- Updated dependencies [685d45a]
+- Updated dependencies [ce6a03c]
+- Updated dependencies [9b87959]
+  - @talend/design-tokens@4.1.4
+  - @talend/react-components@18.1.4
+
+## 8.1.3
+
+### Patch Changes
+
+- 1b28ef5: chore: move devDeps at the repository level, review build, test lint.\
+- Updated dependencies [1b28ef5]
+  - @talend/design-tokens@4.1.3
+  - @talend/assets-api@2.1.3
+  - @talend/react-components@18.1.3
+
+## 8.1.2
+
+### Patch Changes
+
+- 4408b98: chore: upgrade dependencies
+- Updated dependencies [4408b98]
+- Updated dependencies [0a659cc]
+  - @talend/assets-api@2.1.2
+  - @talend/react-components@18.1.2
+  - @talend/design-tokens@4.1.2
+
+## 8.1.1
+
+### Patch Changes
+
+- 6181519: chore: update eslint 10
+- Updated dependencies [6181519]
+  - @talend/design-tokens@4.1.1
+  - @talend/assets-api@2.1.1
+  - @talend/react-components@18.1.1
+
+## 8.1.0
+
+### Minor Changes
+
+- c1eae85: Update eslint to v9 + update config
+
+### Patch Changes
+
+- 9c93ab3: test: replace jest by vitest
+- Updated dependencies [c1eae85]
+  - @talend/design-tokens@4.1.0
+  - @talend/assets-api@2.1.0
+  - @talend/react-components@18.1.0
+
+## 8.0.0
+
+### Major Changes
+
+- 18e73d1: chore: move from sass to css
+- 16703c7: chore: drop UMD format
+
+### Minor Changes
+
+- bb95e38: Fix CVE's by upgrading sq to v6.14.1, tar to 7.5.4 and eslint to 9.39.2
+
+### Patch Changes
+
+- Updated dependencies [ecbfee8]
+- Updated dependencies [ecbfee8]
+- Updated dependencies [bb95e38]
+- Updated dependencies [a525026]
+- Updated dependencies [1d3bb12]
+- Updated dependencies [18e73d1]
+- Updated dependencies [ecbfee8]
+- Updated dependencies [16703c7]
+  - @talend/react-components@18.0.0
+  - @talend/design-tokens@4.0.0
+  - @talend/assets-api@2.0.0
+
+## 7.3.0
+
+### Minor Changes
+
+- ed37213: Update dependencies
+
+### Patch Changes
+
+- Updated dependencies [ed37213]
+  - @talend/design-tokens@3.5.0
+  - @talend/assets-api@1.6.0
+  - @talend/react-components@17.6.0
+
+## 7.2.0
+
+### Minor Changes
+
+- 3a513cb: Update deps
+
+### Patch Changes
+
+- Updated dependencies [3a513cb]
+  - @talend/react-components@17.5.0
+
+## 7.1.1
+
+### Patch Changes
+
+- e469bcf: fix: drop cypress dev deps
+- Updated dependencies [2307a5f]
+  - @talend/react-components@17.4.1
+
+## 7.1.0
+
+### Minor Changes
+
+- 00e4dde: Bump deps and set RHF to latest with caret
+
+### Patch Changes
+
+- Updated dependencies [00e4dde]
+  - @talend/react-components@17.4.0
+
+## 7.0.4
+
+### Patch Changes
+
+- de6ae38: Bump dependencies
+- Updated dependencies [de6ae38]
+  - @talend/design-tokens@3.4.5
+  - @talend/assets-api@1.5.3
+  - @talend/react-components@17.3.9
+
+## 7.0.3
+
+### Patch Changes
+
+- ae979f0: Bump dependencies
+- Updated dependencies [ae979f0]
+  - @talend/react-components@17.3.8
+
+## 7.0.2
+
+### Patch Changes
+
+- 4f5cc5c: Bump security CVE
+- Updated dependencies [4f5cc5c]
+  - @talend/assets-api@1.5.2
+  - @talend/react-components@17.3.6
+  - @talend/design-tokens@3.4.4
+
+## 7.0.1
+
+### Patch Changes
+
+- f321a0d: Remove unused tsconfig.esm.json (initially added to use TSC but we stay with babel at the end)
+- Updated dependencies [f321a0d]
+  - @talend/design-tokens@3.4.1
+  - @talend/assets-api@1.5.1
+  - @talend/react-components@17.1.1
+
+## 7.0.0
+
+### Major Changes
+
+- c3750a1: chore: upgrade dependencies
+
+  Major upgrade for all packages that have a peerDependency on react or react-dom. Those packages now ask for react@18 and react-dom@18.
+
+### Patch Changes
+
+- Updated dependencies [c3750a1]
+  - @talend/react-components@17.0.0
+  - @talend/design-tokens@3.4.0
+  - @talend/assets-api@1.5.0
+
+## 6.2.0
+
+### Minor Changes
+
+- 3bd16fc: Add support to ESM
+
+### Patch Changes
+
+- Updated dependencies [ced37a2]
+- Updated dependencies [3bd16fc]
+- Updated dependencies [d053412]
+- Updated dependencies [9b66a09]
+  - @talend/react-components@16.2.0
+  - @talend/design-tokens@3.3.0
+  - @talend/assets-api@1.4.0
+
+## 6.1.5
+
+### Patch Changes
+
+- 0f408a7: Fix(Dataviz): Range filter - date time inputs overlap
+
+## 6.1.4
+
+### Patch Changes
+
+- a10f800: Fix: remove tilde for @use in sass files
+- f546896: Fix: improve call of use in sass files + fix ts lint
+- Updated dependencies [a10f800]
+- Updated dependencies [ceb4faf]
+- Updated dependencies [f546896]
+  - @talend/react-components@16.1.1
+
+## 6.1.3
+
+### Patch Changes
+
+- @talend/react-components@16.0.0
+
+## 6.1.2
+
+### Patch Changes
+
+- 1abc22f: chore: upgrade dependencies
+- Updated dependencies [1abc22f]
+- Updated dependencies [5cedaf1]
+  - @talend/design-tokens@3.1.1
+  - @talend/assets-api@1.3.2
+  - @talend/react-components@15.3.1
+
+## 6.1.1
+
+### Patch Changes
+
+- 988a443: fix(TPD-12820): fix GeoCharts colors
+
+## 6.1.0
+
+### Minor Changes
+
+- 9568363: Use include instead of same-origin in the credentials option of fetch.
+
+### Patch Changes
+
+- Updated dependencies [9568363]
+  - @talend/design-tokens@3.1.0
+  - @talend/react-components@15.1.0
+
+## 6.0.1
+
+### Patch Changes
+
+- Updated dependencies [b1c72a1]
+  - @talend/design-tokens@3.0.0
+  - @talend/react-components@15.0.1
+
+## 6.0.0
+
+### Major Changes
+
+- 18c1d97: `rem` values have been updated to correspond to the new `rem` base (16px) define by the design system
+
+### Patch Changes
+
+- Updated dependencies [18c1d97]
+  - @talend/react-components@15.0.0
+
+## 5.1.0
+
+### Minor Changes
+
+- 7d73eb9: TDOPS-5724 - Remove bootstrap theme styling and dependency from packages
+
+## 5.0.0
+
+### Major Changes
+
+- 922e3eb: deps: bump date-fns to 3.X
+
+### Patch Changes
+
+- Updated dependencies [e095335]
+- Updated dependencies [922e3eb]
+  - @talend/react-components@14.0.0
+
+## 4.2.2
+
+### Patch Changes
+
+- Updated dependencies [7de44f9]
+  - @talend/react-components@13.0.0
+
+## 4.2.1
+
+### Patch Changes
+
+- c468f2f: chore: upgrade dependencies
+- 6c2df2b: Upgrade dependencies using talend-scripts upgrade:deps
+- Updated dependencies [c468f2f]
+- Updated dependencies [6c2df2b]
+  - @talend/design-tokens@2.10.1
+  - @talend/assets-api@1.3.1
+  - @talend/react-components@12.3.1
+
+## 4.2.0
+
+### Minor Changes
+
+- b9cc5b097: Add missing deps
+
+### Patch Changes
+
+- Updated dependencies [b9cc5b097]
+- Updated dependencies [b9cc5b097]
+  - @talend/assets-api@1.3.0
+  - @talend/design-tokens@2.10.0
+
+## 4.1.0
+
+### Minor Changes
+
+- 3f9c8a7bb: update babel config to use babel.config.js instead of .babelrc.json
+  add missing deps
+  remove useless config of jest (use the common)
+  fix config issue in tsconfig.json
+
+### Patch Changes
+
+- Updated dependencies [2177ddfb3]
+- Updated dependencies [3f9c8a7bb]
+  - @talend/react-components@12.1.0
+
 ## 4.0.0
 
 ### Major Changes

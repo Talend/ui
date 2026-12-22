@@ -1,4 +1,4 @@
-import { List, Map, OrderedMap } from 'immutable';
+import { List, Map } from 'immutable';
 import * as Selectors from './nodeSelectors';
 import {
 	NodeRecord,
@@ -189,7 +189,7 @@ describe('Testing node selectors', () => {
 			.set('id7', node7)
 			.set('id8', node8),
 		// eslint-disable-next-line new-cap
-		ports: OrderedMap<Id, PortRecordType>()
+		ports: Map<Id, PortRecordType>()
 			.set('id1', port1)
 			.set('id2', port2)
 			.set('id3', port3)
@@ -277,7 +277,7 @@ describe('Testing node selectors on nested nodes', () => {
 	const givenState: State = Map({
 		nodes: Map<Id, NestedNodeRecordType>().set('nodeIdA', nodeA).set('nodeIdB', nodeB),
 		// eslint-disable-next-line new-cap
-		ports: OrderedMap<Id, PortRecordType>(),
+		ports: Map<Id, PortRecordType>(),
 		links: Map<Id, LinkRecordType>(),
 		parents: Map<Id, Map<Id, Id>>(),
 		childrens: Map<Id, Map<Id, Id>>(),
@@ -286,5 +286,26 @@ describe('Testing node selectors on nested nodes', () => {
 	it('nodeA should not have 1 embeded child and node B 0 children', () => {
 		expect(givenState.get('nodes').get('nodeIdA').get('components').size).toBe(1);
 		expect(givenState.get('nodes').get('nodeIdB').get('components').size).toBe(0);
+	});
+
+	describe('cyclic graph', () => {
+		const cyclicState: State = Map({
+			parents: Map<Id, Map<Id, Id>>()
+				.set('a', Map({ c: 'c' }))
+				.set('b', Map({ a: 'a' }))
+				.set('c', Map({ b: 'b' })),
+			childrens: Map<Id, Map<Id, Id>>()
+				.set('a', Map({ b: 'b' }))
+				.set('b', Map({ c: 'c' }))
+				.set('c', Map({ a: 'a' })),
+		}) as unknown as State;
+
+		it('should terminate when getting predecessors', () => {
+			expect(Selectors.getPredecessors(cyclicState, 'a').toArray().sort()).toEqual(['a', 'b', 'c']);
+		});
+
+		it('should terminate when getting successors', () => {
+			expect(Selectors.getSuccessors(cyclicState, 'a').toArray().sort()).toEqual(['a', 'b', 'c']);
+		});
 	});
 });

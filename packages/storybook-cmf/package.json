@@ -1,7 +1,7 @@
 {
   "name": "@talend/react-storybook-cmf",
   "description": "react-storybook-cmf library.",
-  "version": "8.0.0",
+  "version": "14.0.0",
   "license": "Apache-2.0",
   "author": "Talend Frontend <frontend@talend.com>",
   "repository": {
@@ -18,28 +18,39 @@
   ],
   "scripts": {
     "build:lib": "talend-scripts build",
-    "test": "talend-scripts test",
-    "lint": "talend-scripts lint"
+    "build:lib:esm": "talend-scripts build --esm",
+    "vitest:run": "vitest run",
+    "vitest:update": "vitest run --update",
+    "vitest:cov": "vitest run --coverage",
+    "oxlint:run": "oxlint --format=json > oxlint-report.json"
   },
   "main": "lib/index.js",
   "mainSrc": "src/index.js",
+  "module": "./lib-esm/index.js",
+  "exports": {
+    ".": {
+      "import": "./lib-esm/index.js",
+      "require": "./lib/index.js"
+    }
+  },
   "devDependencies": {
-    "@talend/react-cmf": "^8.0.0",
-    "@talend/scripts-core": "^16.0.0",
-    "@testing-library/react": "^12.1.5",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "react-redux": "^7.2.9",
-    "redux-saga": "^1.2.3"
+    "@talend/react-cmf": "workspace:^",
+    "@testing-library/react": "^16.3.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-redux": "^9.3.1",
+    "redux-saga": "^1.5.1",
+    "storybook": "11.0.0-rc.1"
   },
   "dependencies": {
     "prop-types": "^15.8.1"
   },
   "peerDependencies": {
-    "@talend/react-cmf": "^8.0.0",
-    "react": ">= 16.14.0",
-    "react-dom": ">= 16.14.0",
-    "react-redux": "^7.2.9",
-    "redux-saga": "^1.2.3"
+    "@talend/react-cmf": "workspace:^",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-redux": "^9.3.1",
+    "storybook": "11.0.0-rc.1",
+    "redux-saga": "^1.5.1"
   }
 }

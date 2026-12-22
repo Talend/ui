@@ -9,3 +9,10 @@ declare module '*.scss' {
 	const contents: Record<string, string>;
 	export default contents;
 }
+
+declare module '*.css' {
+	const contents: Record<string, string>;
+	export default contents;
+}
+
+declare const jest: (typeof import('vitest'))['vi'];

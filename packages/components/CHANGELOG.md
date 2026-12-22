@@ -1,5 +1,850 @@
 # @talend/react-components
 
+## 21.0.2
+
+### Patch Changes
+
+- 46e0978: chore(deps): bump react-router from 7.18.4 to 7.18.5
+- 57bcb30: fix(SSO-2658): remove backtracking from legacy DateTime split regex
+
+  The legacy DateTime picker split the date and time parts of a text input with a regex made of overlapping unbounded groups. A crafted value (whitespaces, colons and a line terminator) made the regex backtrack for minutes and freeze the page, even within the 256 characters limit. The split is now done in linear time.
+
+- 0377fb0: Reject over-length text with a `DATETIME_INVALID_FORMAT` error before any regular expression runs in the legacy DateTime picker, including in `hybridMode`.
+- 297e352: fix(SSO-2658): stop List rendering arbitrary array fields as action buttons
+
+  `ListToVirtualizedList` no longer guesses the `actions` cell renderer from the runtime shape of the first item's fields. A column is rendered as actions only when it is configured with `type: 'actions'`; otherwise the configured column type (or the default renderer) is used.
+
+  The default cell renderer now omits object-valued cell data (instead of throwing "Objects are not valid as a React child"), so untyped array/object fields can no longer crash the list.
+
+- acc6daf: fix(components): ActionDropdown and ActionSplitDropdown (items and the split button href) drop an `href` that is not an http(s) or relative url, so a `javascript:` url is no longer rendered on the menu item anchor
+- 78ffaec: Upgrade the repository Storybook configuration and development dependencies to the published Storybook 11 release candidate.
+
+  `@talend/react-storybook-cmf` now requires Storybook `11.0.0-rc.1` in its peer dependencies instead of Storybook 10. This is a breaking compatibility change for consumers that still use Storybook 10. Other published packages in this migration only update Storybook development tooling and do not change public Storybook peer requirements.
+
+- Updated dependencies [78ffaec]
+  - @talend/icons@8.0.5
+
+## 21.0.1
+
+### Patch Changes
+
+- db6eee2: fix: update warning
+- Updated dependencies [db6eee2]
+- Updated dependencies [fdedd8b]
+  - @talend/react-bootstrap@5.0.3
+  - @talend/design-tokens@4.1.7
+
+## 21.0.0
+
+### Major Changes
+
+- b9468a0: Use `react-router` v7 in tests and stories (dev dependency only, no runtime import of
+  `react-router`/`react-router-dom` in this package). Consumers running their own tests or stories
+  against this package with react-router must upgrade to `react-router@^7.18.4` and replace any
+  `react-router-dom` import by `react-router`.
+
+### Patch Changes
+
+- Updated dependencies [a63adde]
+- Updated dependencies [b9468a0]
+- Updated dependencies [b9468a0]
+  - @talend/bootstrap-theme@10.1.5
+  - @talend/design-system@14.0.0
+
+## 20.0.1
+
+### Patch Changes
+
+- dd6421a: fix(components): harden legacy DateTimePicker date format handling
+- 4694f97: fix(components): Action displayMode no longer resolves arbitrary components from the registry, unknown values fall back to ActionButton
+- 45d4023: fix(components): harden AppSwitcher icon url handling
+- e2d343d: fix(components): harden CellMappedData values lookup
+- fcf16ab: fix(components): CollapsiblePanel badge header items only forward known props to Tag
+- c8aff45: fix(components): harden legacy DateTimePicker text input handling
+- 56ef1d4: fix: only pass known fields (name, title, transform) of data-supplied icons to Icon, and ignore slider badge icon names that are not plain identifiers
+- 7ba1620: fix(components): harden SidePanel backgroundIcon handling
+- 9f3551a: fix(components): ActionSplitDropdown only forwards known item props to menu items
+- adaea0d: fix(components): do not forward componentClass from action props or dropdown items in ActionButton, ActionIconToggle, ActionDropdown and ActionSplitDropdown
+- 6f8a9f1: fix(components): escape the dateFormat characters when building the date parsing RegExp
+- d02fb3d: fix(components): sanitize PieChart percentages so redistribution always terminates
+- 4d782d1: Add a shared shallow React prop blocklist and use it for Action components, Icon consumers,
+  RichRadioButton assets, panel badges and form labels. Preserve ordinary props while excluding
+  HTML injection, content replacement, component substitution and prototype-related keys. Keep
+  context-specific exclusions and existing URL/SVG validation separate.
+- Updated dependencies [ef6b004]
+- Updated dependencies [ea2fe26]
+- Updated dependencies [50b868b]
+- Updated dependencies [4d782d1]
+  - @talend/design-tokens@4.1.6
+  - @talend/utils@3.8.0
+
+## 20.0.0
+
+### Major Changes
+
+- 1065a4a: Upgrade Immutable.js to v5
+
+  ## Breaking Changes
+  - **Immutable.js upgraded from v3.8.2 to v5.x**: Consumers depending on Immutable v3 or v4 APIs must update accordingly.
+  - **Default import removed**: `import Immutable from 'immutable'` is no longer supported. Use named imports instead (e.g., `import { Map, List, fromJS, isImmutable } from 'immutable'`). ActionDropdown and other components have been updated accordingly.
+  - **`Iterable` removed**: Replace `Immutable.Iterable` checks with `isImmutable()` from `immutable`.
+  - **`react-immutable-proptypes` removed**: Custom internal validators replace `ImmutablePropTypes`. No peer-dep on `react-immutable-proptypes` anymore.
+
+  See the [migration guide](../docs/breaking-change-immutable-v5.md) for full details and upgrade instructions.
+
+## 19.0.0
+
+### Major Changes
+
+- 7fe814a: feat: upgrade i18next to ^26.4.2 and react-i18next to ^17.0.15
+
+  Peer dependencies are updated accordingly: consumers must now provide `i18next` `^26.4.2` and `react-i18next` `^17.0.15`.
+
+### Patch Changes
+
+- Updated dependencies [7fe814a]
+  - @talend/design-system@13.0.0
+
+## 18.1.5
+
+### Patch Changes
+
+- 38153a0: chore: Use `oxlint` instead of `eslint`
+- Updated dependencies [38153a0]
+  - @talend/react-bootstrap@5.0.2
+  - @talend/react-a11y@4.3.5
+  - @talend/design-tokens@4.1.5
+  - @talend/bootstrap-theme@10.1.4
+  - @talend/utils@3.7.3
+
+## 18.1.4
+
+### Patch Changes
+
+- 685d45a: fix: cwe-407 update immutable
+- ce6a03c: Switch internal `build:lib:tsc` script invocation from `yarn run tsc` to `pnpm run tsc` and drop the now-unused `resolutions.minimist` field (pnpm doesn't read `resolutions`; the override is handled at the workspace root instead).
+- 9b87959: chore: drop custom babel plugins
+- Updated dependencies [1de4792]
+- Updated dependencies [e52b3e1]
+- Updated dependencies [00ac57c]
+- Updated dependencies [7dbc2cd]
+- Updated dependencies [00ac57c]
+- Updated dependencies [9b87959]
+  - @talend/icons@8.0.3
+  - @talend/design-tokens@4.1.4
+  - @talend/react-a11y@4.3.4
+
+## 18.1.3
+
+### Patch Changes
+
+- 1b28ef5: chore: move devDeps at the repository level, review build, test lint.\
+- Updated dependencies [1b28ef5]
+  - @talend/design-tokens@4.1.3
+  - @talend/react-bootstrap@5.0.1
+  - @talend/assets-api@2.1.3
+  - @talend/icons@8.0.2
+  - @talend/bootstrap-theme@10.1.3
+  - @talend/utils@3.7.2
+  - @talend/react-a11y@4.3.3
+
+## 18.1.2
+
+### Patch Changes
+
+- 4408b98: chore: upgrade dependencies
+- Updated dependencies [4408b98]
+- Updated dependencies [0a659cc]
+- Updated dependencies [0a659cc]
+- Updated dependencies [0a659cc]
+  - @talend/react-a11y@4.3.2
+  - @talend/assets-api@2.1.2
+  - @talend/design-tokens@4.1.2
+  - @talend/icons@8.0.1
+  - @talend/react-bootstrap@5.0.0
+  - @talend/bootstrap-theme@10.1.2
+
+## 18.1.1
+
+### Patch Changes
+
+- 6181519: chore: update eslint 10
+- Updated dependencies [6181519]
+  - @talend/design-tokens@4.1.1
+  - @talend/react-bootstrap@4.1.1
+  - @talend/assets-api@2.1.1
+  - @talend/bootstrap-theme@10.1.1
+  - @talend/utils@3.7.1
+  - @talend/react-a11y@4.3.1
+
+## 18.1.0
+
+### Minor Changes
+
+- c1eae85: Update eslint to v9 + update config
+
+### Patch Changes
+
+- Updated dependencies [c1eae85]
+- Updated dependencies [faebbb7]
+  - @talend/design-tokens@4.1.0
+  - @talend/react-bootstrap@4.1.0
+  - @talend/assets-api@2.1.0
+  - @talend/bootstrap-theme@10.1.0
+  - @talend/utils@3.7.0
+  - @talend/react-a11y@4.3.0
+
+## 18.0.0
+
+### Major Changes
+
+- a525026: No breaking in terms of API but may be some side effect in your config (like storybook) that can break your test or your build.
+- 18e73d1: chore: move from sass to css
+- 16703c7: chore: drop UMD format
+
+### Minor Changes
+
+- ecbfee8: feat: migrate forgotten file to jsx file
+- bb95e38: Fix CVE's by upgrading sq to v6.14.1, tar to 7.5.4 and eslint to 9.39.2
+
+### Patch Changes
+
+- ecbfee8: fix: add type function to all withTranslation exported component
+
+  The goal here is to make type inference of typescript happy.
+
+- 1d3bb12: chore: update storybook
+- ecbfee8: fix: migrate Dialog.scss into css
+- Updated dependencies [ecbfee8]
+- Updated dependencies [bb95e38]
+- Updated dependencies [1d3bb12]
+- Updated dependencies [18e73d1]
+- Updated dependencies [53e97a0]
+- Updated dependencies [16703c7]
+  - @talend/icons@8.0.0
+  - @talend/design-system@12.0.0
+  - @talend/design-tokens@4.0.0
+  - @talend/react-bootstrap@4.0.0
+  - @talend/assets-api@2.0.0
+  - @talend/bootstrap-theme@10.0.0
+  - @talend/utils@3.6.0
+  - @talend/react-a11y@4.2.0
+
+## 17.6.0
+
+### Minor Changes
+
+- ed37213: Update dependencies
+
+### Patch Changes
+
+- Updated dependencies [ed37213]
+  - @talend/design-tokens@3.5.0
+  - @talend/react-bootstrap@3.1.0
+  - @talend/assets-api@1.6.0
+  - @talend/icons@7.14.0
+  - @talend/bootstrap-theme@9.6.0
+  - @talend/utils@3.5.0
+  - @talend/react-a11y@4.1.0
+
+## 17.5.0
+
+### Minor Changes
+
+- 3a513cb: Update deps
+
+### Patch Changes
+
+- Updated dependencies [3a513cb]
+  - @talend/icons@7.13.0
+  - @talend/bootstrap-theme@9.5.0
+  - @talend/utils@3.4.0
+
+## 17.4.1
+
+### Patch Changes
+
+- 2307a5f: chore: remove simplebar
+
+## 17.4.0
+
+### Minor Changes
+
+- 00e4dde: Bump deps and set RHF to latest with caret
+
+### Patch Changes
+
+- Updated dependencies [00e4dde]
+  - @talend/icons@7.12.0
+  - @talend/bootstrap-theme@9.4.0
+  - @talend/utils@3.3.0
+
+## 17.3.9
+
+### Patch Changes
+
+- de6ae38: Bump dependencies
+- Updated dependencies [de6ae38]
+  - @talend/design-tokens@3.4.5
+  - @talend/react-bootstrap@3.0.4
+  - @talend/assets-api@1.5.3
+  - @talend/icons@7.11.3
+  - @talend/utils@3.2.5
+  - @talend/react-a11y@4.0.3
+
+## 17.3.8
+
+### Patch Changes
+
+- ae979f0: Bump dependencies
+- Updated dependencies [ae979f0]
+- Updated dependencies [d91656d]
+  - @talend/icons@7.11.2
+  - @talend/bootstrap-theme@9.3.2
+
+## 17.3.7
+
+### Patch Changes
+
+- dda9a77: Bump simplebar-react@^3.3.1 simplebar@6.2.7
+
+## 17.3.6
+
+### Patch Changes
+
+- 4f5cc5c: Bump security CVE
+- Updated dependencies [4f5cc5c]
+  - @talend/react-bootstrap@3.0.3
+  - @talend/react-a11y@4.0.2
+  - @talend/assets-api@1.5.2
+  - @talend/design-tokens@3.4.4
+  - @talend/icons@7.11.1
+  - @talend/bootstrap-theme@9.3.1
+  - @talend/utils@3.2.4
+
+## 17.3.5
+
+### Patch Changes
+
+- 726b99e: Date Time Picker - Fix arrow icon that would generate extra padding around date fields
+
+## 17.3.4
+
+### Patch Changes
+
+- e75031c: fix(TMC-5881/ds): revert wrapping reset into css layer
+
+## 17.3.3
+
+### Patch Changes
+
+- 760db2b: fix: wrap reset css into reset layer
+- Updated dependencies [d80737c]
+  - @talend/icons@7.11.0
+
+## 17.3.2
+
+### Patch Changes
+
+- f9c62f6: TMC-160 - Improve absolute footer buttons compatibility for all drawers
+- 09807b1: fix(security): Re-write regexes to fix re-dos threat
+
+## 17.3.1
+
+### Patch Changes
+
+- 5168318: fix: update floating-ui lib
+
+## 17.3.0
+
+### Minor Changes
+
+- d4da631: fix(QualityBar): fix tooltip label typo
+
+## 17.2.1
+
+### Patch Changes
+
+- c3b6358: docs: update links from surge to github.io
+
+## 17.2.0
+
+### Minor Changes
+
+- 2a7fe08: chore: Remove ally.js
+
+### Patch Changes
+
+- d1f8b6b: Upgrade react-is to v18.3.1 and set as dependency (not peerDep) in design-system
+- Updated dependencies [2a7fe08]
+  - @talend/bootstrap-theme@9.3.0
+
+## 17.1.3
+
+### Patch Changes
+
+- 7121ad1: fix InputDateTimeRangePicker gets wrong error message for multiple errors
+
+## 17.1.2
+
+### Patch Changes
+
+- 7ebe036: Revert "fix: Fix exports to allow deep imports"
+- Updated dependencies [7ebe036]
+  - @talend/utils@3.2.3
+
+## 17.1.1
+
+### Patch Changes
+
+- f321a0d: Remove unused tsconfig.esm.json (initially added to use TSC but we stay with babel at the end)
+- Updated dependencies [f321a0d]
+  - @talend/design-tokens@3.4.1
+  - @talend/react-bootstrap@3.0.2
+  - @talend/assets-api@1.5.1
+  - @talend/icons@7.10.2
+  - @talend/utils@3.2.2
+  - @talend/react-a11y@4.0.1
+
+## 17.1.0
+
+### Minor Changes
+
+- ca1734c: feat(TMC-28838/tags): add beta styled tag to the Tag component
+
+## 17.0.1
+
+### Patch Changes
+
+- 94aad7d: fix: Fix exports to allow deep imports
+- Updated dependencies [94aad7d]
+  - @talend/utils@3.2.1
+
+## 17.0.0
+
+### Major Changes
+
+- c3750a1: chore: upgrade dependencies
+
+  Major upgrade for all packages that have a peerDependency on react or react-dom. Those packages now ask for react@18 and react-dom@18.
+
+### Patch Changes
+
+- Updated dependencies [c3750a1]
+  - @talend/design-system@11.0.0
+  - @talend/react-bootstrap@3.0.0
+  - @talend/react-a11y@4.0.0
+  - @talend/design-tokens@3.4.0
+  - @talend/assets-api@1.5.0
+  - @talend/icons@7.10.0
+  - @talend/bootstrap-theme@9.2.0
+  - @talend/utils@3.2.0
+
+## 16.2.0
+
+### Minor Changes
+
+- 3bd16fc: Add support to ESM
+
+### Patch Changes
+
+- ced37a2: fix(TMC-27619/cellDate): enable tz offset conversion with sourceTz
+- Updated dependencies [3bd16fc]
+- Updated dependencies [3bd16fc]
+- Updated dependencies [d053412]
+- Updated dependencies [9b66a09]
+  - @talend/design-tokens@3.3.0
+  - @talend/react-bootstrap@2.3.0
+  - @talend/assets-api@1.4.0
+  - @talend/icons@7.9.0
+  - @talend/utils@3.1.0
+  - @talend/react-a11y@3.1.0
+  - @talend/bootstrap-theme@9.1.4
+
+## 16.1.4
+
+### Patch Changes
+
+- 50801bd: Reset currentStep to 0 when tour is reopened
+
+## 16.1.3
+
+### Patch Changes
+
+- 003c7a4: fix(TDC-7452/Tour): Fix tour is changing to first step when closing
+
+## 16.1.2
+
+### Patch Changes
+
+- b502805: Fix translation for date range
+
+## 16.1.1
+
+### Patch Changes
+
+- a10f800: Fix: remove tilde for @use in sass files
+- ceb4faf: Timer Picker overlay will now close when time is valid using keyboard
+- f546896: Fix: improve call of use in sass files + fix ts lint
+- Updated dependencies [a10f800]
+- Updated dependencies [e521344]
+- Updated dependencies [f546896]
+  - @talend/bootstrap-theme@9.1.3
+  - @talend/icons@7.7.2
+
+## 16.1.0
+
+### Minor Changes
+
+- 8bf0dd5: feat(DGT-342): Moved QualityBar and RatioBar components to the Design System and use those components on @talend/react-components
+
+### Patch Changes
+
+- 9225a2d: TMC-27480 - Fix wording on invalid date range for date time picker
+
+## 16.0.1
+
+### Patch Changes
+
+- 6a69c4c: Fix Drawer z-index that could prevent headerbar to display sub-menu
+
+## 16.0.0
+
+### Patch Changes
+
+- Updated dependencies [ce93823]
+  - @talend/design-system@10.0.0
+
+## 15.3.2
+
+### Patch Changes
+
+- 2d7861a: fix: tooltip alignement for buttons in list component
+
+## 15.3.1
+
+### Patch Changes
+
+- 1abc22f: chore: upgrade dependencies
+- 5cedaf1: TMC-26238 - Fix JSON object viewer style on safari with word-break
+- Updated dependencies [1abc22f]
+  - @talend/design-tokens@3.1.1
+  - @talend/react-bootstrap@2.2.2
+  - @talend/assets-api@1.3.2
+  - @talend/icons@7.7.1
+  - @talend/bootstrap-theme@9.1.1
+  - @talend/utils@3.0.4
+  - @talend/react-a11y@3.0.1
+
+## 15.3.0
+
+### Minor Changes
+
+- 5a621b1: Components - Switch components dates to use design system inputs
+
+## 15.2.6
+
+### Patch Changes
+
+- 6305ea9: fix: enlarge drawer using back breakpoints
+
+## 15.2.5
+
+### Patch Changes
+
+- c0c434c: fix: loadash imports
+- Updated dependencies [c0c434c]
+  - @talend/utils@3.0.2
+
+## 15.2.4
+
+### Patch Changes
+
+- dbc290d: fix: Datalist hightligted element (keyboard navigation)
+
+## 15.2.3
+
+### Patch Changes
+
+- 63ec624: fix: element does not goes over the box shadow in large mode for the list
+- 788e8a0: Components Drawer - Fix styling when no actions in footer and remove bootstrap styles
+
+## 15.2.2
+
+### Patch Changes
+
+- eece40c: fix: sort option not interactive with legacy list while in expanded view
+
+## 15.2.1
+
+### Patch Changes
+
+- 52563ff: fix(TDOPS-5510/inlineEdit): add data attributes from props
+- a73338d: Fix ListView virtual list calculation when having a lot of items
+- Updated dependencies [52563ff]
+  - @talend/utils@3.0.1
+
+## 15.2.0
+
+### Minor Changes
+
+- 56d0d0a: TDOPS-448 - Enhance date picker controls to reduce number of clicks needed
+
+## 15.1.0
+
+### Minor Changes
+
+- 9568363: Use include instead of same-origin in the credentials option of fetch.
+
+### Patch Changes
+
+- Updated dependencies [9568363]
+  - @talend/design-tokens@3.1.0
+  - @talend/icons@7.7.0
+  - @talend/bootstrap-theme@9.1.0
+
+## 15.0.2
+
+### Patch Changes
+
+- 1964aac: fix: rem values for JS files
+
+## 15.0.1
+
+### Patch Changes
+
+- Updated dependencies [b1c72a1]
+  - @talend/design-tokens@3.0.0
+  - @talend/bootstrap-theme@9.0.0
+
+## 15.0.0
+
+### Major Changes
+
+- 18c1d97: `rem` values have been updated to correspond to the new `rem` base (16px) define by the design system
+
+### Patch Changes
+
+- Updated dependencies [18c1d97]
+  - @talend/design-system@9.0.0
+
+## 14.3.0
+
+### Minor Changes
+
+- 3022b60: deps: bump simplebar to 6.x
+
+### Patch Changes
+
+- 3dc3100: fix(DFD-491): Fix header bar and layout styles
+- Updated dependencies [8878c6c]
+- Updated dependencies [3dc3100]
+  - @talend/bootstrap-theme@8.5.0
+  - @talend/icons@7.6.0
+
+## 14.2.3
+
+### Patch Changes
+
+- fa6ca55: fix(DFD-491): Fix header bar and layout styles
+- Updated dependencies [c317063]
+- Updated dependencies [c317063]
+- Updated dependencies [c317063]
+  - @talend/icons@7.5.0
+  - @talend/bootstrap-theme@8.4.2
+
+## 14.2.2
+
+### Patch Changes
+
+- bfe3b20: TDOPS-5968 - Fix ListView checkbox alignement
+- 941ff4f: feat: add BadgePeriod in faceted search
+
+## 14.2.1
+
+### Patch Changes
+
+- 3c5082b: TDOPS-5733 - Notification long messages should break on words and not characters
+- e8956e6: TDOPS-5872 - Allow subheader subtitle to display long labels
+- e08217c: fix: dropdown with image display
+- Updated dependencies [e08217c]
+  - @talend/bootstrap-theme@8.4.1
+
+## 14.2.0
+
+### Minor Changes
+
+- 1a3cdeb: Add an empty state to Typeahead
+
+## 14.1.0
+
+### Minor Changes
+
+- 076147b: feat: update qlik theme
+
+### Patch Changes
+
+- Updated dependencies [076147b]
+  - @talend/design-tokens@2.12.0
+  - @talend/icons@7.4.0
+
+## 14.0.0
+
+### Major Changes
+
+- 922e3eb: deps: bump date-fns to 3.X
+
+### Patch Changes
+
+- e095335: fix: elevation layer on headerbar
+- Updated dependencies [922e3eb]
+  - @talend/utils@3.0.0
+  - @talend/react-a11y@3.0.0
+
+## 13.1.6
+
+### Patch Changes
+
+- c023eb6: fix: help icon color in the header bar
+
+## 13.1.5
+
+### Patch Changes
+
+- bb106bc: fix: adjustments for qlik-light theme
+- Updated dependencies [bb106bc]
+  - @talend/design-tokens@2.11.2
+
+## 13.1.4
+
+### Patch Changes
+
+- dce3585: fix: back button tooltip position
+
+## 13.1.3
+
+### Patch Changes
+
+- d479c75: fix: header bar help link style in qlik-light mode
+
+## 13.1.2
+
+### Patch Changes
+
+- f172fa8: fix: Header bar border bottom in light mode
+
+## 13.1.1
+
+### Patch Changes
+
+- 08bb2c1: fix: qlik theme fixes
+- Updated dependencies [08bb2c1]
+  - @talend/design-tokens@2.11.1
+
+## 13.1.0
+
+### Minor Changes
+
+- b2d93a4: feat: add @qlik-light theme
+
+### Patch Changes
+
+- Updated dependencies [b2d93a4]
+  - @talend/design-tokens@2.11.0
+
+## 13.0.0
+
+### Major Changes
+
+- 7de44f9: Typeahead - Changed input to DS Form.Text
+
+  #### BREAKING CHANGE
+
+  Some props and styles that were previously working on bootstrap input might no longer work. Check classNames and overriding styles passed to Typeahead to check that it still integrates well within your pages
+
+## 12.4.2
+
+### Patch Changes
+
+- bf0caf3: fix: empty date cell renderer
+
+## 12.4.1
+
+### Patch Changes
+
+- 3ea63ce: fix: date-fns compatibility with Date Cell renderer while passing string date
+
+## 12.4.0
+
+### Minor Changes
+
+- 424544a: chore: upgrade date-fns to 2.x and fix
+
+### Patch Changes
+
+- Updated dependencies [1bc49cd]
+- Updated dependencies [424544a]
+  - @talend/utils@2.9.0
+  - @talend/react-a11y@2.3.0
+
+## 12.3.1
+
+### Patch Changes
+
+- c468f2f: chore: upgrade dependencies
+- 6c2df2b: Upgrade dependencies using talend-scripts upgrade:deps
+- Updated dependencies [c468f2f]
+- Updated dependencies [6c2df2b]
+  - @talend/design-tokens@2.10.1
+  - @talend/react-bootstrap@2.2.1
+  - @talend/assets-api@1.3.1
+  - @talend/icons@7.3.1
+  - @talend/bootstrap-theme@8.3.1
+  - @talend/react-a11y@2.2.1
+
+## 12.3.0
+
+### Minor Changes
+
+- 24bcb177f: Remove usage of lib keyCode
+
+### Patch Changes
+
+- 795a12e2d: fix: security issue on regexp
+- Updated dependencies [24bcb177f]
+  - @talend/react-bootstrap@2.2.0
+  - @talend/react-a11y@2.2.0
+
+## 12.2.0
+
+### Minor Changes
+
+- e87f8e091: feat(TDP-12694): add pendo trackers to guided-tour actions
+
+### Patch Changes
+
+- 8b1dc1fac: TDOPS-5671 - Fix tooltip display on date time ranger picker
+- Updated dependencies [f14ebbe23]
+- Updated dependencies [02e2d012c]
+  - @talend/react-bootstrap@2.1.1
+  - @talend/icons@7.3.0
+
+## 12.1.0
+
+### Minor Changes
+
+- 3f9c8a7bb: update babel config to use babel.config.js instead of .babelrc.json
+  add missing deps
+  add a tsconfig.build.json to exclude test files
+
+### Patch Changes
+
+- 2177ddfb3: PlainTextTitle component: pass data atrributes
+- Updated dependencies [3f9c8a7bb]
+- Updated dependencies [3f9c8a7bb]
+  - @talend/icons@7.1.0
+  - @talend/react-bootstrap@2.1.0
+
 ## 12.0.0
 
 ### Major Changes
@@ -159,7 +1004,6 @@
 - bfc02c4fb: Style now use design tokens instead of bootstrap sass variables
 
   We have updated the following components:
-
   - ActionBar
   - ActionIconToggle
   - AppLoader
@@ -232,7 +1076,6 @@
 
 - b99957a47: test: rewrite all tests using react-testing-library
 - 0ccc2592e: test: rewrite using react testing-library the following components:
-
   - TabBar
   - Tag
   - Toggle
@@ -248,7 +1091,6 @@
 ### Patch Changes
 
 - 52d4f2df3: test: rewrite tests using testing-library of the following components:
-
   - ResourceList
   - ResourcePicker
   - Rich
@@ -260,7 +1102,6 @@
 - b326091d2: Fix config of i18n in packages/storybook and upgrade versions of locales in others packages
 - 85b04cc81: test(List): rewrite using RTL
 - 9719af7af: test: rewrite test using RTL of the following components:
-
   - ObjectViewer
   - OverlayTrigger
   - PieChart
@@ -279,7 +1120,6 @@
   - test rewrite tests from enzyme to RTL of FocusManager, GridLayout
 - d44f9deb3: fix(ResourceList): fix some sizing issue
 - 2fa0bd46c: test: rewrite tests using RTL of:
-
   - JSONSchemaRenderer
   - Layout
   - Loader
@@ -293,7 +1133,6 @@
   - refactor Enumeration
 - c94aceb65: - fix: Remove wrong proptypes from Action (overlay).
   Make a lots of noise for nothing the overlay is not required on Action.
-
   - chore: refactor HeaderBar. move into private primitives each internal components
   - tests: rewrite tests of Inject and HTTPError
   - chore: rewrite Inject using Typescript
@@ -488,7 +1327,6 @@
 - 898ffafc2: fix(TDP-11600): allow the datalist to create new value with a better ux
 
   On the datalist, new props called
-
   - `allowAddNewElements` can be passed to let the user create new value with a hint to tell him that the value was not existing in the current titlemap.
   - `allowAddNewElementsSuffix` allow to override the "(new)" suffix by another one.
 
@@ -512,7 +1350,6 @@
 
 - 9c44d724f: ## Breaking changes :
   Specific application themes are beeing removed. They were no longer imported by the webpack config, and now we won't be able to import them manually.
-
   - SidePanel icon is no more handled by the application theme
   - HeaderBar icon is no more handled by the application theme
 
@@ -577,7 +1414,6 @@
 - 105990b24: feat(SubHeaderBar): replace `EditableText` legacy component by `InlineEditing` Coral component.
 
   Breaking:
-
   - `onEdit` and `onCancel` props has been removed. They are now directly handled by the `InlineEditing` component.
   - `onSubmit` callback signature changed from `onSubmit(event: JSEvent, { value: string })` to `onSubmit(event: JSEvent, value: string)` the returned value from the `InlineEditing` component is not wrapped within an object containing only one `value` property. You now have the `value` directly.
 
@@ -1205,11 +2041,14 @@
     Remove default export of @talend/utils package, use named exports instead
   - WHY the change was made
     The utils package used a default export. so we can't do a destruction import as readme described:
+
   ```
   import { validation } from '@talend/utils';
   ```
+
   - HOW a consumer should update their code
     Use destruction import like `import { validation, date } from '@talend/utils';` to replace default import.
+
 - Updated dependencies [d5f261f49]
   - @talend/utils@2.0.0
 

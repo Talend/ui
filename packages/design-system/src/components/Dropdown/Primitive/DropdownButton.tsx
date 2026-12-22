@@ -1,6 +1,5 @@
 import { forwardRef, Ref } from 'react';
 
-// eslint-disable-next-line @talend/import-depth
 import { IconNameWithSize } from '@talend/icons/dist/typeUtils';
 
 import { DeprecatedIconNames } from '../../../types';
@@ -8,7 +7,7 @@ import { Clickable, ClickableProps } from '../../Clickable';
 import { SizedIcon } from '../../Icon';
 import { getIconWithDeprecatedSupport } from '../../Icon/DeprecatedIconHelper';
 
-import styles from './DropdownEntry.module.scss';
+import styles from './DropdownEntry.module.css';
 
 /**
  * This is in fact a Menu Item

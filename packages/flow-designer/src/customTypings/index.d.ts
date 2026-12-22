@@ -1,4 +1,4 @@
-import { Record, Map } from 'immutable';
+import { List, Map, RecordOf } from 'immutable';
 import { PORT_SINK, PORT_SOURCE } from '../constants/flowdesigner.constants';
 
 /** $BASIC */
@@ -78,42 +78,62 @@ export interface LinkData {
 
 export interface Link {
 	id: Id;
-	source: Id;
-	target: Id;
+	sourceId: Id;
+	targetId: Id;
 	data: LinkData;
 	graphicalAttributes: LinkGraphicalAttributes;
 }
 
 /** $RECORDS */
-export type PositionRecord = Record<Position> & Position;
+export type PositionRecord = RecordOf<Position>;
 
-export type SizeRecord = Record<Size> & Size;
+export type SizeRecord = RecordOf<Size>;
 
-export type PortRecord = Record<Port> & {
-	getPosition: () => Position;
+export type ImmutableDataContainer = Map<any, any> | RecordOf<any>;
+
+export type PortRecordValues = {
+	id: Id;
+	nodeId: Id;
+	data: ImmutableDataContainer;
+	graphicalAttributes: ImmutableDataContainer;
+	getPosition: () => PositionRecord;
 	getPortType: () => string;
 	getPortDirection: () => PortDirection;
 	getPortFlowType: () => string;
 	getIndex: () => number;
+	setPosition: (position: Position) => PortRecord;
 	setIndex: (index: number) => PortRecord;
-} & Port;
+};
 
-// TODO add record
-export type NodeRecord = Record<Node> & {
-	getPosition: () => Position;
-	getSize: () => Size;
+export type PortRecord = RecordOf<PortRecordValues>;
+
+export type NodeRecordValues = {
+	id: Id;
+	type: string;
+	data: ImmutableDataContainer;
+	graphicalAttributes: ImmutableDataContainer;
+	components?: List<any>;
+	getComponents?: () => Map<any, any>;
+	setComponents?: (components: Map<any, any>) => any;
+	getPosition: () => PositionRecord;
+	getSize: () => SizeRecord;
 	getNodeType: () => string;
-} & Node;
+};
 
-export type NestedNodeRecord = Record<Node> & {
-	getPosition: () => Position;
-	getSize: () => Size;
-	getNodeType: () => string;
-} & Node;
+export type NodeRecord = RecordOf<NodeRecordValues>;
 
-export type LinkRecord = Record<Link> & {
+export type NestedNodeRecord = NodeRecord;
+
+export type LinkRecordValues = {
+	id: Id;
+	sourceId: Id;
+	targetId: Id;
+	data: ImmutableDataContainer;
+	graphicalAttributes: ImmutableDataContainer;
 	getLinkType: () => string;
-} & Link;
+};
+
+export type LinkRecord = RecordOf<LinkRecordValues>;
 
 /** $STATE */
 
@@ -138,7 +158,7 @@ export type State = {
 	children: Map<string, Map<Id, Id>>;
 	nodeTypes: Map<string, Map<Id, any>>;
 	links: Map<string, Map<Id, LinkRecord>>;
-} & Map & { getIn: getStateNodes | getStatePorts | getStateLinks | getStateIn | getStateOut };
+} & Map & { getIn: GetStateNodes | GetStatePorts | GetStateLinks | GetStateIn | GetStateOut };
 
 /** $ACTIONS */
 export interface PortActionAdd {

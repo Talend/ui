@@ -5,7 +5,7 @@
 1. Add @talend/scripts-core as dev dependency.
 
 ```bash
-yarn add --dev @talend/scripts-core
+pnpm add --dev @talend/scripts-core
 ```
 
 This is the only packages you need. You can remove all the devDependencies related to the 3 goals (build/test/lint).
@@ -13,11 +13,8 @@ This is the only packages you need. You can remove all the devDependencies relat
 2. Add the configuration you need. We offer some optional configuration
 
 ```bash
-# react webapp
-yarn add --dev @talend/scripts-config-react-webpack
-
 # react lib
-yarn add --dev @talend/scripts-config-storybook-lib
+pnpm add --dev @talend/scripts-config-storybook-lib
 ```
 
 4. Discover talend-scripts CLI
@@ -27,6 +24,7 @@ With the cli you have multiple commands:
 - **build** build a project using webpack (src/app/index.js)
 - **start** start your project using webpack-dev-server or storyook
 - **lint** execute eslint and stylelint on your project
+- **lint-merge-report** merge eslint and stylelint report (made to be used in GHA to display lint issue with a monorepo)
 - **extends** generate configuration files which extend the talend-scripts ones
 
 5. Define the npm scripts you need.
@@ -106,3 +104,15 @@ _--fix_: fix the corresponding issues that can be automatically fixed.
 ## tests options
 
 This command is a pass through jest / karma. So you can pass anything you want.
+
+## lint-merge-report config
+
+To be able to use lint-merge-report, you will have to add config in talend-scripts.json. As example, for tui, we have this:
+
+```
+{
+  "lintMergeReport": {
+    "packageDirs": ["fork", "packages", "tools"]
+  }
+}
+```

@@ -1,5 +1,671 @@
 # @talend/react-containers
 
+## 15.0.2
+
+### Patch Changes
+
+- 78ffaec: Upgrade the repository Storybook configuration and development dependencies to the published Storybook 11 release candidate.
+
+  `@talend/react-storybook-cmf` now requires Storybook `11.0.0-rc.1` in its peer dependencies instead of Storybook 10. This is a breaking compatibility change for consumers that still use Storybook 10. Other published packages in this migration only update Storybook development tooling and do not change public Storybook peer requirements.
+
+- Updated dependencies [5566d97]
+- Updated dependencies [46e0978]
+- Updated dependencies [57bcb30]
+- Updated dependencies [0377fb0]
+- Updated dependencies [297e352]
+- Updated dependencies [1ca42eb]
+- Updated dependencies [4cc58d0]
+- Updated dependencies [acc6daf]
+- Updated dependencies [68cfad6]
+- Updated dependencies [f8512b8]
+- Updated dependencies [b82c034]
+- Updated dependencies [78ffaec]
+  - @talend/react-forms@19.0.2
+  - @talend/react-components@21.0.2
+  - @talend/design-system@14.0.1
+
+## 15.0.1
+
+### Patch Changes
+
+- f764051: Fix notifications remaining visible after expiration or manual dismissal by matching their stable identifier instead of object identity after Immutable state is converted for rendering.
+- Updated dependencies [99c6b24]
+- Updated dependencies [db6eee2]
+- Updated dependencies [7906e9d]
+  - @talend/react-forms@19.0.1
+  - @talend/react-components@21.0.1
+
+## 15.0.0
+
+### Major Changes
+
+- 9eac725: chore: bump react-router to v7 from transitive dependencies
+
+### Patch Changes
+
+- Updated dependencies [9eac725]
+- Updated dependencies [b9468a0]
+- Updated dependencies [a4c88c6]
+- Updated dependencies [b9468a0]
+- Updated dependencies [b9468a0]
+  - @talend/react-forms@19.0.0
+  - @talend/design-system@14.0.0
+  - @talend/react-components@21.0.0
+
+## 14.0.1
+
+### Patch Changes
+
+- 70afc3b: fix(cmf): only attach the CSRF token header to same-origin requests in the http middleware and sagas (compared with window.location.origin, so a cross-origin <base> element cannot make requests look trusted). Cross-origin APIs that need the token can be listed in `security.CSRFTokenAllowedOrigins`.
+- 4e2d3be: fix(containers): harden ComponentForm schema trigger option path handling
+- 944ab93: fix(containers): HeaderBar only navigates to http(s) product urls and validates the fetched products
+- a18a4c5: fix(containers): harden ComponentForm titleMap key handling
+- 50b868b: chore(utils): add shared `isSafeUrl` utility and de-duplicate it across consumers
+
+  `@talend/utils` now exports `isSafeUrl(url)`, which checks that a value is a string
+  resolving to an `http(s)` url (same parsing rules as the browser, SSR-safe fallback
+  when `document` is unavailable).
+
+  Prior to this fix, `packages/forms/src/UIForm/fields/Text/Text.component.jsx` performed
+  no url validation at all: any `link.href` was rendered as-is. The new validation added
+  there, along with the already-existing local implementations below, led to the same
+  `isSafeUrl` logic being duplicated in three places with slightly different (and in one
+  case less robust) implementations:
+
+  - `packages/forms/src/UIForm/utils/url.js` (`isSafeUrl`, SSR-safe) — now re-exports
+    `@talend/utils`'s implementation.
+  - `packages/forms/src/UIForm/fields/Text/Text.component.jsx` (new local `isSafeUrl`,
+    hardcoded `https://localhost` base, not SSR-aware) — now reuses `../../utils/url`.
+  - `packages/containers/src/HeaderBar/HeaderBar.sagas.js` (local `isSafeUrl`, used
+    `document.baseURI` directly, would throw during SSR) — now imports `isSafeUrl` from
+    `@talend/utils` directly.
+
+  Observable behavior changes:
+
+  - `Text` password links: previously any `link.href` value was rendered as-is; now only
+    urls resolving to `http(s)` (absolute or relative) are rendered, other hrefs are dropped.
+  - `HeaderBar.sagas.js`'s `handleOpenProduct`: previously `document.baseURI` access
+    threw during SSR, which was caught and treated as an invalid url (no navigation).
+    The shared `isSafeUrl` is SSR-safe and now validates the url correctly; navigation
+    itself remains guarded to browser environments only (`window` access is skipped
+    during SSR).
+
+- Updated dependencies [a444827]
+- Updated dependencies [70afc3b]
+- Updated dependencies [dd6421a]
+- Updated dependencies [ef6b004]
+- Updated dependencies [4694f97]
+- Updated dependencies [45d4023]
+- Updated dependencies [e2d343d]
+- Updated dependencies [dee6a48]
+- Updated dependencies [fcf16ab]
+- Updated dependencies [c8aff45]
+- Updated dependencies [d1dd571]
+- Updated dependencies [fa3a364]
+- Updated dependencies [50b868b]
+- Updated dependencies [56ef1d4]
+- Updated dependencies [af19a23]
+- Updated dependencies [9af4127]
+- Updated dependencies [7ba1620]
+- Updated dependencies [9f3551a]
+- Updated dependencies [a7b9a34]
+- Updated dependencies [adaea0d]
+- Updated dependencies [6f8a9f1]
+- Updated dependencies [d02fb3d]
+- Updated dependencies [50b868b]
+- Updated dependencies [4d782d1]
+  - @talend/react-forms@18.0.1
+  - @talend/react-cmf@13.0.1
+  - @talend/react-components@20.0.1
+  - @talend/design-system@13.0.2
+  - @talend/utils@3.8.0
+
+## 14.0.0
+
+### Major Changes
+
+- 1065a4a: Upgrade Immutable.js to v5
+
+  ## Breaking Changes
+  - **Immutable.js upgraded from v3.8.2 to v5.x**: Consumers depending on Immutable v3 or v4 APIs must update accordingly.
+  - **Default import removed**: `import Immutable from 'immutable'` is no longer supported. Use named imports instead (e.g., `import { Map, List, fromJS, isImmutable } from 'immutable'`).
+  - **`Iterable` removed**: Replace `Immutable.Iterable` checks with `isImmutable()` from `immutable`.
+  - **`react-immutable-proptypes` removed**: Custom internal validators replace `ImmutablePropTypes`. No peer-dep on `react-immutable-proptypes` anymore.
+  - **`OrderedMap` → `Map`**: `Map` in Immutable v5 preserves insertion order, making `OrderedMap` redundant. All internal usage has been updated.
+
+  See the [migration guide](../docs/breaking-change-immutable-v5.md) for full details and upgrade instructions.
+
+### Patch Changes
+
+- Updated dependencies [1065a4a]
+- Updated dependencies [1065a4a]
+- Updated dependencies [1065a4a]
+  - @talend/react-cmf@13.0.0
+  - @talend/react-components@20.0.0
+  - @talend/react-forms@18.0.0
+
+## 13.0.0
+
+### Major Changes
+
+- 7fe814a: feat: upgrade i18next to ^26.4.2 and react-i18next to ^17.0.15
+
+  Peer dependencies are updated accordingly: consumers must now provide `i18next` `^26.4.2` and `react-i18next` `^17.0.15`.
+
+### Patch Changes
+
+- Updated dependencies [7fe814a]
+  - @talend/design-system@13.0.0
+  - @talend/react-components@19.0.0
+  - @talend/react-forms@17.0.0
+
+## 12.1.5
+
+### Patch Changes
+
+- 38153a0: chore: Use `oxlint` instead of `eslint`
+- Updated dependencies [38153a0]
+- Updated dependencies [47c6a81]
+  - @talend/react-cmf@12.2.4
+  - @talend/react-components@18.1.5
+  - @talend/design-system@12.1.5
+  - @talend/react-forms@16.1.6
+  - @talend/utils@3.7.3
+
+## 12.1.4
+
+### Patch Changes
+
+- 00ac57c: fix: add missing dev deps for testing
+- 685d45a: fix: cwe-407 update immutable
+- Updated dependencies [e52b3e1]
+- Updated dependencies [685d45a]
+- Updated dependencies [ce6a03c]
+- Updated dependencies [00ac57c]
+- Updated dependencies [00ac57c]
+- Updated dependencies [9b87959]
+  - @talend/design-system@12.1.4
+  - @talend/react-components@18.1.4
+  - @talend/react-cmf@12.2.3
+  - @talend/react-forms@16.1.5
+
+## 12.1.3
+
+### Patch Changes
+
+- 1b28ef5: chore: move devDeps at the repository level, review build, test lint.\
+- Updated dependencies [1b28ef5]
+  - @talend/design-system@12.1.3
+  - @talend/react-components@18.1.3
+  - @talend/react-forms@16.1.4
+  - @talend/utils@3.7.2
+  - @talend/react-cmf@12.2.2
+
+## 12.1.2
+
+### Patch Changes
+
+- 4408b98: chore: upgrade dependencies
+- 0a659cc: test: update to use jsx file extension
+- Updated dependencies [4408b98]
+  - @talend/react-cmf@12.2.1
+  - @talend/react-components@18.1.2
+  - @talend/design-system@12.1.2
+  - @talend/react-forms@16.1.3
+
+## 12.1.1
+
+### Patch Changes
+
+- 6181519: chore: update eslint 10
+- Updated dependencies [6181519]
+  - @talend/design-system@12.1.1
+  - @talend/react-components@18.1.1
+  - @talend/react-forms@16.1.1
+  - @talend/utils@3.7.1
+  - @talend/react-cmf@12.1.1
+
+## 12.1.0
+
+### Minor Changes
+
+- c1eae85: Update eslint to v9 + update config
+
+### Patch Changes
+
+- Updated dependencies [c1eae85]
+- Updated dependencies [faebbb7]
+- Updated dependencies [b8c0bc6]
+  - @talend/design-system@12.1.0
+  - @talend/react-components@18.1.0
+  - @talend/react-forms@16.1.0
+  - @talend/utils@3.7.0
+  - @talend/react-cmf@12.1.0
+
+## 12.0.0
+
+### Major Changes
+
+- a525026: No breaking in terms of API but may be some side effect in your config (like storybook) that can break your test or your build.
+- 18e73d1: chore: move from sass to css
+- 16703c7: chore: drop UMD format
+
+### Minor Changes
+
+- bb95e38: Fix CVE's by upgrading sq to v6.14.1, tar to 7.5.4 and eslint to 9.39.2
+
+### Patch Changes
+
+- ecbfee8: fix: migrate SelectObject scss to css
+- 1d3bb12: chore: update storybook
+- 53e97a0: chore: upgrade dependencies
+- Updated dependencies [ecbfee8]
+- Updated dependencies [ecbfee8]
+- Updated dependencies [bb95e38]
+- Updated dependencies [a525026]
+- Updated dependencies [ecbfee8]
+- Updated dependencies [1d3bb12]
+- Updated dependencies [18e73d1]
+- Updated dependencies [ecbfee8]
+- Updated dependencies [53e97a0]
+- Updated dependencies [16703c7]
+  - @talend/react-components@18.0.0
+  - @talend/react-forms@16.0.0
+  - @talend/design-system@12.0.0
+  - @talend/utils@3.6.0
+  - @talend/react-cmf@12.0.0
+
+## 11.6.0
+
+### Minor Changes
+
+- ed37213: Update dependencies
+
+### Patch Changes
+
+- Updated dependencies [ed37213]
+  - @talend/design-system@11.9.0
+  - @talend/react-components@17.6.0
+  - @talend/react-forms@15.6.0
+  - @talend/utils@3.5.0
+  - @talend/react-cmf@11.1.0
+
+## 11.5.0
+
+### Minor Changes
+
+- 3a513cb: Update deps
+
+### Patch Changes
+
+- Updated dependencies [3a513cb]
+  - @talend/design-system@11.8.0
+  - @talend/react-components@17.5.0
+  - @talend/react-forms@15.5.0
+  - @talend/utils@3.4.0
+
+## 11.4.1
+
+### Patch Changes
+
+- 2307a5f: chore: remove simplebar
+- Updated dependencies [2307a5f]
+- Updated dependencies [e469bcf]
+  - @talend/react-components@17.4.1
+  - @talend/design-system@11.7.1
+
+## 11.4.0
+
+### Minor Changes
+
+- 00e4dde: Bump deps and set RHF to latest with caret
+
+### Patch Changes
+
+- Updated dependencies [00e4dde]
+  - @talend/design-system@11.7.0
+  - @talend/react-components@17.4.0
+  - @talend/react-forms@15.4.0
+  - @talend/utils@3.3.0
+
+## 11.3.4
+
+### Patch Changes
+
+- de6ae38: Bump dependencies
+- Updated dependencies [de6ae38]
+  - @talend/design-system@11.5.3
+  - @talend/react-components@17.3.9
+  - @talend/react-forms@15.2.4
+  - @talend/utils@3.2.5
+  - @talend/react-cmf@11.0.2
+
+## 11.3.3
+
+### Patch Changes
+
+- 4f5cc5c: Bump security CVE
+- Updated dependencies [4f5cc5c]
+  - @talend/react-cmf@11.0.1
+  - @talend/react-components@17.3.6
+  - @talend/design-system@11.5.2
+  - @talend/react-forms@15.2.3
+  - @talend/utils@3.2.4
+
+## 11.3.2
+
+### Patch Changes
+
+- Updated dependencies [816bb91]
+  - @talend/react-cmf@11.0.0
+
+## 11.3.1
+
+### Patch Changes
+
+- 6d93484: Upgrade cmf
+
+## 11.3.0
+
+### Minor Changes
+
+- ea14b87: Fix Dependabot alerts
+
+### Patch Changes
+
+- Updated dependencies [5168318]
+- Updated dependencies [ea14b87]
+  - @talend/design-system@11.4.0
+  - @talend/react-components@17.3.1
+  - @talend/react-cmf@10.1.0
+
+## 11.2.1
+
+### Patch Changes
+
+- c3b6358: docs: update links from surge to github.io
+- Updated dependencies [c3b6358]
+  - @talend/react-components@17.2.1
+  - @talend/react-cmf@10.0.2
+
+## 11.2.0
+
+### Minor Changes
+
+- da838fe: fix(TMC-29799): highlighting selected item in side panel and opening link in new tab
+
+## 11.1.0
+
+### Minor Changes
+
+- be457e9: fix(containers): Expose defaultRegistry through ComponentForm.kit
+
+## 11.0.4
+
+### Patch Changes
+
+- 7ebe036: Revert "fix: Fix exports to allow deep imports"
+- Updated dependencies [7ebe036]
+  - @talend/design-system@11.0.5
+  - @talend/react-components@17.1.2
+  - @talend/utils@3.2.3
+
+## 11.0.3
+
+### Patch Changes
+
+- f321a0d: Remove unused tsconfig.esm.json (initially added to use TSC but we stay with babel at the end)
+- Updated dependencies [f321a0d]
+  - @talend/design-system@11.0.4
+  - @talend/react-components@17.1.1
+  - @talend/react-forms@15.0.1
+  - @talend/utils@3.2.2
+  - @talend/react-cmf@10.0.1
+
+## 11.0.2
+
+### Patch Changes
+
+- 94aad7d: fix: Fix exports to allow deep imports
+- Updated dependencies [94aad7d]
+  - @talend/design-system@11.0.3
+  - @talend/react-components@17.0.1
+  - @talend/utils@3.2.1
+
+## 11.0.1
+
+### Patch Changes
+
+- c520cd8: fix(containers): Fix tsconfig to have right d.ts files
+
+## 11.0.0
+
+### Major Changes
+
+- c3750a1: chore: upgrade dependencies
+
+  Major upgrade for all packages that have a peerDependency on react or react-dom. Those packages now ask for react@18 and react-dom@18.
+
+### Patch Changes
+
+- Updated dependencies [c3750a1]
+  - @talend/design-system@11.0.0
+  - @talend/react-components@17.0.0
+  - @talend/react-forms@15.0.0
+  - @talend/react-cmf@10.0.0
+  - @talend/utils@3.2.0
+
+## 10.8.0
+
+### Minor Changes
+
+- 3bd16fc: Add support to ESM
+
+### Patch Changes
+
+- Updated dependencies [ced37a2]
+- Updated dependencies [3bd16fc]
+  - @talend/react-components@16.2.0
+  - @talend/design-system@10.6.0
+  - @talend/react-forms@14.1.0
+  - @talend/utils@3.1.0
+  - @talend/react-cmf@9.1.0
+
+## 10.7.4
+
+### Patch Changes
+
+- Updated dependencies [e48ae5f]
+  - @talend/react-cmf@9.0.0
+
+## 10.7.3
+
+### Patch Changes
+
+- Updated dependencies [0629df7]
+  - @talend/react-forms@14.0.0
+
+## 10.7.2
+
+### Patch Changes
+
+- Updated dependencies [ce93823]
+  - @talend/design-system@10.0.0
+  - @talend/react-components@16.0.0
+  - @talend/react-forms@13.2.3
+
+## 10.7.1
+
+### Patch Changes
+
+- 1abc22f: chore: upgrade dependencies
+- Updated dependencies [1abc22f]
+- Updated dependencies [5cedaf1]
+  - @talend/design-system@9.8.1
+  - @talend/react-components@15.3.1
+  - @talend/react-forms@13.2.2
+  - @talend/utils@3.0.4
+  - @talend/react-cmf@8.4.1
+
+## 10.7.0
+
+### Minor Changes
+
+- 9568363: Use include instead of same-origin in the credentials option of fetch.
+
+### Patch Changes
+
+- Updated dependencies [9568363]
+  - @talend/design-system@9.2.0
+  - @talend/react-components@15.1.0
+  - @talend/react-forms@13.1.0
+  - @talend/react-cmf@8.4.0
+
+## 10.6.1
+
+### Patch Changes
+
+- Updated dependencies [18c1d97]
+- Updated dependencies [18c1d97]
+  - @talend/react-components@15.0.0
+  - @talend/react-forms@13.0.0
+  - @talend/design-system@9.0.0
+
+## 10.6.0
+
+### Minor Changes
+
+- 7d73eb9: TDOPS-5724 - Remove bootstrap theme styling and dependency from packages
+
+### Patch Changes
+
+- Updated dependencies [19304cd]
+  - @talend/design-system@8.11.0
+
+## 10.5.1
+
+### Patch Changes
+
+- Updated dependencies [e095335]
+- Updated dependencies [922e3eb]
+  - @talend/react-components@14.0.0
+  - @talend/utils@3.0.0
+  - @talend/react-forms@12.5.1
+  - @talend/react-cmf@8.3.3
+  - @talend/design-system@8.8.3
+
+## 10.5.0
+
+### Minor Changes
+
+- b2d93a4: feat: add @qlik-light theme
+
+### Patch Changes
+
+- Updated dependencies [b2d93a4]
+  - @talend/design-system@8.8.0
+  - @talend/react-components@13.1.0
+  - @talend/react-forms@12.5.0
+
+## 10.4.0
+
+### Minor Changes
+
+- 7de44f9: Removed dependency on react-bootstrap on SelectObject component
+
+### Patch Changes
+
+- Updated dependencies [7de44f9]
+- Updated dependencies [7de44f9]
+- Updated dependencies [c9e740d]
+  - @talend/react-components@13.0.0
+  - @talend/react-forms@12.4.0
+
+## 10.3.1
+
+### Patch Changes
+
+- c468f2f: chore: upgrade dependencies
+- 6c2df2b: Upgrade dependencies using talend-scripts upgrade:deps
+- Updated dependencies [c468f2f]
+- Updated dependencies [6c2df2b]
+  - @talend/design-system@8.6.1
+  - @talend/react-bootstrap@2.2.1
+  - @talend/react-components@12.3.1
+  - @talend/react-forms@12.3.1
+  - @talend/react-cmf@8.3.1
+
+## 10.3.0
+
+### Minor Changes
+
+- 24bcb177f: Remove usage of lib keyCode
+
+### Patch Changes
+
+- Updated dependencies [24bcb177f]
+- Updated dependencies [c508840d1]
+- Updated dependencies [bd152f9d4]
+- Updated dependencies [a07c9cb0b]
+- Updated dependencies [795a12e2d]
+- Updated dependencies [795a12e2d]
+  - @talend/design-system@8.6.0
+  - @talend/react-bootstrap@2.2.0
+  - @talend/react-components@12.3.0
+  - @talend/react-forms@12.3.0
+  - @talend/react-cmf@8.3.0
+
+## 10.2.0
+
+### Minor Changes
+
+- b9cc5b097: Add missing deps and fix some lint issues
+
+### Patch Changes
+
+- Updated dependencies [b9cc5b097]
+- Updated dependencies [b9cc5b097]
+- Updated dependencies [b9cc5b097]
+- Updated dependencies [b9cc5b097]
+  - @talend/utils@2.8.0
+  - @talend/design-system@8.2.0
+  - @talend/react-cmf@8.2.0
+  - @talend/react-forms@12.1.0
+
+## 10.1.1
+
+### Patch Changes
+
+- Updated dependencies [8ec56028a]
+  - @talend/react-forms@12.0.0
+
+## 10.1.0
+
+### Minor Changes
+
+- 3f9c8a7bb: update babel config to use babel.config.js instead of .babelrc.json
+  add missing deps
+  add a tsconfig.build.json to exclude test files
+
+### Patch Changes
+
+- Updated dependencies [3f9c8a7bb]
+- Updated dependencies [c76a700a4]
+- Updated dependencies [3f9c8a7bb]
+- Updated dependencies [2177ddfb3]
+- Updated dependencies [3f9c8a7bb]
+- Updated dependencies [b8406b6e5]
+- Updated dependencies [6b9f49e81]
+- Updated dependencies [41bd1b586]
+- Updated dependencies [77826b091]
+- Updated dependencies [3f9c8a7bb]
+- Updated dependencies [3f9c8a7bb]
+  - @talend/react-cmf@8.1.0
+  - @talend/design-system@8.1.0
+  - @talend/react-components@12.1.0
+  - @talend/react-forms@11.1.0
+  - @talend/react-bootstrap@2.1.0
+
 ## 10.0.0
 
 ### Major Changes
@@ -33,7 +699,6 @@
 ### Patch Changes
 
 - b8c4161d2: test: rewrite all tests using RTL:
-
   - fix(ActionSplitDropdown): omit cmf Props
   - fix(ActionDropdown): pass required id for a11y
   - fix: remove old React contextTypes api
@@ -150,7 +815,6 @@
 
 - 9c44d724f: ## Breaking changes :
   Specific application themes are beeing removed. They were no longer imported by the webpack config, and now we won't be able to import them manually.
-
   - SidePanel icon is no more handled by the application theme
   - HeaderBar icon is no more handled by the application theme
 

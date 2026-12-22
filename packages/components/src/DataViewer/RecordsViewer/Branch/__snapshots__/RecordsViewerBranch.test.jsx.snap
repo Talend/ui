@@ -1,0 +1,34 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`RecordsViewerBranch > should render the branch with children 1`] = `
+<div
+  class="_tc-records-viewer-branch_ad9b4e tc-records-viewer-branch"
+>
+  <span
+    class="_tc-records-viewer-branch-content_ad9b4e tc-records-viewer-branch-content"
+    data-testid="records-branch"
+    role="button"
+    tabindex="0"
+  >
+    <span
+      class="_tc-tree-branch-icon_e17aee tc-tree-branch-icon"
+      data-testid="tree-branch-icon"
+    >
+      <svg
+        aria-hidden="true"
+        class="tc-svg-icon tc-icon _svg_bf5f45 _tc-tree-branch-icon-caret_e17aee tc-tree-branch-icon-caret tc-icon-name-talend-caret-down"
+        focusable="false"
+        name="talend-caret-down"
+        pointer-events="none"
+        shape-rendering="geometricPrecision"
+        title="Collapse myDataKey ($)"
+      />
+    </span>
+    <span
+      class="_tc-records-viewer-branch-text_ad9b4e tc-records-viewer-branch-text"
+    >
+      myDataKey
+    </span>
+  </span>
+</div>
+`;

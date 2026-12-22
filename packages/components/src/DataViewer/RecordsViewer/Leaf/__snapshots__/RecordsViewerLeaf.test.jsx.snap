@@ -1,0 +1,24 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Component > should render the leaf 1`] = `
+<div
+  class="_tc-records-viewer-leaf_ad9b4e tc-records-viewer-leaf"
+>
+  <span
+    class="_tc-simple-text_5c4f92 tc-simple-text"
+  >
+    <span
+      class="_tc-simple-text-key_5c4f92 tc-simple-text-key _tc-simple-text-key-with-value_5c4f92 tc-simple-text-key-with-value"
+    >
+      myDataKey
+    </span>
+    <div
+      class="_td-default-cell_7e27f5 td-default-cell"
+    >
+      <span>
+        myValue
+      </span>
+    </div>
+  </span>
+</div>
+`;

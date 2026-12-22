@@ -1,9 +1,10 @@
 {
-  "extends": "../../node_modules/@talend/scripts-config-typescript/tsconfig.json",
+  "extends": "@talend/scripts-config-typescript/tsconfig.json",
   "include": ["src/**/*"],
   "compilerOptions": {
     "declaration": true,
     "target": "ES5",
-    "module": "CommonJs"
+    "module": "CommonJs",
+    "moduleResolution": "node"
   }
 }

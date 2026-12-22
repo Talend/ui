@@ -1,16 +1,16 @@
-import { call, put } from 'redux-saga/effects';
-import merge from 'lodash/merge';
-import get from 'lodash/get';
 import curry from 'lodash/curry';
+import get from 'lodash/get';
+import merge from 'lodash/merge';
+import { call, put } from 'redux-saga/effects';
 
-import { mergeCSRFToken } from '../middlewares/http/csrfHandling';
+import interceptors from '../httpInterceptors';
 import {
 	ACTION_TYPE_HTTP_ERRORS,
 	HTTP_METHODS,
 	HTTP_STATUS,
 	testHTTPCode,
 } from '../middlewares/http/constants';
-import interceptors from '../httpInterceptors';
+import { mergeCSRFToken } from '../middlewares/http/csrfHandling';
 
 /**
  * Storage point for the doc setup using `setDefaultConfig`
@@ -25,10 +25,13 @@ export const HTTP = {
  * @param {Object} config
  * @returns {Function}
  */
-export function handleCSRFToken(config) {
-	return mergeCSRFToken({
-		security: config.security,
-	})(config);
+export function handleCSRFToken(config, url) {
+	return mergeCSRFToken(
+		{
+			security: config.security,
+		},
+		url,
+	)(config);
 }
 
 export class HTTPError extends Error {
@@ -144,7 +147,7 @@ export function httpFetch(url, config, method, payload) {
 
 	const params = merge(
 		{
-			credentials: 'same-origin',
+			credentials: 'include',
 			headers: defaultHeaders,
 			method,
 		},
@@ -156,10 +159,13 @@ export function httpFetch(url, config, method, payload) {
 
 	return fetch(
 		url,
-		handleCSRFToken({
-			...params,
-			body: encodePayload(params.headers, payload),
-		}),
+		handleCSRFToken(
+			{
+				...params,
+				body: encodePayload(params.headers, payload),
+			},
+			url,
+		),
 	)
 		.then(response => handleHttpResponse(response, params))
 		.catch(response => handleError(response, params));

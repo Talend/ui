@@ -49,16 +49,16 @@ describe('CMF registry', () => {
 
 	it('addToRegistry should warn that a registered item is overridden', () => {
 		// given
-		console.warn = jest.fn();
+		console.warn = vi.fn();
 		registry.addToRegistry('jso', 'value');
 
-		expect(console.warn).not.toBeCalled();
+		expect(console.warn).not.toHaveBeenCalled();
 
 		// when
 		registry.addToRegistry('jso', 'otherValue');
 
 		// then
-		expect(console.warn).not.toBeCalledWith(
+		expect(console.warn).not.toHaveBeenCalledWith(
 			"CMF: The 'key' object is registered, overriding and existing 'key' object. " +
 				'Please check your CMF configuration, you might not want that.',
 		);
@@ -76,7 +76,7 @@ describe('CMF registry', () => {
 	});
 
 	it('should test the registerMany function', () => {
-		const register = jest.fn();
+		const register = vi.fn();
 		const registerMany = registry.getRegisterMany(register);
 
 		const context = { registry: {} };

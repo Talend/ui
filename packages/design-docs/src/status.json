@@ -1,0 +1,721 @@
+{
+  "accordion": {
+    "storybook": {
+      "status": "wip"
+    },
+    "react": {
+      "status": "wip",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/WIP/Accordion/Accordion.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "badge": {
+    "storybook": {
+      "status": "wip"
+    },
+    "react": {
+      "status": "wip",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Badge/Badge.tsx"
+    },
+    "i18n": {
+      "status": "wip"
+    }
+  },
+  "breadcrumbs": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Breadcrumbs/Breadcrumbs.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "button": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Button/Button.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "buttonAsLink": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/ButtonAsLink/ButtonAsLink.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "buttonIcon": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/ButtonIcon/variations/ButtonIcon.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "card": {
+    "storybook": {
+      "status": "wip"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/WIP/Card/Card.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "combobox": {
+    "storybook": {
+      "status": "wip"
+    },
+    "react": {
+      "status": "wip",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/WIP/Combobox/Combobox.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "divider": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Divider/Divider.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "drawer": {
+    "storybook": {
+      "status": "wip"
+    },
+    "react": {
+      "status": "wip",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/WIP/Drawer/variants/FloatingDrawer/FloatingDrawer.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "floatingDrawer": {
+    "storybook": {
+      "status": "wip"
+    },
+    "react": {
+      "status": "wip",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/WIP/Drawer/variants/FloatingDrawer/FloatingDrawer.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "dropdown": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Dropdown/Dropdown.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "emptyState": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/EmptyState/EmptyState.tsx"
+    },
+    "i18n": {
+      "status": "wip"
+    }
+  },
+  "errorState": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/ErrorState/ErrorState.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "form": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Form/Form.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "formAffix": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Form/Affix/variations/AffixSelect.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "formButton": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Form/Buttons/Buttons.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "formField": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "formFieldDatalist": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Form/Field/Datalist/Datalist.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "formFieldInputPassword": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Form/Field/Input/Password/Password.tsx"
+    },
+    "i18n": {
+      "status": "ok"
+    }
+  },
+  "formFieldInputCheckbox": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Form/Field/Input/Input.Checkbox.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "formFieldInputColor": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Form/Field/Input/Input.Color.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "formFieldInputCopy": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Form/Field/Input/Input.Copy.tsx"
+    },
+    "i18n": {
+      "status": "ok"
+    }
+  },
+  "formFieldInputDate": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Form/Field/Input/Input.Date.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "formFieldInputDateTimeLocal": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Form/Field/Input/Input.DatetimeLocal.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "formFieldInputEmail": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Form/Field/Input/Input.Checkbox.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "formFieldInputFile": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Form/Field/Input/Input.File.tsx"
+    },
+    "i18n": {
+      "status": "ok"
+    }
+  },
+  "formFieldInputMonth": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Form/Field/Input/Input.Month.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "formFieldInputNumber": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Form/Field/Input/Input.Checkbox.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "formFieldInputRadio": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Form/Field/Input/Input.Radio.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "formFieldInputSearch": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Form/Field/Input/Input.Search.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "formFieldInputTel": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Form/Field/Input/Input.Tel.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "formFieldInputText": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Form/Field/Input/Input.Text.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "formFieldInputTime": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Form/Field/Input/Input.Time.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "formFieldInputToggleSwitch": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Form/Field/Input/Input.ToggleSwitch.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "formFieldInputUrl": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Form/Field/Input/Input.Url.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "formFieldInputWeek": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Form/Field/Input/Input.Week.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "formFieldInputSelect": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Form/Field/Select/Select.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "formFieldInputTextArea": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Form/Field/Textarea/Textarea.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "formEnumeration": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "wip",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Enumeration/Enumeration.component.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "formFieldset": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Form/Fieldset/Fieldset.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "icon": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Icon/Icon.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "sizedIcon": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Icon/SizedIcon.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "inlineEditing": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/InlineEditing/variations/InlineEditing.text.tsx"
+    },
+    "i18n": {
+      "status": "ok"
+    }
+  },
+  "inlineMessage": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/InlineMessage/InlineMessage.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "link": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Link/Link.tsx"
+    },
+    "i18n": {
+      "status": "ok"
+    }
+  },
+  "loading": {
+    "storybook": {
+      "status": "wip"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Loading/Loading.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "message": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Message/Primitive/MessagePrimitive.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "modal": {
+    "storybook": {
+      "status": "wip"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Modal/Modal.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "popover": {
+    "storybook": {
+      "status": "wip"
+    },
+    "react": {
+      "status": "wip",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/WIP/Popover/Popover.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "richRadioButton": {
+    "storybook": {
+      "status": "wip"
+    },
+    "react": {
+      "status": "wip",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/RichRadioButton/RichRadioButton.component.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "skeleton": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Skeleton/Skeleton.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "stack": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Stack/Primitive/StackPrimitive.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "status": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Status/Status.tsx"
+    },
+    "i18n": {
+      "status": "ok"
+    }
+  },
+  "stepper": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Stepper/Stepper.tsx"
+    },
+    "i18n": {
+      "status": "ok"
+    }
+  },
+  "stepperStep": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Stepper/Step/Primitive/Step.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "switch": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Switch/Switch.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "tabs": {
+    "storybook": {
+      "status": "wip"
+    },
+    "react": {
+      "status": "wip",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/WIP/Tabs/variants/Tabs.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "tag": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Tag/Tag.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  },
+  "tooltip": {
+    "storybook": {
+      "status": "ok"
+    },
+    "react": {
+      "status": "ok",
+      "link": "https://github.com/Talend/ui/blob/master/packages/design-system/src/components/Tooltip/Tooltip.tsx"
+    },
+    "i18n": {
+      "status": "na"
+    }
+  }
+}

@@ -1,5 +1,372 @@
 # @talend/react-stepper
 
+## 16.0.0
+
+### Major Changes
+
+- 9eac725: chore: bump react-router to v7 from transitive dependencies
+
+### Patch Changes
+
+- Updated dependencies [b9468a0]
+- Updated dependencies [b9468a0]
+- Updated dependencies [b9468a0]
+  - @talend/design-system@14.0.0
+  - @talend/react-components@21.0.0
+
+## 15.0.0
+
+### Major Changes
+
+- 1065a4a: Bump major: depends on @talend/react-components which upgrades Immutable.js to v5 (breaking change).
+
+  See the [migration guide](../docs/breaking-change-immutable-v5.md) for full details and upgrade instructions.
+
+### Patch Changes
+
+- Updated dependencies [1065a4a]
+  - @talend/react-components@20.0.0
+
+## 14.0.0
+
+### Major Changes
+
+- 7fe814a: feat: upgrade i18next to ^26.4.2 and react-i18next to ^17.0.15
+
+  Peer dependencies are updated accordingly: consumers must now provide `i18next` `^26.4.2` and `react-i18next` `^17.0.15`.
+
+### Patch Changes
+
+- Updated dependencies [7fe814a]
+  - @talend/design-system@13.0.0
+  - @talend/react-components@19.0.0
+
+## 13.1.4
+
+### Patch Changes
+
+- 38153a0: chore: Use `oxlint` instead of `eslint`
+- Updated dependencies [38153a0]
+  - @talend/react-components@18.1.5
+  - @talend/design-system@12.1.5
+  - @talend/design-tokens@4.1.5
+
+## 13.1.3
+
+### Patch Changes
+
+- 685d45a: fix: cwe-407 update immutable
+- Updated dependencies [e52b3e1]
+- Updated dependencies [685d45a]
+- Updated dependencies [ce6a03c]
+- Updated dependencies [00ac57c]
+- Updated dependencies [9b87959]
+  - @talend/design-system@12.1.4
+  - @talend/design-tokens@4.1.4
+  - @talend/react-components@18.1.4
+
+## 13.1.2
+
+### Patch Changes
+
+- 1b28ef5: chore: move devDeps at the repository level, review build, test lint.\
+- Updated dependencies [1b28ef5]
+  - @talend/design-system@12.1.3
+  - @talend/design-tokens@4.1.3
+  - @talend/react-components@18.1.3
+
+## 13.1.2
+
+### Patch Changes
+
+- 4408b98: chore: upgrade dependencies
+- Updated dependencies [4408b98]
+- Updated dependencies [0a659cc]
+  - @talend/react-components@18.1.2
+  - @talend/design-system@12.1.2
+  - @talend/design-tokens@4.1.2
+
+## 13.1.1
+
+### Patch Changes
+
+- 6181519: chore: update eslint 10
+- Updated dependencies [6181519]
+  - @talend/design-system@12.1.1
+  - @talend/design-tokens@4.1.1
+  - @talend/react-components@18.1.1
+
+## 13.1.0
+
+### Minor Changes
+
+- c1eae85: Update eslint to v9 + update config
+
+### Patch Changes
+
+- Updated dependencies [c1eae85]
+- Updated dependencies [b8c0bc6]
+  - @talend/design-system@12.1.0
+  - @talend/design-tokens@4.1.0
+  - @talend/react-components@18.1.0
+
+## 13.0.0
+
+### Major Changes
+
+- 18e73d1: chore: move from sass to css
+- 16703c7: chore: drop UMD format
+
+### Minor Changes
+
+- bb95e38: Fix CVE's by upgrading sq to v6.14.1, tar to 7.5.4 and eslint to 9.39.2
+
+### Patch Changes
+
+- Updated dependencies [ecbfee8]
+- Updated dependencies [ecbfee8]
+- Updated dependencies [bb95e38]
+- Updated dependencies [a525026]
+- Updated dependencies [1d3bb12]
+- Updated dependencies [18e73d1]
+- Updated dependencies [ecbfee8]
+- Updated dependencies [53e97a0]
+- Updated dependencies [16703c7]
+  - @talend/react-components@18.0.0
+  - @talend/design-system@12.0.0
+  - @talend/design-tokens@4.0.0
+
+## 12.3.0
+
+### Minor Changes
+
+- ed37213: Update dependencies
+
+### Patch Changes
+
+- Updated dependencies [ed37213]
+  - @talend/design-system@11.9.0
+  - @talend/design-tokens@3.5.0
+  - @talend/react-components@17.6.0
+
+## 12.2.0
+
+### Minor Changes
+
+- 3a513cb: Update deps
+
+### Patch Changes
+
+- Updated dependencies [3a513cb]
+  - @talend/design-system@11.8.0
+  - @talend/react-components@17.5.0
+
+## 12.1.0
+
+### Minor Changes
+
+- 00e4dde: Bump deps and set RHF to latest with caret
+
+### Patch Changes
+
+- Updated dependencies [00e4dde]
+  - @talend/design-system@11.7.0
+  - @talend/react-components@17.4.0
+
+## 12.0.3
+
+### Patch Changes
+
+- de6ae38: Bump dependencies
+- Updated dependencies [de6ae38]
+  - @talend/design-system@11.5.3
+  - @talend/design-tokens@3.4.5
+  - @talend/react-components@17.3.9
+
+## 12.0.2
+
+### Patch Changes
+
+- ae979f0: Bump dependencies
+- Updated dependencies [ae979f0]
+  - @talend/react-components@17.3.8
+
+## 12.0.1
+
+### Patch Changes
+
+- 4f5cc5c: Bump security CVE
+- Updated dependencies [4f5cc5c]
+  - @talend/react-components@17.3.6
+  - @talend/design-system@11.5.2
+  - @talend/design-tokens@3.4.4
+
+## 12.0.0
+
+### Major Changes
+
+- c3750a1: chore: upgrade dependencies
+
+  Major upgrade for all packages that have a peerDependency on react or react-dom. Those packages now ask for react@18 and react-dom@18.
+
+### Patch Changes
+
+- Updated dependencies [c3750a1]
+  - @talend/design-system@11.0.0
+  - @talend/react-components@17.0.0
+  - @talend/design-tokens@3.4.0
+
+## 11.1.3
+
+### Patch Changes
+
+- a10f800: Fix: remove tilde for @use in sass files
+- f546896: Fix: improve call of use in sass files + fix ts lint
+- Updated dependencies [a10f800]
+- Updated dependencies [4713998]
+- Updated dependencies [25fb283]
+- Updated dependencies [ceb4faf]
+- Updated dependencies [f546896]
+  - @talend/design-system@10.4.2
+  - @talend/react-components@16.1.1
+
+## 11.1.2
+
+### Patch Changes
+
+- Updated dependencies [ce93823]
+  - @talend/design-system@10.0.0
+  - @talend/react-components@16.0.0
+
+## 11.1.1
+
+### Patch Changes
+
+- 1abc22f: chore: upgrade dependencies
+- Updated dependencies [1abc22f]
+- Updated dependencies [5cedaf1]
+  - @talend/design-system@9.8.1
+  - @talend/design-tokens@3.1.1
+  - @talend/react-components@15.3.1
+
+## 11.1.0
+
+### Minor Changes
+
+- 9568363: Use include instead of same-origin in the credentials option of fetch.
+
+### Patch Changes
+
+- Updated dependencies [9568363]
+  - @talend/design-system@9.2.0
+  - @talend/design-tokens@3.1.0
+  - @talend/react-components@15.1.0
+
+## 11.0.1
+
+### Patch Changes
+
+- Updated dependencies [b1c72a1]
+  - @talend/design-tokens@3.0.0
+  - @talend/react-components@15.0.1
+  - @talend/design-system@9.0.1
+
+## 11.0.0
+
+### Major Changes
+
+- 18c1d97: `rem` values have been updated to correspond to the new `rem` base (16px) define by the design system
+
+### Patch Changes
+
+- Updated dependencies [18c1d97]
+- Updated dependencies [18c1d97]
+  - @talend/react-components@15.0.0
+  - @talend/design-system@9.0.0
+
+## 10.2.1
+
+### Patch Changes
+
+- Updated dependencies [e095335]
+- Updated dependencies [922e3eb]
+  - @talend/react-components@14.0.0
+  - @talend/design-system@8.8.3
+
+## 10.2.0
+
+### Minor Changes
+
+- b2d93a4: feat: add @qlik-light theme
+
+### Patch Changes
+
+- Updated dependencies [b2d93a4]
+  - @talend/design-system@8.8.0
+  - @talend/design-tokens@2.11.0
+  - @talend/react-components@13.1.0
+
+## 10.1.2
+
+### Patch Changes
+
+- Updated dependencies [7de44f9]
+  - @talend/react-components@13.0.0
+
+## 10.1.1
+
+### Patch Changes
+
+- c468f2f: chore: upgrade dependencies
+- Updated dependencies [c468f2f]
+- Updated dependencies [6c2df2b]
+  - @talend/design-system@8.6.1
+  - @talend/design-tokens@2.10.1
+  - @talend/react-components@12.3.1
+
+## 10.1.0
+
+### Minor Changes
+
+- b9cc5b097: Add missing deps
+
+### Patch Changes
+
+- Updated dependencies [b9cc5b097]
+- Updated dependencies [b9cc5b097]
+  - @talend/design-tokens@2.10.0
+  - @talend/design-system@8.2.0
+
+## 10.0.0
+
+### Major Changes
+
+- 8ec56028a: deps: bump react-hook-form to 7.X
+
+  So if you are using rhf in your project you should also bump it and apply the migration guide
+  https://legacy.react-hook-form.com/migrate-v6-to-v7/
+
+## 9.1.0
+
+### Minor Changes
+
+- 3f9c8a7bb: update babel config to use babel.config.js instead of .babelrc.json
+  add missing deps
+  add tsconfig.build.json to exclude test
+  fix prettier config
+
+### Patch Changes
+
+- Updated dependencies [c76a700a4]
+- Updated dependencies [3f9c8a7bb]
+- Updated dependencies [2177ddfb3]
+- Updated dependencies [b8406b6e5]
+- Updated dependencies [6b9f49e81]
+- Updated dependencies [41bd1b586]
+- Updated dependencies [3f9c8a7bb]
+  - @talend/design-system@8.1.0
+  - @talend/react-components@12.1.0
+
 ## 9.0.0
 
 ### Major Changes

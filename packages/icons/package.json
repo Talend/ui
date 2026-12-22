@@ -1,27 +1,45 @@
 {
   "name": "@talend/icons",
   "description": "A scalable set of icons handcrafted with <3 by Talend.",
-  "main": "dist/TalendIcons.js",
-  "types": "dist/typeUtils.d.ts",
-  "style": "build/octicons.css",
+  "type": "module",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "style": "dist/talendicons.css",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./dist/typeUtils": {
+      "types": "./dist/typeUtils.d.ts",
+      "import": "./dist/typeUtils.js",
+      "require": "./dist/typeUtils.cjs"
+    },
+    "./dist/talend-icons-webfont.css": {
+      "style": "./dist/talend-icons-webfont.css"
+    },
+    "./dist/svg-bundle/*": "./dist/svg-bundle/*",
+    "./src/*": {
+      "import": "./src/*",
+      "require": "./src/*"
+    }
+  },
   "license": "Apache-2.0",
   "scripts": {
-    "build-umd": "webpack --config webpack.umd.js && webpack --config webpack.umd.js --env production",
-    "build-ts": "tsc",
-    "build-react": "node scripts/react.js",
-    "build-webfont": "webpack",
-    "build:lib": "npm run ts:types && npm run build-ts && npm run build-react && npm run build-webfont && npm run build-umd",
-    "ts:types": "node scripts/typescript.js",
-    "test": "echo no test",
-    "test:cov": "echo no test",
-    "start-storybook": "talend-scripts start-storybook",
-    "build-storybook": "talend-scripts build-storybook",
-    "start": "talend-scripts start-storybook -p 6010",
-    "lint": "echo nothing to lint",
-    "svgo": "svgo -f src/svg --config=.svgo-icons.yml && svgo -f src/filters --config=.svgo-filters.yml"
+    "build:lib": "npm run build:type-utils && npm run build:svg-bundles && vite build && tsc --emitDeclarationOnly && npm run build:webfont",
+    "build:type-utils": "node scripts/generate-type-utils.mjs",
+    "build:svg-bundles": "node scripts/generate-svg-bundles.mjs",
+    "build:watch": "vite build --watch",
+    "build:webfont": "node scripts/build-webfont.mjs",
+    "build:types": "tsc --emitDeclarationOnly",
+    "type-check": "tsc --noEmit",
+    "start": "storybook dev -p 6010",
+    "build-storybook": "storybook build",
+    "svgo": "svgo -rf src/svg --config svgo-icons.config.mjs && svgo -rf src/filters --config svgo-filters.config.mjs"
   },
   "files": [
-    "index.js",
     "dist",
     "src"
   ],
@@ -40,28 +58,21 @@
     "url": "https://github.com/Talend/ui.git"
   },
   "devDependencies": {
-    "@babel/core": "^7.22.20",
-    "@babel/preset-env": "^7.22.20",
-    "@babel/preset-react": "^7.22.15",
-    "@svgr/webpack": "^5.5.0",
-    "@talend/scripts-core": "^16.0.0",
-    "babel-loader": "^9.1.3",
-    "copy-webpack-plugin": "^10.2.4",
-    "css-loader": "^4.3.0",
-    "mini-css-extract-plugin": "^2.7.6",
+    "@storybook/addon-a11y": "11.0.0-rc.1",
+    "@storybook/addon-links": "11.0.0-rc.1",
+    "@talend/design-tokens": "workspace:^",
+    "@types/node": "^20.19.43",
     "mkdirp": "^1.0.4",
-    "prettier": "^2.8.3",
-    "react": "^18.2.0",
-    "react-use": "^17.4.0",
-    "string-replace-loader": "^2.3.0",
-    "style-loader": "^1.3.0",
-    "svgo": "^1.3.2",
-    "webfonts-loader": "^8.0.1",
-    "webpack": "^5.88.2",
-    "webpack-cli": "^4.10.0"
+    "prettier": "^3.9.6",
+    "react": "^18.3.1",
+    "react-use": "^17.6.1",
+    "storybook": "11.0.0-rc.1",
+    "svgo": "^4.1.0",
+    "vite": "^8.4.4",
+    "webfont": "^12.7.0"
   },
   "publishConfig": {
     "access": "public"
   },
-  "version": "7.0.0"
+  "version": "8.0.5"
 }

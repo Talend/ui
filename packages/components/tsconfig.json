@@ -3,8 +3,10 @@
   "include": ["custom.d.ts", "src/**/*"],
   "exclude": ["node_modules"],
   "compilerOptions": {
+    "types": ["vitest/globals", "@testing-library/jest-dom"],
     "allowJs": true,
     "checkJs": false,
+    "skipLibCheck": true,
     "declaration": true,
     "noEmit": false
   }

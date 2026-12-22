@@ -1,370 +1,376 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`Form should render a11y html 1`] = `
+exports[`Form > should render a11y html 1`] = `
 <main>
   <form
-    class="theme-form"
+    class="_form_6dcef2"
   >
     <fieldset
-      class="theme-fieldset"
+      class="_fieldset_b5342b"
     >
       <legend
-        class="theme-legend"
+        class="_legend_b5342b"
       >
         Complete your registration
       </legend>
       <div
-        class="theme-stack theme-justify-start theme-align-stretch theme-nowrap theme-column theme-block theme-height-100 theme-noShrink theme-gap-x-XXS theme-gap-y-XXS"
+        class="_fieldset-content_b5342b"
       >
-        <label
-          class="theme-label"
-          for="field--mocked-uuid-0"
-        >
-          Input
-          *
-        </label>
         <div
-          class="theme-inputShell"
+          class="_stack_ea00e5 _justify-start_ea00e5 _align-stretch_ea00e5 _nowrap_ea00e5 _column_ea00e5 _block_ea00e5 _noShrink_ea00e5 _gap-x-XXS_ea00e5 _gap-y-XXS_ea00e5"
         >
-          <input
-            class="theme-input"
-            id="field--mocked-uuid-0"
-            name="input"
-            required=""
-            type="text"
-          />
-        </div>
-      </div>
-      <div
-        class="theme-stack theme-justify-start theme-align-stretch theme-nowrap theme-column theme-block theme-height-100 theme-noShrink theme-gap-x-XXS theme-gap-y-XXS"
-      >
-        <label
-          class="theme-label"
-          for="field--mocked-uuid-1"
-        >
-          Phone
-          *
-        </label>
-        <div
-          class="theme-inputShell"
-        >
-          <input
-            class="theme-input"
-            id="field--mocked-uuid-1"
-            name="tel"
-            required=""
-            type="tel"
-          />
-        </div>
-      </div>
-      <div
-        class="theme-stack theme-justify-start theme-align-stretch theme-nowrap theme-column theme-block theme-height-100 theme-noShrink theme-gap-x-XXS theme-gap-y-XXS"
-      >
-        <label
-          class="theme-label"
-          for="field--mocked-uuid-2"
-        >
-          Amount
-        </label>
-        <div
-          class="theme-inputShell"
-        >
-          <span
-            class="theme-affix"
+          <label
+            class="_label_7e0543"
+            for="field--mocked-uuid-0"
           >
-            <span
-              class="theme-stack theme-justify-center theme-align-center theme-nowrap theme-row theme-inline theme-gap-x-XXS theme-gap-y-XXS"
-            >
-              $
-            </span>
-          </span>
-          <input
-            class="theme-input"
-            id="field--mocked-uuid-2"
-            name="amount"
-            type="number"
-          />
-          <span
-            class="theme-affix theme-affix_isSuffix"
-          >
-            <span
-              class="theme-stack theme-justify-center theme-align-center theme-nowrap theme-row theme-inline theme-gap-x-XXS theme-gap-y-XXS"
-            >
-              .00
-            </span>
-          </span>
-        </div>
-      </div>
-      <div
-        class="theme-stack theme-justify-start theme-align-stretch theme-nowrap theme-column theme-block theme-height-100 theme-noShrink theme-gap-x-XXS theme-gap-y-XXS"
-      >
-        <label
-          class="theme-label"
-          for="field--mocked-uuid-3"
-        >
-          File
-        </label>
-        <div
-          aria-describedby="info--mocked-uuid-4"
-          class="theme-wrapper"
-        >
+            Input
+            *
+          </label>
           <div
-            class="theme-inputFile"
-            id="info--mocked-uuid-4"
+            class="_inputShell_251f4b"
           >
             <input
-              class="theme-inputFile__input theme-input"
-              id="field--mocked-uuid-3"
-              name="file"
-              type="file"
+              class="_input_260f17"
+              id="field--mocked-uuid-0"
+              name="input"
+              required=""
+              type="text"
             />
+          </div>
+        </div>
+        <div
+          class="_stack_ea00e5 _justify-start_ea00e5 _align-stretch_ea00e5 _nowrap_ea00e5 _column_ea00e5 _block_ea00e5 _noShrink_ea00e5 _gap-x-XXS_ea00e5 _gap-y-XXS_ea00e5"
+        >
+          <label
+            class="_label_7e0543"
+            for="field--mocked-uuid-1"
+          >
+            Phone
+            *
+          </label>
+          <div
+            class="_inputShell_251f4b"
+          >
+            <input
+              class="_input_260f17"
+              id="field--mocked-uuid-1"
+              name="tel"
+              required=""
+              type="tel"
+            />
+          </div>
+        </div>
+        <div
+          class="_stack_ea00e5 _justify-start_ea00e5 _align-stretch_ea00e5 _nowrap_ea00e5 _column_ea00e5 _block_ea00e5 _noShrink_ea00e5 _gap-x-XXS_ea00e5 _gap-y-XXS_ea00e5"
+        >
+          <label
+            class="_label_7e0543"
+            for="field--mocked-uuid-2"
+          >
+            Amount
+          </label>
+          <div
+            class="_inputShell_251f4b"
+          >
+            <span
+              class="_affix_38c31c"
+            >
+              <span
+                class="_stack_ea00e5 _justify-center_ea00e5 _align-center_ea00e5 _nowrap_ea00e5 _row_ea00e5 _inline_ea00e5 _gap-x-XXS_ea00e5 _gap-y-XXS_ea00e5"
+              >
+                $
+              </span>
+            </span>
+            <input
+              class="_input_260f17"
+              id="field--mocked-uuid-2"
+              name="amount"
+              type="number"
+            />
+            <span
+              class="_affix_38c31c _affix_isSuffix_38c31c"
+            >
+              <span
+                class="_stack_ea00e5 _justify-center_ea00e5 _align-center_ea00e5 _nowrap_ea00e5 _row_ea00e5 _inline_ea00e5 _gap-x-XXS_ea00e5 _gap-y-XXS_ea00e5"
+              >
+                .00
+              </span>
+            </span>
+          </div>
+        </div>
+        <div
+          class="_stack_ea00e5 _justify-start_ea00e5 _align-stretch_ea00e5 _nowrap_ea00e5 _column_ea00e5 _block_ea00e5 _noShrink_ea00e5 _gap-x-XXS_ea00e5 _gap-y-XXS_ea00e5"
+        >
+          <label
+            class="_label_7e0543"
+            for="field--mocked-uuid-3"
+          >
+            File
+          </label>
+          <div
+            aria-describedby="info--mocked-uuid-4"
+            class="_wrapper_04a0ca"
+          >
             <div
-              class="theme-inputFile__text theme-text"
+              class="_inputFile_04a0ca"
+              id="info--mocked-uuid-4"
+            >
+              <input
+                class="_inputFile__input_04a0ca _input_04a0ca"
+                id="field--mocked-uuid-3"
+                name="file"
+                type="file"
+              />
+              <div
+                class="_inputFile__text_04a0ca _text_04a0ca"
+              >
+                <svg
+                  aria-hidden="true"
+                  pointer-events="none"
+                  shape-rendering="geometricPrecision"
+                  style="width: 0.75rem; height: 0.75rem;"
+                >
+                  <use
+                    xlink:href="#upload:S"
+                  />
+                </svg>
+                 
+                <span>
+                  Drop your files or 
+                  <span
+                    class="_text__fakeLink_04a0ca"
+                  >
+                    browse
+                  </span>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="_stack_ea00e5 _justify-start_ea00e5 _align-stretch_ea00e5 _nowrap_ea00e5 _column_ea00e5 _block_ea00e5 _noShrink_ea00e5 _gap-x-XXS_ea00e5 _gap-y-XXS_ea00e5"
+        >
+          <label
+            class="_label_7e0543"
+            for="field--mocked-uuid-5"
+          >
+            Password
+          </label>
+          <div
+            class="_inputShell_251f4b"
+          >
+            <input
+              class="_input_260f17"
+              id="field--mocked-uuid-5"
+              name="password"
+              type="password"
+            />
+            <button
+              aria-describedby="id-mocked-uuid-6"
+              aria-hidden="true"
+              class="_clickable_77b759 _button_e2753f"
+              data-testid="form.password.reveal"
+              tabindex="-1"
+              type="button"
             >
               <svg
                 aria-hidden="true"
                 pointer-events="none"
                 shape-rendering="geometricPrecision"
-                style="width: 1.2rem; height: 1.2rem;"
+                style="width: 1rem; height: 1rem;"
               >
                 <use
-                  xlink:href="#upload:S"
+                  xlink:href="#eye:M"
                 />
               </svg>
-               
-              <span>
-                Drop your files or 
-                <span
-                  class="theme-text__fakeLink"
+            </button>
+          </div>
+        </div>
+        <div
+          class="_stack_ea00e5 _justify-start_ea00e5 _align-stretch_ea00e5 _nowrap_ea00e5 _column_ea00e5 _block_ea00e5 _noShrink_ea00e5 _gap-x-XXS_ea00e5 _gap-y-XXS_ea00e5"
+        >
+          <label
+            class="_label_7e0543"
+            for="field--mocked-uuid-7"
+          >
+            Search
+          </label>
+          <div
+            class="_inputShell_251f4b"
+          >
+            <span
+              class="_icon_260f17"
+            >
+              <svg
+                aria-hidden="true"
+                pointer-events="none"
+                shape-rendering="geometricPrecision"
+                style="width: 1rem; height: 1rem;"
+              >
+                <use
+                  xlink:href="#magnifying-glass:M"
+                />
+              </svg>
+            </span>
+            <input
+              class="_input_260f17"
+              id="field--mocked-uuid-7"
+              name="search"
+              type="search"
+            />
+          </div>
+        </div>
+        <div
+          class="_stack_ea00e5 _justify-start_ea00e5 _align-stretch_ea00e5 _nowrap_ea00e5 _column_ea00e5 _block_ea00e5 _noShrink_ea00e5 _gap-x-XXS_ea00e5 _gap-y-XXS_ea00e5"
+        >
+          <label
+            class="_label_7e0543"
+            for="field--mocked-uuid-8"
+          >
+            Textarea
+          </label>
+          <textarea
+            class="_textarea_cdbedd"
+            id="field--mocked-uuid-8"
+            name="textarea"
+            rows="3"
+          />
+        </div>
+        <div
+          class="_stack_ea00e5 _justify-start_ea00e5 _align-stretch_ea00e5 _nowrap_ea00e5 _column_ea00e5 _block_ea00e5 _noShrink_ea00e5 _gap-x-XXS_ea00e5 _gap-y-XXS_ea00e5"
+        >
+          <label
+            class="_label_7e0543"
+            for="field--mocked-uuid-9"
+          >
+            Select
+          </label>
+          <div
+            class="_inputShell_251f4b"
+          >
+            <div
+              class="_select__wrapper_287d7f"
+            >
+              <select
+                class="_select_287d7f"
+                id="field--mocked-uuid-9"
+                label="Select"
+                name="select"
+              >
+                <option
+                  value=""
+                />
+                <option>
+                  Foo
+                </option>
+                <option>
+                  Bar
+                </option>
+              </select>
+              <div
+                class="_select__icon_287d7f"
+              >
+                <svg
+                  aria-hidden="true"
+                  pointer-events="none"
+                  shape-rendering="geometricPrecision"
+                  style="width: 0.75rem; height: 0.75rem;"
                 >
-                  browse
-                </span>
-              </span>
+                  <use
+                    xlink:href="#chevron-down:S"
+                  />
+                </svg>
+              </div>
             </div>
           </div>
         </div>
-      </div>
-      <div
-        class="theme-stack theme-justify-start theme-align-stretch theme-nowrap theme-column theme-block theme-height-100 theme-noShrink theme-gap-x-XXS theme-gap-y-XXS"
-      >
-        <label
-          class="theme-label"
-          for="field--mocked-uuid-5"
+        <span
+          class="_switch_e75486 _switch_checked_e75486"
         >
-          Password
-        </label>
-        <div
-          class="theme-inputShell"
+          <label
+            for="switch--mocked-uuid-10"
+          >
+            <input
+              aria-checked="true"
+              checked=""
+              id="switch--mocked-uuid-10"
+              name="test-checkbox"
+              required=""
+              type="checkbox"
+            />
+            <span
+              class="_legend_e75486"
+            >
+              Checkbox
+              *
+            </span>
+          </label>
+        </span>
+        <span
+          class="_radio_709626"
         >
           <input
-            class="theme-input"
-            id="field--mocked-uuid-5"
-            name="password"
-            type="password"
+            checked=""
+            id="checkbox--mocked-uuid-11"
+            name="radio"
+            type="radio"
           />
-          <button
-            aria-describedby="id-mocked-uuid-6"
-            aria-hidden="true"
-            class="theme-clickable theme-button"
-            data-testid="form.password.reveal"
-            tabindex="-1"
-            type="button"
+          <label
+            class="_label_7e0543 _label_inline_7e0543"
+            for="checkbox--mocked-uuid-11"
           >
-            <svg
-              aria-hidden="true"
-              pointer-events="none"
-              shape-rendering="geometricPrecision"
-              style="width: 1.6rem; height: 1.6rem;"
-            >
-              <use
-                xlink:href="#eye:M"
-              />
-            </svg>
-          </button>
-        </div>
-      </div>
-      <div
-        class="theme-stack theme-justify-start theme-align-stretch theme-nowrap theme-column theme-block theme-height-100 theme-noShrink theme-gap-x-XXS theme-gap-y-XXS"
-      >
-        <label
-          class="theme-label"
-          for="field--mocked-uuid-7"
+            Radio
+          </label>
+        </span>
+        <span
+          class="_switch_e75486 _switch_checked_e75486"
         >
-          Search
-        </label>
-        <div
-          class="theme-inputShell"
-        >
-          <span
-            class="theme-icon"
+          <label
+            for="switch--mocked-uuid-12"
           >
-            <svg
-              aria-hidden="true"
-              pointer-events="none"
-              shape-rendering="geometricPrecision"
-              style="width: 1.6rem; height: 1.6rem;"
+            <input
+              aria-checked="true"
+              checked=""
+              id="switch--mocked-uuid-12"
+              name="Switch"
+              type="checkbox"
+            />
+            <span
+              class="_legend_e75486"
             >
-              <use
-                xlink:href="#magnifying-glass:M"
-              />
-            </svg>
-          </span>
-          <input
-            class="theme-input"
-            id="field--mocked-uuid-7"
-            name="search"
-            type="search"
-          />
-        </div>
-      </div>
-      <div
-        class="theme-stack theme-justify-start theme-align-stretch theme-nowrap theme-column theme-block theme-height-100 theme-noShrink theme-gap-x-XXS theme-gap-y-XXS"
-      >
-        <label
-          class="theme-label"
-          for="field--mocked-uuid-8"
-        >
-          Textarea
-        </label>
-        <textarea
-          class="theme-textarea"
-          id="field--mocked-uuid-8"
-          name="textarea"
-        />
-      </div>
-      <div
-        class="theme-stack theme-justify-start theme-align-stretch theme-nowrap theme-column theme-block theme-height-100 theme-noShrink theme-gap-x-XXS theme-gap-y-XXS"
-      >
-        <label
-          class="theme-label"
-          for="field--mocked-uuid-9"
-        >
-          Select
-        </label>
+              Switch
+            </span>
+          </label>
+        </span>
         <div
-          class="theme-inputShell"
+          class="_buttons_28e037"
         >
           <div
-            class="theme-select__wrapper"
+            class="_stack_ea00e5 _justify-space-between_ea00e5 _align-start_ea00e5 _nowrap_ea00e5 _row_ea00e5 _block_ea00e5 _gap-x-M_ea00e5 _gap-y-M_ea00e5 _padding-top-M_ea00e5 _padding-right-0_ea00e5 _padding-bottom-M_ea00e5 _padding-left-0_ea00e5"
           >
-            <select
-              class="theme-select"
-              id="field--mocked-uuid-9"
-              name="select"
+            <button
+              aria-busy="false"
+              class="_clickable_77b759 _button_31facc _secondary_383928"
+              type="reset"
             >
-              <option
-                value=""
-              />
-              <option>
-                Foo
-              </option>
-              <option>
-                Bar
-              </option>
-            </select>
-            <div
-              class="theme-select__icon"
-            >
-              <svg
-                aria-hidden="true"
-                pointer-events="none"
-                shape-rendering="geometricPrecision"
-                style="width: 1.2rem; height: 1.2rem;"
+              <span
+                class="_stack_ea00e5 _justify-start_ea00e5 _align-center_ea00e5 _nowrap_ea00e5 _row_ea00e5 _block_ea00e5 _gap-x-XS_ea00e5 _gap-y-XS_ea00e5"
               >
-                <use
-                  xlink:href="#chevron-down:S"
-                />
-              </svg>
-            </div>
+                Reset
+              </span>
+            </button>
+            <button
+              aria-busy="false"
+              class="_clickable_77b759 _button_31facc _primary_1034f3"
+              type="button"
+            >
+              <span
+                class="_stack_ea00e5 _justify-start_ea00e5 _align-center_ea00e5 _nowrap_ea00e5 _row_ea00e5 _block_ea00e5 _gap-x-XS_ea00e5 _gap-y-XS_ea00e5"
+              >
+                Submit
+              </span>
+            </button>
           </div>
-        </div>
-      </div>
-      <span
-        class="theme-switch theme-switch_checked"
-      >
-        <label
-          for="switch--mocked-uuid-10"
-        >
-          <input
-            aria-checked="true"
-            checked=""
-            id="switch--mocked-uuid-10"
-            name="test-checkbox"
-            required=""
-            type="checkbox"
-          />
-          <span
-            class="theme-legend"
-          >
-            Checkbox
-            *
-          </span>
-        </label>
-      </span>
-      <span
-        class="theme-radio"
-      >
-        <input
-          checked=""
-          id="checkbox--mocked-uuid-11"
-          name="radio"
-          type="radio"
-        />
-        <label
-          class="theme-label theme-label_inline"
-          for="checkbox--mocked-uuid-11"
-        >
-          Radio
-        </label>
-      </span>
-      <span
-        class="theme-switch theme-switch_checked"
-      >
-        <label
-          for="switch--mocked-uuid-12"
-        >
-          <input
-            aria-checked="true"
-            checked=""
-            id="switch--mocked-uuid-12"
-            name="Switch"
-            type="checkbox"
-          />
-          <span
-            class="theme-legend"
-          >
-            Switch
-          </span>
-        </label>
-      </span>
-      <div
-        class="theme-buttons"
-      >
-        <div
-          class="theme-stack theme-justify-space-between theme-align-start theme-nowrap theme-row theme-block theme-gap-x-M theme-gap-y-M theme-padding-top-M theme-padding-right-0 theme-padding-bottom-M theme-padding-left-0"
-        >
-          <button
-            aria-busy="false"
-            class="theme-clickable theme-button theme-secondary"
-            type="reset"
-          >
-            <span
-              class="theme-stack theme-justify-start theme-align-center theme-nowrap theme-row theme-block theme-gap-x-XS theme-gap-y-XS"
-            >
-              Reset
-            </span>
-          </button>
-          <button
-            aria-busy="false"
-            class="theme-clickable theme-button theme-primary"
-            type="button"
-          >
-            <span
-              class="theme-stack theme-justify-start theme-align-center theme-nowrap theme-row theme-block theme-gap-x-XS theme-gap-y-XS"
-            >
-              Submit
-            </span>
-          </button>
         </div>
       </div>
     </fieldset>

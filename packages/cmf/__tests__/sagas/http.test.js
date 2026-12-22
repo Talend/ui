@@ -1,37 +1,39 @@
 import { Headers, Response } from 'node-fetch';
 import { call, put } from 'redux-saga/effects';
+
+import interceptors from '../../src/httpInterceptors';
 import {
 	ACTION_TYPE_HTTP_ERRORS,
 	HTTP_METHODS,
 	HTTP_STATUS,
 } from '../../src/middlewares/http/constants';
-import interceptors from '../../src/httpInterceptors';
-
 import http, {
+	encodePayload,
 	getDefaultConfig,
 	handleBody,
+	handleDefaultHttpConfiguration,
 	handleError,
 	handleHttpResponse,
-	httpFetch,
+	HTTP,
+	httpDelete,
 	HTTPError,
-	encodePayload,
-	wrapFetch,
+	httpFetch,
 	httpGet,
 	httpHead,
-	httpDelete,
 	httpPatch,
 	httpPost,
 	httpPut,
 	setDefaultConfig,
 	setDefaultLanguage,
-	handleDefaultHttpConfiguration,
-	HTTP,
+	wrapFetch,
 } from '../../src/sagas/http';
 
 const CSRFToken = 'hNjmdpuRgQClwZnb2c59F9gZhCi8jv9x';
-
 beforeEach(() => {
-	jest.clearAllMocks();
+	global.fetch = vi.fn((unusedUrl, options = {}) =>
+		Promise.resolve(options.response || getDefaultFetchResponse()),
+	);
+	fetch.mockClear();
 });
 
 describe('http.get', () => {
@@ -170,146 +172,126 @@ describe('http.delete', () => {
 });
 
 describe('handleBody', () => {
-	it('should manage the body of the response like text if no header', done => {
-		handleBody(new Response('{"foo": 42}', {})).then(({ data, response }) => {
-			expect(data).toBe('{"foo": 42}');
-			expect(response instanceof Response).toBeTruthy();
-			done();
-		});
+	it('should manage the body of the response like text if no header', async () => {
+		const { data, response } = await handleBody(new Response('{"foo": 42}', {}));
+		expect(data).toBe('{"foo": 42}');
+		expect(response instanceof Response).toBeTruthy();
 	});
 
-	it('should manage the body of the response like a json', done => {
+	it('should manage the body of the response like a json', async () => {
 		const headers = new Headers();
 		headers.append('Content-Type', 'application/json');
 
-		handleBody(
+		const { data, response } = await handleBody(
 			new Response('{"foo": 42}', {
 				headers,
 			}),
-		).then(({ data, response }) => {
-			expect(data).toEqual({
-				foo: 42,
-			});
-			expect(response instanceof Response).toBe(true);
-			done();
+		);
+		expect(data).toEqual({
+			foo: 42,
 		});
+		expect(response instanceof Response).toBe(true);
 	});
 
-	it('should manage the body of the response like a blob', done => {
+	it('should manage the body of the response like a blob', async () => {
 		const headers = new Headers();
 		headers.append('Content-Type', 'application/zip');
 
-		const blob = jest.fn(() => Promise.resolve());
+		const blob = vi.fn(() => Promise.resolve());
 
-		handleBody({ blob, headers }).then(() => {
-			expect(blob).toHaveBeenCalled();
-			done();
-		});
+		await handleBody({ blob, headers });
+		expect(blob).toHaveBeenCalled();
 	});
 
-	it('should manage the body of the response like a text', done => {
+	it('should manage the body of the response like a text', async () => {
 		const headers = new Headers();
 		headers.append('Content-Type', 'text/plain');
 
-		handleBody(
+		const { data, response } = await handleBody(
 			new Response('foo', {
 				headers,
 			}),
-		).then(({ data, response }) => {
-			expect(data).toBe('foo');
-			expect(response instanceof Response).toBe(true);
-			done();
-		});
+		);
+		expect(data).toBe('foo');
+		expect(response instanceof Response).toBe(true);
 	});
 
-	it('should manage the body of the response like a text by default', done => {
-		handleBody(new Response('')).then(({ data, response }) => {
-			expect(data).toBe('');
-			expect(response instanceof Response).toBe(true);
-			done();
-		});
+	it('should manage the body of the response like a text by default', async () => {
+		const { data, response } = await handleBody(new Response(''));
+		expect(data).toBe('');
+		expect(response instanceof Response).toBe(true);
 	});
 });
 
 describe('#handleHttpResponse', () => {
-	it('should handle the response with 2xx code', done => {
+	it('should handle the response with 2xx code', async () => {
 		const headers = new Headers();
 		headers.append('Content-Type', 'application/json');
 
-		handleHttpResponse(
+		const { data, response } = await handleHttpResponse(
 			new Response('{"foo": 42}', {
 				status: HTTP_STATUS.OK,
 				headers,
 			}),
-		).then(({ data, response }) => {
-			expect(data).toEqual({
-				foo: 42,
-			});
-			expect(response instanceof Response).toBe(true);
-			done();
+		);
+		expect(data).toEqual({
+			foo: 42,
 		});
+		expect(response instanceof Response).toBe(true);
 	});
 
-	it('should handle the response with a code different of 2xx', done => {
+	it('should handle the response with a code different of 2xx', async () => {
 		const headers = new Headers();
 		headers.append('Content-Type', 'application/json');
 
-		handleHttpResponse(
+		const response = await handleHttpResponse(
 			new Response('{"foo": 42}', {
 				status: HTTP_STATUS.FORBIDDEN,
 				headers,
 			}),
-		).catch(response => {
-			expect(response instanceof Response).toBe(true);
-			done();
-		});
+		).catch(e => e);
+		expect(response instanceof Response).toBe(true);
 	});
 
-	it('should handle the response with NO_CONTENT code', done => {
-		handleHttpResponse(
+	it('should handle the response with NO_CONTENT code', async () => {
+		const { data, response } = await handleHttpResponse(
 			new Response('', {
 				status: HTTP_STATUS.NO_CONTENT,
 			}),
-		).then(({ data, response }) => {
-			expect(data).toBe('');
-			expect(response instanceof Response).toBe(true);
-			done();
-		});
+		);
+		expect(data).toBe('');
+		expect(response instanceof Response).toBe(true);
 	});
 
-	it('should handle the response for HEAD requests', done => {
-		handleHttpResponse(
+	it('should handle the response for HEAD requests', async () => {
+		const { data, response } = await handleHttpResponse(
 			new Response('{"foo": 42}', {
 				status: HTTP_STATUS.OK,
 			}),
-			{ method: HTTP_METHODS.HEAD }
-		).then(({ data, response }) => {
-			expect(data).toBe('');
-			expect(response instanceof Response).toBe(true);
-			done();
-		});
+			{ method: HTTP_METHODS.HEAD },
+		);
+		expect(data).toBe('');
+		expect(response instanceof Response).toBe(true);
 	});
 });
 
 describe('#handleError', () => {
-	it('should manage the error', done => {
+	it('should manage the error', async () => {
 		const headers = new Headers();
 		headers.append('Content-Type', 'application/json');
 
-		handleError(
+		const error = await handleError(
 			new Response('{"foo": 42}', {
 				status: HTTP_STATUS.FORBIDDEN,
 				statusText: 'Forbidden',
 				headers,
 			}),
-		).then(error => {
-			expect(error instanceof Error).toBe(true);
-			expect(error.data).toEqual({
-				foo: 42,
-			});
-			expect(error.response instanceof Response).toBe(true);
-			done();
+		);
+		expect(error instanceof Error).toBe(true);
+		expect(error.data).toEqual({
+			foo: 42,
 		});
+		expect(error.response instanceof Response).toBe(true);
 	});
 });
 
@@ -729,7 +711,7 @@ describe('#httpFetch', () => {
 			type: 'some-documentation-uri',
 			title: 'An expected error title',
 			detail: 'Some useful detail',
-			code: 'business-error-xxx'
+			code: 'business-error-xxx',
 		};
 		const payload = {
 			bar: 42,
@@ -879,7 +861,7 @@ describe('#httpFetch with CRSF token', () => {
 	afterAll(() => {
 		document.cookie = `csrfToken=${CSRFToken}; dwf_section_edit=True; Max-Age=0`;
 	});
-	it('should get the CRFS token', done => {
+	it('should get the CRFS token', async () => {
 		const url = '/foo';
 		const headers = new Headers();
 		headers.append('Content-Type', 'application/json');
@@ -894,17 +876,11 @@ describe('#httpFetch with CRSF token', () => {
 			bar: 42,
 		};
 
-		httpFetch(url, config, HTTP_METHODS.GET, payload).then(body => {
-			expect(body.data).toEqual({
-				foo: 42,
-			});
-			expect(body.response instanceof Response).toBe(true);
-			done();
-		});
+		const bodyPromise = httpFetch(url, config, HTTP_METHODS.GET, payload);
 
 		expect(fetch).toHaveBeenCalledWith(url, {
 			body: '{"bar":42}',
-			credentials: 'same-origin',
+			credentials: 'include',
 			headers: {
 				Accept: 'application/json',
 				'Content-Type': 'application/json',
@@ -913,6 +889,12 @@ describe('#httpFetch with CRSF token', () => {
 			method: HTTP_METHODS.GET,
 			response: config.response,
 		});
+
+		const body = await bodyPromise;
+		expect(body.data).toEqual({
+			foo: 42,
+		});
+		expect(body.response instanceof Response).toBe(true);
 	});
 });
 
@@ -927,20 +909,16 @@ describe('#httpFetch with CSRF handling configuration', () => {
 	beforeAll(() => {
 		HTTP.defaultConfig = null;
 
-		document.cookie = `${
-			defaultHttpConfiguration.security.CSRFTokenCookieKey
-		}=${CSRFToken}; dwf_section_edit=True;`;
+		document.cookie = `${defaultHttpConfiguration.security.CSRFTokenCookieKey}=${CSRFToken}; dwf_section_edit=True;`;
 	});
 
 	afterAll(() => {
 		HTTP.defaultConfig = null;
 
-		document.cookie = `${
-			defaultHttpConfiguration.security.CSRFTokenCookieKey
-		}=${CSRFToken}; dwf_section_edit=True; Max-Age=0`;
+		document.cookie = `${defaultHttpConfiguration.security.CSRFTokenCookieKey}=${CSRFToken}; dwf_section_edit=True; Max-Age=0`;
 	});
 
-	it('check if httpFetch is called with the security configuration', done => {
+	it('check if httpFetch is called with the security configuration', async () => {
 		setDefaultConfig(defaultHttpConfiguration);
 
 		expect(getDefaultConfig()).toEqual(defaultHttpConfiguration);
@@ -958,18 +936,12 @@ describe('#httpFetch with CSRF handling configuration', () => {
 			bar: 42,
 		};
 
-		httpFetch(url, config, HTTP_METHODS.GET, payload).then(body => {
-			expect(body.data).toEqual({
-				foo: 42,
-			});
-			expect(body.response instanceof Response).toBe(true);
-			done();
-		});
+		const bodyPromise = httpFetch(url, config, HTTP_METHODS.GET, payload);
 
 		expect(fetch).toHaveBeenCalledWith(url, {
 			...defaultHttpConfiguration,
 			body: '{"bar":42}',
-			credentials: 'same-origin',
+			credentials: 'include',
 			headers: {
 				Accept: 'application/json',
 				'Content-Type': 'application/json',
@@ -978,6 +950,12 @@ describe('#httpFetch with CSRF handling configuration', () => {
 			method: HTTP_METHODS.GET,
 			response: config.response,
 		});
+
+		const body = await bodyPromise;
+		expect(body.data).toEqual({
+			foo: 42,
+		});
+		expect(body.response instanceof Response).toBe(true);
 	});
 });
 
@@ -986,7 +964,7 @@ describe('#httpFetch', () => {
 		HTTP.defaultConfig = null;
 	});
 
-	it('should fetch the request', done => {
+	it('should fetch the request', async () => {
 		const url = '/foo';
 		const headers = new Headers();
 		headers.append('Content-Type', 'application/json');
@@ -1001,17 +979,11 @@ describe('#httpFetch', () => {
 			bar: 42,
 		};
 
-		httpFetch(url, config, HTTP_METHODS.GET, payload).then(body => {
-			expect(body.data).toEqual({
-				foo: 42,
-			});
-			expect(body.response instanceof Response).toBe(true);
-			done();
-		});
+		const bodyPromise = httpFetch(url, config, HTTP_METHODS.GET, payload);
 
 		expect(fetch).toHaveBeenCalledWith(url, {
 			body: '{"bar":42}',
-			credentials: 'same-origin',
+			credentials: 'include',
 			headers: {
 				Accept: 'application/json',
 				'Content-Type': 'application/json',
@@ -1019,9 +991,15 @@ describe('#httpFetch', () => {
 			method: HTTP_METHODS.GET,
 			response: config.response,
 		});
+
+		const body = await bodyPromise;
+		expect(body.data).toEqual({
+			foo: 42,
+		});
+		expect(body.response instanceof Response).toBe(true);
 	});
 
-	it('should fetch the request with the default settings', done => {
+	it('should fetch the request with the default settings', async () => {
 		const url = '/foo';
 		const headers = new Headers();
 		headers.append('Content-Type', 'application/json');
@@ -1042,17 +1020,11 @@ describe('#httpFetch', () => {
 			},
 		});
 
-		httpFetch(url, config, HTTP_METHODS.GET, payload).then(body => {
-			expect(body.data).toEqual({
-				foo: 42,
-			});
-			expect(body.response instanceof Response).toBe(true);
-			done();
-		});
+		const bodyPromise = httpFetch(url, config, HTTP_METHODS.GET, payload);
 
 		expect(fetch).toHaveBeenCalledWith(url, {
 			body: '{"bar":42}',
-			credentials: 'same-origin',
+			credentials: 'include',
 			headers: {
 				'Accept-Language': 'fr',
 				Accept: 'application/json',
@@ -1061,9 +1033,15 @@ describe('#httpFetch', () => {
 			method: HTTP_METHODS.GET,
 			response: config.response,
 		});
+
+		const body = await bodyPromise;
+		expect(body.data).toEqual({
+			foo: 42,
+		});
+		expect(body.response instanceof Response).toBe(true);
 	});
 
-	it('should fetch the request with a FormData', done => {
+	it('should fetch the request with a FormData', async () => {
 		const url = '/foo';
 		const headers = new Headers();
 		headers.append('Content-Type', 'application/json');
@@ -1076,26 +1054,26 @@ describe('#httpFetch', () => {
 		};
 		const payload = new FormData();
 
-		httpFetch(url, config, HTTP_METHODS.GET, payload).then(body => {
-			expect(body.data).toEqual({
-				foo: 42,
-			});
-			expect(body.response instanceof Response).toBe(true);
-			done();
-		});
+		const bodyPromise = httpFetch(url, config, HTTP_METHODS.GET, payload);
 
 		expect(fetch).toHaveBeenCalledWith(url, {
 			body: payload,
-			credentials: 'same-origin',
+			credentials: 'include',
 			headers: {
 				Accept: 'application/json',
 			},
 			method: HTTP_METHODS.GET,
 			response: config.response,
 		});
+
+		const body = await bodyPromise;
+		expect(body.data).toEqual({
+			foo: 42,
+		});
+		expect(body.response instanceof Response).toBe(true);
 	});
 
-	it('should fail the request', done => {
+	it('should fail the request', async () => {
 		const url = '/foo';
 		const headers = new Headers();
 		headers.append('Content-Type', 'application/json');
@@ -1110,18 +1088,11 @@ describe('#httpFetch', () => {
 			bar: 42,
 		};
 
-		httpFetch(url, config, HTTP_METHODS.GET, payload).then(body => {
-			expect(body instanceof Error).toBe(true);
-			expect(body.data).toEqual({
-				foo: 42,
-			});
-			expect(body.response instanceof Response).toBe(true);
-			done();
-		});
+		const bodyPromise = httpFetch(url, config, HTTP_METHODS.GET, payload);
 
 		expect(fetch).toHaveBeenCalledWith(url, {
 			body: '{"bar":42}',
-			credentials: 'same-origin',
+			credentials: 'include',
 			headers: {
 				Accept: 'application/json',
 				'Content-Type': 'application/json',
@@ -1129,6 +1100,13 @@ describe('#httpFetch', () => {
 			method: HTTP_METHODS.GET,
 			response: config.response,
 		});
+
+		const body = await bodyPromise;
+		expect(body instanceof Error).toBe(true);
+		expect(body.data).toEqual({
+			foo: 42,
+		});
+		expect(body.response instanceof Response).toBe(true);
 	});
 });
 
@@ -1325,7 +1303,7 @@ describe('setDefaultLanguage', () => {
 	it('should not redefine the Accept Language if no defaultConfig', () => {
 		expect(() => {
 			setDefaultLanguage('ja');
-		}).toThrow('');
+		}).toThrow(new Error('ERROR: you should call setDefaultConfig.'));
 	});
 
 	it('should redefine the Accept Language', () => {
@@ -1379,12 +1357,51 @@ describe('handleDefaultConfiguration', () => {
 			},
 		};
 		// when
-		const configuredHandleDefaultHttpConfiguration = handleDefaultHttpConfiguration(
-			defaultHttpConfig,
-		);
+		const configuredHandleDefaultHttpConfiguration =
+			handleDefaultHttpConfiguration(defaultHttpConfig);
 		configuredHandleDefaultHttpConfiguration(httpConfig);
 		const resultTwo = configuredHandleDefaultHttpConfiguration({});
 		// expect
 		expect(resultTwo).toEqual(copyOfDefaultHttpConfig);
+	});
+});
+
+describe('#httpFetch CSRF token destination', () => {
+	beforeAll(() => {
+		document.cookie = `csrfToken=${CSRFToken}; dwf_section_edit=True;`;
+	});
+	afterAll(() => {
+		document.cookie = `csrfToken=${CSRFToken}; dwf_section_edit=True; Max-Age=0`;
+	});
+
+	const run = async (url, extra = {}) => {
+		const config = {
+			response: new Response('{"foo": 42}', {
+				status: HTTP_STATUS.OK,
+				headers: new Headers({ 'Content-Type': 'application/json' }),
+			}),
+			...extra,
+		};
+		await httpFetch(url, config, HTTP_METHODS.GET, {});
+		return fetch.mock.calls.at(-1)[1].headers;
+	};
+
+	it('sends the token to a relative url', async () => {
+		expect(await run('/foo')).toHaveProperty('X-CSRF-Token', CSRFToken);
+	});
+
+	it('sends the token to an absolute same-origin url', async () => {
+		expect(await run(`${window.location.origin}/foo`)).toHaveProperty('X-CSRF-Token', CSRFToken);
+	});
+
+	it('does not send the token to a cross-origin url', async () => {
+		expect(await run('https://other.example/foo')).not.toHaveProperty('X-CSRF-Token');
+	});
+
+	it('sends the token to a cross-origin url present in the allow-list', async () => {
+		const headers = await run('https://other.example/foo', {
+			security: { CSRFTokenAllowedOrigins: ['https://other.example'] },
+		});
+		expect(headers).toHaveProperty('X-CSRF-Token', CSRFToken);
 	});
 });

@@ -1,8 +1,20 @@
 import cmf from '@talend/react-cmf';
+import { isSafeUrl } from '@talend/utils';
 import { call, put, takeEvery, take } from 'redux-saga/effects';
 
 import Connected from './HeaderBar.connect';
 import Constants from './HeaderBar.constant';
+
+function isValidProduct(product) {
+	return (
+		!!product &&
+		typeof product === 'object' &&
+		isSafeUrl(product.url) &&
+		(product.id === undefined || typeof product.id === 'string') &&
+		(product.name === undefined || typeof product.name === 'string') &&
+		(product.icon === undefined || typeof product.icon === 'string')
+	);
+}
 
 /**
  * This saga takes care of fetching authorized products for the HeaderBar
@@ -19,7 +31,12 @@ export function* fetchProducts(action) {
 	if (response.ok) {
 		// Success, update collection
 		yield put(Connected.setStateAction({ productsFetchState: Constants.FETCH_PRODUCTS_SUCCESS }));
-		yield put(cmf.actions.collections.addOrReplace(Constants.COLLECTION_ID, data));
+		yield put(
+			cmf.actions.collections.addOrReplace(
+				Constants.COLLECTION_ID,
+				Array.isArray(data) ? data.filter(isValidProduct) : [],
+			),
+		);
 	} else {
 		// Loading products failed
 		yield put(Connected.setStateAction({ productsFetchState: Constants.FETCH_PRODUCTS_ERROR }));
@@ -33,8 +50,9 @@ export function* fetchProducts(action) {
  * @param {Object} action
  */
 export function handleOpenProduct(action) {
-	if ('url' in action.payload && !/^javascript:/.test(action.payload.url.toLowerCase())) {
-		window.location.assign(action.payload.url);
+	const url = action && action.payload && action.payload.url;
+	if (typeof window !== 'undefined' && isSafeUrl(url)) {
+		window.location.assign(url);
 	}
 }
 

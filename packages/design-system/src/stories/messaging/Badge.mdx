@@ -1,7 +1,7 @@
-import { Meta, Story, Canvas } from '@storybook/blocks';
-import { FigmaImage } from '@talend/storybook-docs';
-import { Status } from '../Status.block';
+import { Canvas, Meta } from '@storybook/addon-docs/blocks';
+
 import * as Stories from './Badge.stories';
+import { Status } from '../Status.block';
 
 <Meta of={Stories} />
 <Status id="badge" />
@@ -10,49 +10,15 @@ import * as Stories from './Badge.stories';
 
 A wonderful Badge
 
-## Zoning
-
-<FigmaImage
-	src="https://www.figma.com/file/3YWRmMgPIjAABxJl9X9B3W/Badge?node-id=303%3A22&t=SwcPTmTNvunmMZJh-0"
-	alt="zoning image"
-/>
-
 ## Style
 
-<FigmaImage
-	src="https://www.figma.com/file/3YWRmMgPIjAABxJl9X9B3W/Badge?node-id=303%3A144&t=l0MyIsUaO4fb7MjP-0"
-	alt="Badge in various state"
-/>
+## Variations
 
-### Variations
+### Badge
 
-#### Badge
+<Canvas isColumn of={Stories.StoryBadgeValue} />
 
-<Canvas isColumn>
-	<Story of={Stories.StoryBadgeValue} />
-</Canvas>
-
-#### BadgeTag
-
-<Canvas isColumn>
-	<Story of={Stories.StoryBadgeTag} />
-</Canvas>
-
-#### BadgeDropdown
-
-<Canvas isColumn>
-	<Story of={Stories.StoryBadgeDropdown} />
-</Canvas>
-
-#### BadgePopover
-
-<Canvas isColumn>
-	<Story of={Stories.StoryBadgePopover} />
-</Canvas>
-
-## States
-
-#### Badge
+#### Properties
 
 <table>
 	<thead>
@@ -108,8 +74,8 @@ A wonderful Badge
 			<td>boolean</td>
 			<td>
 				<i>Not implemented yet</i>
-				(Optional) Set if couple label / value is separated with an operator icon (true) or a vertical
-				bar (false).
+				(Optional) Set if couple label / value is separated with an operator icon (true) or a
+				vertical bar (false).
 			</td>
 		</tr>
 		<tr>
@@ -123,7 +89,11 @@ A wonderful Badge
 
 \* Mandatory fields
 
-#### BadgeTag
+### BadgeTag
+
+<Canvas isColumn of={Stories.StoryBadgeTag} />
+
+#### Properties
 
 <table>
 	<thead>
@@ -162,7 +132,11 @@ A wonderful Badge
 
 \* Mandatory fields
 
-#### BadgeDropdown
+### BadgeDropdown
+
+<Canvas isColumn of={Stories.StoryBadgeDropdown} />
+
+#### Properties
 
 This component is controlled.
 
@@ -243,8 +217,8 @@ This component is controlled.
 			<td>boolean</td>
 			<td>
 				<i>Not implemented yet</i>
-				(Optional) Set if couple label / value is separated with an operator icon (true) or a vertical
-				bar (false).
+				(Optional) Set if couple label / value is separated with an operator icon (true) or a
+				vertical bar (false).
 			</td>
 		</tr>
 	</tbody>
@@ -252,7 +226,11 @@ This component is controlled.
 
 \* Mandatory fields
 
-#### BadgePopover
+### BadgePopover
+
+<Canvas isColumn of={Stories.StoryBadgePopover} />
+
+#### Properties
 
 <table>
 	<thead>
@@ -308,8 +286,8 @@ This component is controlled.
 			<td>boolean</td>
 			<td>
 				<i>Not implemented yet</i>
-				(Optional) Set if couple label / value is separated with an operator icon (true) or a vertical
-				bar (false).
+				(Optional) Set if couple label / value is separated with an operator icon (true) or a
+				vertical bar (false).
 			</td>
 		</tr>
 		<tr>

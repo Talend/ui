@@ -1,4 +1,37 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Items > should render 1`] = `
+<div
+  class="_tc-listview-items_d3ffac tc-listview-items"
+>
+  <div
+    style="overflow: visible; height: 0px; width: 0px;"
+  >
+    <div
+      aria-label="grid"
+      aria-readonly="true"
+      class="ReactVirtualized__Grid ReactVirtualized__List _tc-list-items_d3ffac tc-list-items"
+      role="listbox"
+      style="box-sizing: border-box; direction: ltr; height: 0px; position: relative; width: 0px; -webkit-overflow-scrolling: touch; will-change: transform; overflow-x: hidden; overflow-y: auto;"
+      tabindex="0"
+    />
+  </div>
+  <div
+    class="resize-triggers"
+  >
+    <div
+      class="expand-trigger"
+    >
+      <div
+        style="width: 1px; height: 1px;"
+      />
+    </div>
+    <div
+      class="contract-trigger"
+    />
+  </div>
+</div>
+`;
 
 exports[`Items should render 1`] = `
 <div
@@ -17,7 +50,7 @@ exports[`Items should render 1`] = `
     >
       <div
         class="ReactVirtualized__Grid__innerScrollContainer"
-        role="rowgroup"
+        role="row"
         style="width: auto; height: 166px; max-width: 30px; max-height: 166px; overflow: hidden; position: relative;"
       >
         <div
@@ -27,17 +60,24 @@ exports[`Items should render 1`] = `
           <div
             class="checkbox"
           >
-            <label
-              for="tc-listview-toggle-all"
+            <div
+              class="checkbox tc-checkbox"
             >
-              <input
-                id="tc-listview-toggle-all"
-                type="checkbox"
-              />
-              <strong>
-                Select all
-              </strong>
-            </label>
+              <label
+                for="tc-listview-toggle-all"
+              >
+                <input
+                  data-checked="0"
+                  id="tc-listview-toggle-all"
+                  type="checkbox"
+                />
+                <span>
+                  <strong>
+                    Select all
+                  </strong>
+                </span>
+              </label>
+            </div>
           </div>
         </div>
         <div
