@@ -29,7 +29,7 @@ const propTypes = {
 	/**
 	 * Sets a default animation strategy. Use `false` to disable, `true`
 	 * to enable the default `<Fade>` animation, or a react-transition-group
-	 * v2 `<Transition/>` component.
+	 * v4 `<Transition/>` component.
 	 */
 	animation: PropTypes.oneOfType([PropTypes.bool, elementType]),
 
