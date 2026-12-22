@@ -38,7 +38,7 @@
     "@testing-library/react": "^16.3.3",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "react-redux": "^7.2.9",
+    "react-redux": "^9.3.1",
     "redux-saga": "^1.5.1",
     "storybook": "11.0.0-rc.1"
   },
@@ -49,7 +49,7 @@
     "@talend/react-cmf": "workspace:^",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "react-redux": "^7.2.9",
+    "react-redux": "^9.3.1",
     "storybook": "11.0.0-rc.1",
     "redux-saga": "^1.5.1"
   }
