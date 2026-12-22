@@ -1,4 +1,0 @@
-import{n as e}from"./rolldown-runtime-CRPlNszT.js";import{i as t,r as n}from"./react-DLE7WleK.js";import{t as r}from"./jsx-runtime-L4tNkU3j.js";import{f as i,u as a}from"./blocks-xrC_G21t.js";import{t as o,v as s}from"./lib-esm-Cp8PnGvp.js";import{r as c,t as l}from"./TokenValue-CMlGRVqH.js";function u(e){let n={h1:`h1`,...t(),...e.components};return f.jsxs(f.Fragment,{children:[f.jsx(a,{title:`Design Tokens/Colors`}),`
-`,f.jsx(n.h1,{id:`colors`,children:`Colors`}),`
-`,f.jsx(s,{}),`
-`,f.jsx(l,{style:e=>({backgroundColor:e.value}),type:`color`,category:`neutral`,categories:[`neutral`,`accent`,`info`,`success`,`warning`,`beta`,`charts`,`illustration`,`assistive`,`branding`]})]})}function d(e={}){let{wrapper:n}={...t(),...e.components};return n?f.jsx(n,{...e,children:f.jsx(u,{...e})}):u(e)}var f;function p(){return(p=e((()=>{f=r(),n(),i(),o(),c()})))()}p();export{d as default};

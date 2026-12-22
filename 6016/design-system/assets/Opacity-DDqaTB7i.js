@@ -1,4 +1,0 @@
-import{n as e}from"./rolldown-runtime-CRPlNszT.js";import{i as t,r as n}from"./react-DLE7WleK.js";import{t as r}from"./jsx-runtime-L4tNkU3j.js";import{f as i,u as a}from"./blocks-xrC_G21t.js";import{t as o,v as s}from"./lib-esm-Cp8PnGvp.js";import{r as c,t as l}from"./TokenValue-CMlGRVqH.js";function u(e){let n={h1:`h1`,...t(),...e.components};return f.jsxs(f.Fragment,{children:[f.jsx(a,{title:`Design Tokens/Opacity`}),`
-`,f.jsx(n.h1,{id:`opacity`,children:`Opacity`}),`
-`,f.jsx(s,{}),`
-`,f.jsx(l,{style:e=>({}),type:`opacity`,sortOnValue:!0,children:e=>f.jsx(f.Fragment,{children:f.jsx(`p`,{style:{opacity:e.value},children:`London. Michaelmas term lately over, and the Lord Chancellor sitting in Lincoln's Inn Hall`})})})]})}function d(e={}){let{wrapper:n}={...t(),...e.components};return n?f.jsx(n,{...e,children:f.jsx(u,{...e})}):u(e)}var f;function p(){return(p=e((()=>{f=r(),n(),i(),o(),c()})))()}p();export{d as default};
