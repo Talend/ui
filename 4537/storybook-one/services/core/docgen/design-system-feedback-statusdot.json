@@ -1,0 +1,219 @@
+{
+  "components": {
+    "design-system-feedback-statusdot": {
+      "id": "design-system-feedback-statusdot",
+      "name": "StatusDot",
+      "path": "../design-system/src/stories/feedback/StatusDot.stories.tsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "StatusDot",
+        "exportName": "StatusDot",
+        "filePath": "/home/runner/work/ui/ui/packages/design-system/src/index.ts",
+        "description": "",
+        "jsDocTags": {},
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatusDotProps",
+              "fileName": "../design-system/src/components/StatusDot/Primitive/StatusDotPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/StatusDot/Primitive/StatusDotPrimitive.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatusDotProps",
+              "fileName": "../design-system/src/components/StatusDot/Primitive/StatusDotPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/StatusDot/Primitive/StatusDotPrimitive.tsx"
+              }
+            ]
+          },
+          "data-feature": {
+            "name": "data-feature",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DataAttributes",
+              "fileName": "../design-system/src/types/index.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/types/index.ts"
+              }
+            ]
+          },
+          "data-test": {
+            "name": "data-test",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DataAttributes",
+              "fileName": "../design-system/src/types/index.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/types/index.ts"
+              }
+            ]
+          },
+          "data-testid": {
+            "name": "data-testid",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DataAttributes",
+              "fileName": "../design-system/src/types/index.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/types/index.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "LegacyRef<HTMLSpanElement> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "data-feature": {
+          "name": "data-feature",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "data-test": {
+          "name": "data-test",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "data-testid": {
+          "name": "data-testid",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "components": {
+    "clickable-buttonicon": {
+      "id": "clickable-buttonicon",
+      "name": "ButtonIcon",
+      "path": "../design-system/src/stories/clickable/ButtonIcon.stories.tsx",
+      "import": "import {\n  ButtonIcon,\n  ButtonIconFloating,\n  ButtonIconToggle,\n  Skeleton,\n  StackHorizontal,\n  StackVertical,\n} from '@talend/design-system';\nimport { action } from 'storybook/actions';",
+      "stories": {
+        "clickable-buttonicon--default": {
+          "id": "clickable-buttonicon--default",
+          "name": "Default",
+          "snippet": "const Default = args => {\n\tconst { children, ...rest } = args;\n\treturn <ButtonIcon {...rest}>{children}</ButtonIcon>;\n};",
+          "template": [
+            "const Default = args => {\n\tconst { children, ...rest } = args;\n\treturn <ButtonIcon {...rest}>{children}</ButtonIcon>;\n};"
+          ]
+        },
+        "clickable-buttonicon--toggle": {
+          "id": "clickable-buttonicon--toggle",
+          "name": "Toggle",
+          "snippet": "const Toggle = args => {\n\tconst { children, ...rest } = args;\n\treturn <ButtonIconToggle {...rest}>{children}</ButtonIconToggle>;\n};",
+          "template": [
+            "const Toggle = args => {\n\tconst { children, ...rest } = args;\n\treturn <ButtonIconToggle {...rest}>{children}</ButtonIconToggle>;\n};"
+          ]
+        },
+        "clickable-buttonicon--toggle-active": {
+          "id": "clickable-buttonicon--toggle-active",
+          "name": "Toggle Active",
+          "snippet": "const ToggleActive = args => {\n\tconst { children, ...rest } = args;\n\treturn <ButtonIconToggle {...rest}>{children}</ButtonIconToggle>;\n};",
+          "template": [
+            "const ToggleActive = args => {\n\tconst { children, ...rest } = args;\n\treturn <ButtonIconToggle {...rest}>{children}</ButtonIconToggle>;\n};"
+          ]
+        },
+        "clickable-buttonicon--floating": {
+          "id": "clickable-buttonicon--floating",
+          "name": "Floating",
+          "snippet": "const Floating = args => {\n\tconst { children, ...rest } = args;\n\treturn <ButtonIconFloating {...rest}>{children}</ButtonIconFloating>;\n};",
+          "template": [
+            "const Floating = args => {\n\tconst { children, ...rest } = args;\n\treturn <ButtonIconFloating {...rest}>{children}</ButtonIconFloating>;\n};"
+          ]
+        },
+        "clickable-buttonicon--natural-button-props": {
+          "id": "clickable-buttonicon--natural-button-props",
+          "name": "Natural Button Props",
+          "snippet": "const NaturalButtonProps = () => {\n\tconst [isActive, setActive] = useState<boolean>(false);\n\treturn (\n\t\t<StackHorizontal gap=\"XS\">\n\t\t\t<ButtonIcon icon=\"talend-send\" onClick={action('Submitted')} type=\"submit\">\n\t\t\t\tSend message\n\t\t\t</ButtonIcon>\n\t\t\t<ButtonIconFloating icon=\"talend-zoomin\" onClick={action('Zoomed in')} disabled>\n\t\t\t\tZoom in\n\t\t\t</ButtonIconFloating>\n\t\t\t<ButtonIconToggle\n\t\t\t\ticon=\"talend-collapse\"\n\t\t\t\tonClick={() => setActive(!isActive)}\n\t\t\t\tisActive={isActive}\n\t\t\t\tdata-test={`test-feat-${isActive ? 'on' : 'off'}`}\n\t\t\t>\n\t\t\t\tToggle drawer\n\t\t\t</ButtonIconToggle>\n\t\t</StackHorizontal>\n\t);\n};",
+          "template": [
+            "const NaturalButtonProps = () => {\n\tconst [isActive, setActive] = useState<boolean>(false);\n\treturn (\n\t\t<StackHorizontal gap=\"XS\">\n\t\t\t<ButtonIcon icon=\"talend-send\" onClick={action('Submitted')} type=\"submit\">\n\t\t\t\tSend message\n\t\t\t</ButtonIcon>\n\t\t\t<ButtonIconFloating icon=\"talend-zoomin\" onClick={action('Zoomed in')} disabled>\n\t\t\t\tZoom in\n\t\t\t</ButtonIconFloating>\n\t\t\t<ButtonIconToggle\n\t\t\t\ticon=\"talend-collapse\"\n\t\t\t\tonClick={() => setActive(!isActive)}\n\t\t\t\tisActive={isActive}\n\t\t\t\tdata-test={`test-feat-${isActive ? 'on' : 'off'}`}\n\t\t\t>\n\t\t\t\tToggle drawer\n\t\t\t</ButtonIconToggle>\n\t\t</StackHorizontal>\n\t);\n};"
+          ]
+        },
+        "clickable-buttonicon--loading": {
+          "id": "clickable-buttonicon--loading",
+          "name": "Loading",
+          "snippet": "const Loading = () => {\n\tconst [isActive, setActive] = useState<boolean>(false);\n\treturn (\n\t\t<StackHorizontal gap=\"XS\">\n\t\t\t<ButtonIcon icon=\"talend-send\" onClick={action('Submitted')} type=\"submit\" isLoading>\n\t\t\t\tSend message\n\t\t\t</ButtonIcon>\n\t\t\t<ButtonIconFloating icon=\"talend-zoomin\" onClick={action('Zoomed in')} isLoading>\n\t\t\t\tZoom in\n\t\t\t</ButtonIconFloating>\n\t\t\t<ButtonIconToggle\n\t\t\t\ticon=\"talend-collapse\"\n\t\t\t\tonClick={() => setActive(!isActive)}\n\t\t\t\tisActive={isActive}\n\t\t\t\tisLoading\n\t\t\t>\n\t\t\t\tToggle drawer\n\t\t\t</ButtonIconToggle>\n\t\t\t<ButtonIconToggle\n\t\t\t\ticon=\"talend-collapse\"\n\t\t\t\tonClick={() => setActive(!isActive)}\n\t\t\t\tisActive\n\t\t\t\tisLoading\n\t\t\t>\n\t\t\t\tToggle drawer\n\t\t\t</ButtonIconToggle>\n\t\t</StackHorizontal>\n\t);\n};",
+          "template": [
+            "const Loading = () => {\n\tconst [isActive, setActive] = useState<boolean>(false);\n\treturn (\n\t\t<StackHorizontal gap=\"XS\">\n\t\t\t<ButtonIcon icon=\"talend-send\" onClick={action('Submitted')} type=\"submit\" isLoading>\n\t\t\t\tSend message\n\t\t\t</ButtonIcon>\n\t\t\t<ButtonIconFloating icon=\"talend-zoomin\" onClick={action('Zoomed in')} isLoading>\n\t\t\t\tZoom in\n\t\t\t</ButtonIconFloating>\n\t\t\t<ButtonIconToggle\n\t\t\t\ticon=\"talend-collapse\"\n\t\t\t\tonClick={() => setActive(!isActive)}\n\t\t\t\tisActive={isActive}\n\t\t\t\tisLoading\n\t\t\t>\n\t\t\t\tToggle drawer\n\t\t\t</ButtonIconToggle>\n\t\t\t<ButtonIconToggle\n\t\t\t\ticon=\"talend-collapse\"\n\t\t\t\tonClick={() => setActive(!isActive)}\n\t\t\t\tisActive\n\t\t\t\tisLoading\n\t\t\t>\n\t\t\t\tToggle drawer\n\t\t\t</ButtonIconToggle>\n\t\t</StackHorizontal>\n\t);\n};"
+          ]
+        },
+        "clickable-buttonicon--variations": {
+          "id": "clickable-buttonicon--variations",
+          "name": "Variations",
+          "snippet": "const Variations = () => (\n\t<StackHorizontal gap=\"S\" justify=\"spaceBetween\" align=\"stretch\">\n\t\t<StackVertical gap=\"S\" justify=\"spaceAround\" align=\"center\">\n\t\t\t<p>&nbsp;</p>\n\t\t\t<h3>M</h3>\n\t\t\t<h3>S</h3>\n\t\t\t<h3>XS</h3>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Default</h3>\n\t\t\t<ButtonIcon icon=\"plus\" onClick={action('Clicked')}>\n\t\t\t\tSize M\n\t\t\t</ButtonIcon>\n\t\t\t<ButtonIcon icon=\"plus\" onClick={action('Clicked')} size=\"S\">\n\t\t\t\tSize S\n\t\t\t</ButtonIcon>\n\t\t\t<ButtonIcon size=\"XS\" icon=\"plus\" onClick={action('Clicked')}>\n\t\t\t\tSize XS\n\t\t\t</ButtonIcon>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Floating</h3>\n\t\t\t<ButtonIconFloating icon=\"plus\" onClick={action('Clicked')}>\n\t\t\t\tSize M\n\t\t\t</ButtonIconFloating>\n\t\t\t<ButtonIconFloating icon=\"plus\" onClick={action('Clicked')} size=\"S\">\n\t\t\t\tSize S\n\t\t\t</ButtonIconFloating>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Toggle-ON</h3>\n\t\t\t<ButtonIconToggle isActive icon=\"plus\" onClick={action('Clicked')}>\n\t\t\t\tSize M + Active\n\t\t\t</ButtonIconToggle>\n\t\t\t<ButtonIconToggle isActive icon=\"plus\" onClick={action('Clicked')} size=\"S\">\n\t\t\t\tSize S + Active\n\t\t\t</ButtonIconToggle>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Toggle-OFF</h3>\n\t\t\t<ButtonIconToggle isActive={false} icon=\"plus\" onClick={action('Clicked')}>\n\t\t\t\tSize M + Inactive\n\t\t\t</ButtonIconToggle>\n\t\t\t<ButtonIconToggle isActive={false} icon=\"plus\" onClick={action('Clicked')} size=\"S\">\n\t\t\t\tSize S + Inactive\n\t\t\t</ButtonIconToggle>\n\t\t</StackVertical>\n\t</StackHorizontal>\n);",
+          "template": [
+            "const Variations = () => (\n\t<StackHorizontal gap=\"S\" justify=\"spaceBetween\" align=\"stretch\">\n\t\t<StackVertical gap=\"S\" justify=\"spaceAround\" align=\"center\">\n\t\t\t<p>&nbsp;</p>\n\t\t\t<h3>M</h3>\n\t\t\t<h3>S</h3>\n\t\t\t<h3>XS</h3>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Default</h3>\n\t\t\t<ButtonIcon icon=\"plus\" onClick={action('Clicked')}>\n\t\t\t\tSize M\n\t\t\t</ButtonIcon>\n\t\t\t<ButtonIcon icon=\"plus\" onClick={action('Clicked')} size=\"S\">\n\t\t\t\tSize S\n\t\t\t</ButtonIcon>\n\t\t\t<ButtonIcon size=\"XS\" icon=\"plus\" onClick={action('Clicked')}>\n\t\t\t\tSize XS\n\t\t\t</ButtonIcon>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Floating</h3>\n\t\t\t<ButtonIconFloating icon=\"plus\" onClick={action('Clicked')}>\n\t\t\t\tSize M\n\t\t\t</ButtonIconFloating>\n\t\t\t<ButtonIconFloating icon=\"plus\" onClick={action('Clicked')} size=\"S\">\n\t\t\t\tSize S\n\t\t\t</ButtonIconFloating>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Toggle-ON</h3>\n\t\t\t<ButtonIconToggle isActive icon=\"plus\" onClick={action('Clicked')}>\n\t\t\t\tSize M + Active\n\t\t\t</ButtonIconToggle>\n\t\t\t<ButtonIconToggle isActive icon=\"plus\" onClick={action('Clicked')} size=\"S\">\n\t\t\t\tSize S + Active\n\t\t\t</ButtonIconToggle>\n\t\t</StackVertical>\n\t\t<StackVertical gap=\"S\" justify=\"start\" align=\"center\">\n\t\t\t<h3>Toggle-OFF</h3>\n\t\t\t<ButtonIconToggle isActive={false} icon=\"plus\" onClick={action('Clicked')}>\n\t\t\t\tSize M + Inactive\n\t\t\t</ButtonIconToggle>\n\t\t\t<ButtonIconToggle isActive={false} icon=\"plus\" onClick={action('Clicked')} size=\"S\">\n\t\t\t\tSize S + Inactive\n\t\t\t</ButtonIconToggle>\n\t\t</StackVertical>\n\t</StackHorizontal>\n);"
+          ]
+        },
+        "clickable-buttonicon--default-button-icon": {
+          "id": "clickable-buttonicon--default-button-icon",
+          "name": "Default Button Icon",
+          "snippet": "const DefaultButtonIcon = () => (\n\t<StackHorizontal gap=\"XS\" justify=\"center\" align=\"center\">\n\t\t<ButtonIcon icon=\"plus\" onClick={action('Clicked')}>\n\t\t\tSize M\n\t\t</ButtonIcon>\n\t\t<ButtonIcon icon=\"plus\" onClick={action('Clicked')} size=\"S\">\n\t\t\tSize S\n\t\t</ButtonIcon>\n\t\t<ButtonIcon icon=\"plus\" onClick={action('Clicked')} size=\"XS\">\n\t\t\tSize XS\n\t\t</ButtonIcon>\n\t</StackHorizontal>\n);",
+          "template": [
+            "const DefaultButtonIcon = () => (\n\t<StackHorizontal gap=\"XS\" justify=\"center\" align=\"center\">\n\t\t<ButtonIcon icon=\"plus\" onClick={action('Clicked')}>\n\t\t\tSize M\n\t\t</ButtonIcon>\n\t\t<ButtonIcon icon=\"plus\" onClick={action('Clicked')} size=\"S\">\n\t\t\tSize S\n\t\t</ButtonIcon>\n\t\t<ButtonIcon icon=\"plus\" onClick={action('Clicked')} size=\"XS\">\n\t\t\tSize XS\n\t\t</ButtonIcon>\n\t</StackHorizontal>\n);"
+          ]
+        },
+        "clickable-buttonicon--default-button-icon-toggle": {
+          "id": "clickable-buttonicon--default-button-icon-toggle",
+          "name": "Default Button Icon Toggle",
+          "snippet": "const DefaultButtonIconToggle = () => (\n\t<StackHorizontal gap=\"XS\" justify=\"center\" align=\"center\">\n\t\t<ButtonIconToggle isActive={false} icon=\"plus\" onClick={action('Clicked')}>\n\t\t\tSize M + Inactive\n\t\t</ButtonIconToggle>\n\t\t<ButtonIconToggle isActive={false} icon=\"plus\" onClick={action('Clicked')} size=\"S\">\n\t\t\tSize S + Inactive\n\t\t</ButtonIconToggle>\n\n\t\t<ButtonIconToggle isActive icon=\"plus\" onClick={action('Clicked')}>\n\t\t\tSize M + Active\n\t\t</ButtonIconToggle>\n\t\t<ButtonIconToggle isActive icon=\"plus\" onClick={action('Clicked')} size=\"S\">\n\t\t\tSize S + Active\n\t\t</ButtonIconToggle>\n\t</StackHorizontal>\n);",
+          "template": [
+            "const DefaultButtonIconToggle = () => (\n\t<StackHorizontal gap=\"XS\" justify=\"center\" align=\"center\">\n\t\t<ButtonIconToggle isActive={false} icon=\"plus\" onClick={action('Clicked')}>\n\t\t\tSize M + Inactive\n\t\t</ButtonIconToggle>\n\t\t<ButtonIconToggle isActive={false} icon=\"plus\" onClick={action('Clicked')} size=\"S\">\n\t\t\tSize S + Inactive\n\t\t</ButtonIconToggle>\n\n\t\t<ButtonIconToggle isActive icon=\"plus\" onClick={action('Clicked')}>\n\t\t\tSize M + Active\n\t\t</ButtonIconToggle>\n\t\t<ButtonIconToggle isActive icon=\"plus\" onClick={action('Clicked')} size=\"S\">\n\t\t\tSize S + Active\n\t\t</ButtonIconToggle>\n\t</StackHorizontal>\n);"
+          ]
+        },
+        "clickable-buttonicon--default-button-icon-floating": {
+          "id": "clickable-buttonicon--default-button-icon-floating",
+          "name": "Default Button Icon Floating",
+          "snippet": "const DefaultButtonIconFloating = () => (\n\t<StackHorizontal gap=\"XS\" justify=\"center\" align=\"center\">\n\t\t<ButtonIconFloating icon=\"plus\" onClick={action('Clicked')}>\n\t\t\tSize M\n\t\t</ButtonIconFloating>\n\t\t<ButtonIconFloating icon=\"plus\" onClick={action('Clicked')} size=\"S\">\n\t\t\tSize S\n\t\t</ButtonIconFloating>\n\t</StackHorizontal>\n);",
+          "template": [
+            "const DefaultButtonIconFloating = () => (\n\t<StackHorizontal gap=\"XS\" justify=\"center\" align=\"center\">\n\t\t<ButtonIconFloating icon=\"plus\" onClick={action('Clicked')}>\n\t\t\tSize M\n\t\t</ButtonIconFloating>\n\t\t<ButtonIconFloating icon=\"plus\" onClick={action('Clicked')} size=\"S\">\n\t\t\tSize S\n\t\t</ButtonIconFloating>\n\t</StackHorizontal>\n);"
+          ]
+        },
+        "clickable-buttonicon--button-icon-skeletons": {
+          "id": "clickable-buttonicon--button-icon-skeletons",
+          "name": "Button Icon Skeletons",
+          "snippet": "const ButtonIconSkeletons = () => (\n\t<StackHorizontal gap=\"XS\" align=\"center\">\n\t\t<Skeleton variant=\"buttonIcon\" />\n\t\t<Skeleton variant=\"buttonIcon\" size=\"S\" />\n\t\t<Skeleton variant=\"buttonIcon\" size=\"XS\" />\n\t</StackHorizontal>\n);",
+          "template": [
+            "const ButtonIconSkeletons = () => (\n\t<StackHorizontal gap=\"XS\" align=\"center\">\n\t\t<Skeleton variant=\"buttonIcon\" />\n\t\t<Skeleton variant=\"buttonIcon\" size=\"S\" />\n\t\t<Skeleton variant=\"buttonIcon\" size=\"XS\" />\n\t</StackHorizontal>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

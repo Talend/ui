@@ -1,0 +1,18 @@
+{
+  "components": {
+    "form-fields-about": {
+      "id": "form-fields-about",
+      "name": "form-fields-about",
+      "docs": {
+        "form-fields-about--docs": {
+          "id": "form-fields-about--docs",
+          "name": "Docs",
+          "path": "../design-system/src/stories/form/Field/FormField.mdx",
+          "title": "Form/Fields/About",
+          "content": "import { Canvas, Controls, Meta } from '@storybook/addon-docs/blocks';\n\nimport * as Stories from './FormField.stories';\nimport { Status } from '../../Status.block';\n\n<Meta of={Stories} />\n<Status id=\"formField\" />\n\n# Form Fields common rules\n\nA Form Field features a label, an input and an optional [small inline message](docs/messaging-inlinemessage--docs) for text-based inputs.\n\n## Validation rules\n\nThe validation of a field should appear when it loses focus.\n\nAny error should block the form validation. If it does not, why do we consider it to be an error?\n\nThe user must correct the error within the field. Once the error is corrected, the message should be removed.\n\n<Canvas of={Stories.FormFieldError} />\n\n## Content\n\n### Mandatory vs Optional\n\nThe default behavior is to highlight the mandatory fields by using the asterisk next to the label.\n\n<Canvas of={Stories.FormFieldRequired} />\n\n### Information\n\nA message can be displayed below the input to help the user by recommending appropriate content or suggesting an action.\n\n<Canvas of={Stories.FormFieldInformation} />\n\n### Link\n\nFor the [password input](/?path=/docs/components-form-fields-password--default-story), a link can be added under the input.\n\nIf a description or an error is applied to the field, it must be displayed between the input and the link.\n\n<Canvas of={Stories.FormFieldPassword} />\n\n## Usage\n\n<Canvas of={Stories.Usage} />\n<Controls of={Stories.Usage} />\n\n## Accessibility\n\n- The label is mandatory (even if it's not always visible)\n",
+          "summary": "# Form Fields common rules A Form Field features a label, an input and an optional [small ..."
+        }
+      }
+    }
+  }
+}
