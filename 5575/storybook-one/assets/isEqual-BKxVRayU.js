@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{K as t,q as n}from"./lib-esm-BIgClSPA.js";function r(e,t){let r=n(e),i=n(t);return+r==+i}function i(){return(i=e((()=>{t()})))()}export{r as n,i as t};
