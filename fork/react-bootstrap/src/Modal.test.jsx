@@ -1,4 +1,4 @@
-import events from 'dom-helpers/events';
+import { render as rtlRender } from '@testing-library/react';
 import React from 'react';
 import ReactDOM from 'react-dom';
 import ReactTestUtils from 'react-dom/test-utils';
@@ -219,40 +219,24 @@ describe('<Modal>', () => {
 		);
 	});
 
-	describe('cleanup', () => {
-		let offSpy;
+	it('should remove resize listener when unmounted', () => {
+		const addSpy = vi.spyOn(window, 'addEventListener');
+		const removeSpy = vi.spyOn(window, 'removeEventListener');
+		const getResizeHandlers = spy =>
+			spy.mock.calls.filter(([name]) => name === 'resize').map(([, handler]) => handler);
 
-		beforeEach(() => {
-			offSpy = sinon.spy(events, 'off');
-		});
+		const { unmount } = rtlRender(
+			<Modal show onHide={() => {}}>
+				Foo
+			</Modal>,
+		);
+		const added = getResizeHandlers(addSpy);
+		expect(added).toHaveLength(1);
 
-		afterEach(() => {
-			events.off.restore();
-		});
+		unmount();
+		expect(getResizeHandlers(removeSpy)).toContain(added[0]);
 
-		xit('should remove resize listener when unmounted', () => {
-			class Component extends React.Component {
-				constructor(props, context) {
-					super(props, context);
-
-					this.state = {
-						show: true,
-					};
-				}
-
-				render() {
-					if (!this.state.show) {
-						return null;
-					}
-
-					return <Modal show>Foo</Modal>;
-				}
-			}
-
-			const instance = render(<Component />, mountPoint);
-			instance.setState({ show: false });
-
-			expect(offSpy).to.have.been.calledWith(window, 'resize');
-		});
+		addSpy.mockRestore();
+		removeSpy.mockRestore();
 	});
 });

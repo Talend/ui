@@ -238,8 +238,8 @@ importers:
         specifier: ^2.5.1
         version: 2.5.1
       dom-helpers:
-        specifier: ^3.4.0
-        version: 3.4.0
+        specifier: ^6.0.1
+        version: 6.0.1
       invariant:
         specifier: ^2.2.4
         version: 2.2.4
@@ -510,8 +510,8 @@ importers:
         specifier: ^3.6.0
         version: 3.6.0
       dom-helpers:
-        specifier: ^3.4.0
-        version: 3.4.0
+        specifier: ^6.0.1
+        version: 6.0.1
       focus-outline-manager:
         specifier: ^1.0.2
         version: 1.0.2
@@ -5840,6 +5840,9 @@ packages:
 
   dom-helpers@5.2.1:
     resolution: {integrity: sha512-nRCa7CK3VTrM2NmGkIy4cbK7IZlgBE/PYMn55rrXefr5xXDP0LdtfPnblFDoVdcAfslJ7or6iqAUnx0CCGIWQA==}
+
+  dom-helpers@6.0.1:
+    resolution: {integrity: sha512-IKySryuFwseGkrCA/pIqlwUPOD50w1Lj/B2Yief3vBOP18k5y4t+hTqKh55gULDVeJMRitcozve+g/wVFf4sFQ==}
 
   dom-serializer@2.0.0:
     resolution: {integrity: sha512-wIkAryiqt/nV5EQKqQpo3SToSOV9J0DnbJqwK7Wv/Trc92zIAYZ4FlMu+JPFW1DfGFt81ZTCGgDEabffXeLyJg==}
@@ -13477,6 +13480,11 @@ snapshots:
       '@babel/runtime': 7.29.7
 
   dom-helpers@5.2.1:
+    dependencies:
+      '@babel/runtime': 7.29.7
+      csstype: 3.2.3
+
+  dom-helpers@6.0.1:
     dependencies:
       '@babel/runtime': 7.29.7
       csstype: 3.2.3

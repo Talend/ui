@@ -2,7 +2,11 @@ import classNames from 'classnames';
 import React from 'react';
 import PropTypes from 'prop-types';
 import ReactDOM from 'react-dom';
-import transition from 'dom-helpers/transition';
+import transitionEnd from 'dom-helpers/transitionEnd';
+
+// The slide starts 20ms after the listener is set, so the fallback that emulates a missing
+// `transitionend` must leave enough margin not to cut the animation.
+const TRANSITION_END_PADDING = 150;
 
 const propTypes = {
 	direction: PropTypes.oneOf(['prev', 'next']),
@@ -44,7 +48,7 @@ class CarouselItem extends React.Component {
 		const prevActive = prevProps.active;
 
 		if (!active && prevActive) {
-			transition.end(ReactDOM.findDOMNode(this), this.handleAnimateOutEnd);
+			this.listenAnimateOutEnd();
 		}
 
 		if (active !== prevActive) {
@@ -54,6 +58,27 @@ class CarouselItem extends React.Component {
 
 	componentWillUnmount() {
 		this.isUnmounted = true;
+		this.removeTransitionEnd?.();
+	}
+
+	listenAnimateOutEnd() {
+		const node = ReactDOM.findDOMNode(this);
+
+		this.removeTransitionEnd?.();
+		const remove = transitionEnd(
+			node,
+			event => {
+				// ignore the transitions bubbling from the item content
+				if (event.target !== node) {
+					return;
+				}
+				remove();
+				this.handleAnimateOutEnd();
+			},
+			null,
+			TRANSITION_END_PADDING,
+		);
+		this.removeTransitionEnd = remove;
 	}
 
 	handleAnimateOutEnd() {
