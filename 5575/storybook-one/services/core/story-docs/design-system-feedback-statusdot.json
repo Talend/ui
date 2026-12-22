@@ -1,0 +1,61 @@
+{
+  "components": {
+    "design-system-feedback-statusdot": {
+      "id": "design-system-feedback-statusdot",
+      "name": "StatusDot",
+      "path": "../design-system/src/stories/feedback/StatusDot.stories.tsx",
+      "import": "import {\n  StatusDot,\n  StatusDotBeta,\n  StatusDotError,\n  StatusDotInformation,\n  StatusDotSuccess,\n  StatusDotWarning,\n} from '@talend/design-system';\nimport { variants } from '../../components/StatusDot/Primitive/StatusDotPrimitive';",
+      "stories": {
+        "design-system-feedback-statusdot--beta": {
+          "id": "design-system-feedback-statusdot--beta",
+          "name": "Beta",
+          "snippet": "const Beta = () => <StatusDotBeta />;",
+          "template": [
+            "const Beta = () => <StatusDotBeta />;"
+          ]
+        },
+        "design-system-feedback-statusdot--error": {
+          "id": "design-system-feedback-statusdot--error",
+          "name": "Error",
+          "snippet": "const Error = () => <StatusDotError />;",
+          "template": [
+            "const Error = () => <StatusDotError />;"
+          ]
+        },
+        "design-system-feedback-statusdot--information": {
+          "id": "design-system-feedback-statusdot--information",
+          "name": "Information",
+          "snippet": "const Information = () => <StatusDotInformation />;",
+          "template": [
+            "const Information = () => <StatusDotInformation />;"
+          ]
+        },
+        "design-system-feedback-statusdot--success": {
+          "id": "design-system-feedback-statusdot--success",
+          "name": "Success",
+          "snippet": "const Success = () => <StatusDotSuccess />;",
+          "template": [
+            "const Success = () => <StatusDotSuccess />;"
+          ]
+        },
+        "design-system-feedback-statusdot--warning": {
+          "id": "design-system-feedback-statusdot--warning",
+          "name": "Warning",
+          "snippet": "const Warning = () => <StatusDotWarning />;",
+          "template": [
+            "const Warning = () => <StatusDotWarning />;"
+          ]
+        },
+        "design-system-feedback-statusdot--usage": {
+          "id": "design-system-feedback-statusdot--usage",
+          "name": "Usage",
+          "snippet": "const Usage = (props: StatusDotProps) => <StatusDot {...props} />;",
+          "template": [
+            "const Usage = (props: StatusDotProps) => <StatusDot {...props} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

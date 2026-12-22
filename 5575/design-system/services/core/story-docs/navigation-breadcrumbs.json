@@ -1,0 +1,45 @@
+{
+  "components": {
+    "navigation-breadcrumbs": {
+      "id": "navigation-breadcrumbs",
+      "name": "Breadcrumbs",
+      "path": "../design-system/src/stories/navigation/Breadcrumbs.stories.tsx",
+      "import": "import { Breadcrumbs } from '@talend/design-system';\nimport { BrowserRouter, Link } from 'react-router';",
+      "stories": {
+        "navigation-breadcrumbs--basic": {
+          "id": "navigation-breadcrumbs--basic",
+          "name": "Basic",
+          "snippet": "const Basic = () => (\n\t<Breadcrumbs\n\t\titems={[\n\t\t\t{\n\t\t\t\tlabel: 'Link example',\n\t\t\t\thref: '/',\n\t\t\t},\n\t\t\t{\n\t\t\t\tlabel: 'Label',\n\t\t\t\thref: '/here',\n\t\t\t},\n\t\t]}\n\t/>\n);",
+          "template": [
+            "const Basic = () => (\n\t<Breadcrumbs\n\t\titems={[\n\t\t\t{\n\t\t\t\tlabel: 'Link example',\n\t\t\t\thref: '/',\n\t\t\t},\n\t\t\t{\n\t\t\t\tlabel: 'Label',\n\t\t\t\thref: '/here',\n\t\t\t},\n\t\t]}\n\t/>\n);"
+          ]
+        },
+        "navigation-breadcrumbs--advanced": {
+          "id": "navigation-breadcrumbs--advanced",
+          "name": "Advanced",
+          "snippet": "const Advanced = () => (\n\t<Breadcrumbs\n\t\titems={[\n\t\t\t{\n\t\t\t\tlabel: 'Link example',\n\t\t\t\thref: '/',\n\t\t\t},\n\t\t\t{\n\t\t\t\tlabel: 'Link example',\n\t\t\t\thref: '/here',\n\t\t\t},\n\t\t\t{\n\t\t\t\tlabel: 'Link example',\n\t\t\t\thref: '/there',\n\t\t\t\ttarget: '_blank',\n\t\t\t},\n\t\t\t{\n\t\t\t\tlabel: 'Link example',\n\t\t\t\thref: '/away',\n\t\t\t},\n\t\t\t{\n\t\t\t\tlabel: 'Link example that is much too long and should create an ellipsis if all is well',\n\t\t\t\thref: '/more',\n\t\t\t},\n\t\t\t{\n\t\t\t\tlabel: 'Label',\n\t\t\t\thref: '/here',\n\t\t\t},\n\t\t]}\n\t/>\n);",
+          "template": [
+            "const Advanced = () => (\n\t<Breadcrumbs\n\t\titems={[\n\t\t\t{\n\t\t\t\tlabel: 'Link example',\n\t\t\t\thref: '/',\n\t\t\t},\n\t\t\t{\n\t\t\t\tlabel: 'Link example',\n\t\t\t\thref: '/here',\n\t\t\t},\n\t\t\t{\n\t\t\t\tlabel: 'Link example',\n\t\t\t\thref: '/there',\n\t\t\t\ttarget: '_blank',\n\t\t\t},\n\t\t\t{\n\t\t\t\tlabel: 'Link example',\n\t\t\t\thref: '/away',\n\t\t\t},\n\t\t\t{\n\t\t\t\tlabel: 'Link example that is much too long and should create an ellipsis if all is well',\n\t\t\t\thref: '/more',\n\t\t\t},\n\t\t\t{\n\t\t\t\tlabel: 'Label',\n\t\t\t\thref: '/here',\n\t\t\t},\n\t\t]}\n\t/>\n);"
+          ]
+        },
+        "navigation-breadcrumbs--usage": {
+          "id": "navigation-breadcrumbs--usage",
+          "name": "Usage",
+          "snippet": "const Usage = () => (\n\t<BrowserRouter>\n\t\t<Breadcrumbs\n\t\t\titems={[\n\t\t\t\t{\n\t\t\t\t\tlabel: 'Link example',\n\t\t\t\t\tas: <Link to=\"/documentation\" />,\n\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\tlabel: 'Other Link example',\n\t\t\t\t\tas: <Link to=\"/documentation\" />,\n\t\t\t\t},\n\t\t\t]}\n\t\t/>\n\t</BrowserRouter>\n);",
+          "template": [
+            "const Usage = () => (\n\t<BrowserRouter>\n\t\t<Breadcrumbs\n\t\t\titems={[\n\t\t\t\t{\n\t\t\t\t\tlabel: 'Link example',\n\t\t\t\t\tas: <Link to=\"/documentation\" />,\n\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\tlabel: 'Other Link example',\n\t\t\t\t\tas: <Link to=\"/documentation\" />,\n\t\t\t\t},\n\t\t\t]}\n\t\t/>\n\t</BrowserRouter>\n);"
+          ]
+        },
+        "navigation-breadcrumbs--full-width": {
+          "id": "navigation-breadcrumbs--full-width",
+          "name": "Full Width",
+          "snippet": "const FullWidth = () => (\n\t<BrowserRouter>\n\t\t<Breadcrumbs\n\t\t\titems={[\n\t\t\t\t{\n\t\t\t\t\tlabel: 'Link example with a label that is too long',\n\t\t\t\t\tas: <Link to=\"/documentation\" />,\n\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\tlabel: 'Link example with a label that is still too long',\n\t\t\t\t\tas: <Link to=\"/documentation\" />,\n\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\tlabel: 'Link example with a label that is yet again too long',\n\t\t\t\t\thref: '/documentation',\n\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\tlabel: 'Link example with a label that is still and forever too long',\n\t\t\t\t\thref: '/documentation',\n\t\t\t\t},\n\t\t\t]}\n\t\t/>\n\t</BrowserRouter>\n);",
+          "template": [
+            "const FullWidth = () => (\n\t<BrowserRouter>\n\t\t<Breadcrumbs\n\t\t\titems={[\n\t\t\t\t{\n\t\t\t\t\tlabel: 'Link example with a label that is too long',\n\t\t\t\t\tas: <Link to=\"/documentation\" />,\n\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\tlabel: 'Link example with a label that is still too long',\n\t\t\t\t\tas: <Link to=\"/documentation\" />,\n\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\tlabel: 'Link example with a label that is yet again too long',\n\t\t\t\t\thref: '/documentation',\n\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\tlabel: 'Link example with a label that is still and forever too long',\n\t\t\t\t\thref: '/documentation',\n\t\t\t\t},\n\t\t\t]}\n\t\t/>\n\t</BrowserRouter>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

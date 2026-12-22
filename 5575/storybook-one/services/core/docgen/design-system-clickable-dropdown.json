@@ -1,0 +1,222 @@
+{
+  "components": {
+    "design-system-clickable-dropdown": {
+      "id": "design-system-clickable-dropdown",
+      "name": "Dropdown",
+      "path": "../design-system/src/stories/clickable/Dropdown.stories.tsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Dropdown",
+        "exportName": "Dropdown",
+        "filePath": "/home/runner/work/ui/ui/packages/design-system/src/index.ts",
+        "description": "",
+        "jsDocTags": {},
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactElement<ForwardRefExoticComponent<Omit<HTMLProps<HTMLButtonElement>, \"ref\" | \"size\" | \"wrap\" | \"loop\"> & { type?: \"button\" | \"submit\" | \"reset\" | undefined; children: ReactNode | ReactNode[]; onClick?: ((event: MouseEvent<...> | KeyboardEvent) => void) | undefined; } & RefAttributes<...>>, string | JSXElementCo..."
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropdownPropsType",
+              "fileName": "../design-system/src/components/Dropdown/Dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Dropdown/Dropdown.tsx"
+              }
+            ]
+          },
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "DropdownItemType[]",
+              "element": {
+                "name": "DropdownItemType"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropdownPropsType",
+              "fileName": "../design-system/src/components/Dropdown/Dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Dropdown/Dropdown.tsx"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropdownPropsType",
+              "fileName": "../design-system/src/components/Dropdown/Dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Dropdown/Dropdown.tsx"
+              }
+            ]
+          },
+          "data-feature": {
+            "name": "data-feature",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DataAttributes",
+              "fileName": "../design-system/src/types/index.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/types/index.ts"
+              }
+            ]
+          },
+          "data-test": {
+            "name": "data-test",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DataAttributes",
+              "fileName": "../design-system/src/types/index.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/types/index.ts"
+              }
+            ]
+          },
+          "data-testid": {
+            "name": "data-testid",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DataAttributes",
+              "fileName": "../design-system/src/types/index.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/types/index.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactElement<ForwardRefExoticComponent<Omit<HTMLProps<HTMLButtonElement>, \"ref\" | \"size\" | \"wrap\" | \"loop\"> & { type?: \"button\" | \"submit\" | \"reset\" | undefined; children: ReactNode | ReactNode[]; onClick?: ((event: MouseEvent<...> | KeyboardEvent) => void) | undefined; } & RefAttributes<...>>, string | JSXElementCo..."
+          },
+          "table": {
+            "type": {
+              "summary": "ReactElement<ForwardRefExoticComponent<Omit<HTMLProps<HTMLButtonElement>, \"ref\" | \"size\" | \"wrap\" | \"loop\"> & { type?: \"button\" | \"submit\" | \"reset\" | undefined; children: ReactNode | ReactNode[]; onClick?: ((event: MouseEvent<...> | KeyboardEvent) => void) | undefined; } & RefAttributes<...>>, string | JSXElementCo..."
+            }
+          }
+        },
+        "items": {
+          "name": "items",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "DropdownItemType[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "DropdownItemType"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "DropdownItemType[]"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "data-feature": {
+          "name": "data-feature",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "data-test": {
+          "name": "data-test",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "data-testid": {
+          "name": "data-testid",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

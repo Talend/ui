@@ -1,0 +1,1 @@
+import{t as e}from"./rolldown-runtime-CRPlNszT.js";import{t}from"./react-dom-BrbW0O1f.js";var n=e((e=>{var n=t();e.createRoot=n.createRoot,e.hydrateRoot=n.hydrateRoot}));export{n as t};

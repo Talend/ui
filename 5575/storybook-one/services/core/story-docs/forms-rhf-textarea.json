@@ -1,0 +1,37 @@
+{
+  "components": {
+    "forms-rhf-textarea": {
+      "id": "forms-rhf-textarea",
+      "name": "TextArea",
+      "path": "../forms/src/rhf/fields/TextArea/TextArea.stories.jsx",
+      "import": "import { Form } from '@talend/design-system';\nimport { FormProvider } from 'react-hook-form';\nimport { TextArea } from '@talend/react-forms';",
+      "stories": {
+        "forms-rhf-textarea--states": {
+          "id": "forms-rhf-textarea--states",
+          "name": "States",
+          "snippet": "const States = props => {\n\tconst rhf = useForm();\n\treturn (\n\t\t<FormProvider {...rhf}>\n\t\t\t<Form onSubmit={rhf.handleSubmit(action('submit'))} noValidate>\n\t\t\t\t<TextArea id=\"name\" {...props} />\n\t\t\t\t<TextArea id=\"disabled\" name=\"disabled\" label=\"Disabled\" defaultValue=\"Jimmy\" disabled />\n\t\t\t\t<TextArea id=\"readonly\" name=\"readonly\" label=\"Readonly\" defaultValue=\"Jimmy\" readOnly />\n\t\t\t\t<Form.Buttons>\n\t\t\t\t\t<button type=\"submit\" className=\"btn btn-primary\">\n\t\t\t\t\t\tSubmit\n\t\t\t\t\t</button>\n\t\t\t\t</Form.Buttons>\n\t\t\t</Form>\n\t\t</FormProvider>\n\t);\n};",
+          "template": [
+            "const States = props => {\n\tconst rhf = useForm();\n\treturn (\n\t\t<FormProvider {...rhf}>\n\t\t\t<Form onSubmit={rhf.handleSubmit(action('submit'))} noValidate>\n\t\t\t\t<TextArea id=\"name\" {...props} />\n\t\t\t\t<TextArea id=\"disabled\" name=\"disabled\" label=\"Disabled\" defaultValue=\"Jimmy\" disabled />\n\t\t\t\t<TextArea id=\"readonly\" name=\"readonly\" label=\"Readonly\" defaultValue=\"Jimmy\" readOnly />\n\t\t\t\t<Form.Buttons>\n\t\t\t\t\t<button type=\"submit\" className=\"btn btn-primary\">\n\t\t\t\t\t\tSubmit\n\t\t\t\t\t</button>\n\t\t\t\t</Form.Buttons>\n\t\t\t</Form>\n\t\t</FormProvider>\n\t);\n};"
+          ]
+        },
+        "forms-rhf-textarea--description": {
+          "id": "forms-rhf-textarea--description",
+          "name": "Description",
+          "snippet": "const Description = props => {\n\tconst rhf = useForm();\n\n\treturn (\n\t\t<FormProvider {...rhf}>\n\t\t\t<Form onSubmit={rhf.handleSubmit(action('submit'))} noValidate>\n\t\t\t\t<TextArea id=\"description\" {...props} />\n\t\t\t\t<Form.Buttons>\n\t\t\t\t\t<button type=\"submit\" className=\"btn btn-primary\">\n\t\t\t\t\t\tSubmit\n\t\t\t\t\t</button>\n\t\t\t\t</Form.Buttons>\n\t\t\t</Form>\n\t\t</FormProvider>\n\t);\n};",
+          "template": [
+            "const Description = props => {\n\tconst rhf = useForm();\n\n\treturn (\n\t\t<FormProvider {...rhf}>\n\t\t\t<Form onSubmit={rhf.handleSubmit(action('submit'))} noValidate>\n\t\t\t\t<TextArea id=\"description\" {...props} />\n\t\t\t\t<Form.Buttons>\n\t\t\t\t\t<button type=\"submit\" className=\"btn btn-primary\">\n\t\t\t\t\t\tSubmit\n\t\t\t\t\t</button>\n\t\t\t\t</Form.Buttons>\n\t\t\t</Form>\n\t\t</FormProvider>\n\t);\n};"
+          ]
+        },
+        "forms-rhf-textarea--validation": {
+          "id": "forms-rhf-textarea--validation",
+          "name": "Validation",
+          "snippet": "const Validation = props => {\n\tconst rhf = useForm({ mode: 'onBlur' });\n\n\treturn (\n\t\t<FormProvider {...rhf}>\n\t\t\t<Form onSubmit={rhf.handleSubmit(action('submit'))} noValidate>\n\t\t\t\t<TextArea id=\"required\" {...props} rules={{ required: 'This is required' }} />\n\t\t\t\t<TextArea\n\t\t\t\t\tid=\"notLol\"\n\t\t\t\t\tname=\"notLol\"\n\t\t\t\t\tlabel=\"Not lol\"\n\t\t\t\t\trules={{\n\t\t\t\t\t\tvalidate(value) {\n\t\t\t\t\t\t\treturn value === 'lol' ? 'This should not be lol' : null;\n\t\t\t\t\t\t},\n\t\t\t\t\t}}\n\t\t\t\t\trequired\n\t\t\t\t/>\n\t\t\t\t<Form.Buttons>\n\t\t\t\t\t<button type=\"submit\" className=\"btn btn-primary\">\n\t\t\t\t\t\tSubmit\n\t\t\t\t\t</button>\n\t\t\t\t</Form.Buttons>\n\t\t\t</Form>\n\t\t</FormProvider>\n\t);\n};",
+          "template": [
+            "const Validation = props => {\n\tconst rhf = useForm({ mode: 'onBlur' });\n\n\treturn (\n\t\t<FormProvider {...rhf}>\n\t\t\t<Form onSubmit={rhf.handleSubmit(action('submit'))} noValidate>\n\t\t\t\t<TextArea id=\"required\" {...props} rules={{ required: 'This is required' }} />\n\t\t\t\t<TextArea\n\t\t\t\t\tid=\"notLol\"\n\t\t\t\t\tname=\"notLol\"\n\t\t\t\t\tlabel=\"Not lol\"\n\t\t\t\t\trules={{\n\t\t\t\t\t\tvalidate(value) {\n\t\t\t\t\t\t\treturn value === 'lol' ? 'This should not be lol' : null;\n\t\t\t\t\t\t},\n\t\t\t\t\t}}\n\t\t\t\t\trequired\n\t\t\t\t/>\n\t\t\t\t<Form.Buttons>\n\t\t\t\t\t<button type=\"submit\" className=\"btn btn-primary\">\n\t\t\t\t\t\tSubmit\n\t\t\t\t\t</button>\n\t\t\t\t</Form.Buttons>\n\t\t\t</Form>\n\t\t</FormProvider>\n\t);\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{n as t,t as n}from"./Dialog.component-Birva8YX.js";var r;function i(){return(i=e((()=>{t(),r=n})))()}export{i as n,r as t};

@@ -1,0 +1,61 @@
+{
+  "components": {
+    "design-system-navigation-accordion": {
+      "id": "design-system-navigation-accordion",
+      "name": "Accordion",
+      "path": "../design-system/src/stories/navigation/Accordion.stories.tsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Accordion",
+        "exportName": "Accordion",
+        "filePath": "/home/runner/work/ui/ui/packages/design-system/src/index.ts",
+        "description": "",
+        "jsDocTags": {},
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactElement<any, string | JSXElementConstructor<any>>[]",
+              "element": {
+                "name": "ReactElement<any, string | JSXElementConstructor<any>>"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AccordionProps",
+              "fileName": "../design-system/src/components/Accordion/Accordion.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Accordion/Accordion.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "ReactElement<any, string | JSXElementConstructor<any>>[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "ReactElement<any, string | JSXElementConstructor<any>>"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ReactElement<any, string | JSXElementConstructor<any>>[]"
+            }
+          }
+        }
+      }
+    }
+  }
+}

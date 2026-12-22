@@ -1,0 +1,69 @@
+{
+  "components": {
+    "components-messaging-communication-stepper": {
+      "id": "components-messaging-communication-stepper",
+      "name": "Stepper",
+      "path": "../components/src/Stepper/Stepper.stories.jsx",
+      "import": "import { Action, Stepper } from '@talend/react-components';\nimport { ButtonPrimary, ButtonSecondary, Link, StackHorizontal, StackVertical } from '@talend/design-system';",
+      "stories": {
+        "components-messaging-communication-stepper--stepper-default": {
+          "id": "components-messaging-communication-stepper--stepper-default",
+          "name": "Stepper Default",
+          "snippet": "const StepperDefault = () => {\n\tconst steps = [\n\t\t{ label: 'Fetch Sample', status: Stepper.LOADING_STEP_STATUSES.SUCCESS },\n\t\t{\n\t\t\tlabel: 'Global Quality',\n\t\t\tstatus: Stepper.LOADING_STEP_STATUSES.LOADING,\n\t\t},\n\t\t{ label: 'Flattening', status: Stepper.LOADING_STEP_STATUSES.LOADING },\n\t\t{\n\t\t\tlabel: 'Column Quality',\n\t\t\tstatus: Stepper.LOADING_STEP_STATUSES.PENDING,\n\t\t},\n\t];\n\treturn <Stepper steps={steps} title={title} />;\n};",
+          "template": [
+            "const StepperDefault = () => {\n\tconst steps = [\n\t\t{ label: 'Fetch Sample', status: Stepper.LOADING_STEP_STATUSES.SUCCESS },\n\t\t{\n\t\t\tlabel: 'Global Quality',\n\t\t\tstatus: Stepper.LOADING_STEP_STATUSES.LOADING,\n\t\t},\n\t\t{ label: 'Flattening', status: Stepper.LOADING_STEP_STATUSES.LOADING },\n\t\t{\n\t\t\tlabel: 'Column Quality',\n\t\t\tstatus: Stepper.LOADING_STEP_STATUSES.PENDING,\n\t\t},\n\t];\n\treturn <Stepper steps={steps} title={title} />;\n};"
+          ]
+        },
+        "components-messaging-communication-stepper--stepper-with-error": {
+          "id": "components-messaging-communication-stepper--stepper-with-error",
+          "name": "Stepper With Error",
+          "snippet": "const StepperWithError = () => {\n\tconst steps = [\n\t\t{\n\t\t\tlabel: 'Fetch Sample',\n\t\t\tstatus: Stepper.LOADING_STEP_STATUSES.SUCCESS,\n\t\t\tmessage: { label: 'Everything is fine 🔥🐶' },\n\t\t},\n\t\t{\n\t\t\tlabel: 'Global Quality',\n\t\t\tstatus: Stepper.LOADING_STEP_STATUSES.FAILURE,\n\t\t\tmessage: {\n\t\t\t\tlabel:\n\t\t\t\t\t\"We couldn't connect to the remote engine - We couldn't connect to the remote engine - We couldn't connect to the remote engine - We couldn't connect to the remote engine - We couldn't connect to the remote engine - We couldn't connect to the remote engine - We couldn't connect to the remote engine - We couldn't connect to the remote engine\",\n\t\t\t},\n\t\t},\n\t\t{ label: 'Flattening', status: Stepper.LOADING_STEP_STATUSES.ABORTED },\n\t\t{\n\t\t\tlabel: 'Column Quality',\n\t\t\tstatus: Stepper.LOADING_STEP_STATUSES.ABORTED,\n\t\t},\n\t];\n\treturn <Stepper steps={steps} title={title} renderActions={renderActions} />;\n};",
+          "template": [
+            "const StepperWithError = () => {\n\tconst steps = [\n\t\t{\n\t\t\tlabel: 'Fetch Sample',\n\t\t\tstatus: Stepper.LOADING_STEP_STATUSES.SUCCESS,\n\t\t\tmessage: { label: 'Everything is fine 🔥🐶' },\n\t\t},\n\t\t{\n\t\t\tlabel: 'Global Quality',\n\t\t\tstatus: Stepper.LOADING_STEP_STATUSES.FAILURE,\n\t\t\tmessage: {\n\t\t\t\tlabel:\n\t\t\t\t\t\"We couldn't connect to the remote engine - We couldn't connect to the remote engine - We couldn't connect to the remote engine - We couldn't connect to the remote engine - We couldn't connect to the remote engine - We couldn't connect to the remote engine - We couldn't connect to the remote engine - We couldn't connect to the remote engine\",\n\t\t\t},\n\t\t},\n\t\t{ label: 'Flattening', status: Stepper.LOADING_STEP_STATUSES.ABORTED },\n\t\t{\n\t\t\tlabel: 'Column Quality',\n\t\t\tstatus: Stepper.LOADING_STEP_STATUSES.ABORTED,\n\t\t},\n\t];\n\treturn <Stepper steps={steps} title={title} renderActions={renderActions} />;\n};"
+          ]
+        },
+        "components-messaging-communication-stepper--stepper-without-steps": {
+          "id": "components-messaging-communication-stepper--stepper-without-steps",
+          "name": "Stepper Without Steps",
+          "snippet": "const StepperWithoutSteps = () => (\n\t<Stepper title={title} renderActions={renderActions}>\n\t\t<p>No step to display here, it means content is already loaded.</p>\n\t</Stepper>\n);",
+          "template": [
+            "const StepperWithoutSteps = () => (\n\t<Stepper title={title} renderActions={renderActions}>\n\t\t<p>No step to display here, it means content is already loaded.</p>\n\t</Stepper>\n);"
+          ]
+        },
+        "components-messaging-communication-stepper--stepper-successful-without-transition": {
+          "id": "components-messaging-communication-stepper--stepper-successful-without-transition",
+          "name": "Stepper Successful Without Transition",
+          "snippet": "const StepperSuccessfulWithoutTransition = () => (\n\t<Stepper\n\t\ttitle={title}\n\t\tsteps={[{ label: 'Fetch Sample', status: Stepper.LOADING_STEP_STATUSES.SUCCESS }]}\n\t/>\n);",
+          "template": [
+            "const StepperSuccessfulWithoutTransition = () => (\n\t<Stepper\n\t\ttitle={title}\n\t\tsteps={[{ label: 'Fetch Sample', status: Stepper.LOADING_STEP_STATUSES.SUCCESS }]}\n\t/>\n);"
+          ]
+        },
+        "components-messaging-communication-stepper--form-stepper": {
+          "id": "components-messaging-communication-stepper--form-stepper",
+          "name": "Form Stepper",
+          "snippet": "const FormStepper = () => (\n\t<Stepper.Form>\n\t\t<Stepper.Form.Step.Validated title=\"I'm ok\" />\n\t\t<Stepper.Form.Step.Validated title=\"Hey\" />\n\t\t<Stepper.Form.Step.Validated title=\"Yup\" />\n\t\t<Stepper.Form.Step.InProgress title=\"Hey, I'm in progress\" />\n\t\t<Stepper.Form.Step.Disabled title=\"I'm disabled\" />\n\t\t<Stepper.Form.Step.Enabled title=\"I'm enabled\" />\n\t</Stepper.Form>\n);",
+          "template": [
+            "const FormStepper = () => (\n\t<Stepper.Form>\n\t\t<Stepper.Form.Step.Validated title=\"I'm ok\" />\n\t\t<Stepper.Form.Step.Validated title=\"Hey\" />\n\t\t<Stepper.Form.Step.Validated title=\"Yup\" />\n\t\t<Stepper.Form.Step.InProgress title=\"Hey, I'm in progress\" />\n\t\t<Stepper.Form.Step.Disabled title=\"I'm disabled\" />\n\t\t<Stepper.Form.Step.Enabled title=\"I'm enabled\" />\n\t</Stepper.Form>\n);"
+          ]
+        },
+        "components-messaging-communication-stepper--horizontal-form-stepper": {
+          "id": "components-messaging-communication-stepper--horizontal-form-stepper",
+          "name": "Horizontal Form Stepper",
+          "snippet": "const HorizontalFormStepper = () => (\n\t<Stepper.Form.Horizontal>\n\t\t<Stepper.Form.Step.Validated title=\"I'm ok\" />\n\t\t<Stepper.Form.Step.InProgress title=\"Hey, I'm in progress\" />\n\t\t<Stepper.Form.Step.Enabled title=\"I'm enabled\" />\n\t</Stepper.Form.Horizontal>\n);",
+          "template": [
+            "const HorizontalFormStepper = () => (\n\t<Stepper.Form.Horizontal>\n\t\t<Stepper.Form.Step.Validated title=\"I'm ok\" />\n\t\t<Stepper.Form.Step.InProgress title=\"Hey, I'm in progress\" />\n\t\t<Stepper.Form.Step.Enabled title=\"I'm enabled\" />\n\t</Stepper.Form.Horizontal>\n);"
+          ]
+        },
+        "components-messaging-communication-stepper--stepper-successful-with-transition": {
+          "id": "components-messaging-communication-stepper--stepper-successful-with-transition",
+          "name": "Stepper Successful With Transition",
+          "snippet": "const StepperSuccessfulWithTransition = () => {\n\tconst defaultSteps = [\n\t\t{ label: 'Fetch Sample', status: Stepper.LOADING_STEP_STATUSES.SUCCESS },\n\t\t{\n\t\t\tlabel: 'Global Quality',\n\t\t\tstatus: Stepper.LOADING_STEP_STATUSES.SUCCESS,\n\t\t},\n\t\t{ label: 'Flattening', status: Stepper.LOADING_STEP_STATUSES.SUCCESS },\n\t\t{\n\t\t\tlabel: 'Column Quality',\n\t\t\tstatus: Stepper.LOADING_STEP_STATUSES.LOADING,\n\t\t},\n\t];\n\n\tfunction GetSteps(props) {\n\t\tconst [steps, setSteps] = useState(defaultSteps);\n\n\t\tconst init = () => {\n\t\t\tsetSteps([\n\t\t\t\t{\n\t\t\t\t\tlabel: 'Fetch Sample',\n\t\t\t\t\tstatus: Stepper.LOADING_STEP_STATUSES.SUCCESS,\n\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\tlabel: 'Global Quality',\n\t\t\t\t\tstatus: Stepper.LOADING_STEP_STATUSES.SUCCESS,\n\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\tlabel: 'Flattening',\n\t\t\t\t\tstatus: Stepper.LOADING_STEP_STATUSES.SUCCESS,\n\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\tlabel: 'Column Quality',\n\t\t\t\t\tstatus: Stepper.LOADING_STEP_STATUSES.LOADING,\n\t\t\t\t},\n\t\t\t]);\n\t\t};\n\n\t\tconst end = () => {\n\t\t\tsetSteps([\n\t\t\t\t{\n\t\t\t\t\tlabel: 'Fetch Sample',\n\t\t\t\t\tstatus: Stepper.LOADING_STEP_STATUSES.SUCCESS,\n\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\tlabel: 'Global Quality',\n\t\t\t\t\tstatus: Stepper.LOADING_STEP_STATUSES.SUCCESS,\n\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\tlabel: 'Flattening',\n\t\t\t\t\tstatus: Stepper.LOADING_STEP_STATUSES.SUCCESS,\n\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\tlabel: 'Column Quality',\n\t\t\t\t\tstatus: Stepper.LOADING_STEP_STATUSES.SUCCESS,\n\t\t\t\t},\n\t\t\t]);\n\t\t};\n\n\t\treturn (\n\t\t\t<div>\n\t\t\t\t<div>\n\t\t\t\t\t<Action onClick={init} label=\"init\" />\n\t\t\t\t\t<Action onClick={end} label=\"end\" />\n\t\t\t\t</div>\n\t\t\t\t{props.children(steps)}\n\t\t\t</div>\n\t\t);\n\t}\n\n\treturn (\n\t\t<GetSteps>\n\t\t\t{steps => (\n\t\t\t\t<Stepper steps={steps} title={title}>\n\t\t\t\t\t<div>\n\t\t\t\t\t\tContent is loaded.\n\t\t\t\t\t\t<div>\n\t\t\t\t\t\t\t<Action\n\t\t\t\t\t\t\t\tlabel=\"Action\"\n\t\t\t\t\t\t\t\tbsStyle=\"info\"\n\t\t\t\t\t\t\t\tclassName=\"btn-inverse button-padding\"\n\t\t\t\t\t\t\t\tonClick={action('click')}\n\t\t\t\t\t\t\t/>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</Stepper>\n\t\t\t)}\n\t\t</GetSteps>\n\t);\n};",
+          "template": [
+            "const StepperSuccessfulWithTransition = () => {\n\tconst defaultSteps = [\n\t\t{ label: 'Fetch Sample', status: Stepper.LOADING_STEP_STATUSES.SUCCESS },\n\t\t{\n\t\t\tlabel: 'Global Quality',\n\t\t\tstatus: Stepper.LOADING_STEP_STATUSES.SUCCESS,\n\t\t},\n\t\t{ label: 'Flattening', status: Stepper.LOADING_STEP_STATUSES.SUCCESS },\n\t\t{\n\t\t\tlabel: 'Column Quality',\n\t\t\tstatus: Stepper.LOADING_STEP_STATUSES.LOADING,\n\t\t},\n\t];\n\n\tfunction GetSteps(props) {\n\t\tconst [steps, setSteps] = useState(defaultSteps);\n\n\t\tconst init = () => {\n\t\t\tsetSteps([\n\t\t\t\t{\n\t\t\t\t\tlabel: 'Fetch Sample',\n\t\t\t\t\tstatus: Stepper.LOADING_STEP_STATUSES.SUCCESS,\n\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\tlabel: 'Global Quality',\n\t\t\t\t\tstatus: Stepper.LOADING_STEP_STATUSES.SUCCESS,\n\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\tlabel: 'Flattening',\n\t\t\t\t\tstatus: Stepper.LOADING_STEP_STATUSES.SUCCESS,\n\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\tlabel: 'Column Quality',\n\t\t\t\t\tstatus: Stepper.LOADING_STEP_STATUSES.LOADING,\n\t\t\t\t},\n\t\t\t]);\n\t\t};\n\n\t\tconst end = () => {\n\t\t\tsetSteps([\n\t\t\t\t{\n\t\t\t\t\tlabel: 'Fetch Sample',\n\t\t\t\t\tstatus: Stepper.LOADING_STEP_STATUSES.SUCCESS,\n\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\tlabel: 'Global Quality',\n\t\t\t\t\tstatus: Stepper.LOADING_STEP_STATUSES.SUCCESS,\n\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\tlabel: 'Flattening',\n\t\t\t\t\tstatus: Stepper.LOADING_STEP_STATUSES.SUCCESS,\n\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\tlabel: 'Column Quality',\n\t\t\t\t\tstatus: Stepper.LOADING_STEP_STATUSES.SUCCESS,\n\t\t\t\t},\n\t\t\t]);\n\t\t};\n\n\t\treturn (\n\t\t\t<div>\n\t\t\t\t<div>\n\t\t\t\t\t<Action onClick={init} label=\"init\" />\n\t\t\t\t\t<Action onClick={end} label=\"end\" />\n\t\t\t\t</div>\n\t\t\t\t{props.children(steps)}\n\t\t\t</div>\n\t\t);\n\t}\n\n\treturn (\n\t\t<GetSteps>\n\t\t\t{steps => (\n\t\t\t\t<Stepper steps={steps} title={title}>\n\t\t\t\t\t<div>\n\t\t\t\t\t\tContent is loaded.\n\t\t\t\t\t\t<div>\n\t\t\t\t\t\t\t<Action\n\t\t\t\t\t\t\t\tlabel=\"Action\"\n\t\t\t\t\t\t\t\tbsStyle=\"info\"\n\t\t\t\t\t\t\t\tclassName=\"btn-inverse button-padding\"\n\t\t\t\t\t\t\t\tonClick={action('click')}\n\t\t\t\t\t\t\t/>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</Stepper>\n\t\t\t)}\n\t\t</GetSteps>\n\t);\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
