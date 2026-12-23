@@ -1,5 +1,5 @@
 ---
-'@talend/react-bootstrap': patch
+'@talend/react-bootstrap': major
 ---
 
 chore(react-bootstrap): upgrade react-overlays from 0.9.3 to 5.2.1
