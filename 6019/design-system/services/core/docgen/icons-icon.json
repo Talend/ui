@@ -1,0 +1,317 @@
+{
+  "components": {
+    "icons-icon": {
+      "id": "icons-icon",
+      "name": "Icon",
+      "path": "../design-system/src/stories/icons/Icon.stories.tsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Icon",
+        "exportName": "Icon",
+        "filePath": "/home/runner/work/ui/ui/packages/design-system/src/index.ts",
+        "description": "",
+        "jsDocTags": {},
+        "props": {
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'talend-empty-space'"
+            },
+            "parent": {
+              "name": "IconProps",
+              "fileName": "../design-system/src/components/Icon/Icon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Icon/Icon.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "IconProps",
+              "fileName": "../design-system/src/components/Icon/Icon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Icon/Icon.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "IconProps",
+              "fileName": "../design-system/src/components/Icon/Icon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Icon/Icon.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "IconProps",
+              "fileName": "../design-system/src/components/Icon/Icon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Icon/Icon.tsx"
+              }
+            ]
+          },
+          "transform": {
+            "name": "transform",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "SVG_TRANSFORMS.Spin | SVG_TRANSFORMS.Rotate45 | SVG_TRANSFORMS.Rotate90 | SVG_TRANSFORMS.Rotate135 | SVG_TRANSFORMS.Rotate180 | SVG_TRANSFORMS.Rotate225 | SVG_TRANSFORMS.Rotate270 | SVG_TRANSFORMS.Rotate315 | SVG_TRANSFORMS.FlipHorizontal | SVG_TRANSFORMS.FlipVertical",
+              "value": [
+                {
+                  "value": "\"spin\""
+                },
+                {
+                  "value": "\"rotate-45\""
+                },
+                {
+                  "value": "\"rotate-90\""
+                },
+                {
+                  "value": "\"rotate-135\""
+                },
+                {
+                  "value": "\"rotate-180\""
+                },
+                {
+                  "value": "\"rotate-225\""
+                },
+                {
+                  "value": "\"rotate-270\""
+                },
+                {
+                  "value": "\"rotate-315\""
+                },
+                {
+                  "value": "\"flip-horizontal\""
+                },
+                {
+                  "value": "\"flip-vertical\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "IconProps",
+              "fileName": "../design-system/src/components/Icon/Icon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Icon/Icon.tsx"
+              }
+            ]
+          },
+          "border": {
+            "name": "border",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "IconProps",
+              "fileName": "../design-system/src/components/Icon/Icon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Icon/Icon.tsx"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "((instance: SVGSVGElement | null) => void) | RefObject<SVGSVGElement> | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PropsWithRef",
+              "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "name": {
+          "name": "name",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'talend-empty-space'"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "transform": {
+          "name": "transform",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "SVG_TRANSFORMS.Spin | SVG_TRANSFORMS.Rotate45 | SVG_TRANSFORMS.Rotate90 | SVG_TRANSFORMS.Rotate135 | SVG_TRANSFORMS.Rotate180 | SVG_TRANSFORMS.Rotate225 | SVG_TRANSFORMS.Rotate270 | SVG_TRANSFORMS.Rotate315 | SVG_TRANSFORMS.FlipHorizontal | SVG_TRANSFORMS.FlipVertical",
+            "name": "enum",
+            "value": [
+              "spin",
+              "rotate-45",
+              "rotate-90",
+              "rotate-135",
+              "rotate-180",
+              "rotate-225",
+              "rotate-270",
+              "rotate-315",
+              "flip-horizontal",
+              "flip-vertical"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"spin\" | \"rotate-45\" | \"rotate-90\" | \"rotate-135\" | \"rotate-180\" | \"rotate-225\" | \"rotate-270\" | \"rotate-315\" | \"flip-horizontal\" | \"flip-vertical\""
+            }
+          }
+        },
+        "border": {
+          "name": "border",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "((instance: SVGSVGElement | null) => void) | RefObject<SVGSVGElement> | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "((instance: SVGSVGElement | null) => void) | RefObject<SVGSVGElement> | null | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

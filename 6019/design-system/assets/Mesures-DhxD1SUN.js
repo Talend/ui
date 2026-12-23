@@ -1,0 +1,7 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{I as t,L as n,f as r,u as i}from"./blocks-D5ODihs1.js";import{t as a}from"./jsx-runtime-x_iW0LEf.js";import{t as o,v as s}from"./lib-esm-HTXsTqjT.js";import{c,s as l}from"./Transition-bDVSFJql.js";import{r as u,t as d}from"./TokenValue-BP62UBWy.js";function f(e){let t={h1:`h1`,h2:`h2`,...n(),...e.components};return m.jsxs(m.Fragment,{children:[m.jsx(i,{title:`Design Tokens/Measures`}),`
+`,m.jsx(t.h1,{id:`measures`,children:`Measures`}),`
+`,m.jsx(s,{}),`
+`,m.jsx(t.h2,{id:`spacing`,children:`Spacing`}),`
+`,m.jsx(d,{style:e=>({padding:e.value,backgroundColor:c.coralColorAccentBackground,minHeight:`100%`}),type:`measure`,category:`spacing`,children:e=>m.jsx(`div`,{style:{border:`${c.coralBorderSDashed} ${c.coralColorAccentBorder}`,borderRadius:c.coralRadiusM,backgroundColor:c.coralColorNeutralBackground,display:`flex`,justifyContent:`center`,alignItems:`center`,width:`100%`,minHeight:`100%`},children:e.value})}),`
+`,m.jsx(t.h2,{id:`sizing`,children:`Sizing`}),`
+`,m.jsx(d,{style:e=>({minHeight:`100%`}),type:`measure`,category:`sizing`,children:e=>m.jsx(`div`,{style:{display:`flex`,justifyContent:`center`,alignItems:`center`,height:e.value},children:e.value})})]})}function p(e={}){let{wrapper:t}={...n(),...e.components};return t?m.jsx(t,{...e,children:m.jsx(f,{...e})}):f(e)}var m;function h(){return(h=e((()=>{m=a(),t(),r(),l(),o(),u()})))()}h();export{p as default};

@@ -1,0 +1,4 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{I as t,L as n,f as r,u as i}from"./blocks-D5ODihs1.js";import{t as a}from"./jsx-runtime-x_iW0LEf.js";import{t as o,v as s}from"./lib-esm-HTXsTqjT.js";import{r as c,t as l}from"./TokenValue-BP62UBWy.js";function u(e){let t={h1:`h1`,...n(),...e.components};return f.jsxs(f.Fragment,{children:[f.jsx(i,{title:`Design Tokens/Gradients`}),`
+`,f.jsx(t.h1,{id:`gradients`,children:`Gradients`}),`
+`,f.jsx(s,{}),`
+`,f.jsx(l,{style:e=>({background:e.value}),type:`gradient`})]})}function d(e={}){let{wrapper:t}={...n(),...e.components};return t?f.jsx(t,{...e,children:f.jsx(u,{...e})}):u(e)}var f;function p(){return(p=e((()=>{f=a(),t(),r(),o(),c()})))()}p();export{d as default};

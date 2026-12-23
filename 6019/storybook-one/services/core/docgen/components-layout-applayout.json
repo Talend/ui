@@ -1,0 +1,36 @@
+{
+  "components": {
+    "components-layout-applayout": {
+      "id": "components-layout-applayout",
+      "name": "Layout",
+      "path": "../components/src/Layout/AppLayout.stories.jsx",
+      "jsDocTags": {
+        "example": [
+          "body > div {\ndisplay: flex;\nwidth: 100vw;\nmax-height: 100vh;\noverflow: hidden;\n}",
+          "<Layout mode=\"TwoColumns\" one={one} two={two}></Layout>"
+        ],
+        "param": [
+          "props react props"
+        ]
+      },
+      "description": "The Layout component is a container\nthat should follow the body of your App.\nIf the Layout is not after the body you have to\nadd some CSS",
+      "reactComponentMeta": {
+        "displayName": "Layout",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/components/src/Layout/index.js",
+        "description": "The Layout component is a container\nthat should follow the body of your App.\nIf the Layout is not after the body you have to\nadd some CSS",
+        "jsDocTags": {
+          "example": [
+            "body > div {\ndisplay: flex;\nwidth: 100vw;\nmax-height: 100vh;\noverflow: hidden;\n}",
+            "<Layout mode=\"TwoColumns\" one={one} two={two}></Layout>"
+          ],
+          "param": [
+            "props react props"
+          ]
+        },
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

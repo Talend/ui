@@ -1,0 +1,19 @@
+{
+  "components": {
+    "actionicontoggle": {
+      "id": "actionicontoggle",
+      "name": "ActionIconToggle",
+      "path": "./src/ActionIconToggle/ActionIconToggle.stories.jsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ActionIconToggle",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/containers/src/ActionIconToggle/index.js",
+        "description": "",
+        "jsDocTags": {},
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}
