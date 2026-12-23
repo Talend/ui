@@ -1,5 +1,12 @@
 # @talend/react-sagas
 
+## 11.0.1
+
+### Patch Changes
+
+- Updated dependencies [c10de1f]
+  - @talend/react-cmf@14.0.0
+
 ## 11.0.0
 
 ### Major Changes

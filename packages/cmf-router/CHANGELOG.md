@@ -1,5 +1,17 @@
 # Changelog
 
+## 12.0.0
+
+### Major Changes
+
+- c10de1f: chore(deps): update react-redux from 7.x to 9.3
+
+### Patch Changes
+
+- Updated dependencies [c10de1f]
+  - @talend/react-cmf@14.0.0
+  - @talend/connected-react-router@8.0.0
+
 ## 11.0.2
 
 ### Patch Changes

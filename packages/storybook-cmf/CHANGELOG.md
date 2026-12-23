@@ -1,5 +1,16 @@
 # @talend/react-storybook-cmf
 
+## 15.0.0
+
+### Major Changes
+
+- c10de1f: chore(deps): update react-redux from 7.x to 9.3
+
+### Patch Changes
+
+- Updated dependencies [c10de1f]
+  - @talend/react-cmf@14.0.0
+
 ## 14.0.0
 
 ### Major Changes

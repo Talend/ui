@@ -1,5 +1,13 @@
 # @talend/icons
 
+## 8.0.6
+
+### Patch Changes
+
+- 942e3d7: Generate the icon font with webfont instead of fantasticon. The generated CSS is unchanged; multi-colour icon cut-outs are kept by rewriting their circles and rects as paths.
+- ec9eaf5: Update Vite from 7.3.8 to 8.4.4 (and @vitejs/plugin-react to 6.3.1). Build config moves from `rollupOptions` to `rolldownOptions`, and the react-virtualized pre-bundling fix is now a Rolldown plugin instead of `esbuild-plugin-react-virtualized`.
+- edb651a: Update Vite from 7.3.7 to 7.3.8.
+
 ## 8.0.5
 
 ### Patch Changes

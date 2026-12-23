@@ -1,5 +1,11 @@
 # @talend/connected-react-router
 
+## 8.0.0
+
+### Major Changes
+
+- c10de1f: chore(deps): update react-redux from 7.x to 9.3
+
 ## 7.0.1
 
 ### Patch Changes
