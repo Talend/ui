@@ -1,5 +1,12 @@
 # @talend/react-cmf-cqrs
 
+## 13.0.2
+
+### Patch Changes
+
+- Updated dependencies [c10de1f]
+  - @talend/react-cmf@14.0.0
+
 ## 13.0.1
 
 ### Patch Changes

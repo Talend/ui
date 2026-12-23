@@ -1,5 +1,11 @@
 # Changelog
 
+## 10.0.0
+
+### Major Changes
+
+- c10de1f: chore(deps): update react-redux from 7.x to 9.3
+
 ## 9.0.2
 
 ### Patch Changes

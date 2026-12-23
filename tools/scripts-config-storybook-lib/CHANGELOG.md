@@ -1,5 +1,22 @@
 # @talend/scripts-config-storybook-lib
 
+## 7.0.4
+
+### Patch Changes
+
+- ec9eaf5: Update Vite from 7.3.8 to 8.4.4 (and @vitejs/plugin-react to 6.3.1). Build config moves from `rollupOptions` to `rolldownOptions`, and the react-virtualized pre-bundling fix is now a Rolldown plugin instead of `esbuild-plugin-react-virtualized`.
+- edb651a: Update Vite from 7.3.7 to 7.3.8.
+- Updated dependencies [942e3d7]
+- Updated dependencies [f481a76]
+- Updated dependencies [c10de1f]
+- Updated dependencies [ec9eaf5]
+- Updated dependencies [edb651a]
+- Updated dependencies [edb651a]
+  - @talend/icons@8.0.6
+  - @talend/design-system@14.0.2
+  - @talend/react-cmf@14.0.0
+  - @talend/bootstrap-theme@10.1.6
+
 ## 7.0.3
 
 ### Patch Changes
