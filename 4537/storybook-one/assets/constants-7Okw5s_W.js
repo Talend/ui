@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-DJdMvP4l.js";var t,n;function r(){return(r=e((()=>{t=`tui-components`,n={small:`small`,default:`default`,large:`large`}})))()}export{t as n,r,n as t};
