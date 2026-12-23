@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-DJdMvP4l.js";import{G as t}from"./useCopyToClipboard-FffyJTyW.js";function n(e,n){e.prototype=Object.create(n.prototype),e.prototype.constructor=e,t(e,n)}function r(){return(r=e((()=>{})))()}export{r as n,n as t};
