@@ -1,4 +1,4 @@
-import { fireEvent, render, screen } from '@testing-library/react';
+import { act, fireEvent, render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 
 import Notification from './Notification.component';
@@ -224,5 +224,34 @@ describe('Notification', () => {
 
 		// then
 		expect(leaveFn).toHaveBeenCalled();
+	});
+
+	it('should animate notifications in and out', () => {
+		// given
+		jest.useFakeTimers();
+		const notification = { id: 'id', message: 'foo' };
+		const { rerender } = render(<Notification notifications={[]} leaveFn={jest.fn()} />);
+
+		// when
+		rerender(<Notification notifications={[notification]} leaveFn={jest.fn()} />);
+
+		// then
+		expect(screen.getByRole('status')).toHaveClass(
+			'tc-notification-enter',
+			'tc-notification-enter-active',
+		);
+		act(() => jest.advanceTimersByTime(300));
+		expect(screen.getByRole('status')).not.toHaveClass('tc-notification-enter');
+
+		// when
+		rerender(<Notification notifications={[]} leaveFn={jest.fn()} />);
+
+		// then
+		expect(screen.getByRole('status')).toHaveClass(
+			'tc-notification-exit',
+			'tc-notification-exit-active',
+		);
+		act(() => jest.advanceTimersByTime(300));
+		expect(screen.queryByRole('status')).not.toBeInTheDocument();
 	});
 });

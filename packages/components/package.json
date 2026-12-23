@@ -68,7 +68,7 @@
     "react-grid-layout": "^2.3.0",
     "react-is": "^18.3.1",
     "react-popper": "^2.3.0",
-    "react-transition-group": "^2.9.0",
+    "react-transition-group": "^4.4.5",
     "react-use": "^17.6.1",
     "react-virtualized": "^9.22.6",
     "reactour": "^1.19.4",

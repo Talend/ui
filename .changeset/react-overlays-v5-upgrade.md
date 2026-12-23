@@ -1,5 +1,12 @@
 ---
-'@talend/react-bootstrap': patch
+'@talend/react-bootstrap': major
+'@talend/react-components': major
+'@talend/react-containers': major
+'@talend/react-dataviz': major
+'@talend/react-faceted-search': major
+'@talend/react-faceted-search-query-client': major
+'@talend/react-forms': major
+'@talend/react-stepper': major
 ---
 
 chore(react-bootstrap): upgrade react-overlays from 0.9.3 to 5.2.1

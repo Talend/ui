@@ -1,63 +1,93 @@
 import React from 'react';
-import ReactDOM from 'react-dom';
-import ReactTestUtils from 'react-dom/test-utils';
+import { act, render, screen } from '@testing-library/react';
 
 import Fade from './Fade';
 
 describe('Fade', () => {
-	let Component, instance;
+	// eslint-disable-next-line react/prop-types
+	const Component = ({ children, ...props }) => (
+		<Fade {...props}>
+			<div>{children}</div>
+		</Fade>
+	);
 
 	beforeEach(() => {
-		Component = class extends React.Component {
-			render() {
-				let { children, ...props } = this.props;
-
-				return (
-					<Fade ref={r => (this.fade = r)} {...props} {...this.state}>
-						<div>{children}</div>
-					</Fade>
-				);
-			}
-		};
+		vi.useFakeTimers();
 	});
 
-	xit('Should default to hidden', () => {
-		instance = ReactTestUtils.renderIntoDocument(<Component>Panel content</Component>);
-
-		assert.ok(instance.fade.props.in === false);
+	afterEach(() => {
+		vi.useRealTimers();
 	});
 
-	xit('Should always have the "fade" class', () => {
-		instance = ReactTestUtils.renderIntoDocument(<Component>Panel content</Component>);
+	it('Should default to hidden', () => {
+		render(<Component>Panel content</Component>);
 
-		assert.ok(instance.fade.props.in === false);
-
-		assert.equal(ReactDOM.findDOMNode(instance).className, 'fade');
+		expect(screen.getByText('Panel content')).toHaveAttribute('class', 'fade');
 	});
 
-	xit('Should add "in" class when entering', done => {
-		instance = ReactTestUtils.renderIntoDocument(<Component>Panel content</Component>);
+	it('Should add "in" class when entering', () => {
+		const onEntering = vi.fn();
+		const onEntered = vi.fn();
+		const props = { onEntering, onEntered };
+		const { rerender } = render(<Component {...props}>Panel content</Component>);
 
-		function onEntering() {
-			assert.equal(ReactDOM.findDOMNode(instance).className, 'fade in');
-			done();
-		}
+		rerender(
+			<Component {...props} in>
+				Panel content
+			</Component>,
+		);
 
-		assert.ok(instance.fade.props.in === false);
+		const node = screen.getByText('Panel content');
+		expect(node).toHaveAttribute('class', 'fade in');
+		expect(onEntering).toHaveBeenCalledWith(node, false);
+		expect(onEntered).not.toHaveBeenCalled();
 
-		instance.setState({ in: true, onEntering });
+		act(() => vi.advanceTimersByTime(300));
+
+		expect(node).toHaveAttribute('class', 'fade in');
+		expect(onEntered).toHaveBeenCalledWith(node, false);
 	});
 
-	xit('Should remove "in" class when exiting', done => {
-		instance = ReactTestUtils.renderIntoDocument(<Component in>Panel content</Component>);
+	it('Should remove "in" class when exiting', () => {
+		const onExiting = vi.fn();
+		const onExited = vi.fn();
+		const props = { onExiting, onExited };
+		const { rerender } = render(
+			<Component {...props} in>
+				Panel content
+			</Component>,
+		);
+		const node = screen.getByText('Panel content');
+		expect(node).toHaveAttribute('class', 'fade in');
 
-		function onExiting() {
-			assert.equal(ReactDOM.findDOMNode(instance).className, 'fade');
-			done();
-		}
+		rerender(<Component {...props}>Panel content</Component>);
 
-		assert.equal(ReactDOM.findDOMNode(instance).className, 'fade in');
+		expect(node).toHaveAttribute('class', 'fade');
+		expect(onExiting).toHaveBeenCalledWith(node);
+		expect(onExited).not.toHaveBeenCalled();
 
-		instance.setState({ in: false, onExiting });
+		act(() => vi.advanceTimersByTime(300));
+
+		expect(onExited).toHaveBeenCalledWith(node);
+	});
+
+	it('Should mount on enter and unmount once faded out', () => {
+		const props = { mountOnEnter: true, unmountOnExit: true };
+		const { rerender } = render(<Component {...props}>Panel content</Component>);
+		expect(screen.queryByText('Panel content')).not.toBeInTheDocument();
+
+		rerender(
+			<Component {...props} in>
+				Panel content
+			</Component>,
+		);
+		expect(screen.getByText('Panel content')).toHaveAttribute('class', 'fade in');
+		act(() => vi.advanceTimersByTime(300));
+
+		rerender(<Component {...props}>Panel content</Component>);
+		expect(screen.getByText('Panel content')).toHaveAttribute('class', 'fade');
+		act(() => vi.advanceTimersByTime(300));
+
+		expect(screen.queryByText('Panel content')).not.toBeInTheDocument();
 	});
 });
