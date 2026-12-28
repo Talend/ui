@@ -1,0 +1,53 @@
+{
+  "components": {
+    "components-list-resourcelist": {
+      "id": "components-list-resourcelist",
+      "name": "ResourceList",
+      "path": "../components/src/ResourceList/ResourceList.stories.jsx",
+      "import": "import { Icon, ResourceList } from '@talend/react-components';",
+      "stories": {
+        "components-list-resourcelist--default": {
+          "id": "components-list-resourcelist--default",
+          "name": "Default",
+          "snippet": "const Default = () => <ResourceList {...commonProps} collection={collection} />;",
+          "template": [
+            "const Default = () => <ResourceList {...commonProps} collection={collection} />;"
+          ]
+        },
+        "components-list-resourcelist--simple": {
+          "id": "components-list-resourcelist--simple",
+          "name": "Simple",
+          "snippet": "const Simple = () => <ResourceList {...commonProps} collection={simpleCollection} />;",
+          "template": [
+            "const Simple = () => <ResourceList {...commonProps} collection={simpleCollection} />;"
+          ]
+        },
+        "components-list-resourcelist--preparations": {
+          "id": "components-list-resourcelist--preparations",
+          "name": "Preparations",
+          "snippet": "const Preparations = () => (\n\t<ResourceList {...commonProps} collection={preparations} renderAs={Preparation} />\n);",
+          "template": [
+            "const Preparations = () => (\n\t<ResourceList {...commonProps} collection={preparations} renderAs={Preparation} />\n);"
+          ]
+        },
+        "components-list-resourcelist--with-row-props": {
+          "id": "components-list-resourcelist--with-row-props",
+          "name": "With Row Props",
+          "snippet": "const WithRowProps = () => (\n\t<ResourceList\n\t\t{...commonProps}\n\t\tcollection={preparations}\n\t\trenderAs={Preparation}\n\t\trowProps={{ style: { color: 'red' }, 'data-feature': 'my.data.feature' }}\n\t/>\n);",
+          "template": [
+            "const WithRowProps = () => (\n\t<ResourceList\n\t\t{...commonProps}\n\t\tcollection={preparations}\n\t\trenderAs={Preparation}\n\t\trowProps={{ style: { color: 'red' }, 'data-feature': 'my.data.feature' }}\n\t/>\n);"
+          ]
+        },
+        "components-list-resourcelist--filtered-pipelines": {
+          "id": "components-list-resourcelist--filtered-pipelines",
+          "name": "Filtered Pipelines",
+          "snippet": "const FilteredPipelines = () => (\n\t<FilteredResourceList collection={pipelines} renderAs={Pipeline} />\n);",
+          "template": [
+            "const FilteredPipelines = () => (\n\t<FilteredResourceList collection={pipelines} renderAs={Pipeline} />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

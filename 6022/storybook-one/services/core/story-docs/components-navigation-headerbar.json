@@ -1,0 +1,141 @@
+{
+  "components": {
+    "components-navigation-headerbar": {
+      "id": "components-navigation-headerbar",
+      "name": "HeaderBar",
+      "path": "../components/src/HeaderBar/HeaderBar.stories.jsx",
+      "import": "import { AppSwitcher, HeaderBar, Icon } from '@talend/react-components';",
+      "stories": {
+        "components-navigation-headerbar--default": {
+          "id": "components-navigation-headerbar--default",
+          "name": "Default",
+          "snippet": "const Default = () => {\n\tconst headerProps = fromJS(props).toJS();\n\treturn <HeaderBar {...headerProps} />;\n};",
+          "template": [
+            "const Default = () => {\n\tconst headerProps = fromJS(props).toJS();\n\treturn <HeaderBar {...headerProps} />;\n};"
+          ]
+        },
+        "components-navigation-headerbar--with-full-logo": {
+          "id": "components-navigation-headerbar--with-full-logo",
+          "name": "With Full Logo",
+          "snippet": "const WithFullLogo = () => {\n\tconst headerProps = fromJS(props).toJS();\n\theaderProps.logo.isFull = true;\n\treturn <HeaderBar {...headerProps} />;\n};",
+          "template": [
+            "const WithFullLogo = () => {\n\tconst headerProps = fromJS(props).toJS();\n\theaderProps.logo.isFull = true;\n\treturn <HeaderBar {...headerProps} />;\n};"
+          ]
+        },
+        "components-navigation-headerbar--without-products": {
+          "id": "components-navigation-headerbar--without-products",
+          "name": "Without Products",
+          "snippet": "const WithoutProducts = () => {\n\tconst headerProps = fromJS({\n\t\t...props,\n\t\tproducts: null,\n\t}).toJS();\n\theaderProps.logo.isFull = true;\n\treturn <HeaderBar {...headerProps} />;\n};",
+          "template": [
+            "const WithoutProducts = () => {\n\tconst headerProps = fromJS({\n\t\t...props,\n\t\tproducts: null,\n\t}).toJS();\n\theaderProps.logo.isFull = true;\n\treturn <HeaderBar {...headerProps} />;\n};"
+          ]
+        },
+        "components-navigation-headerbar--with-brand-icon": {
+          "id": "components-navigation-headerbar--with-brand-icon",
+          "name": "With Brand Icon",
+          "snippet": "const WithBrandIcon = () => {\n\tconst headerProps = fromJS({\n\t\t...props,\n\t\tbrand: {\n\t\t\t...props.brand,\n\t\t\ticon: 'talend-tmc-negative',\n\t\t},\n\t}).toJS();\n\treturn <HeaderBar {...headerProps} />;\n};",
+          "template": [
+            "const WithBrandIcon = () => {\n\tconst headerProps = fromJS({\n\t\t...props,\n\t\tbrand: {\n\t\t\t...props.brand,\n\t\t\ticon: 'talend-tmc-negative',\n\t\t},\n\t}).toJS();\n\treturn <HeaderBar {...headerProps} />;\n};"
+          ]
+        },
+        "components-navigation-headerbar--with-brand-icon-url": {
+          "id": "components-navigation-headerbar--with-brand-icon-url",
+          "name": "With Brand Icon Url",
+          "snippet": "const WithBrandIconUrl = () => {\n\tconst headerProps = fromJS({\n\t\t...props,\n\t\tbrand: {\n\t\t\t...props.brand,\n\t\t\ticonUrl: tmcIcon,\n\t\t},\n\t}).toJS();\n\treturn <HeaderBar {...headerProps} />;\n};",
+          "template": [
+            "const WithBrandIconUrl = () => {\n\tconst headerProps = fromJS({\n\t\t...props,\n\t\tbrand: {\n\t\t\t...props.brand,\n\t\t\ticonUrl: tmcIcon,\n\t\t},\n\t}).toJS();\n\treturn <HeaderBar {...headerProps} />;\n};"
+          ]
+        },
+        "components-navigation-headerbar--with-environment-dropdown": {
+          "id": "components-navigation-headerbar--with-environment-dropdown",
+          "name": "With Environment Dropdown",
+          "snippet": "const WithEnvironmentDropdown = () => {\n\tconst headerProps = fromJS(props).toJS();\n\theaderProps.env = {\n\t\tid: 'header-environment',\n\t\titems: [\n\t\t\t{\n\t\t\t\tlabel: 'Runtime Environment',\n\t\t\t\tonClick: () => console.log('onEnvClick'),\n\t\t\t},\n\t\t],\n\t\tlabel: 'Default',\n\t};\n\treturn <HeaderBar {...headerProps} />;\n};",
+          "template": [
+            "const WithEnvironmentDropdown = () => {\n\tconst headerProps = fromJS(props).toJS();\n\theaderProps.env = {\n\t\tid: 'header-environment',\n\t\titems: [\n\t\t\t{\n\t\t\t\tlabel: 'Runtime Environment',\n\t\t\t\tonClick: () => console.log('onEnvClick'),\n\t\t\t},\n\t\t],\n\t\tlabel: 'Default',\n\t};\n\treturn <HeaderBar {...headerProps} />;\n};"
+          ]
+        },
+        "components-navigation-headerbar--with-unread-notifications": {
+          "id": "components-navigation-headerbar--with-unread-notifications",
+          "name": "With Unread Notifications",
+          "snippet": "const WithUnreadNotifications = () => {\n\tconst headerProps = fromJS(props).toJS();\n\theaderProps.notification = {\n\t\thasUnread: true,\n\t};\n\treturn <HeaderBar {...headerProps} />;\n};",
+          "template": [
+            "const WithUnreadNotifications = () => {\n\tconst headerProps = fromJS(props).toJS();\n\theaderProps.notification = {\n\t\thasUnread: true,\n\t};\n\treturn <HeaderBar {...headerProps} />;\n};"
+          ]
+        },
+        "components-navigation-headerbar--with-read-notifications": {
+          "id": "components-navigation-headerbar--with-read-notifications",
+          "name": "With Read Notifications",
+          "snippet": "const WithReadNotifications = () => {\n\tconst headerProps = fromJS(props).toJS();\n\theaderProps.notification = {\n\t\thasUnread: false,\n\t};\n\treturn <HeaderBar {...headerProps} />;\n};",
+          "template": [
+            "const WithReadNotifications = () => {\n\tconst headerProps = fromJS(props).toJS();\n\theaderProps.notification = {\n\t\thasUnread: false,\n\t};\n\treturn <HeaderBar {...headerProps} />;\n};"
+          ]
+        },
+        "components-navigation-headerbar--with-help-split-dropdown": {
+          "id": "components-navigation-headerbar--with-help-split-dropdown",
+          "name": "With Help Split Dropdown",
+          "snippet": "const WithHelpSplitDropdown = () => {\n\tconst headerProps = fromJS(props).toJS();\n\theaderProps.help.items = [\n\t\t{\n\t\t\ticon: 'talend-board',\n\t\t\tlabel: 'Onboarding',\n\t\t\tonClick: () => console.log('onOnboardingClick'),\n\t\t},\n\t\t{\n\t\t\ticon: 'talend-cog',\n\t\t\tlabel: 'About',\n\t\t\tonClick: () => console.log('onAboutClick'),\n\t\t},\n\t];\n\treturn <HeaderBar {...headerProps} />;\n};",
+          "template": [
+            "const WithHelpSplitDropdown = () => {\n\tconst headerProps = fromJS(props).toJS();\n\theaderProps.help.items = [\n\t\t{\n\t\t\ticon: 'talend-board',\n\t\t\tlabel: 'Onboarding',\n\t\t\tonClick: () => console.log('onOnboardingClick'),\n\t\t},\n\t\t{\n\t\t\ticon: 'talend-cog',\n\t\t\tlabel: 'About',\n\t\t\tonClick: () => console.log('onAboutClick'),\n\t\t},\n\t];\n\treturn <HeaderBar {...headerProps} />;\n};"
+          ]
+        },
+        "components-navigation-headerbar--with-call-to-action": {
+          "id": "components-navigation-headerbar--with-call-to-action",
+          "name": "With Call To Action",
+          "snippet": "const WithCallToAction = () => {\n\tconst headerProps = fromJS(props).toJS();\n\theaderProps.callToAction = {\n\t\tbsStyle: 'info',\n\t\tclassName: 'btn-inverse',\n\t\tid: 'header-call-to-action',\n\t\tlabel: 'Subscribe now',\n\t\tonClick: () => console.log('onActionClick'),\n\t};\n\treturn <HeaderBar {...headerProps} />;\n};",
+          "template": [
+            "const WithCallToAction = () => {\n\tconst headerProps = fromJS(props).toJS();\n\theaderProps.callToAction = {\n\t\tbsStyle: 'info',\n\t\tclassName: 'btn-inverse',\n\t\tid: 'header-call-to-action',\n\t\tlabel: 'Subscribe now',\n\t\tonClick: () => console.log('onActionClick'),\n\t};\n\treturn <HeaderBar {...headerProps} />;\n};"
+          ]
+        },
+        "components-navigation-headerbar--with-generic-action": {
+          "id": "components-navigation-headerbar--with-generic-action",
+          "name": "With Generic Action",
+          "snippet": "const WithGenericAction = () => {\n\tconst headerProps = fromJS(props).toJS();\n\theaderProps.genericAction = {\n\t\tbsStyle: 'link',\n\t\tid: 'header-generic-action',\n\t\ticon: 'talend-info-circle',\n\t\tlabel: 'Talend Experience',\n\t\tonClick: () => console.log('onActionClick'),\n\t};\n\treturn <HeaderBar {...headerProps} />;\n};",
+          "template": [
+            "const WithGenericAction = () => {\n\tconst headerProps = fromJS(props).toJS();\n\theaderProps.genericAction = {\n\t\tbsStyle: 'link',\n\t\tid: 'header-generic-action',\n\t\ticon: 'talend-info-circle',\n\t\tlabel: 'Talend Experience',\n\t\tonClick: () => console.log('onActionClick'),\n\t};\n\treturn <HeaderBar {...headerProps} />;\n};"
+          ]
+        },
+        "components-navigation-headerbar--without-user-and-with-information": {
+          "id": "components-navigation-headerbar--without-user-and-with-information",
+          "name": "Without User And With Information",
+          "snippet": "const WithoutUserAndWithInformation = () => {\n\tconst headerProps = fromJS(props).toJS();\n\theaderProps.user = null;\n\theaderProps.information = {\n\t\tid: 'header-info',\n\t\tbsStyle: 'link',\n\t\ticon: 'talend-info-circle',\n\t\tlabel: 'Information',\n\t\thideLabel: true,\n\t\tpullRight: true,\n\t\tnoCaret: true,\n\t\ttooltipPlacement: 'bottom',\n\t\titems: [\n\t\t\t{\n\t\t\t\tlabel: 'Guided tour',\n\t\t\t\tonClick: () => console.log('onOnboardingClick'),\n\t\t\t},\n\t\t\t{\n\t\t\t\tdivider: true,\n\t\t\t},\n\t\t\t{\n\t\t\t\tlabel: 'Community',\n\t\t\t\ttarget: '_blank',\n\t\t\t\thref: 'https://community.talend.com/',\n\t\t\t},\n\t\t\t{\n\t\t\t\tlabel: 'Support',\n\t\t\t\ttarget: '_blank',\n\t\t\t\thref: 'https://www.talend.com/services/technical-support/',\n\t\t\t},\n\t\t],\n\t};\n\treturn <HeaderBar {...headerProps} />;\n};",
+          "template": [
+            "const WithoutUserAndWithInformation = () => {\n\tconst headerProps = fromJS(props).toJS();\n\theaderProps.user = null;\n\theaderProps.information = {\n\t\tid: 'header-info',\n\t\tbsStyle: 'link',\n\t\ticon: 'talend-info-circle',\n\t\tlabel: 'Information',\n\t\thideLabel: true,\n\t\tpullRight: true,\n\t\tnoCaret: true,\n\t\ttooltipPlacement: 'bottom',\n\t\titems: [\n\t\t\t{\n\t\t\t\tlabel: 'Guided tour',\n\t\t\t\tonClick: () => console.log('onOnboardingClick'),\n\t\t\t},\n\t\t\t{\n\t\t\t\tdivider: true,\n\t\t\t},\n\t\t\t{\n\t\t\t\tlabel: 'Community',\n\t\t\t\ttarget: '_blank',\n\t\t\t\thref: 'https://community.talend.com/',\n\t\t\t},\n\t\t\t{\n\t\t\t\tlabel: 'Support',\n\t\t\t\ttarget: '_blank',\n\t\t\t\thref: 'https://www.talend.com/services/technical-support/',\n\t\t\t},\n\t\t],\n\t};\n\treturn <HeaderBar {...headerProps} />;\n};"
+          ]
+        },
+        "components-navigation-headerbar--intercom": {
+          "id": "components-navigation-headerbar--intercom",
+          "name": "Intercom",
+          "snippet": "const Intercom = () => (\n\t<HeaderBar\n\t\tlogo={props.logo}\n\t\tbrand={props.brand}\n\t\t{...props}\n\t\tintercom={{ id: 'intercom', config: { app_id: 'j9pqsz4w', email: 'toto@gmail.com' } }}\n\t/>\n);",
+          "template": [
+            "const Intercom = () => (\n\t<HeaderBar\n\t\tlogo={props.logo}\n\t\tbrand={props.brand}\n\t\t{...props}\n\t\tintercom={{ id: 'intercom', config: { app_id: 'j9pqsz4w', email: 'toto@gmail.com' } }}\n\t/>\n);"
+          ]
+        },
+        "components-navigation-headerbar--barebone": {
+          "id": "components-navigation-headerbar--barebone",
+          "name": "Barebone",
+          "snippet": "const Barebone = () => <HeaderBar />;",
+          "template": [
+            "const Barebone = () => <HeaderBar />;"
+          ]
+        },
+        "components-navigation-headerbar--custom-app-switcher": {
+          "id": "components-navigation-headerbar--custom-app-switcher",
+          "name": "Custom App Switcher",
+          "snippet": "const CustomAppSwitcher = () => <HeaderBar AppSwitcher={AppSwitcherComponent} />;",
+          "template": [
+            "const CustomAppSwitcher = () => <HeaderBar AppSwitcher={AppSwitcherComponent} />;"
+          ]
+        },
+        "components-navigation-headerbar--custom-intercom": {
+          "id": "components-navigation-headerbar--custom-intercom",
+          "name": "Custom Intercom",
+          "snippet": "const CustomIntercom = () => <HeaderBar Intercom={IntercomComponent} />;",
+          "template": [
+            "const CustomIntercom = () => <HeaderBar Intercom={IntercomComponent} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

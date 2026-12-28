@@ -1,0 +1,18 @@
+{
+  "components": {
+    "form-richradiobutton": {
+      "id": "form-richradiobutton",
+      "name": "form-richradiobutton",
+      "docs": {
+        "form-richradiobutton--docs": {
+          "id": "form-richradiobutton--docs",
+          "name": "Docs",
+          "path": "../design-system/src/stories/form/RichRadioButton.mdx",
+          "title": "Form/RichRadioButton",
+          "content": "import { Canvas, Meta } from '@storybook/addon-docs/blocks';\n\nimport * as Stories from './RichRadioButton.stories';\nimport { Status } from '../Status.block';\n\n<Meta of={Stories} />\n<Status id=\"richRadioButton\" />\n\n# Rich Radio Button\n\nSelectable card with the same behavior as a radio button with multiple parameters to allow multiple combinations between title, description tags and icon/illustration\n\n## Style\n\n### Default\n\n<Canvas of={Stories.DefaultStory} />\n\n### Rich Radio Button with text and tags\n\n<Canvas of={Stories.RichRadioButtonWithTags} />\n\n### Rich Radio Button with text, tags and icon\n\n<Canvas of={Stories.RichRadioButtonWithTagsAndIcon} />\n\n### Rich Radio Button with an illustration\n\n<Canvas of={Stories.RichRadioButtonWithTagsAndIllustration} />\n\n### Rich Radio Button disabled\n\n<Canvas of={Stories.RichRadioButtonDisabled} />\n\n### Rich Radio Button readonly\n\n<Canvas of={Stories.RichRadioButtonReadOnly} />\n\n## States\n\n### Checked\n\n<Canvas of={Stories.CheckedRichRadioButton} />\n\n### Checked Rich Radio Button with text and tags\n\n<Canvas of={Stories.CheckedRichRadioButtonWithTags} />\n\n### Checked Rich Radio Button with text, tags and icon\n\n<Canvas of={Stories.CheckedRichRadioButtonWithTagsAndIcon} />\n\n### Checked Rich Radio Button with an illustration\n\n<Canvas of={Stories.CheckedRichRadioButtonWithTagsAndIllustration} />\n\n### Checked Rich Radio Button with an Logo\n\n<Canvas of={Stories.CheckedRichRadioButtonWithTagsAndLogo} />\n\n### Checked Rich Radio Button disabled\n\n<Canvas of={Stories.CheckedRichRadioButtonDisabled} />\n\n### Checked Rich Radio Button readonly\n\n<Canvas of={Stories.CheckedRichRadioButtonReadOnly} />\n\n## Content\n\n_Not applicable_\n\n## Interaction\n\n## Accessibility\n\n## Usage\n",
+          "summary": "# Rich Radio Button Selectable card with the same behavior as a radio button with multiple..."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "components": {
+    "components-actions-icontoggle": {
+      "id": "components-actions-icontoggle",
+      "name": "ActionIconToggle",
+      "path": "../components/src/Actions/ActionIconToggle/IconToggle.stories.jsx",
+      "import": "import { ActionIconToggle } from '@talend/react-components';\nimport { Fragment } from 'react';",
+      "stories": {
+        "components-actions-icontoggle--disable-the-buttons": {
+          "id": "components-actions-icontoggle--disable-the-buttons",
+          "name": "Disable The Buttons",
+          "snippet": "const DisableTheButtons = () => (\n\t<div>\n\t\t<DisableActionIconToggle />\n\t</div>\n);",
+          "template": [
+            "const DisableTheButtons = () => (\n\t<div>\n\t\t<DisableActionIconToggle />\n\t</div>\n);"
+          ]
+        },
+        "components-actions-icontoggle--default": {
+          "id": "components-actions-icontoggle--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n\t<div>\n\t\t<p>Inactive (By default)</p>\n\t\t<ActionIconToggle {...inactiveIconToggle} />\n\n\t\t<p>Active</p>\n\t\t<ActionIconToggle {...activeIconToggle} />\n\n\t\t<p>With tick</p>\n\t\t<ActionIconToggle {...inactiveIconToggle} tick />\n\n\t\t<p>Active with tick</p>\n\t\t<ActionIconToggle {...activeIconToggle} tick />\n\t</div>\n);",
+          "template": [
+            "const Default = () => (\n\t<div>\n\t\t<p>Inactive (By default)</p>\n\t\t<ActionIconToggle {...inactiveIconToggle} />\n\n\t\t<p>Active</p>\n\t\t<ActionIconToggle {...activeIconToggle} />\n\n\t\t<p>With tick</p>\n\t\t<ActionIconToggle {...inactiveIconToggle} tick />\n\n\t\t<p>Active with tick</p>\n\t\t<ActionIconToggle {...activeIconToggle} tick />\n\t</div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

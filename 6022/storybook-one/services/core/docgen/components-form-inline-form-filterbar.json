@@ -1,0 +1,33 @@
+{
+  "components": {
+    "components-form-inline-form-filterbar": {
+      "id": "components-form-inline-form-filterbar",
+      "name": "FilterBar",
+      "path": "../components/src/FilterBar/Filter.stories.jsx",
+      "jsDocTags": {
+        "param": [
+          "props react props"
+        ],
+        "example": [
+          "<FilterBar id=\"my-filter\" docked=\"false\" onFilter=\"filter()\"></Filter>"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "FilterBar",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/components/src/FilterBar/FilterBar.component.jsx",
+        "description": "",
+        "jsDocTags": {
+          "param": [
+            "props react props"
+          ],
+          "example": [
+            "<FilterBar id=\"my-filter\" docked=\"false\" onFilter=\"filter()\"></Filter>"
+          ]
+        },
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

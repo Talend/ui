@@ -1,0 +1,1041 @@
+{
+  "components": {
+    "icons-sizedicon": {
+      "id": "icons-sizedicon",
+      "name": "SizedIcon",
+      "path": "../design-system/src/stories/icons/SizedIcon.stories.tsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SizedIcon",
+        "exportName": "SizedIcon",
+        "filePath": "/home/runner/work/ui/ui/packages/design-system/src/index.ts",
+        "description": "",
+        "jsDocTags": {},
+        "props": {
+          "size": {
+            "name": "size",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"L\" | \"M\" | \"S\" | \"XS\"",
+              "value": [
+                {
+                  "value": "\"L\""
+                },
+                {
+                  "value": "\"M\""
+                },
+                {
+                  "value": "\"S\""
+                },
+                {
+                  "value": "\"XS\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Icon",
+              "fileName": "../icons/dist/typeUtils.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../icons/dist/typeUtils.d.ts"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"SQL-templates\" | \"api\" | \"application\" | \"arrow-bottom\" | \"arrow-left\" | \"arrow-lines\" | \"arrow-right\" | \"arrow-top\" | \"arrows-expand\" | \"asterisk\" | \"badge\" | \"badge-outline\" | \"badge-star\" | \"bar-charts\" | \"bell\" | \"between\" | \"blackboard\" | \"book\" | \"book-open\" | \"box\" | \"broom\" | \"bubbles\" | \"calendar\" | \"calendar-arrow-right\" | \"chain\" | \"chat\" | \"check\" | \"check-filled\" | \"check-plus\" | \"check-stroke\" | \"checklist\" | \"chevron-double-left\" | \"chevron-double-left-filled\" | \"chevron-double-left-stroke\" | \"chevron-double-right\" | \"chevron-double-right-filled\" | \"chevron-double-right-stroke\" | \"chevron-down\" | \"chevron-down-filled\" | \"chevron-down-stroke\" | \"chevron-left\" | \"chevron-left-filled\" | \"chevron-left-stroke\" | \"chevron-right\" | \"chevron-right-filled\" | \"chevron-right-stroke\" | \"chevron-up\" | \"chevron-up-filled\" | \"chevron-up-stroke\" | \"circle-slash\" | \"clipperboard-chart\" | \"clipperboard-checklist\" | \"clipperboard-user\" | \"clock\" | \"clock-arrow-back\" | \"cloud-arrow-right\" | \"cloud-arrow-up\" | \"cluster\" | \"code\" | \"collapse\" | \"columns\" | \"contains\" | \"conversion\" | \"copy\" | \"cross\" | \"cross-filled\" | \"cross-stroke\" | \"crosshairs\" | \"curly-braces\" | \"curve\" | \"database\" | \"database-arrow-right\" | \"datagrid\" | \"dataset\" | \"detect-jobs\" | \"diverge\" | \"document\" | \"does-not-contains\" | \"dots-horizontal\" | \"dots-vertical\" | \"double-arrows\" | \"download\" | \"drag-and-drop\" | \"drop-down\" | \"drop-up\" | \"dropper\" | \"empty-cell\" | \"empty-char\" | \"empty-space\" | \"ends-with\" | \"equal\" | \"erlenmeyer\" | \"exclamation\" | \"exclamation-stroke\" | \"export\" | \"external-link\" | \"eye\" | \"eye-slash\" | \"field-glass\" | \"file-code\" | \"filter\" | \"filter-column\" | \"filter-row\" | \"flag\" | \"flash\" | \"flow-filled\" | \"flow-outline\" | \"flow-source-filled\" | \"flow-source-outline\" | \"flow-source-target\" | \"flow-step-filled\" | \"flow-step-outline\" | \"flow-target-filled\" | \"flow-target-outline\" | \"flow-unfinished\" | \"folder-closed\" | \"folder-opened\" | \"folder-plus\" | \"folder-shared\" | \"generator\" | \"greater-than\" | \"group\" | \"hand-pointer\" | \"hierchical-bottom\" | \"hierchical-right\" | \"home\" | \"import\" | \"information-filled\" | \"information-stroke\" | \"job\" | \"key\" | \"law-hammer\" | \"less-than\" | \"lightbulb\" | \"line-chart\" | \"locker-closed\" | \"locker-opened\" | \"magnifying-glass\" | \"mapper\" | \"megaphone\" | \"merge\" | \"micro-chip\" | \"minus\" | \"minus-filled\" | \"minus-stroke\" | \"network\" | \"normalize\" | \"not-equal\" | \"note\" | \"note-pencil\" | \"operators\" | \"overview\" | \"panel-bottom\" | \"panel-left\" | \"panel-right\" | \"pencil\" | \"platform\" | \"plus\" | \"plus-filled\" | \"plus-stroke\" | \"power\" | \"promote\" | \"puzzle-filled\" | \"puzzle-outline\" | \"question-filled\" | \"question-stroke\" | \"redo\" | \"refresh\" | \"regex\" | \"restart\" | \"rows\" | \"scissor\" | \"share-filled\" | \"share-left-filled\" | \"share-outline\" | \"share-right-filled\" | \"shared-project\" | \"shield\" | \"shield-full\" | \"shield-full-check\" | \"shield-half\" | \"six-dots\" | \"slider-controls\" | \"smiley-angry\" | \"smiley-happy\" | \"smiley-neutral\" | \"smiley-sad\" | \"smiley-satisfied\" | \"smiley-sleepy\" | \"sort-19\" | \"sort-91\" | \"sort-asc\" | \"sort-az\" | \"sort-desc\" | \"sort-za\" | \"square-a\" | \"square-abc\" | \"square-backspace\" | \"square-circle\" | \"square-cross\" | \"square-curly-braces\" | \"stack\" | \"star\" | \"starts-with\" | \"support-agent\" | \"switch\" | \"table\" | \"tag\" | \"test-tube\" | \"text\" | \"thumbs-up\" | \"tiles\" | \"tokens\" | \"trash\" | \"triangle-circle\" | \"triangle-restart\" | \"two-vertical-lines-circle\" | \"undo\" | \"ungroup\" | \"upload\" | \"user\" | \"user-circle\" | \"user-group\" | \"waves\" | \"wheel\" | \"window-arrow\" | \"windows\" | \"workspace\" | \"world\" | \"zoom-lines\" | \"zoom-minus\" | \"zoom-plus\"",
+              "value": [
+                {
+                  "value": "\"SQL-templates\""
+                },
+                {
+                  "value": "\"api\""
+                },
+                {
+                  "value": "\"application\""
+                },
+                {
+                  "value": "\"arrow-bottom\""
+                },
+                {
+                  "value": "\"arrow-left\""
+                },
+                {
+                  "value": "\"arrow-lines\""
+                },
+                {
+                  "value": "\"arrow-right\""
+                },
+                {
+                  "value": "\"arrow-top\""
+                },
+                {
+                  "value": "\"arrows-expand\""
+                },
+                {
+                  "value": "\"asterisk\""
+                },
+                {
+                  "value": "\"badge\""
+                },
+                {
+                  "value": "\"badge-outline\""
+                },
+                {
+                  "value": "\"badge-star\""
+                },
+                {
+                  "value": "\"bar-charts\""
+                },
+                {
+                  "value": "\"bell\""
+                },
+                {
+                  "value": "\"between\""
+                },
+                {
+                  "value": "\"blackboard\""
+                },
+                {
+                  "value": "\"book\""
+                },
+                {
+                  "value": "\"book-open\""
+                },
+                {
+                  "value": "\"box\""
+                },
+                {
+                  "value": "\"broom\""
+                },
+                {
+                  "value": "\"bubbles\""
+                },
+                {
+                  "value": "\"calendar\""
+                },
+                {
+                  "value": "\"calendar-arrow-right\""
+                },
+                {
+                  "value": "\"chain\""
+                },
+                {
+                  "value": "\"chat\""
+                },
+                {
+                  "value": "\"check\""
+                },
+                {
+                  "value": "\"check-filled\""
+                },
+                {
+                  "value": "\"check-plus\""
+                },
+                {
+                  "value": "\"check-stroke\""
+                },
+                {
+                  "value": "\"checklist\""
+                },
+                {
+                  "value": "\"chevron-double-left\""
+                },
+                {
+                  "value": "\"chevron-double-left-filled\""
+                },
+                {
+                  "value": "\"chevron-double-left-stroke\""
+                },
+                {
+                  "value": "\"chevron-double-right\""
+                },
+                {
+                  "value": "\"chevron-double-right-filled\""
+                },
+                {
+                  "value": "\"chevron-double-right-stroke\""
+                },
+                {
+                  "value": "\"chevron-down\""
+                },
+                {
+                  "value": "\"chevron-down-filled\""
+                },
+                {
+                  "value": "\"chevron-down-stroke\""
+                },
+                {
+                  "value": "\"chevron-left\""
+                },
+                {
+                  "value": "\"chevron-left-filled\""
+                },
+                {
+                  "value": "\"chevron-left-stroke\""
+                },
+                {
+                  "value": "\"chevron-right\""
+                },
+                {
+                  "value": "\"chevron-right-filled\""
+                },
+                {
+                  "value": "\"chevron-right-stroke\""
+                },
+                {
+                  "value": "\"chevron-up\""
+                },
+                {
+                  "value": "\"chevron-up-filled\""
+                },
+                {
+                  "value": "\"chevron-up-stroke\""
+                },
+                {
+                  "value": "\"circle-slash\""
+                },
+                {
+                  "value": "\"clipperboard-chart\""
+                },
+                {
+                  "value": "\"clipperboard-checklist\""
+                },
+                {
+                  "value": "\"clipperboard-user\""
+                },
+                {
+                  "value": "\"clock\""
+                },
+                {
+                  "value": "\"clock-arrow-back\""
+                },
+                {
+                  "value": "\"cloud-arrow-right\""
+                },
+                {
+                  "value": "\"cloud-arrow-up\""
+                },
+                {
+                  "value": "\"cluster\""
+                },
+                {
+                  "value": "\"code\""
+                },
+                {
+                  "value": "\"collapse\""
+                },
+                {
+                  "value": "\"columns\""
+                },
+                {
+                  "value": "\"contains\""
+                },
+                {
+                  "value": "\"conversion\""
+                },
+                {
+                  "value": "\"copy\""
+                },
+                {
+                  "value": "\"cross\""
+                },
+                {
+                  "value": "\"cross-filled\""
+                },
+                {
+                  "value": "\"cross-stroke\""
+                },
+                {
+                  "value": "\"crosshairs\""
+                },
+                {
+                  "value": "\"curly-braces\""
+                },
+                {
+                  "value": "\"curve\""
+                },
+                {
+                  "value": "\"database\""
+                },
+                {
+                  "value": "\"database-arrow-right\""
+                },
+                {
+                  "value": "\"datagrid\""
+                },
+                {
+                  "value": "\"dataset\""
+                },
+                {
+                  "value": "\"detect-jobs\""
+                },
+                {
+                  "value": "\"diverge\""
+                },
+                {
+                  "value": "\"document\""
+                },
+                {
+                  "value": "\"does-not-contains\""
+                },
+                {
+                  "value": "\"dots-horizontal\""
+                },
+                {
+                  "value": "\"dots-vertical\""
+                },
+                {
+                  "value": "\"double-arrows\""
+                },
+                {
+                  "value": "\"download\""
+                },
+                {
+                  "value": "\"drag-and-drop\""
+                },
+                {
+                  "value": "\"drop-down\""
+                },
+                {
+                  "value": "\"drop-up\""
+                },
+                {
+                  "value": "\"dropper\""
+                },
+                {
+                  "value": "\"empty-cell\""
+                },
+                {
+                  "value": "\"empty-char\""
+                },
+                {
+                  "value": "\"empty-space\""
+                },
+                {
+                  "value": "\"ends-with\""
+                },
+                {
+                  "value": "\"equal\""
+                },
+                {
+                  "value": "\"erlenmeyer\""
+                },
+                {
+                  "value": "\"exclamation\""
+                },
+                {
+                  "value": "\"exclamation-stroke\""
+                },
+                {
+                  "value": "\"export\""
+                },
+                {
+                  "value": "\"external-link\""
+                },
+                {
+                  "value": "\"eye\""
+                },
+                {
+                  "value": "\"eye-slash\""
+                },
+                {
+                  "value": "\"field-glass\""
+                },
+                {
+                  "value": "\"file-code\""
+                },
+                {
+                  "value": "\"filter\""
+                },
+                {
+                  "value": "\"filter-column\""
+                },
+                {
+                  "value": "\"filter-row\""
+                },
+                {
+                  "value": "\"flag\""
+                },
+                {
+                  "value": "\"flash\""
+                },
+                {
+                  "value": "\"flow-filled\""
+                },
+                {
+                  "value": "\"flow-outline\""
+                },
+                {
+                  "value": "\"flow-source-filled\""
+                },
+                {
+                  "value": "\"flow-source-outline\""
+                },
+                {
+                  "value": "\"flow-source-target\""
+                },
+                {
+                  "value": "\"flow-step-filled\""
+                },
+                {
+                  "value": "\"flow-step-outline\""
+                },
+                {
+                  "value": "\"flow-target-filled\""
+                },
+                {
+                  "value": "\"flow-target-outline\""
+                },
+                {
+                  "value": "\"flow-unfinished\""
+                },
+                {
+                  "value": "\"folder-closed\""
+                },
+                {
+                  "value": "\"folder-opened\""
+                },
+                {
+                  "value": "\"folder-plus\""
+                },
+                {
+                  "value": "\"folder-shared\""
+                },
+                {
+                  "value": "\"generator\""
+                },
+                {
+                  "value": "\"greater-than\""
+                },
+                {
+                  "value": "\"group\""
+                },
+                {
+                  "value": "\"hand-pointer\""
+                },
+                {
+                  "value": "\"hierchical-bottom\""
+                },
+                {
+                  "value": "\"hierchical-right\""
+                },
+                {
+                  "value": "\"home\""
+                },
+                {
+                  "value": "\"import\""
+                },
+                {
+                  "value": "\"information-filled\""
+                },
+                {
+                  "value": "\"information-stroke\""
+                },
+                {
+                  "value": "\"job\""
+                },
+                {
+                  "value": "\"key\""
+                },
+                {
+                  "value": "\"law-hammer\""
+                },
+                {
+                  "value": "\"less-than\""
+                },
+                {
+                  "value": "\"lightbulb\""
+                },
+                {
+                  "value": "\"line-chart\""
+                },
+                {
+                  "value": "\"locker-closed\""
+                },
+                {
+                  "value": "\"locker-opened\""
+                },
+                {
+                  "value": "\"magnifying-glass\""
+                },
+                {
+                  "value": "\"mapper\""
+                },
+                {
+                  "value": "\"megaphone\""
+                },
+                {
+                  "value": "\"merge\""
+                },
+                {
+                  "value": "\"micro-chip\""
+                },
+                {
+                  "value": "\"minus\""
+                },
+                {
+                  "value": "\"minus-filled\""
+                },
+                {
+                  "value": "\"minus-stroke\""
+                },
+                {
+                  "value": "\"network\""
+                },
+                {
+                  "value": "\"normalize\""
+                },
+                {
+                  "value": "\"not-equal\""
+                },
+                {
+                  "value": "\"note\""
+                },
+                {
+                  "value": "\"note-pencil\""
+                },
+                {
+                  "value": "\"operators\""
+                },
+                {
+                  "value": "\"overview\""
+                },
+                {
+                  "value": "\"panel-bottom\""
+                },
+                {
+                  "value": "\"panel-left\""
+                },
+                {
+                  "value": "\"panel-right\""
+                },
+                {
+                  "value": "\"pencil\""
+                },
+                {
+                  "value": "\"platform\""
+                },
+                {
+                  "value": "\"plus\""
+                },
+                {
+                  "value": "\"plus-filled\""
+                },
+                {
+                  "value": "\"plus-stroke\""
+                },
+                {
+                  "value": "\"power\""
+                },
+                {
+                  "value": "\"promote\""
+                },
+                {
+                  "value": "\"puzzle-filled\""
+                },
+                {
+                  "value": "\"puzzle-outline\""
+                },
+                {
+                  "value": "\"question-filled\""
+                },
+                {
+                  "value": "\"question-stroke\""
+                },
+                {
+                  "value": "\"redo\""
+                },
+                {
+                  "value": "\"refresh\""
+                },
+                {
+                  "value": "\"regex\""
+                },
+                {
+                  "value": "\"restart\""
+                },
+                {
+                  "value": "\"rows\""
+                },
+                {
+                  "value": "\"scissor\""
+                },
+                {
+                  "value": "\"share-filled\""
+                },
+                {
+                  "value": "\"share-left-filled\""
+                },
+                {
+                  "value": "\"share-outline\""
+                },
+                {
+                  "value": "\"share-right-filled\""
+                },
+                {
+                  "value": "\"shared-project\""
+                },
+                {
+                  "value": "\"shield\""
+                },
+                {
+                  "value": "\"shield-full\""
+                },
+                {
+                  "value": "\"shield-full-check\""
+                },
+                {
+                  "value": "\"shield-half\""
+                },
+                {
+                  "value": "\"six-dots\""
+                },
+                {
+                  "value": "\"slider-controls\""
+                },
+                {
+                  "value": "\"smiley-angry\""
+                },
+                {
+                  "value": "\"smiley-happy\""
+                },
+                {
+                  "value": "\"smiley-neutral\""
+                },
+                {
+                  "value": "\"smiley-sad\""
+                },
+                {
+                  "value": "\"smiley-satisfied\""
+                },
+                {
+                  "value": "\"smiley-sleepy\""
+                },
+                {
+                  "value": "\"sort-19\""
+                },
+                {
+                  "value": "\"sort-91\""
+                },
+                {
+                  "value": "\"sort-asc\""
+                },
+                {
+                  "value": "\"sort-az\""
+                },
+                {
+                  "value": "\"sort-desc\""
+                },
+                {
+                  "value": "\"sort-za\""
+                },
+                {
+                  "value": "\"square-a\""
+                },
+                {
+                  "value": "\"square-abc\""
+                },
+                {
+                  "value": "\"square-backspace\""
+                },
+                {
+                  "value": "\"square-circle\""
+                },
+                {
+                  "value": "\"square-cross\""
+                },
+                {
+                  "value": "\"square-curly-braces\""
+                },
+                {
+                  "value": "\"stack\""
+                },
+                {
+                  "value": "\"star\""
+                },
+                {
+                  "value": "\"starts-with\""
+                },
+                {
+                  "value": "\"support-agent\""
+                },
+                {
+                  "value": "\"switch\""
+                },
+                {
+                  "value": "\"table\""
+                },
+                {
+                  "value": "\"tag\""
+                },
+                {
+                  "value": "\"test-tube\""
+                },
+                {
+                  "value": "\"text\""
+                },
+                {
+                  "value": "\"thumbs-up\""
+                },
+                {
+                  "value": "\"tiles\""
+                },
+                {
+                  "value": "\"tokens\""
+                },
+                {
+                  "value": "\"trash\""
+                },
+                {
+                  "value": "\"triangle-circle\""
+                },
+                {
+                  "value": "\"triangle-restart\""
+                },
+                {
+                  "value": "\"two-vertical-lines-circle\""
+                },
+                {
+                  "value": "\"undo\""
+                },
+                {
+                  "value": "\"ungroup\""
+                },
+                {
+                  "value": "\"upload\""
+                },
+                {
+                  "value": "\"user\""
+                },
+                {
+                  "value": "\"user-circle\""
+                },
+                {
+                  "value": "\"user-group\""
+                },
+                {
+                  "value": "\"waves\""
+                },
+                {
+                  "value": "\"wheel\""
+                },
+                {
+                  "value": "\"window-arrow\""
+                },
+                {
+                  "value": "\"windows\""
+                },
+                {
+                  "value": "\"workspace\""
+                },
+                {
+                  "value": "\"world\""
+                },
+                {
+                  "value": "\"zoom-lines\""
+                },
+                {
+                  "value": "\"zoom-minus\""
+                },
+                {
+                  "value": "\"zoom-plus\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Icon",
+              "fileName": "../icons/dist/typeUtils.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../icons/dist/typeUtils.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"L\" | \"M\" | \"S\" | \"XS\"",
+            "name": "enum",
+            "value": [
+              "L",
+              "M",
+              "S",
+              "XS"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"L\" | \"M\" | \"S\" | \"XS\""
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"SQL-templates\" | \"api\" | \"application\" | \"arrow-bottom\" | \"arrow-left\" | \"arrow-lines\" | \"arrow-right\" | \"arrow-top\" | \"arrows-expand\" | \"asterisk\" | \"badge\" | \"badge-outline\" | \"badge-star\" | \"bar-charts\" | \"bell\" | \"between\" | \"blackboard\" | \"book\" | \"book-open\" | \"box\" | \"broom\" | \"bubbles\" | \"calendar\" | \"calendar-arrow-right\" | \"chain\" | \"chat\" | \"check\" | \"check-filled\" | \"check-plus\" | \"check-stroke\" | \"checklist\" | \"chevron-double-left\" | \"chevron-double-left-filled\" | \"chevron-double-left-stroke\" | \"chevron-double-right\" | \"chevron-double-right-filled\" | \"chevron-double-right-stroke\" | \"chevron-down\" | \"chevron-down-filled\" | \"chevron-down-stroke\" | \"chevron-left\" | \"chevron-left-filled\" | \"chevron-left-stroke\" | \"chevron-right\" | \"chevron-right-filled\" | \"chevron-right-stroke\" | \"chevron-up\" | \"chevron-up-filled\" | \"chevron-up-stroke\" | \"circle-slash\" | \"clipperboard-chart\" | \"clipperboard-checklist\" | \"clipperboard-user\" | \"clock\" | \"clock-arrow-back\" | \"cloud-arrow-right\" | \"cloud-arrow-up\" | \"cluster\" | \"code\" | \"collapse\" | \"columns\" | \"contains\" | \"conversion\" | \"copy\" | \"cross\" | \"cross-filled\" | \"cross-stroke\" | \"crosshairs\" | \"curly-braces\" | \"curve\" | \"database\" | \"database-arrow-right\" | \"datagrid\" | \"dataset\" | \"detect-jobs\" | \"diverge\" | \"document\" | \"does-not-contains\" | \"dots-horizontal\" | \"dots-vertical\" | \"double-arrows\" | \"download\" | \"drag-and-drop\" | \"drop-down\" | \"drop-up\" | \"dropper\" | \"empty-cell\" | \"empty-char\" | \"empty-space\" | \"ends-with\" | \"equal\" | \"erlenmeyer\" | \"exclamation\" | \"exclamation-stroke\" | \"export\" | \"external-link\" | \"eye\" | \"eye-slash\" | \"field-glass\" | \"file-code\" | \"filter\" | \"filter-column\" | \"filter-row\" | \"flag\" | \"flash\" | \"flow-filled\" | \"flow-outline\" | \"flow-source-filled\" | \"flow-source-outline\" | \"flow-source-target\" | \"flow-step-filled\" | \"flow-step-outline\" | \"flow-target-filled\" | \"flow-target-outline\" | \"flow-unfinished\" | \"folder-closed\" | \"folder-opened\" | \"folder-plus\" | \"folder-shared\" | \"generator\" | \"greater-than\" | \"group\" | \"hand-pointer\" | \"hierchical-bottom\" | \"hierchical-right\" | \"home\" | \"import\" | \"information-filled\" | \"information-stroke\" | \"job\" | \"key\" | \"law-hammer\" | \"less-than\" | \"lightbulb\" | \"line-chart\" | \"locker-closed\" | \"locker-opened\" | \"magnifying-glass\" | \"mapper\" | \"megaphone\" | \"merge\" | \"micro-chip\" | \"minus\" | \"minus-filled\" | \"minus-stroke\" | \"network\" | \"normalize\" | \"not-equal\" | \"note\" | \"note-pencil\" | \"operators\" | \"overview\" | \"panel-bottom\" | \"panel-left\" | \"panel-right\" | \"pencil\" | \"platform\" | \"plus\" | \"plus-filled\" | \"plus-stroke\" | \"power\" | \"promote\" | \"puzzle-filled\" | \"puzzle-outline\" | \"question-filled\" | \"question-stroke\" | \"redo\" | \"refresh\" | \"regex\" | \"restart\" | \"rows\" | \"scissor\" | \"share-filled\" | \"share-left-filled\" | \"share-outline\" | \"share-right-filled\" | \"shared-project\" | \"shield\" | \"shield-full\" | \"shield-full-check\" | \"shield-half\" | \"six-dots\" | \"slider-controls\" | \"smiley-angry\" | \"smiley-happy\" | \"smiley-neutral\" | \"smiley-sad\" | \"smiley-satisfied\" | \"smiley-sleepy\" | \"sort-19\" | \"sort-91\" | \"sort-asc\" | \"sort-az\" | \"sort-desc\" | \"sort-za\" | \"square-a\" | \"square-abc\" | \"square-backspace\" | \"square-circle\" | \"square-cross\" | \"square-curly-braces\" | \"stack\" | \"star\" | \"starts-with\" | \"support-agent\" | \"switch\" | \"table\" | \"tag\" | \"test-tube\" | \"text\" | \"thumbs-up\" | \"tiles\" | \"tokens\" | \"trash\" | \"triangle-circle\" | \"triangle-restart\" | \"two-vertical-lines-circle\" | \"undo\" | \"ungroup\" | \"upload\" | \"user\" | \"user-circle\" | \"user-group\" | \"waves\" | \"wheel\" | \"window-arrow\" | \"windows\" | \"workspace\" | \"world\" | \"zoom-lines\" | \"zoom-minus\" | \"zoom-plus\"",
+            "name": "enum",
+            "value": [
+              "SQL-templates",
+              "api",
+              "application",
+              "arrow-bottom",
+              "arrow-left",
+              "arrow-lines",
+              "arrow-right",
+              "arrow-top",
+              "arrows-expand",
+              "asterisk",
+              "badge",
+              "badge-outline",
+              "badge-star",
+              "bar-charts",
+              "bell",
+              "between",
+              "blackboard",
+              "book",
+              "book-open",
+              "box",
+              "broom",
+              "bubbles",
+              "calendar",
+              "calendar-arrow-right",
+              "chain",
+              "chat",
+              "check",
+              "check-filled",
+              "check-plus",
+              "check-stroke",
+              "checklist",
+              "chevron-double-left",
+              "chevron-double-left-filled",
+              "chevron-double-left-stroke",
+              "chevron-double-right",
+              "chevron-double-right-filled",
+              "chevron-double-right-stroke",
+              "chevron-down",
+              "chevron-down-filled",
+              "chevron-down-stroke",
+              "chevron-left",
+              "chevron-left-filled",
+              "chevron-left-stroke",
+              "chevron-right",
+              "chevron-right-filled",
+              "chevron-right-stroke",
+              "chevron-up",
+              "chevron-up-filled",
+              "chevron-up-stroke",
+              "circle-slash",
+              "clipperboard-chart",
+              "clipperboard-checklist",
+              "clipperboard-user",
+              "clock",
+              "clock-arrow-back",
+              "cloud-arrow-right",
+              "cloud-arrow-up",
+              "cluster",
+              "code",
+              "collapse",
+              "columns",
+              "contains",
+              "conversion",
+              "copy",
+              "cross",
+              "cross-filled",
+              "cross-stroke",
+              "crosshairs",
+              "curly-braces",
+              "curve",
+              "database",
+              "database-arrow-right",
+              "datagrid",
+              "dataset",
+              "detect-jobs",
+              "diverge",
+              "document",
+              "does-not-contains",
+              "dots-horizontal",
+              "dots-vertical",
+              "double-arrows",
+              "download",
+              "drag-and-drop",
+              "drop-down",
+              "drop-up",
+              "dropper",
+              "empty-cell",
+              "empty-char",
+              "empty-space",
+              "ends-with",
+              "equal",
+              "erlenmeyer",
+              "exclamation",
+              "exclamation-stroke",
+              "export",
+              "external-link",
+              "eye",
+              "eye-slash",
+              "field-glass",
+              "file-code",
+              "filter",
+              "filter-column",
+              "filter-row",
+              "flag",
+              "flash",
+              "flow-filled",
+              "flow-outline",
+              "flow-source-filled",
+              "flow-source-outline",
+              "flow-source-target",
+              "flow-step-filled",
+              "flow-step-outline",
+              "flow-target-filled",
+              "flow-target-outline",
+              "flow-unfinished",
+              "folder-closed",
+              "folder-opened",
+              "folder-plus",
+              "folder-shared",
+              "generator",
+              "greater-than",
+              "group",
+              "hand-pointer",
+              "hierchical-bottom",
+              "hierchical-right",
+              "home",
+              "import",
+              "information-filled",
+              "information-stroke",
+              "job",
+              "key",
+              "law-hammer",
+              "less-than",
+              "lightbulb",
+              "line-chart",
+              "locker-closed",
+              "locker-opened",
+              "magnifying-glass",
+              "mapper",
+              "megaphone",
+              "merge",
+              "micro-chip",
+              "minus",
+              "minus-filled",
+              "minus-stroke",
+              "network",
+              "normalize",
+              "not-equal",
+              "note",
+              "note-pencil",
+              "operators",
+              "overview",
+              "panel-bottom",
+              "panel-left",
+              "panel-right",
+              "pencil",
+              "platform",
+              "plus",
+              "plus-filled",
+              "plus-stroke",
+              "power",
+              "promote",
+              "puzzle-filled",
+              "puzzle-outline",
+              "question-filled",
+              "question-stroke",
+              "redo",
+              "refresh",
+              "regex",
+              "restart",
+              "rows",
+              "scissor",
+              "share-filled",
+              "share-left-filled",
+              "share-outline",
+              "share-right-filled",
+              "shared-project",
+              "shield",
+              "shield-full",
+              "shield-full-check",
+              "shield-half",
+              "six-dots",
+              "slider-controls",
+              "smiley-angry",
+              "smiley-happy",
+              "smiley-neutral",
+              "smiley-sad",
+              "smiley-satisfied",
+              "smiley-sleepy",
+              "sort-19",
+              "sort-91",
+              "sort-asc",
+              "sort-az",
+              "sort-desc",
+              "sort-za",
+              "square-a",
+              "square-abc",
+              "square-backspace",
+              "square-circle",
+              "square-cross",
+              "square-curly-braces",
+              "stack",
+              "star",
+              "starts-with",
+              "support-agent",
+              "switch",
+              "table",
+              "tag",
+              "test-tube",
+              "text",
+              "thumbs-up",
+              "tiles",
+              "tokens",
+              "trash",
+              "triangle-circle",
+              "triangle-restart",
+              "two-vertical-lines-circle",
+              "undo",
+              "ungroup",
+              "upload",
+              "user",
+              "user-circle",
+              "user-group",
+              "waves",
+              "wheel",
+              "window-arrow",
+              "windows",
+              "workspace",
+              "world",
+              "zoom-lines",
+              "zoom-minus",
+              "zoom-plus"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"SQL-templates\" | \"api\" | \"application\" | \"arrow-bottom\" | \"arrow-left\" | \"arrow-lines\" | \"arrow-right\" | \"arrow-top\" | \"arrows-expand\" | \"asterisk\" | \"badge\" | \"badge-outline\" | \"badge-star\" | \"bar-charts\" | \"bell\" | \"between\" | \"blackboard\" | \"book\" | \"book-open\" | \"box\" | \"broom\" | \"bubbles\" | \"calendar\" | \"calendar-arrow-right\" | \"chain\" | \"chat\" | \"check\" | \"check-filled\" | \"check-plus\" | \"check-stroke\" | \"checklist\" | \"chevron-double-left\" | \"chevron-double-left-filled\" | \"chevron-double-left-stroke\" | \"chevron-double-right\" | \"chevron-double-right-filled\" | \"chevron-double-right-stroke\" | \"chevron-down\" | \"chevron-down-filled\" | \"chevron-down-stroke\" | \"chevron-left\" | \"chevron-left-filled\" | \"chevron-left-stroke\" | \"chevron-right\" | \"chevron-right-filled\" | \"chevron-right-stroke\" | \"chevron-up\" | \"chevron-up-filled\" | \"chevron-up-stroke\" | \"circle-slash\" | \"clipperboard-chart\" | \"clipperboard-checklist\" | \"clipperboard-user\" | \"clock\" | \"clock-arrow-back\" | \"cloud-arrow-right\" | \"cloud-arrow-up\" | \"cluster\" | \"code\" | \"collapse\" | \"columns\" | \"contains\" | \"conversion\" | \"copy\" | \"cross\" | \"cross-filled\" | \"cross-stroke\" | \"crosshairs\" | \"curly-braces\" | \"curve\" | \"database\" | \"database-arrow-right\" | \"datagrid\" | \"dataset\" | \"detect-jobs\" | \"diverge\" | \"document\" | \"does-not-contains\" | \"dots-horizontal\" | \"dots-vertical\" | \"double-arrows\" | \"download\" | \"drag-and-drop\" | \"drop-down\" | \"drop-up\" | \"dropper\" | \"empty-cell\" | \"empty-char\" | \"empty-space\" | \"ends-with\" | \"equal\" | \"erlenmeyer\" | \"exclamation\" | \"exclamation-stroke\" | \"export\" | \"external-link\" | \"eye\" | \"eye-slash\" | \"field-glass\" | \"file-code\" | \"filter\" | \"filter-column\" | \"filter-row\" | \"flag\" | \"flash\" | \"flow-filled\" | \"flow-outline\" | \"flow-source-filled\" | \"flow-source-outline\" | \"flow-source-target\" | \"flow-step-filled\" | \"flow-step-outline\" | \"flow-target-filled\" | \"flow-target-outline\" | \"flow-unfinished\" | \"folder-closed\" | \"folder-opened\" | \"folder-plus\" | \"folder-shared\" | \"generator\" | \"greater-than\" | \"group\" | \"hand-pointer\" | \"hierchical-bottom\" | \"hierchical-right\" | \"home\" | \"import\" | \"information-filled\" | \"information-stroke\" | \"job\" | \"key\" | \"law-hammer\" | \"less-than\" | \"lightbulb\" | \"line-chart\" | \"locker-closed\" | \"locker-opened\" | \"magnifying-glass\" | \"mapper\" | \"megaphone\" | \"merge\" | \"micro-chip\" | \"minus\" | \"minus-filled\" | \"minus-stroke\" | \"network\" | \"normalize\" | \"not-equal\" | \"note\" | \"note-pencil\" | \"operators\" | \"overview\" | \"panel-bottom\" | \"panel-left\" | \"panel-right\" | \"pencil\" | \"platform\" | \"plus\" | \"plus-filled\" | \"plus-stroke\" | \"power\" | \"promote\" | \"puzzle-filled\" | \"puzzle-outline\" | \"question-filled\" | \"question-stroke\" | \"redo\" | \"refresh\" | \"regex\" | \"restart\" | \"rows\" | \"scissor\" | \"share-filled\" | \"share-left-filled\" | \"share-outline\" | \"share-right-filled\" | \"shared-project\" | \"shield\" | \"shield-full\" | \"shield-full-check\" | \"shield-half\" | \"six-dots\" | \"slider-controls\" | \"smiley-angry\" | \"smiley-happy\" | \"smiley-neutral\" | \"smiley-sad\" | \"smiley-satisfied\" | \"smiley-sleepy\" | \"sort-19\" | \"sort-91\" | \"sort-asc\" | \"sort-az\" | \"sort-desc\" | \"sort-za\" | \"square-a\" | \"square-abc\" | \"square-backspace\" | \"square-circle\" | \"square-cross\" | \"square-curly-braces\" | \"stack\" | \"star\" | \"starts-with\" | \"support-agent\" | \"switch\" | \"table\" | \"tag\" | \"test-tube\" | \"text\" | \"thumbs-up\" | \"tiles\" | \"tokens\" | \"trash\" | \"triangle-circle\" | \"triangle-restart\" | \"two-vertical-lines-circle\" | \"undo\" | \"ungroup\" | \"upload\" | \"user\" | \"user-circle\" | \"user-group\" | \"waves\" | \"wheel\" | \"window-arrow\" | \"windows\" | \"workspace\" | \"world\" | \"zoom-lines\" | \"zoom-minus\" | \"zoom-plus\""
+            }
+          }
+        }
+      }
+    }
+  }
+}

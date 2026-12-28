@@ -1,0 +1,26 @@
+{
+  "components": {
+    "form-fieldset": {
+      "id": "form-fieldset",
+      "name": "form-fieldset",
+      "docs": {
+        "form-fieldset--docs": {
+          "id": "form-fieldset--docs",
+          "name": "Docs",
+          "path": "../design-system/src/stories/form/Fieldset/Fieldset.mdx",
+          "title": "Form/Fieldset",
+          "content": "import { Canvas, Meta } from '@storybook/addon-docs/blocks';\n\nimport { Status } from '../../Status.block';\n\nimport * as Stories from './Fieldset.stories';\n\n<Meta of={Stories} />\n<Status id=\"formFieldset\" />\n\n# Form Fieldset\n\nFieldsets group together fields within a form.\n\nIt's a semantic group, not necessarily a visual one. This component however provides a `legend` prop to help visually segment fieldsets.\n\n## Style\n\nGroup logical blocks into a fieldset.\n\nIf the fields are even more closely related, display them on the same line using `Row`.\n\n<Canvas of={Stories.Default} />\n\n## States\n\n### Error\n\nA fieldset usually does not carry error state. Its individual fields do.\n\n<Canvas of={Stories.Error} />\n\nIn case of more than one error or a horizontal fieldset, display the errors under each affected field.\n\n<Canvas of={Stories.Errors} />\n\n## Content\n\n### Legend\n\nProvide a legend to the fieldset to help contextualize its contents.\n\n### Inline message\n\nField validation may sometime be more complex than on a single field.\n\nIf the broken validation rule benefits from a single point of explanation, use an `InlineMessage` within the affected `Fieldset` instead.\n\nThis is the only exception to the rule. Errors must otherwise be displayed under each field.\n\n## Interactions\n\n### Conditional fieldsets\n\nA conditional fieldset appears only when previous conditions are met.\n\nThe trigger can be any \"on / off\" interactions available in a form:\n\n- A checkbox has been activated\n- A radio button has been selected\n- A switch has been toggled\n- A select field has been set to a specific value\n- A button has been pressed\n\nUse sparingly as it makes a form harder to predict and understand at a glance.\n\n<Canvas of={Stories.ConditionalFieldset} />\n\n## Usage\n\nN/A\n\n## Accessibility\n\nN/A\n",
+          "summary": "# Form Fieldset Fieldsets group together fields within a form. It's a semantic group, not ..."
+        },
+        "form-fieldset--formfieldset": {
+          "id": "form-fieldset--formfieldset",
+          "name": "FormFieldset",
+          "path": "../design-system/src/stories/form/Fieldset/FormFieldset.mdx",
+          "title": "Form/Fieldset",
+          "content": "import { Canvas, Meta } from '@storybook/addon-docs/blocks';\n\nimport { Status } from '../../Status.block';\n\nimport * as Stories from './Fieldset.stories';\n\n<Meta of={Stories} />\n<Status id=\"formFieldset\" />\n\n# Form Fieldset\n\nFieldsets group together fields within a form.\n\nIt's a semantic group, not necessarily a visual one. This component however provides a `legend` prop to help visually segment fieldsets.\n\n## Style\n\nGroup logical blocks into a fieldset.\n\nIf the fields are even more closely related, display them on the same line using `Row`.\n\n<Canvas of={Stories.Default} />\n\n## States\n\n### Error\n\nA fieldset usually does not carry error state. Its individual fields do.\n\n<Canvas of={Stories.Error} />\n\nIn case of more than one error or a horizontal fieldset, display the errors under each affected field.\n\n<Canvas of={Stories.Errors} />\n\n## Content\n\n### Legend\n\nProvide a legend to the fieldset to help contextualize its contents.\n\n### Inline message\n\nField validation may sometime be more complex than on a single field.\n\nIf the broken validation rule benefits from a single point of explanation, use an `InlineMessage` within the affected `Fieldset` instead.\n\nThis is the only exception to the rule. Errors must otherwise be displayed under each field.\n\n## Interactions\n\n### Conditional fieldsets\n\nA conditional fieldset appears only when previous conditions are met.\n\nThe trigger can be any \"on / off\" interactions available in a form:\n\n- A checkbox has been activated\n- A radio button has been selected\n- A switch has been toggled\n- A select field has been set to a specific value\n- A button has been pressed\n\nUse sparingly as it makes a form harder to predict and understand at a glance.\n\n<Canvas of={Stories.ConditionalFieldset} />\n\n## Usage\n\nN/A\n\n## Accessibility\n\nN/A\n",
+          "summary": "# Form Fieldset Fieldsets group together fields within a form. It's a semantic group, not ..."
+        }
+      }
+    }
+  }
+}

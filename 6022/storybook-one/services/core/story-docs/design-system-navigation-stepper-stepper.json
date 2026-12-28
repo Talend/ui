@@ -1,0 +1,45 @@
+{
+  "components": {
+    "design-system-navigation-stepper-stepper": {
+      "id": "design-system-navigation-stepper-stepper",
+      "name": "Stepper",
+      "path": "../design-system/src/stories/navigation/Stepper.stories.tsx",
+      "import": "import { Divider, StackVertical, Stepper } from '@talend/design-system';",
+      "stories": {
+        "design-system-navigation-stepper-stepper--vertical": {
+          "id": "design-system-navigation-stepper-stepper--vertical",
+          "name": "Vertical",
+          "snippet": "const Vertical = () => (\n\t<Stepper>\n\t\t<Stepper.Step.Validated title=\"Validated step\" />\n\t\t<Stepper.Step.InProgress title=\"Current step\" />\n\t\t<Stepper.Step.Enabled title=\"Next step\" />\n\t\t<Stepper.Step.Enabled title=\"Next step\" />\n\t</Stepper>\n);",
+          "template": [
+            "const Vertical = () => (\n\t<Stepper>\n\t\t<Stepper.Step.Validated title=\"Validated step\" />\n\t\t<Stepper.Step.InProgress title=\"Current step\" />\n\t\t<Stepper.Step.Enabled title=\"Next step\" />\n\t\t<Stepper.Step.Enabled title=\"Next step\" />\n\t</Stepper>\n);"
+          ]
+        },
+        "design-system-navigation-stepper-stepper--horizontal": {
+          "id": "design-system-navigation-stepper-stepper--horizontal",
+          "name": "Horizontal",
+          "snippet": "const Horizontal = () => (\n\t<Stepper.Horizontal>\n\t\t<Stepper.Step.Validated title=\"Validated step\" />\n\t\t<Stepper.Step.InProgress title=\"Current step\" />\n\t\t<Stepper.Step.Enabled title=\"Next step\" />\n\t</Stepper.Horizontal>\n);",
+          "template": [
+            "const Horizontal = () => (\n\t<Stepper.Horizontal>\n\t\t<Stepper.Step.Validated title=\"Validated step\" />\n\t\t<Stepper.Step.InProgress title=\"Current step\" />\n\t\t<Stepper.Step.Enabled title=\"Next step\" />\n\t</Stepper.Horizontal>\n);"
+          ]
+        },
+        "design-system-navigation-stepper-stepper--overflows": {
+          "id": "design-system-navigation-stepper-stepper--overflows",
+          "name": "Overflows",
+          "snippet": "const Overflows = () => (\n\t<StackVertical gap=\"M\" justify=\"center\" align=\"center\">\n\t\t<h4>Vertical stepper</h4>\n\t\t<Stepper>\n\t\t\t<Stepper.Step.Validated title=\"Validated step with copy that breaks the width limit\" />\n\t\t\t<Stepper.Step.InProgress title=\"Current step with copy that breaks the width limit\" />\n\t\t</Stepper>\n\t\t<Divider />\n\t\t<h4>Horizontal stepper</h4>\n\t\t<Stepper.Horizontal>\n\t\t\t<Stepper.Step.Validated title=\"Validated step with copy that breaks the width limit\" />\n\t\t\t<Stepper.Step.InProgress title=\"Current step with copy that breaks the width limit\" />\n\t\t</Stepper.Horizontal>\n\t</StackVertical>\n);",
+          "template": [
+            "const Overflows = () => (\n\t<StackVertical gap=\"M\" justify=\"center\" align=\"center\">\n\t\t<h4>Vertical stepper</h4>\n\t\t<Stepper>\n\t\t\t<Stepper.Step.Validated title=\"Validated step with copy that breaks the width limit\" />\n\t\t\t<Stepper.Step.InProgress title=\"Current step with copy that breaks the width limit\" />\n\t\t</Stepper>\n\t\t<Divider />\n\t\t<h4>Horizontal stepper</h4>\n\t\t<Stepper.Horizontal>\n\t\t\t<Stepper.Step.Validated title=\"Validated step with copy that breaks the width limit\" />\n\t\t\t<Stepper.Step.InProgress title=\"Current step with copy that breaks the width limit\" />\n\t\t</Stepper.Horizontal>\n\t</StackVertical>\n);"
+          ]
+        },
+        "design-system-navigation-stepper-stepper--usage": {
+          "id": "design-system-navigation-stepper-stepper--usage",
+          "name": "Usage",
+          "snippet": "const Usage = ({ variant, ...props }: any) => {\n\tconst StepperComponent = Stepper[variant];\n\tStepperComponent.displayName = `Stepper.${variant}`;\n\treturn (\n\t\t<StepperComponent {...props}>\n\t\t\t<Stepper.Step.Validated title=\"Validated\" />\n\t\t\t<Stepper.Step.InProgress title=\"In progress\" />\n\t\t\t<Stepper.Step.Enabled title=\"Enabled\" />\n\t\t</StepperComponent>\n\t);\n};",
+          "template": [
+            "const Usage = ({ variant, ...props }: any) => {\n\tconst StepperComponent = Stepper[variant];\n\tStepperComponent.displayName = `Stepper.${variant}`;\n\treturn (\n\t\t<StepperComponent {...props}>\n\t\t\t<Stepper.Step.Validated title=\"Validated\" />\n\t\t\t<Stepper.Step.InProgress title=\"In progress\" />\n\t\t\t<Stepper.Step.Enabled title=\"Enabled\" />\n\t\t</StepperComponent>\n\t);\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

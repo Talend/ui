@@ -1,0 +1,19 @@
+{
+  "components": {
+    "components-feedback-httperror": {
+      "id": "components-feedback-httperror",
+      "name": "HttpError",
+      "path": "../components/src/HttpError/HttpError.stories.jsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HttpError",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/components/src/HttpError/HttpError.component.jsx",
+        "description": "",
+        "jsDocTags": {},
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "components": {
+    "confirmdialog": {
+      "id": "confirmdialog",
+      "name": "ConfirmDialog",
+      "path": "./src/ConfirmDialog/ConfirmDialog.stories.jsx",
+      "import": "import { ConfirmDialog } from '@talend/react-containers';",
+      "stories": {
+        "confirmdialog--default": {
+          "id": "confirmdialog--default",
+          "name": "Default",
+          "snippet": "function Default() {\n\treturn <ConfirmDialog initialState={initialState} />;\n}",
+          "template": [
+            "function Default() {\n\treturn <ConfirmDialog initialState={initialState} />;\n}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

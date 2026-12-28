@@ -1,0 +1,720 @@
+{
+  "components": {
+    "design-system-form-inlineediting": {
+      "id": "design-system-form-inlineediting",
+      "name": "InlineEditing",
+      "path": "../design-system/src/stories/form/InlineEditing.stories.tsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "InlineEditing",
+        "exportName": "InlineEditing",
+        "filePath": "/home/runner/work/ui/ui/packages/design-system/src/index.ts",
+        "description": "",
+        "jsDocTags": {},
+        "props": {
+          "loading": {
+            "name": "loading",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InlineEditingPrimitiveProps",
+              "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+              }
+            ]
+          },
+          "onCancel": {
+            "name": "onCancel",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InlineEditingPrimitiveProps",
+              "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+              }
+            ]
+          },
+          "onToggle": {
+            "name": "onToggle",
+            "required": false,
+            "type": {
+              "name": "(isEditionMode: boolean) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InlineEditingPrimitiveProps",
+              "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InlineEditingPrimitiveProps",
+              "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InlineEditingPrimitiveProps",
+              "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+              }
+            ]
+          },
+          "maxLength": {
+            "name": "maxLength",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InlineEditingPrimitiveProps",
+              "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+              }
+            ]
+          },
+          "placeholder": {
+            "name": "placeholder",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InlineEditingPrimitiveProps",
+              "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+              }
+            ]
+          },
+          "ariaLabel": {
+            "name": "ariaLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InlineEditingPrimitiveProps",
+              "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+              }
+            ]
+          },
+          "renderValueAs": {
+            "name": "renderValueAs",
+            "required": false,
+            "type": {
+              "name": "ReactElement<any, string | JSXElementConstructor<any>> | ElementType | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InlineEditingPrimitiveProps",
+              "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "string | (string & readonly string[]) | undefined"
+            },
+            "description": "(Optional) Initial value displayed in component.\nTo set to display initial value while use this component as uncontrolled one.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InlineEditingPrimitiveProps",
+              "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+              },
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "onEdit": {
+            "name": "onEdit",
+            "required": false,
+            "type": {
+              "name": "(event: OnEditEvent, newValue: string) => void"
+            },
+            "description": "(Optional) In uncontrolled way, listen value update.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InlineEditingPrimitiveProps",
+              "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "(Optional) Value displayed in component.\nTo set to use component as controlled one.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InlineEditingPrimitiveProps",
+              "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+              }
+            ]
+          },
+          "onChangeValue": {
+            "name": "onChangeValue",
+            "required": false,
+            "type": {
+              "name": "(newValue: string) => void"
+            },
+            "description": "(Optional) In controlled way, handle value update.\nIt must be set to use this component as controlled component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InlineEditingPrimitiveProps",
+              "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+              }
+            ]
+          },
+          "isEditMode": {
+            "name": "isEditMode",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "(Optional) Default value to set edition mode.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InlineEditingPrimitiveProps",
+              "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+              }
+            ]
+          },
+          "isEditing": {
+            "name": "isEditing",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "(Optional) In controlled way, value to set edition mode.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InlineEditingPrimitiveProps",
+              "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+              }
+            ]
+          },
+          "onChangeEditing": {
+            "name": "onChangeEditing",
+            "required": false,
+            "type": {
+              "name": "(isEditing: boolean) => void"
+            },
+            "description": "(Optional) In controlled way, handler to update edition mode.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InlineEditingPrimitiveProps",
+              "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+              }
+            ]
+          },
+          "data-feature": {
+            "name": "data-feature",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DataAttributes",
+              "fileName": "../design-system/src/types/index.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/types/index.ts"
+              }
+            ]
+          },
+          "data-test": {
+            "name": "data-test",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DataAttributes",
+              "fileName": "../design-system/src/types/index.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/types/index.ts"
+              }
+            ]
+          },
+          "data-testid": {
+            "name": "data-testid",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DataAttributes",
+              "fileName": "../design-system/src/types/index.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/types/index.ts"
+              }
+            ]
+          },
+          "hasError": {
+            "name": "hasError",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ErrorInEditing",
+              "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+              },
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+              }
+            ]
+          },
+          "description": {
+            "name": "description",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ErrorInEditing",
+              "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+              },
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/InlineEditing/Primitives/InlineEditingPrimitive.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "loading": {
+          "name": "loading",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onCancel": {
+          "name": "onCancel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onToggle": {
+          "name": "onToggle",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isEditionMode: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isEditionMode: boolean) => void"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "maxLength": {
+          "name": "maxLength",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "placeholder": {
+          "name": "placeholder",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "ariaLabel": {
+          "name": "ariaLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "renderValueAs": {
+          "name": "renderValueAs",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactElement<any, string | JSXElementConstructor<any>> | ElementType | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactElement<any, string | JSXElementConstructor<any>> | ElementType | undefined"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "(Optional) Initial value displayed in component.\nTo set to display initial value while use this component as uncontrolled one.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | (string & readonly string[]) | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | (string & readonly string[]) | undefined"
+            }
+          }
+        },
+        "onEdit": {
+          "name": "onEdit",
+          "description": "(Optional) In uncontrolled way, listen value update.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: OnEditEvent, newValue: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: OnEditEvent, newValue: string) => void"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "(Optional) Value displayed in component.\nTo set to use component as controlled one.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onChangeValue": {
+          "name": "onChangeValue",
+          "description": "(Optional) In controlled way, handle value update.\nIt must be set to use this component as controlled component.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(newValue: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(newValue: string) => void"
+            }
+          }
+        },
+        "isEditMode": {
+          "name": "isEditMode",
+          "description": "(Optional) Default value to set edition mode.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "isEditing": {
+          "name": "isEditing",
+          "description": "(Optional) In controlled way, value to set edition mode.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onChangeEditing": {
+          "name": "onChangeEditing",
+          "description": "(Optional) In controlled way, handler to update edition mode.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isEditing: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isEditing: boolean) => void"
+            }
+          }
+        },
+        "data-feature": {
+          "name": "data-feature",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "data-test": {
+          "name": "data-test",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "data-testid": {
+          "name": "data-testid",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "hasError": {
+          "name": "hasError",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "description": {
+          "name": "description",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}
