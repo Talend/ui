@@ -1,0 +1,117 @@
+{
+  "components": {
+    "components-form-inline-form-typeahead": {
+      "id": "components-form-inline-form-typeahead",
+      "name": "Typeahead",
+      "path": "../components/src/Typeahead/Typeahead.stories.jsx",
+      "import": "import { Typeahead } from '@talend/react-components';",
+      "stories": {
+        "components-form-inline-form-typeahead--default-with-debounce-input": {
+          "id": "components-form-inline-form-typeahead--default-with-debounce-input",
+          "name": "Default With Debounce Input",
+          "snippet": "const DefaultWithDebounceInput = () => {\n\tconst props = {\n\t\tplaceholder: 'Search...',\n\t\tonBlur: action('onBlur'),\n\t\tonChange: action('onChange'),\n\t\tdebounceTimeout: 300,\n\t\trole: 'searchbox',\n\t};\n\treturn <Typeahead {...props} />;\n};",
+          "template": [
+            "const DefaultWithDebounceInput = () => {\n\tconst props = {\n\t\tplaceholder: 'Search...',\n\t\tonBlur: action('onBlur'),\n\t\tonChange: action('onChange'),\n\t\tdebounceTimeout: 300,\n\t\trole: 'searchbox',\n\t};\n\treturn <Typeahead {...props} />;\n};"
+          ]
+        },
+        "components-form-inline-form-typeahead--searching": {
+          "id": "components-form-inline-form-typeahead--searching",
+          "name": "Searching",
+          "snippet": "const Searching = () => {\n\tconst props = {\n\t\tvalue: 'Lorem ipsum',\n\t\titems: [],\n\t\tonBlur: action('onBlur'),\n\t\tonChange: action('onChange'),\n\t\tsearching: true,\n\t\trole: 'searchbox',\n\t};\n\treturn <Typeahead {...props} />;\n};",
+          "template": [
+            "const Searching = () => {\n\tconst props = {\n\t\tvalue: 'Lorem ipsum',\n\t\titems: [],\n\t\tonBlur: action('onBlur'),\n\t\tonChange: action('onChange'),\n\t\tsearching: true,\n\t\trole: 'searchbox',\n\t};\n\treturn <Typeahead {...props} />;\n};"
+          ]
+        },
+        "components-form-inline-form-typeahead--with-results": {
+          "id": "components-form-inline-form-typeahead--with-results",
+          "name": "With Results",
+          "snippet": "const WithResults = () => {\n\tconst props = {\n\t\tvalue: 'le',\n\t\titems,\n\t\tonBlur: action('onBlur'),\n\t\tonChange: action('onChange'),\n\t\tonSelect: action('onSelect'),\n\t\trole: 'searchbox',\n\t\t'data-feature': 'data-feature-typeahead',\n\t\ticon: {\n\t\t\tname: 'talend-search',\n\t\t\ttitle: 'Toggle search input',\n\t\t},\n\t};\n\treturn <Typeahead {...props} />;\n};",
+          "template": [
+            "const WithResults = () => {\n\tconst props = {\n\t\tvalue: 'le',\n\t\titems,\n\t\tonBlur: action('onBlur'),\n\t\tonChange: action('onChange'),\n\t\tonSelect: action('onSelect'),\n\t\trole: 'searchbox',\n\t\t'data-feature': 'data-feature-typeahead',\n\t\ticon: {\n\t\t\tname: 'talend-search',\n\t\t\ttitle: 'Toggle search input',\n\t\t},\n\t};\n\treturn <Typeahead {...props} />;\n};"
+          ]
+        },
+        "components-form-inline-form-typeahead--with-unmanaged-navigation": {
+          "id": "components-form-inline-form-typeahead--with-unmanaged-navigation",
+          "name": "With Unmanaged Navigation",
+          "snippet": "const WithUnmanagedNavigation = () => {\n\tconst props = {\n\t\tvalue: 'le',\n\t\titems,\n\t\tonBlur: action('onBlur'),\n\t\tonChange: action('onChange'),\n\t\tonSelect: action('onSelect'),\n\t\trole: 'searchbox',\n\t\t'data-feature': 'data-feature-typeahead',\n\t\ticon: {\n\t\t\tname: 'talend-search',\n\t\t\ttitle: 'Toggle search input',\n\t\t},\n\t\tonKeyDown: action('onKeyDown -> internal nav is bypassed'),\n\t\tmanageNavigation: true,\n\t};\n\treturn <Typeahead {...props} />;\n};",
+          "template": [
+            "const WithUnmanagedNavigation = () => {\n\tconst props = {\n\t\tvalue: 'le',\n\t\titems,\n\t\tonBlur: action('onBlur'),\n\t\tonChange: action('onChange'),\n\t\tonSelect: action('onSelect'),\n\t\trole: 'searchbox',\n\t\t'data-feature': 'data-feature-typeahead',\n\t\ticon: {\n\t\t\tname: 'talend-search',\n\t\t\ttitle: 'Toggle search input',\n\t\t},\n\t\tonKeyDown: action('onKeyDown -> internal nav is bypassed'),\n\t\tmanageNavigation: true,\n\t};\n\treturn <Typeahead {...props} />;\n};"
+          ]
+        },
+        "components-form-inline-form-typeahead--with-results-but-loading": {
+          "id": "components-form-inline-form-typeahead--with-results-but-loading",
+          "name": "With Results But Loading",
+          "snippet": "const WithResultsButLoading = () => {\n\tconst props = {\n\t\tvalue: 'le',\n\t\titems,\n\t\tonBlur: action('onBlur'),\n\t\tonChange: action('onChange'),\n\t\tonSelect: action('onSelect'),\n\t\trole: 'searchbox',\n\t\t'data-feature': 'data-feature-typeahead',\n\t\tisLoading: true,\n\t};\n\treturn <Typeahead {...props} />;\n};",
+          "template": [
+            "const WithResultsButLoading = () => {\n\tconst props = {\n\t\tvalue: 'le',\n\t\titems,\n\t\tonBlur: action('onBlur'),\n\t\tonChange: action('onChange'),\n\t\tonSelect: action('onSelect'),\n\t\trole: 'searchbox',\n\t\t'data-feature': 'data-feature-typeahead',\n\t\tisLoading: true,\n\t};\n\treturn <Typeahead {...props} />;\n};"
+          ]
+        },
+        "components-form-inline-form-typeahead--with-results-and-icon": {
+          "id": "components-form-inline-form-typeahead--with-results-and-icon",
+          "name": "With Results And Icon",
+          "snippet": "const WithResultsAndIcon = () => {\n\tconst props = {\n\t\tvalue: 'le',\n\t\titems,\n\t\tonBlur: action('onBlur'),\n\t\tonChange: action('onChange'),\n\t\tonSelect: action('onSelect'),\n\t\trole: 'searchbox',\n\t\t'data-feature': 'data-feature-typeahead',\n\t\ticon: {\n\t\t\tname: 'talend-search',\n\t\t\ttitle: 'Toggle search input',\n\t\t},\n\t};\n\treturn <Typeahead {...props} />;\n};",
+          "template": [
+            "const WithResultsAndIcon = () => {\n\tconst props = {\n\t\tvalue: 'le',\n\t\titems,\n\t\tonBlur: action('onBlur'),\n\t\tonChange: action('onChange'),\n\t\tonSelect: action('onSelect'),\n\t\trole: 'searchbox',\n\t\t'data-feature': 'data-feature-typeahead',\n\t\ticon: {\n\t\t\tname: 'talend-search',\n\t\t\ttitle: 'Toggle search input',\n\t\t},\n\t};\n\treturn <Typeahead {...props} />;\n};"
+          ]
+        },
+        "components-form-inline-form-typeahead--with-debounce-input-and-results": {
+          "id": "components-form-inline-form-typeahead--with-debounce-input-and-results",
+          "name": "With Debounce Input And Results",
+          "snippet": "const WithDebounceInputAndResults = () => {\n\tconst props = {\n\t\tvalue: 'le',\n\t\titems,\n\t\tonBlur: action('onBlur'),\n\t\tonChange: action('onChange'),\n\t\tdebounceTimeout: 300,\n\t\tonSelect: action('onSelect'),\n\t\trole: 'searchbox',\n\t\t'data-feature': 'data-feature-typeahead',\n\t};\n\treturn <Typeahead {...props} />;\n};",
+          "template": [
+            "const WithDebounceInputAndResults = () => {\n\tconst props = {\n\t\tvalue: 'le',\n\t\titems,\n\t\tonBlur: action('onBlur'),\n\t\tonChange: action('onChange'),\n\t\tdebounceTimeout: 300,\n\t\tonSelect: action('onSelect'),\n\t\trole: 'searchbox',\n\t\t'data-feature': 'data-feature-typeahead',\n\t};\n\treturn <Typeahead {...props} />;\n};"
+          ]
+        },
+        "components-form-inline-form-typeahead--without-results": {
+          "id": "components-form-inline-form-typeahead--without-results",
+          "name": "Without Results",
+          "snippet": "const WithoutResults = () => {\n\tconst props = {\n\t\tvalue: 'Text without results',\n\t\tonBlur: action('onBlur'),\n\t\tonChange: action('onChange'),\n\t\titems: [],\n\t\trole: 'searchbox',\n\t};\n\treturn <Typeahead {...props} />;\n};",
+          "template": [
+            "const WithoutResults = () => {\n\tconst props = {\n\t\tvalue: 'Text without results',\n\t\tonBlur: action('onBlur'),\n\t\tonChange: action('onChange'),\n\t\titems: [],\n\t\trole: 'searchbox',\n\t};\n\treturn <Typeahead {...props} />;\n};"
+          ]
+        },
+        "components-form-inline-form-typeahead--with-empty-domain": {
+          "id": "components-form-inline-form-typeahead--with-empty-domain",
+          "name": "With Empty Domain",
+          "snippet": "const WithEmptyDomain = () => {\n\tconst props = {\n\t\tvalue: '',\n\t\tonBlur: action('onBlur'),\n\t\tonChange: action('onChange'),\n\t\titems: [],\n\t\trole: 'searchbox',\n\t\tnoDomainRenderer: () => <div>no domain</div>,\n\t};\n\treturn <Typeahead {...props} />;\n};",
+          "template": [
+            "const WithEmptyDomain = () => {\n\tconst props = {\n\t\tvalue: '',\n\t\tonBlur: action('onBlur'),\n\t\tonChange: action('onChange'),\n\t\titems: [],\n\t\trole: 'searchbox',\n\t\tnoDomainRenderer: () => <div>no domain</div>,\n\t};\n\treturn <Typeahead {...props} />;\n};"
+          ]
+        },
+        "components-form-inline-form-typeahead--on-the-right": {
+          "id": "components-form-inline-form-typeahead--on-the-right",
+          "name": "On The Right",
+          "snippet": "const OnTheRight = () => {\n\tconst props = {\n\t\tvalue: 'le',\n\t\titems,\n\t\tonBlur: action('onBlur'),\n\t\tonChange: action('onChange'),\n\t\tonSelect: action('onSelect'),\n\t\tposition: 'right',\n\t\trole: 'searchbox',\n\t};\n\treturn <Typeahead {...props} />;\n};",
+          "template": [
+            "const OnTheRight = () => {\n\tconst props = {\n\t\tvalue: 'le',\n\t\titems,\n\t\tonBlur: action('onBlur'),\n\t\tonChange: action('onChange'),\n\t\tonSelect: action('onSelect'),\n\t\tposition: 'right',\n\t\trole: 'searchbox',\n\t};\n\treturn <Typeahead {...props} />;\n};"
+          ]
+        },
+        "components-form-inline-form-typeahead--with-toggle-button": {
+          "id": "components-form-inline-form-typeahead--with-toggle-button",
+          "name": "With Toggle Button",
+          "snippet": "const WithToggleButton = () => {\n\tconst props = {\n\t\ticon: {\n\t\t\tname: 'talend-search',\n\t\t\ttitle: 'Toggle search input',\n\t\t\trole: 'search',\n\t\t\tbsStyle: 'link',\n\t\t},\n\t\tonToggle: action('onToggle'),\n\t\tdocked: true,\n\t};\n\treturn <Typeahead {...props} />;\n};",
+          "template": [
+            "const WithToggleButton = () => {\n\tconst props = {\n\t\ticon: {\n\t\t\tname: 'talend-search',\n\t\t\ttitle: 'Toggle search input',\n\t\t\trole: 'search',\n\t\t\tbsStyle: 'link',\n\t\t},\n\t\tonToggle: action('onToggle'),\n\t\tdocked: true,\n\t};\n\treturn <Typeahead {...props} />;\n};"
+          ]
+        },
+        "components-form-inline-form-typeahead--with-focused-item": {
+          "id": "components-form-inline-form-typeahead--with-focused-item",
+          "name": "With Focused Item",
+          "snippet": "const WithFocusedItem = () => {\n\tconst props = {\n\t\ticon: {\n\t\t\tname: 'talend-search',\n\t\t\ttitle: 'Toggle search input',\n\t\t},\n\t\tonKeyDown: action('onKeyDown'),\n\t\titems,\n\t\tfocusedSectionIndex: 1,\n\t\tfocusedItemIndex: 0,\n\t\trole: 'searchbox',\n\t};\n\treturn <Typeahead {...props} />;\n};",
+          "template": [
+            "const WithFocusedItem = () => {\n\tconst props = {\n\t\ticon: {\n\t\t\tname: 'talend-search',\n\t\t\ttitle: 'Toggle search input',\n\t\t},\n\t\tonKeyDown: action('onKeyDown'),\n\t\titems,\n\t\tfocusedSectionIndex: 1,\n\t\tfocusedItemIndex: 0,\n\t\trole: 'searchbox',\n\t};\n\treturn <Typeahead {...props} />;\n};"
+          ]
+        },
+        "components-form-inline-form-typeahead--without-section-header": {
+          "id": "components-form-inline-form-typeahead--without-section-header",
+          "name": "Without Section Header",
+          "snippet": "const WithoutSectionHeader = () => {\n\tconst props = {\n\t\tvalue: 'le',\n\t\titems: noHeaderItems,\n\t\tonBlur: action('onBlur'),\n\t\tonChange: action('onChange'),\n\t\tonSelect: action('onSelect'),\n\t\trole: 'searchbox',\n\t};\n\treturn <Typeahead {...props} />;\n};",
+          "template": [
+            "const WithoutSectionHeader = () => {\n\tconst props = {\n\t\tvalue: 'le',\n\t\titems: noHeaderItems,\n\t\tonBlur: action('onBlur'),\n\t\tonChange: action('onChange'),\n\t\tonSelect: action('onSelect'),\n\t\trole: 'searchbox',\n\t};\n\treturn <Typeahead {...props} />;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

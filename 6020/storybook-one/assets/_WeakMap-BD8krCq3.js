@@ -1,0 +1,1 @@
+import{t as e}from"./rolldown-runtime-DJdMvP4l.js";import{d as t,w as n}from"./isArguments-BtJHAdac.js";var r=e(((e,r)=>{r.exports=t()(n(),`WeakMap`)}));export{r as t};

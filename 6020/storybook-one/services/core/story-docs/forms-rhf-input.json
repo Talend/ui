@@ -1,0 +1,53 @@
+{
+  "components": {
+    "forms-rhf-input": {
+      "id": "forms-rhf-input",
+      "name": "Input",
+      "path": "../forms/src/rhf/fields/Input/Input.stories.jsx",
+      "import": "import { Form } from '@talend/design-system';\nimport { FormProvider } from 'react-hook-form';\nimport { Input } from '@talend/react-forms';",
+      "stories": {
+        "forms-rhf-input--states": {
+          "id": "forms-rhf-input--states",
+          "name": "States",
+          "snippet": "const States = props => {\n\tconst rhf = useForm();\n\treturn (\n\t\t<FormProvider {...rhf}>\n\t\t\t<Form onSubmit={rhf.handleSubmit(action('submit'))} noValidate>\n\t\t\t\t<Input id=\"name\" type=\"text\" {...props} />\n\t\t\t\t<Input\n\t\t\t\t\tid=\"disabled\"\n\t\t\t\t\ttype=\"text\"\n\t\t\t\t\tname=\"disabled\"\n\t\t\t\t\tlabel=\"Disabled\"\n\t\t\t\t\tdefaultValue=\"Jimmy\"\n\t\t\t\t\tdisabled\n\t\t\t\t/>\n\t\t\t\t<Input\n\t\t\t\t\tid=\"readonly\"\n\t\t\t\t\ttype=\"text\"\n\t\t\t\t\tname=\"readonly\"\n\t\t\t\t\tlabel=\"Readonly\"\n\t\t\t\t\tdefaultValue=\"Jimmy\"\n\t\t\t\t\treadOnly\n\t\t\t\t/>\n\t\t\t\t<Form.Buttons>\n\t\t\t\t\t<button type=\"submit\" className=\"btn btn-primary\">\n\t\t\t\t\t\tSubmit\n\t\t\t\t\t</button>\n\t\t\t\t</Form.Buttons>\n\t\t\t</Form>\n\t\t</FormProvider>\n\t);\n};",
+          "template": [
+            "const States = props => {\n\tconst rhf = useForm();\n\treturn (\n\t\t<FormProvider {...rhf}>\n\t\t\t<Form onSubmit={rhf.handleSubmit(action('submit'))} noValidate>\n\t\t\t\t<Input id=\"name\" type=\"text\" {...props} />\n\t\t\t\t<Input\n\t\t\t\t\tid=\"disabled\"\n\t\t\t\t\ttype=\"text\"\n\t\t\t\t\tname=\"disabled\"\n\t\t\t\t\tlabel=\"Disabled\"\n\t\t\t\t\tdefaultValue=\"Jimmy\"\n\t\t\t\t\tdisabled\n\t\t\t\t/>\n\t\t\t\t<Input\n\t\t\t\t\tid=\"readonly\"\n\t\t\t\t\ttype=\"text\"\n\t\t\t\t\tname=\"readonly\"\n\t\t\t\t\tlabel=\"Readonly\"\n\t\t\t\t\tdefaultValue=\"Jimmy\"\n\t\t\t\t\treadOnly\n\t\t\t\t/>\n\t\t\t\t<Form.Buttons>\n\t\t\t\t\t<button type=\"submit\" className=\"btn btn-primary\">\n\t\t\t\t\t\tSubmit\n\t\t\t\t\t</button>\n\t\t\t\t</Form.Buttons>\n\t\t\t</Form>\n\t\t</FormProvider>\n\t);\n};"
+          ]
+        },
+        "forms-rhf-input--types": {
+          "id": "forms-rhf-input--types",
+          "name": "Types",
+          "snippet": "const Types = props => {\n\tconst rhf = useForm();\n\n\treturn (\n\t\t<FormProvider {...rhf}>\n\t\t\t<Form onSubmit={rhf.handleSubmit(action('submit'))} noValidate>\n\t\t\t\t<Input id=\"text\" type=\"text\" {...props} />\n\t\t\t\t<Input id=\"number\" type=\"number\" name=\"number\" label=\"Number\" />\n\t\t\t\t<Input id=\"password\" type=\"password\" name=\"password\" label=\"Password\" />\n\t\t\t\t<Form.Buttons>\n\t\t\t\t\t<button type=\"submit\" className=\"btn btn-primary\">\n\t\t\t\t\t\tSubmit\n\t\t\t\t\t</button>\n\t\t\t\t</Form.Buttons>\n\t\t\t</Form>\n\t\t</FormProvider>\n\t);\n};",
+          "template": [
+            "const Types = props => {\n\tconst rhf = useForm();\n\n\treturn (\n\t\t<FormProvider {...rhf}>\n\t\t\t<Form onSubmit={rhf.handleSubmit(action('submit'))} noValidate>\n\t\t\t\t<Input id=\"text\" type=\"text\" {...props} />\n\t\t\t\t<Input id=\"number\" type=\"number\" name=\"number\" label=\"Number\" />\n\t\t\t\t<Input id=\"password\" type=\"password\" name=\"password\" label=\"Password\" />\n\t\t\t\t<Form.Buttons>\n\t\t\t\t\t<button type=\"submit\" className=\"btn btn-primary\">\n\t\t\t\t\t\tSubmit\n\t\t\t\t\t</button>\n\t\t\t\t</Form.Buttons>\n\t\t\t</Form>\n\t\t</FormProvider>\n\t);\n};"
+          ]
+        },
+        "forms-rhf-input--default-value": {
+          "id": "forms-rhf-input--default-value",
+          "name": "Default Value",
+          "snippet": "const DefaultValue = props => {\n\tconst rhf = useForm();\n\n\treturn (\n\t\t<FormProvider {...rhf}>\n\t\t\t<Form onSubmit={rhf.handleSubmit(action('submit'))} noValidate>\n\t\t\t\t<Input id=\"defaultValue\" type=\"text\" {...props} />\n\t\t\t\t<Form.Buttons>\n\t\t\t\t\t<button type=\"submit\" className=\"btn btn-primary\">\n\t\t\t\t\t\tSubmit\n\t\t\t\t\t</button>\n\t\t\t\t</Form.Buttons>\n\t\t\t</Form>\n\t\t</FormProvider>\n\t);\n};",
+          "template": [
+            "const DefaultValue = props => {\n\tconst rhf = useForm();\n\n\treturn (\n\t\t<FormProvider {...rhf}>\n\t\t\t<Form onSubmit={rhf.handleSubmit(action('submit'))} noValidate>\n\t\t\t\t<Input id=\"defaultValue\" type=\"text\" {...props} />\n\t\t\t\t<Form.Buttons>\n\t\t\t\t\t<button type=\"submit\" className=\"btn btn-primary\">\n\t\t\t\t\t\tSubmit\n\t\t\t\t\t</button>\n\t\t\t\t</Form.Buttons>\n\t\t\t</Form>\n\t\t</FormProvider>\n\t);\n};"
+          ]
+        },
+        "forms-rhf-input--description": {
+          "id": "forms-rhf-input--description",
+          "name": "Description",
+          "snippet": "const Description = props => {\n\tconst rhf = useForm();\n\n\treturn (\n\t\t<FormProvider {...rhf}>\n\t\t\t<Form onSubmit={rhf.handleSubmit(action('submit'))} noValidate>\n\t\t\t\t<Input id=\"description\" {...props} />\n\t\t\t\t<Form.Buttons>\n\t\t\t\t\t<button type=\"submit\" className=\"btn btn-primary\">\n\t\t\t\t\t\tSubmit\n\t\t\t\t\t</button>\n\t\t\t\t</Form.Buttons>\n\t\t\t</Form>\n\t\t</FormProvider>\n\t);\n};",
+          "template": [
+            "const Description = props => {\n\tconst rhf = useForm();\n\n\treturn (\n\t\t<FormProvider {...rhf}>\n\t\t\t<Form onSubmit={rhf.handleSubmit(action('submit'))} noValidate>\n\t\t\t\t<Input id=\"description\" {...props} />\n\t\t\t\t<Form.Buttons>\n\t\t\t\t\t<button type=\"submit\" className=\"btn btn-primary\">\n\t\t\t\t\t\tSubmit\n\t\t\t\t\t</button>\n\t\t\t\t</Form.Buttons>\n\t\t\t</Form>\n\t\t</FormProvider>\n\t);\n};"
+          ]
+        },
+        "forms-rhf-input--validation": {
+          "id": "forms-rhf-input--validation",
+          "name": "Validation",
+          "snippet": "const Validation = props => {\n\tconst rhf = useForm({ mode: 'onBlur' });\n\n\treturn (\n\t\t<FormProvider {...rhf}>\n\t\t\t<Form onSubmit={rhf.handleSubmit(action('submit'))} noValidate>\n\t\t\t\t<Input id=\"required\" type=\"text\" {...props} rules={{ required: 'This is required' }} />\n\t\t\t\t<Input\n\t\t\t\t\tid=\"notLol\"\n\t\t\t\t\ttype=\"text\"\n\t\t\t\t\tname=\"notLol\"\n\t\t\t\t\tdescription=\"This field should not have the value lol\"\n\t\t\t\t\tlabel=\"Not lol\"\n\t\t\t\t\trules={{\n\t\t\t\t\t\tvalidate(value) {\n\t\t\t\t\t\t\treturn value === 'lol' ? 'This should not be lol' : null;\n\t\t\t\t\t\t},\n\t\t\t\t\t}}\n\t\t\t\t\trequired\n\t\t\t\t/>\n\t\t\t\t<Form.Buttons>\n\t\t\t\t\t<button type=\"submit\" className=\"btn btn-primary\">\n\t\t\t\t\t\tSubmit\n\t\t\t\t\t</button>\n\t\t\t\t</Form.Buttons>\n\t\t\t</Form>\n\t\t</FormProvider>\n\t);\n};",
+          "template": [
+            "const Validation = props => {\n\tconst rhf = useForm({ mode: 'onBlur' });\n\n\treturn (\n\t\t<FormProvider {...rhf}>\n\t\t\t<Form onSubmit={rhf.handleSubmit(action('submit'))} noValidate>\n\t\t\t\t<Input id=\"required\" type=\"text\" {...props} rules={{ required: 'This is required' }} />\n\t\t\t\t<Input\n\t\t\t\t\tid=\"notLol\"\n\t\t\t\t\ttype=\"text\"\n\t\t\t\t\tname=\"notLol\"\n\t\t\t\t\tdescription=\"This field should not have the value lol\"\n\t\t\t\t\tlabel=\"Not lol\"\n\t\t\t\t\trules={{\n\t\t\t\t\t\tvalidate(value) {\n\t\t\t\t\t\t\treturn value === 'lol' ? 'This should not be lol' : null;\n\t\t\t\t\t\t},\n\t\t\t\t\t}}\n\t\t\t\t\trequired\n\t\t\t\t/>\n\t\t\t\t<Form.Buttons>\n\t\t\t\t\t<button type=\"submit\" className=\"btn btn-primary\">\n\t\t\t\t\t\tSubmit\n\t\t\t\t\t</button>\n\t\t\t\t</Form.Buttons>\n\t\t\t</Form>\n\t\t</FormProvider>\n\t);\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

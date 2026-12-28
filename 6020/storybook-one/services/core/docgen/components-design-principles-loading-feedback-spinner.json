@@ -1,0 +1,27 @@
+{
+  "components": {
+    "components-design-principles-loading-feedback-spinner": {
+      "id": "components-design-principles-loading-feedback-spinner",
+      "name": "CircularProgress",
+      "path": "../components/src/CircularProgress/Spinner.stories.jsx",
+      "jsDocTags": {
+        "type": [
+          "Function"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "CircularProgressWithTranslation",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/components/src/CircularProgress/CircularProgress.component.jsx",
+        "description": "",
+        "jsDocTags": {
+          "type": [
+            "Function"
+          ]
+        },
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

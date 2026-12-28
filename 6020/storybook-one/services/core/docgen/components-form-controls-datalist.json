@@ -1,0 +1,19 @@
+{
+  "components": {
+    "components-form-controls-datalist": {
+      "id": "components-form-controls-datalist",
+      "name": "Datalist",
+      "path": "../components/src/Datalist/Datalist.stories.jsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Datalist",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/components/src/Datalist/Datalist.component.jsx",
+        "description": "",
+        "jsDocTags": {},
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

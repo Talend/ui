@@ -1,0 +1,37 @@
+{
+  "components": {
+    "components-design-principles-loading-feedback-loader": {
+      "id": "components-design-principles-loading-feedback-loader",
+      "name": "Loader",
+      "path": "../components/src/Loader/Loader.stories.jsx",
+      "import": "import { Loader } from '@talend/react-components';",
+      "stories": {
+        "components-design-principles-loading-feedback-loader--small": {
+          "id": "components-design-principles-loading-feedback-loader--small",
+          "name": "Small",
+          "snippet": "const Small = () => <Loader size={Loader.SIZE.small} />;",
+          "template": [
+            "const Small = () => <Loader size={Loader.SIZE.small} />;"
+          ]
+        },
+        "components-design-principles-loading-feedback-loader--default": {
+          "id": "components-design-principles-loading-feedback-loader--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Loader />;",
+          "template": [
+            "const Default = () => <Loader />;"
+          ]
+        },
+        "components-design-principles-loading-feedback-loader--large": {
+          "id": "components-design-principles-loading-feedback-loader--large",
+          "name": "Large",
+          "snippet": "const Large = () => <Loader size={Loader.SIZE.large} />;",
+          "template": [
+            "const Large = () => <Loader size={Loader.SIZE.large} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,19 @@
+{
+  "components": {
+    "components-form-controls-actionbar": {
+      "id": "components-form-controls-actionbar",
+      "name": "ActionBar",
+      "path": "../components/src/ActionBar/ActionBar.stories.jsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ActionBar",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/components/src/ActionBar/ActionBar.component.jsx",
+        "description": "",
+        "jsDocTags": {},
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

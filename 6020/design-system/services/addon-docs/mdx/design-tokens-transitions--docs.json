@@ -1,0 +1,18 @@
+{
+  "components": {
+    "design-tokens-transitions--docs": {
+      "id": "design-tokens-transitions--docs",
+      "name": "design-tokens-transitions--docs",
+      "docs": {
+        "design-tokens-transitions--docs": {
+          "id": "design-tokens-transitions--docs",
+          "name": "Docs",
+          "path": "./src/tokens/Transitions.mdx",
+          "title": "Design Tokens/Transitions",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport tokens from '@talend/design-tokens';\nimport { Divider, StackHorizontal, StackVertical } from '@talend/design-system';\nimport dictionary from '@talend/design-tokens/lib/light/dictionary';\nimport * as utils from './TokenFormatter';\nimport { TokenList } from './TokenValue';\nimport style from './Transitions.module.css';\n\n<Meta title=\"Design Tokens/Transitions\" />\n\n# Transitions\n\n<Divider />\n\n<TokenList\n\tstyle={token => ({\n\t\tdisplay: 'inline-flex',\n\t\talignItems: 'center',\n\t\tjustifyContent: 'center',\n\t})}\n\ttype=\"transition\"\n\tsortOnValue\n>\n\t{token => (\n\t\t<div className={style.container} style={{ transition: `all ${token.value}` }}>\n\t\t\t<p\n\t\t\t\tstyle={{\n\t\t\t\t\ttransition: `transform ${token.value}`,\n\t\t\t\t}}\n\t\t\t>\n\t\t\t\t🐠\n\t\t\t</p>\n\t\t</div>\n\t)}\n</TokenList>\n",
+          "summary": "# Transitions"
+        }
+      }
+    }
+  }
+}
