@@ -1,0 +1,101 @@
+{
+  "components": {
+    "dataviz-verticalchartfilter": {
+      "id": "dataviz-verticalchartfilter",
+      "name": "VerticalChartFilter",
+      "path": "../dataviz/src/components/ChartPanel/VerticalChartFilter/VerticalChartFilter.stories.tsx",
+      "import": "import { VerticalChartFilter } from '@talend/react-dataviz';\nimport { NumberRangeHandler, DateRangeHandler } from '../../RangeFilter';",
+      "stories": {
+        "dataviz-verticalchartfilter--number": {
+          "id": "dataviz-verticalchartfilter--number",
+          "name": "Number",
+          "snippet": "const Number = () => <VerticalChartFilter data={[\n\t{\n\t\tkey: { min: 2000, max: 2100 },\n\t\tlabel: '[2000, 2100[',\n\t\tvalue: 200,\n\t\tfilteredValue: 100,\n\t},\n\t{\n\t\tkey: { min: 2100, max: 2200 },\n\t\tlabel: '[2100, 2200[',\n\t\tvalue: 400,\n\t\tfilteredValue: 100,\n\t},\n\t{\n\t\tkey: { min: 2200, max: 2300 },\n\t\tlabel: '[2200, 2300[',\n\t\tvalue: 400,\n\t\tfilteredValue: 100,\n\t},\n\t{\n\t\tkey: { min: 2300, max: 2400 },\n\t\tlabel: '[2300, 2400[',\n\t\tvalue: 400,\n\t\tfilteredValue: 0,\n\t},\n\t{\n\t\tkey: { min: 2400, max: 2500 },\n\t\tlabel: '[2400, 2500[',\n\t\tvalue: 400,\n\t\tfilteredValue: 100,\n\t},\n\t{\n\t\tkey: { min: 2500, max: 2600 },\n\t\tlabel: '[2500, 2600[',\n\t\tvalue: 400,\n\t\tfilteredValue: 400,\n\t},\n]} activeRange={{\n\tmin: 2200,\n\tmax: 2500,\n}} rangeLimits={{\n\tmin: 2000,\n\tmax: 2600,\n}} rangeHandler={NumberRangeHandler} />;",
+          "template": [
+            "const Number = () => <VerticalChartFilter",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={[\n\t{\n\t\tkey: { min: 2000, max: 2100 },\n\t\tlabel: '[2000, 2100[',\n\t\tvalue: 200,\n\t\tfilteredValue: 100,\n\t},\n\t{\n\t\tkey: { min: 2100, max: 2200 },\n\t\tlabel: '[2100, 2200[',\n\t\tvalue: 400,\n\t\tfilteredValue: 100,\n\t},\n\t{\n\t\tkey: { min: 2200, max: 2300 },\n\t\tlabel: '[2200, 2300[',\n\t\tvalue: 400,\n\t\tfilteredValue: 100,\n\t},\n\t{\n\t\tkey: { min: 2300, max: 2400 },\n\t\tlabel: '[2300, 2400[',\n\t\tvalue: 400,\n\t\tfilteredValue: 0,\n\t},\n\t{\n\t\tkey: { min: 2400, max: 2500 },\n\t\tlabel: '[2400, 2500[',\n\t\tvalue: 400,\n\t\tfilteredValue: 100,\n\t},\n\t{\n\t\tkey: { min: 2500, max: 2600 },\n\t\tlabel: '[2500, 2600[',\n\t\tvalue: 400,\n\t\tfilteredValue: 400,\n\t},\n]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "activeRange",
+              "text": " activeRange={{\n\tmin: 2200,\n\tmax: 2500,\n}}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "rangeLimits",
+              "text": " rangeLimits={{\n\tmin: 2000,\n\tmax: 2600,\n}}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "rangeHandler",
+              "text": " rangeHandler={NumberRangeHandler}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "activeRange",
+                "rangeLimits",
+                "rangeHandler"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        },
+        "dataviz-verticalchartfilter--date": {
+          "id": "dataviz-verticalchartfilter--date",
+          "name": "Date",
+          "snippet": "const Date = () => <VerticalChartFilter data={[\n\t{\n\t\tkey: {\n\t\t\tmin: 946681200000,\n\t\t\tmax: 1262300400000,\n\t\t},\n\t\tlabel: '[2000, 2010[',\n\t\tvalue: 249,\n\t\tfilteredValue: 200,\n\t},\n\t{\n\t\tkey: {\n\t\t\tmin: 1262300400000,\n\t\t\tmax: 1577833200000,\n\t\t},\n\t\tlabel: '[2010, 2020[',\n\t\tvalue: 152,\n\t\tfilteredValue: 75,\n\t},\n\t{\n\t\tkey: { min: 1577833200000, max: 1893452400000 },\n\t\tlabel: '[2020, 2030[',\n\t\tvalue: 20,\n\t\tfilteredValue: 20,\n\t},\n]} activeRange={{\n\tmin: 1262300400000,\n\tmax: 1577833200000,\n}} rangeLimits={{ min: 946681200000, max: 1893452400000 }} rangeHandler={DateRangeHandler} />;",
+          "template": [
+            "const Date = () => <VerticalChartFilter",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={[\n\t{\n\t\tkey: {\n\t\t\tmin: 946681200000,\n\t\t\tmax: 1262300400000,\n\t\t},\n\t\tlabel: '[2000, 2010[',\n\t\tvalue: 249,\n\t\tfilteredValue: 200,\n\t},\n\t{\n\t\tkey: {\n\t\t\tmin: 1262300400000,\n\t\t\tmax: 1577833200000,\n\t\t},\n\t\tlabel: '[2010, 2020[',\n\t\tvalue: 152,\n\t\tfilteredValue: 75,\n\t},\n\t{\n\t\tkey: { min: 1577833200000, max: 1893452400000 },\n\t\tlabel: '[2020, 2030[',\n\t\tvalue: 20,\n\t\tfilteredValue: 20,\n\t},\n]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "activeRange",
+              "text": " activeRange={{\n\tmin: 1262300400000,\n\tmax: 1577833200000,\n}}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "rangeLimits",
+              "text": " rangeLimits={{ min: 946681200000, max: 1893452400000 }}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "rangeHandler",
+              "text": " rangeHandler={DateRangeHandler}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "activeRange",
+                "rangeLimits",
+                "rangeHandler"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

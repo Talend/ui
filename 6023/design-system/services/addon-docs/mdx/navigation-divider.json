@@ -1,0 +1,18 @@
+{
+  "components": {
+    "navigation-divider": {
+      "id": "navigation-divider",
+      "name": "navigation-divider",
+      "docs": {
+        "navigation-divider--docs": {
+          "id": "navigation-divider--docs",
+          "name": "Docs",
+          "path": "../design-system/src/stories/navigation/Divider.mdx",
+          "title": "Navigation/Divider",
+          "content": "import { Canvas, Meta } from '@storybook/addon-docs/blocks';\n\nimport { Status } from '../Status.block';\n\nimport * as Stories from './Divider.stories';\n\n<Meta of={Stories} />\n<Status id=\"divider\" />\n\n# Divider\n\nA divider that separates and distinguishes sections of content or groups of menu items.\n\n## Style\n\n<Canvas of={Stories.Default} />\n\nIt can be vertically oriented\n\n<Canvas of={Stories.Horizontal} />\n\nor horizontally oriented by default\n\n<Canvas of={Stories.Vertical} />\n\n## States\n\nN/A\n\n## Content\n\nN/A\n\n## Interaction\n\nN/A\n\n## Accessibility\n\nDivider has role `separator`.\n\n## Usage\n\nFind more information in [Reakit docs](https://reakit.io/docs/separator/)\n",
+          "summary": "# Divider A divider that separates and distinguishes sections of content or groups of menu..."
+        }
+      }
+    }
+  }
+}

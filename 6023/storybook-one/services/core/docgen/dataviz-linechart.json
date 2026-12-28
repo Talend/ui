@@ -1,0 +1,362 @@
+{
+  "components": {
+    "dataviz-linechart": {
+      "id": "dataviz-linechart",
+      "name": "LineChart",
+      "path": "../dataviz/src/components/LineChart/LineChart.stories.tsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "LineChart",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/dataviz/src/components/LineChart/LineChart.component.tsx",
+        "description": "",
+        "jsDocTags": {},
+        "props": {
+          "data": {
+            "name": "data",
+            "required": true,
+            "type": {
+              "name": "LineChartEntry[]",
+              "element": {
+                "name": "LineChartEntry"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineChartProps",
+              "fileName": "../dataviz/src/components/LineChart/LineChart.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineChartProps",
+                "fileName": "../dataviz/src/components/LineChart/LineChart.component.tsx"
+              }
+            ]
+          },
+          "lines": {
+            "name": "lines",
+            "required": true,
+            "type": {
+              "name": "LineOptions[]",
+              "element": {
+                "name": "LineOptions"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineChartProps",
+              "fileName": "../dataviz/src/components/LineChart/LineChart.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineChartProps",
+                "fileName": "../dataviz/src/components/LineChart/LineChart.component.tsx"
+              }
+            ]
+          },
+          "chartOptions": {
+            "name": "chartOptions",
+            "required": true,
+            "type": {
+              "name": "LineChartOptions"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineChartProps",
+              "fileName": "../dataviz/src/components/LineChart/LineChart.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineChartProps",
+                "fileName": "../dataviz/src/components/LineChart/LineChart.component.tsx"
+              }
+            ]
+          },
+          "hasLineSelection": {
+            "name": "hasLineSelection",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineChartProps",
+              "fileName": "../dataviz/src/components/LineChart/LineChart.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineChartProps",
+                "fileName": "../dataviz/src/components/LineChart/LineChart.component.tsx"
+              }
+            ]
+          },
+          "initialSelectedLines": {
+            "name": "initialSelectedLines",
+            "required": false,
+            "type": {
+              "name": "string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "LineChartProps",
+              "fileName": "../dataviz/src/components/LineChart/LineChart.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineChartProps",
+                "fileName": "../dataviz/src/components/LineChart/LineChart.component.tsx"
+              }
+            ]
+          },
+          "onLineClicked": {
+            "name": "onLineClicked",
+            "required": false,
+            "type": {
+              "name": "(key: string) => void"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "() => {}"
+            },
+            "parent": {
+              "name": "LineChartProps",
+              "fileName": "../dataviz/src/components/LineChart/LineChart.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineChartProps",
+                "fileName": "../dataviz/src/components/LineChart/LineChart.component.tsx"
+              }
+            ]
+          },
+          "onLineHovered": {
+            "name": "onLineHovered",
+            "required": false,
+            "type": {
+              "name": "(key: string) => void"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "() => {}"
+            },
+            "parent": {
+              "name": "LineChartProps",
+              "fileName": "../dataviz/src/components/LineChart/LineChart.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineChartProps",
+                "fileName": "../dataviz/src/components/LineChart/LineChart.component.tsx"
+              }
+            ]
+          },
+          "onLegendItemClicked": {
+            "name": "onLegendItemClicked",
+            "required": false,
+            "type": {
+              "name": "(key: string) => void"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "() => {}"
+            },
+            "parent": {
+              "name": "LineChartProps",
+              "fileName": "../dataviz/src/components/LineChart/LineChart.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineChartProps",
+                "fileName": "../dataviz/src/components/LineChart/LineChart.component.tsx"
+              }
+            ]
+          },
+          "onLegendItemHovered": {
+            "name": "onLegendItemHovered",
+            "required": false,
+            "type": {
+              "name": "(key: string) => void"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "() => {}"
+            },
+            "parent": {
+              "name": "LineChartProps",
+              "fileName": "../dataviz/src/components/LineChart/LineChart.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineChartProps",
+                "fileName": "../dataviz/src/components/LineChart/LineChart.component.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "LineChartEntry[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "LineChartEntry"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "LineChartEntry[]"
+            }
+          }
+        },
+        "lines": {
+          "name": "lines",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "LineOptions[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "LineOptions"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "LineOptions[]"
+            }
+          }
+        },
+        "chartOptions": {
+          "name": "chartOptions",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "LineChartOptions"
+          },
+          "table": {
+            "type": {
+              "summary": "LineChartOptions"
+            }
+          }
+        },
+        "hasLineSelection": {
+          "name": "hasLineSelection",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "initialSelectedLines": {
+          "name": "initialSelectedLines",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "string[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "onLineClicked": {
+          "name": "onLineClicked",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(key: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(key: string) => void"
+            },
+            "defaultValue": {
+              "summary": "() => {}"
+            }
+          }
+        },
+        "onLineHovered": {
+          "name": "onLineHovered",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(key: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(key: string) => void"
+            },
+            "defaultValue": {
+              "summary": "() => {}"
+            }
+          }
+        },
+        "onLegendItemClicked": {
+          "name": "onLegendItemClicked",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(key: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(key: string) => void"
+            },
+            "defaultValue": {
+              "summary": "() => {}"
+            }
+          }
+        },
+        "onLegendItemHovered": {
+          "name": "onLegendItemHovered",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(key: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(key: string) => void"
+            },
+            "defaultValue": {
+              "summary": "() => {}"
+            }
+          }
+        }
+      }
+    }
+  }
+}

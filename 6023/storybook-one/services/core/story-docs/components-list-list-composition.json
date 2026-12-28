@@ -1,0 +1,117 @@
+{
+  "components": {
+    "components-list-list-composition": {
+      "id": "components-list-list-composition",
+      "name": "List",
+      "path": "../components/src/List/ListComposition.stories.jsx",
+      "import": "import { ActionBar, List } from '@talend/react-components';",
+      "stories": {
+        "components-list-list-composition--default": {
+          "id": "components-list-list-composition--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n\t<div className=\"virtualized-list\">\n\t\t<h1>Default list</h1>\n\t\t<p>By default List doesn't come with any feature</p>\n\t\t<pre>\n\t\t\t{`\n<List.Manager id=\"my-list\" collection={simpleCollection}>\n    <List.VList id=\"my-vlist\">\n        <List.VList.Text label=\"Id\" dataKey=\"id\" />\n        <List.VList.Title label=\"Name\" dataKey=\"name\" columnData={titleProps} />\n        ...\n        <List.VList.Datetime label=\"Modified\" dataKey=\"modified\" />\n    </List.VList>\n</List.Manager>\n`}\n\t\t</pre>\n\t\t<section style={{ height: '50vh' }}>\n\t\t\t<List.Manager id=\"my-list\" collection={simpleCollection}>\n\t\t\t\t<CustomList />\n\t\t\t</List.Manager>\n\t\t</section>\n\t</div>\n);",
+          "template": [
+            "const Default = () => (\n\t<div className=\"virtualized-list\">\n\t\t<h1>Default list</h1>\n\t\t<p>By default List doesn't come with any feature</p>\n\t\t<pre>\n\t\t\t{`\n<List.Manager id=\"my-list\" collection={simpleCollection}>\n    <List.VList id=\"my-vlist\">\n        <List.VList.Text label=\"Id\" dataKey=\"id\" />\n        <List.VList.Title label=\"Name\" dataKey=\"name\" columnData={titleProps} />\n        ...\n        <List.VList.Datetime label=\"Modified\" dataKey=\"modified\" />\n    </List.VList>\n</List.Manager>\n`}\n\t\t</pre>\n\t\t<section style={{ height: '50vh' }}>\n\t\t\t<List.Manager id=\"my-list\" collection={simpleCollection}>\n\t\t\t\t<CustomList />\n\t\t\t</List.Manager>\n\t\t</section>\n\t</div>\n);"
+          ]
+        },
+        "components-list-list-composition--display-mode-uncontrolled": {
+          "id": "components-list-list-composition--display-mode-uncontrolled",
+          "name": "Display Mode Uncontrolled",
+          "snippet": "const DisplayModeUncontrolled = () => (\n\t<div className=\"virtualized-list\">\n\t\t<h1>List with display mode change</h1>\n\t\t<p>You can change display mode by adding the selector in toolbar</p>\n\t\t<section style={{ height: '50vh' }}>\n\t\t\t<List.Manager id=\"my-list\" collection={simpleCollection}>\n\t\t\t\t<List.Toolbar>\n\t\t\t\t\t<List.Toolbar.Right>\n\t\t\t\t\t\t<List.DisplayMode id=\"my-list-displayMode\" />\n\t\t\t\t\t</List.Toolbar.Right>\n\t\t\t\t</List.Toolbar>\n\t\t\t\t<CustomList />\n\t\t\t</List.Manager>\n\t\t</section>\n\t</div>\n);",
+          "template": [
+            "const DisplayModeUncontrolled = () => (\n\t<div className=\"virtualized-list\">\n\t\t<h1>List with display mode change</h1>\n\t\t<p>You can change display mode by adding the selector in toolbar</p>\n\t\t<section style={{ height: '50vh' }}>\n\t\t\t<List.Manager id=\"my-list\" collection={simpleCollection}>\n\t\t\t\t<List.Toolbar>\n\t\t\t\t\t<List.Toolbar.Right>\n\t\t\t\t\t\t<List.DisplayMode id=\"my-list-displayMode\" />\n\t\t\t\t\t</List.Toolbar.Right>\n\t\t\t\t</List.Toolbar>\n\t\t\t\t<CustomList />\n\t\t\t</List.Manager>\n\t\t</section>\n\t</div>\n);"
+          ]
+        },
+        "components-list-list-composition--display-mode-controlled": {
+          "id": "components-list-list-composition--display-mode-controlled",
+          "name": "Display Mode Controlled",
+          "snippet": "const DisplayModeControlled = () => (\n\t<div className=\"virtualized-list\">\n\t\t<h1>List with display mode change</h1>\n\t\t<p>You can control the display mode by passing the display mode to List.DisplayMode</p>\n\t\t<section style={{ height: '50vh' }}>\n\t\t\t<List.Manager id=\"my-list\" collection={simpleCollection}>\n\t\t\t\t<List.Toolbar>\n\t\t\t\t\t<List.Toolbar.Right>\n\t\t\t\t\t\t<List.DisplayMode\n\t\t\t\t\t\t\tid=\"my-list-displayMode\"\n\t\t\t\t\t\t\tonChange={() => console.log('onDisplayModeChange')}\n\t\t\t\t\t\t\tselectedDisplayMode=\"table\"\n\t\t\t\t\t\t/>\n\t\t\t\t\t</List.Toolbar.Right>\n\t\t\t\t</List.Toolbar>\n\t\t\t\t<CustomList type=\"TABLE\" />\n\t\t\t</List.Manager>\n\t\t</section>\n\t</div>\n);",
+          "template": [
+            "const DisplayModeControlled = () => (\n\t<div className=\"virtualized-list\">\n\t\t<h1>List with display mode change</h1>\n\t\t<p>You can control the display mode by passing the display mode to List.DisplayMode</p>\n\t\t<section style={{ height: '50vh' }}>\n\t\t\t<List.Manager id=\"my-list\" collection={simpleCollection}>\n\t\t\t\t<List.Toolbar>\n\t\t\t\t\t<List.Toolbar.Right>\n\t\t\t\t\t\t<List.DisplayMode\n\t\t\t\t\t\t\tid=\"my-list-displayMode\"\n\t\t\t\t\t\t\tonChange={() => console.log('onDisplayModeChange')}\n\t\t\t\t\t\t\tselectedDisplayMode=\"table\"\n\t\t\t\t\t\t/>\n\t\t\t\t\t</List.Toolbar.Right>\n\t\t\t\t</List.Toolbar>\n\t\t\t\t<CustomList type=\"TABLE\" />\n\t\t\t</List.Manager>\n\t\t</section>\n\t</div>\n);"
+          ]
+        },
+        "components-list-list-composition--total-items": {
+          "id": "components-list-list-composition--total-items",
+          "name": "Total Items",
+          "snippet": "const TotalItems = () => (\n\t<div className=\"virtualized-list\">\n\t\t<h1>Total items</h1>\n\t\t<p>You can show the total number of elements in the list</p>\n\t\t<section style={{ height: '50vh' }}>\n\t\t\t<List.Manager id=\"my-list\" collection={simpleCollection}>\n\t\t\t\t<List.Toolbar>\n\t\t\t\t\t<List.Toolbar.Right>\n\t\t\t\t\t\t<List.ItemsNumber\n\t\t\t\t\t\t\ttotalItems={simpleCollection.length}\n\t\t\t\t\t\t\tlabel={`${simpleCollection.length} users`}\n\t\t\t\t\t\t/>\n\t\t\t\t\t</List.Toolbar.Right>\n\t\t\t\t</List.Toolbar>\n\t\t\t\t<CustomList type=\"TABLE\" />\n\t\t\t</List.Manager>\n\t\t</section>\n\t</div>\n);",
+          "template": [
+            "const TotalItems = () => (\n\t<div className=\"virtualized-list\">\n\t\t<h1>Total items</h1>\n\t\t<p>You can show the total number of elements in the list</p>\n\t\t<section style={{ height: '50vh' }}>\n\t\t\t<List.Manager id=\"my-list\" collection={simpleCollection}>\n\t\t\t\t<List.Toolbar>\n\t\t\t\t\t<List.Toolbar.Right>\n\t\t\t\t\t\t<List.ItemsNumber\n\t\t\t\t\t\t\ttotalItems={simpleCollection.length}\n\t\t\t\t\t\t\tlabel={`${simpleCollection.length} users`}\n\t\t\t\t\t\t/>\n\t\t\t\t\t</List.Toolbar.Right>\n\t\t\t\t</List.Toolbar>\n\t\t\t\t<CustomList type=\"TABLE\" />\n\t\t\t</List.Manager>\n\t\t</section>\n\t</div>\n);"
+          ]
+        },
+        "components-list-list-composition--text-filter-uncontrolled": {
+          "id": "components-list-list-composition--text-filter-uncontrolled",
+          "name": "Text Filter Uncontrolled",
+          "snippet": "const TextFilterUncontrolled = () => (\n\t<div className=\"virtualized-list\">\n\t\t<h1>Text Filter</h1>\n\t\t<p>You can filter the dataset with the text</p>\n\t\t<section style={{ height: '50vh' }}>\n\t\t\t<List.Manager\n\t\t\t\tid=\"my-list\"\n\t\t\t\tcollection={simpleCollection}\n\t\t\t\tinitialVisibleColumns={['id', 'name']}\n\t\t\t>\n\t\t\t\t<List.Toolbar>\n\t\t\t\t\t<List.Toolbar.Right>\n\t\t\t\t\t\t<List.TextFilter id=\"my-list-textFilter\" applyOn={['name', 'description']} />\n\t\t\t\t\t\t<List.ColumnChooser onSubmit={() => console.log('onSubmit')} />\n\t\t\t\t\t</List.Toolbar.Right>\n\t\t\t\t</List.Toolbar>\n\t\t\t\t<CustomList type=\"TABLE\" />\n\t\t\t</List.Manager>\n\t\t</section>\n\t</div>\n);",
+          "template": [
+            "const TextFilterUncontrolled = () => (\n\t<div className=\"virtualized-list\">\n\t\t<h1>Text Filter</h1>\n\t\t<p>You can filter the dataset with the text</p>\n\t\t<section style={{ height: '50vh' }}>\n\t\t\t<List.Manager\n\t\t\t\tid=\"my-list\"\n\t\t\t\tcollection={simpleCollection}\n\t\t\t\tinitialVisibleColumns={['id', 'name']}\n\t\t\t>\n\t\t\t\t<List.Toolbar>\n\t\t\t\t\t<List.Toolbar.Right>\n\t\t\t\t\t\t<List.TextFilter id=\"my-list-textFilter\" applyOn={['name', 'description']} />\n\t\t\t\t\t\t<List.ColumnChooser onSubmit={() => console.log('onSubmit')} />\n\t\t\t\t\t</List.Toolbar.Right>\n\t\t\t\t</List.Toolbar>\n\t\t\t\t<CustomList type=\"TABLE\" />\n\t\t\t</List.Manager>\n\t\t</section>\n\t</div>\n);"
+          ]
+        },
+        "components-list-list-composition--sort-by-uncontrolled": {
+          "id": "components-list-list-composition--sort-by-uncontrolled",
+          "name": "Sort By Uncontrolled",
+          "snippet": "const SortByUncontrolled = () => (\n\t<div className=\"virtualized-list\">\n\t\t<h1>List with sorting feature</h1>\n\t\t<p>You can change the sorting criteria by adding the component in the toolbar</p>\n\t\t<section style={{ height: '50vh' }}>\n\t\t\t<List.Manager\n\t\t\t\tcollection={simpleCollection}\n\t\t\t\tid=\"my-list\"\n\t\t\t\tinitialSortParams={{ sortBy: 'id', isDescending: true }}\n\t\t\t>\n\t\t\t\t<List.Toolbar>\n\t\t\t\t\t<List.Toolbar.Right>\n\t\t\t\t\t\t<List.SortBy\n\t\t\t\t\t\t\tid=\"my-list-sortBy\"\n\t\t\t\t\t\t\toptions={[\n\t\t\t\t\t\t\t\t{ key: 'id', label: 'Id' },\n\t\t\t\t\t\t\t\t{ key: 'name', label: 'Name' },\n\t\t\t\t\t\t\t]}\n\t\t\t\t\t\t/>\n\t\t\t\t\t</List.Toolbar.Right>\n\t\t\t\t</List.Toolbar>\n\t\t\t\t<CustomList />\n\t\t\t</List.Manager>\n\t\t</section>\n\t</div>\n);",
+          "template": [
+            "const SortByUncontrolled = () => (\n\t<div className=\"virtualized-list\">\n\t\t<h1>List with sorting feature</h1>\n\t\t<p>You can change the sorting criteria by adding the component in the toolbar</p>\n\t\t<section style={{ height: '50vh' }}>\n\t\t\t<List.Manager\n\t\t\t\tcollection={simpleCollection}\n\t\t\t\tid=\"my-list\"\n\t\t\t\tinitialSortParams={{ sortBy: 'id', isDescending: true }}\n\t\t\t>\n\t\t\t\t<List.Toolbar>\n\t\t\t\t\t<List.Toolbar.Right>\n\t\t\t\t\t\t<List.SortBy\n\t\t\t\t\t\t\tid=\"my-list-sortBy\"\n\t\t\t\t\t\t\toptions={[\n\t\t\t\t\t\t\t\t{ key: 'id', label: 'Id' },\n\t\t\t\t\t\t\t\t{ key: 'name', label: 'Name' },\n\t\t\t\t\t\t\t]}\n\t\t\t\t\t\t/>\n\t\t\t\t\t</List.Toolbar.Right>\n\t\t\t\t</List.Toolbar>\n\t\t\t\t<CustomList />\n\t\t\t</List.Manager>\n\t\t</section>\n\t</div>\n);"
+          ]
+        },
+        "components-list-list-composition--lazy-loading": {
+          "id": "components-list-list-composition--lazy-loading",
+          "name": "Lazy Loading",
+          "snippet": "const LazyLoading = () => (\n\t<div className=\"virtualized-list\">\n\t\t<h1>List supporting Lazy Loading</h1>\n\t\t<p>\n\t\t\tThe LazyLoadingList list component allows to create lists that supports lazy loading\n\t\t\tfeature.\n\t\t</p>\n\t\t<section style={{ height: '30vh' }}>\n\t\t\t<List.Manager id=\"my-table-list\" collection={[simpleCollection[0]]}>\n\t\t\t\t<List.LazyLoadingList\n\t\t\t\t\tid=\"my-infinite-scroll-list\"\n\t\t\t\t\tloadMoreRows={() => console.log('onLoadMoreRows')}\n\t\t\t\t\trowCount={simpleCollection.length}\n\t\t\t\t\tonRowsRendered={() => console.log('onRowsRendered')}\n\t\t\t\t>\n\t\t\t\t\t<List.VList.Text label=\"Id\" dataKey=\"id\" />\n\t\t\t\t\t<List.VList.Title label=\"Name\" dataKey=\"name\" columnData={titleProps} />\n\t\t\t\t\t<List.VList.Badge\n\t\t\t\t\t\tlabel=\"Tag\"\n\t\t\t\t\t\tdataKey=\"tag\"\n\t\t\t\t\t\tcolumnData={{ selected: true }}\n\t\t\t\t\t\tdisableSort\n\t\t\t\t\t/>\n\t\t\t\t</List.LazyLoadingList>\n\t\t\t</List.Manager>\n\t\t</section>\n\t</div>\n);",
+          "template": [
+            "const LazyLoading = () => (\n\t<div className=\"virtualized-list\">\n\t\t<h1>List supporting Lazy Loading</h1>\n\t\t<p>\n\t\t\tThe LazyLoadingList list component allows to create lists that supports lazy loading\n\t\t\tfeature.\n\t\t</p>\n\t\t<section style={{ height: '30vh' }}>\n\t\t\t<List.Manager id=\"my-table-list\" collection={[simpleCollection[0]]}>\n\t\t\t\t<List.LazyLoadingList\n\t\t\t\t\tid=\"my-infinite-scroll-list\"\n\t\t\t\t\tloadMoreRows={() => console.log('onLoadMoreRows')}\n\t\t\t\t\trowCount={simpleCollection.length}\n\t\t\t\t\tonRowsRendered={() => console.log('onRowsRendered')}\n\t\t\t\t>\n\t\t\t\t\t<List.VList.Text label=\"Id\" dataKey=\"id\" />\n\t\t\t\t\t<List.VList.Title label=\"Name\" dataKey=\"name\" columnData={titleProps} />\n\t\t\t\t\t<List.VList.Badge\n\t\t\t\t\t\tlabel=\"Tag\"\n\t\t\t\t\t\tdataKey=\"tag\"\n\t\t\t\t\t\tcolumnData={{ selected: true }}\n\t\t\t\t\t\tdisableSort\n\t\t\t\t\t/>\n\t\t\t\t</List.LazyLoadingList>\n\t\t\t</List.Manager>\n\t\t</section>\n\t</div>\n);"
+          ]
+        },
+        "components-list-list-composition--selectable-items": {
+          "id": "components-list-list-composition--selectable-items",
+          "name": "Selectable Items",
+          "snippet": "const SelectableItems = () => {\n\tconst { isSelected, onToggleAll, onToggleItem } = List.hooks.useCollectionSelection(\n\t\tsimpleCollection,\n\t\t[],\n\t\t'id',\n\t);\n\n\treturn (\n\t\t<div className=\"virtualized-list\">\n\t\t\t<h1>List with selectable items</h1>\n\t\t\t<p>The list also supports items selection, when using the proper hook.</p>\n\n\t\t\t<section style={{ height: '50vh' }}>\n\t\t\t\t<List.Manager id=\"my-list\" collection={simpleCollection}>\n\t\t\t\t\t<CustomList\n\t\t\t\t\t\tisSelected={isSelected}\n\t\t\t\t\t\tonToggleAll={onToggleAll}\n\t\t\t\t\t\tselectionToggle={(_, group) => onToggleItem(group)}\n\t\t\t\t\t/>\n\t\t\t\t</List.Manager>\n\t\t\t</section>\n\t\t</div>\n\t);\n};",
+          "template": [
+            "const SelectableItems = () => {\n\tconst { isSelected, onToggleAll, onToggleItem } = List.hooks.useCollectionSelection(\n\t\tsimpleCollection,\n\t\t[],\n\t\t'id',\n\t);\n\n\treturn (\n\t\t<div className=\"virtualized-list\">\n\t\t\t<h1>List with selectable items</h1>\n\t\t\t<p>The list also supports items selection, when using the proper hook.</p>\n\n\t\t\t<section style={{ height: '50vh' }}>\n\t\t\t\t<List.Manager id=\"my-list\" collection={simpleCollection}>\n\t\t\t\t\t<CustomList\n\t\t\t\t\t\tisSelected={isSelected}\n\t\t\t\t\t\tonToggleAll={onToggleAll}\n\t\t\t\t\t\tselectionToggle={(_, group) => onToggleItem(group)}\n\t\t\t\t\t/>\n\t\t\t\t</List.Manager>\n\t\t\t</section>\n\t\t</div>\n\t);\n};"
+          ]
+        },
+        "components-list-list-composition--selectable-items-action-bar": {
+          "id": "components-list-list-composition--selectable-items-action-bar",
+          "name": "Selectable Items Action Bar",
+          "snippet": "const SelectableItemsActionBar = () => {\n\tconst { isSelected, onToggleAll, onToggleItem } = List.hooks.useCollectionSelection(\n\t\tsimpleCollection,\n\t\t[1, 2],\n\t\t'id',\n\t);\n\n\treturn (\n\t\t<div className=\"virtualized-list\">\n\t\t\t<h1>List with selectable items + an ActionBar</h1>\n\t\t\t<section style={{ height: '50vh' }}>\n\t\t\t\t<List.Manager id=\"my-list\" collection={simpleCollection}>\n\t\t\t\t\t<List.Toolbar>\n\t\t\t\t\t\t<ActionBar\n\t\t\t\t\t\t\tselected={2}\n\t\t\t\t\t\t\tmultiSelectActions={{\n\t\t\t\t\t\t\t\tleft: [\n\t\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\t\t\tid: 'remove-items',\n\t\t\t\t\t\t\t\t\t\ticon: 'talend-trash',\n\t\t\t\t\t\t\t\t\t\tlabel: 'Delete',\n\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t],\n\t\t\t\t\t\t\t}}\n\t\t\t\t\t\t/>\n\t\t\t\t\t</List.Toolbar>\n\t\t\t\t\t<CustomList\n\t\t\t\t\t\tisSelected={isSelected}\n\t\t\t\t\t\tonToggleAll={onToggleAll}\n\t\t\t\t\t\tselectionToggle={(_, group) => onToggleItem(group)}\n\t\t\t\t\t/>\n\t\t\t\t</List.Manager>\n\t\t\t</section>\n\t\t</div>\n\t);\n};",
+          "template": [
+            "const SelectableItemsActionBar = () => {\n\tconst { isSelected, onToggleAll, onToggleItem } = List.hooks.useCollectionSelection(\n\t\tsimpleCollection,\n\t\t[1, 2],\n\t\t'id',\n\t);\n\n\treturn (\n\t\t<div className=\"virtualized-list\">\n\t\t\t<h1>List with selectable items + an ActionBar</h1>\n\t\t\t<section style={{ height: '50vh' }}>\n\t\t\t\t<List.Manager id=\"my-list\" collection={simpleCollection}>\n\t\t\t\t\t<List.Toolbar>\n\t\t\t\t\t\t<ActionBar\n\t\t\t\t\t\t\tselected={2}\n\t\t\t\t\t\t\tmultiSelectActions={{\n\t\t\t\t\t\t\t\tleft: [\n\t\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\t\t\tid: 'remove-items',\n\t\t\t\t\t\t\t\t\t\ticon: 'talend-trash',\n\t\t\t\t\t\t\t\t\t\tlabel: 'Delete',\n\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t],\n\t\t\t\t\t\t\t}}\n\t\t\t\t\t\t/>\n\t\t\t\t\t</List.Toolbar>\n\t\t\t\t\t<CustomList\n\t\t\t\t\t\tisSelected={isSelected}\n\t\t\t\t\t\tonToggleAll={onToggleAll}\n\t\t\t\t\t\tselectionToggle={(_, group) => onToggleItem(group)}\n\t\t\t\t\t/>\n\t\t\t\t</List.Manager>\n\t\t\t</section>\n\t\t</div>\n\t);\n};"
+          ]
+        },
+        "components-list-list-composition--table-with-column-chooser": {
+          "id": "components-list-list-composition--table-with-column-chooser",
+          "name": "Table With Column Chooser",
+          "snippet": "const TableWithColumnChooser = () => (\n\t<div className=\"virtualized-list\">\n\t\t<h1>List with Column chooser in header</h1>\n\t\t<section style={{ height: '50vh' }}>\n\t\t\t<List.Manager id=\"my-list\" collection={simpleCollection}>\n\t\t\t\t<CustomList columnChooser />\n\t\t\t</List.Manager>\n\t\t</section>\n\t</div>\n);",
+          "template": [
+            "const TableWithColumnChooser = () => (\n\t<div className=\"virtualized-list\">\n\t\t<h1>List with Column chooser in header</h1>\n\t\t<section style={{ height: '50vh' }}>\n\t\t\t<List.Manager id=\"my-list\" collection={simpleCollection}>\n\t\t\t\t<CustomList columnChooser />\n\t\t\t</List.Manager>\n\t\t</section>\n\t</div>\n);"
+          ]
+        },
+        "components-list-list-composition--table-with-column-chooser-and-initial-visible-columns": {
+          "id": "components-list-list-composition--table-with-column-chooser-and-initial-visible-columns",
+          "name": "Table With Column Chooser And Initial Visible Columns",
+          "snippet": "const TableWithColumnChooserAndInitialVisibleColumns = () => (\n\t<div className=\"virtualized-list\">\n\t\t<h1>List with Column chooser and initialized visible columns</h1>\n\t\t<section style={{ height: '50vh' }}>\n\t\t\t<List.Manager\n\t\t\t\tid=\"my-list\"\n\t\t\t\tcollection={simpleCollection}\n\t\t\t\tinitialVisibleColumns={['id', 'name', 'quality']}\n\t\t\t>\n\t\t\t\t<CustomList columnChooser />\n\t\t\t</List.Manager>\n\t\t</section>\n\t</div>\n);",
+          "template": [
+            "const TableWithColumnChooserAndInitialVisibleColumns = () => (\n\t<div className=\"virtualized-list\">\n\t\t<h1>List with Column chooser and initialized visible columns</h1>\n\t\t<section style={{ height: '50vh' }}>\n\t\t\t<List.Manager\n\t\t\t\tid=\"my-list\"\n\t\t\t\tcollection={simpleCollection}\n\t\t\t\tinitialVisibleColumns={['id', 'name', 'quality']}\n\t\t\t>\n\t\t\t\t<CustomList columnChooser />\n\t\t\t</List.Manager>\n\t\t</section>\n\t</div>\n);"
+          ]
+        },
+        "components-list-list-composition--table-with-column-chooser-and-locked-columns": {
+          "id": "components-list-list-composition--table-with-column-chooser-and-locked-columns",
+          "name": "Table With Column Chooser And Locked Columns",
+          "snippet": "const TableWithColumnChooserAndLockedColumns = () => (\n\t<div className=\"virtualized-list\">\n\t\t<h1>List with Column chooser and locked columns</h1>\n\t\t<section style={{ height: '50vh' }}>\n\t\t\t<List.Manager id=\"my-list\" collection={simpleCollection}>\n\t\t\t\t<CustomList columnChooser={{ nbLockedLeftItems: 2 }} />\n\t\t\t</List.Manager>\n\t\t</section>\n\t</div>\n);",
+          "template": [
+            "const TableWithColumnChooserAndLockedColumns = () => (\n\t<div className=\"virtualized-list\">\n\t\t<h1>List with Column chooser and locked columns</h1>\n\t\t<section style={{ height: '50vh' }}>\n\t\t\t<List.Manager id=\"my-list\" collection={simpleCollection}>\n\t\t\t\t<CustomList columnChooser={{ nbLockedLeftItems: 2 }} />\n\t\t\t</List.Manager>\n\t\t</section>\n\t</div>\n);"
+          ]
+        },
+        "components-list-list-composition--table-with-column-chooser-persisted": {
+          "id": "components-list-list-composition--table-with-column-chooser-persisted",
+          "name": "Table With Column Chooser Persisted",
+          "snippet": "const TableWithColumnChooserPersisted = () => (\n\t<div className=\"virtualized-list\">\n\t\t<h1>List with Column chooser and persisted visibility</h1>\n\t\t<section style={{ height: '50vh' }}>\n\t\t\t<List.Manager\n\t\t\t\tid=\"my-list\"\n\t\t\t\tcollection={simpleCollection}\n\t\t\t\tcolumnsVisibilityStorageKey=\"my-list-column-visibility\"\n\t\t\t>\n\t\t\t\t<CustomList columnChooser />\n\t\t\t</List.Manager>\n\t\t</section>\n\t</div>\n);",
+          "template": [
+            "const TableWithColumnChooserPersisted = () => (\n\t<div className=\"virtualized-list\">\n\t\t<h1>List with Column chooser and persisted visibility</h1>\n\t\t<section style={{ height: '50vh' }}>\n\t\t\t<List.Manager\n\t\t\t\tid=\"my-list\"\n\t\t\t\tcollection={simpleCollection}\n\t\t\t\tcolumnsVisibilityStorageKey=\"my-list-column-visibility\"\n\t\t\t>\n\t\t\t\t<CustomList columnChooser />\n\t\t\t</List.Manager>\n\t\t</section>\n\t</div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,18 @@
+{
+  "components": {
+    "form-switch": {
+      "id": "form-switch",
+      "name": "form-switch",
+      "docs": {
+        "form-switch--docs": {
+          "id": "form-switch--docs",
+          "name": "Docs",
+          "path": "../design-system/src/stories/form/Switch.mdx",
+          "title": "Form/Switch",
+          "content": "import { Canvas, Meta } from '@storybook/addon-docs/blocks';\n\nimport { Use } from '@talend/storybook-docs';\n\nimport { Status } from '../Status.block';\n\nimport * as Stories from './Switch.stories';\n\n<Meta\n\tof={Stories}\n\tparameters={{\n\t\tchromatic: { disableSnapshot: true },\n\t}}\n/>\n<Status id=\"switch\" />\n\n# Switch\n\nSwitches are a quick way to make a selection between two states (or three sometimes) or on-off state instantly. There is always a default selection for switches.\n\n## Style\n\n<Canvas of={Stories.Default} />\n\n## States\n\n## Content\n\nLabels for switches should give users a strong indication of what they are selecting. Limit the label placed inside the switch to one word, a noun or an adjective, that describes the functionality of the control.\n\n<Use>\n\t<Use.Do>\n\t\t<ul>\n\t\t\t<li>Use sentence case in switch labels.</li>\n\t\t\t<li>Keep labels for switches short and direct.</li>\n\t\t\t<li>\n\t\t\t\tFor on/off switches, use the label to describe what the control will do when the switch is\n\t\t\t\ton.\n\t\t\t</li>\n\t\t</ul>\n\t</Use.Do>\n\t<Use.Dont>\n\t\t<ul>\n\t\t\t<li>Don't use neutral or ambiguous labels.</li>\n\t\t\t<li>Don't use title case or all caps in switch labels (except for acronyms).</li>\n\t\t</ul>\n\t</Use.Dont>\n</Use>\n\n## Interaction\n\n## Accessibility\n\n## Usage\n\n<Canvas of={Stories.Uncontrolled} />\n",
+          "summary": "# Switch Switches are a quick way to make a selection between two states (or three sometim..."
+        }
+      }
+    }
+  }
+}

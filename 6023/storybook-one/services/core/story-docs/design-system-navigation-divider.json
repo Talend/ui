@@ -1,0 +1,37 @@
+{
+  "components": {
+    "design-system-navigation-divider": {
+      "id": "design-system-navigation-divider",
+      "name": "Divider",
+      "path": "../design-system/src/stories/navigation/Divider.stories.tsx",
+      "import": "import { Divider, StackHorizontal, StackVertical } from '@talend/design-system';",
+      "stories": {
+        "design-system-navigation-divider--default": {
+          "id": "design-system-navigation-divider--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n\t<>\n\t\tLorem ipsum\n\t\t<Divider />\n\t\tLorem ipsum\n\t</>\n);",
+          "template": [
+            "const Default = () => (\n\t<>\n\t\tLorem ipsum\n\t\t<Divider />\n\t\tLorem ipsum\n\t</>\n);"
+          ]
+        },
+        "design-system-navigation-divider--horizontal": {
+          "id": "design-system-navigation-divider--horizontal",
+          "name": "Horizontal",
+          "snippet": "const Horizontal = () => (\n\t<StackHorizontal gap=\"S\">\n\t\tFoo\n\t\t<Divider orientation=\"vertical\" />\n\t\tBar\n\t</StackHorizontal>\n);",
+          "template": [
+            "const Horizontal = () => (\n\t<StackHorizontal gap=\"S\">\n\t\tFoo\n\t\t<Divider orientation=\"vertical\" />\n\t\tBar\n\t</StackHorizontal>\n);"
+          ]
+        },
+        "design-system-navigation-divider--vertical": {
+          "id": "design-system-navigation-divider--vertical",
+          "name": "Vertical",
+          "snippet": "const Vertical = () => (\n\t<StackVertical gap=\"S\">\n\t\tFoo\n\t\t<Divider orientation=\"horizontal\" />\n\t\tBar\n\t</StackVertical>\n);",
+          "template": [
+            "const Vertical = () => (\n\t<StackVertical gap=\"S\">\n\t\tFoo\n\t\t<Divider orientation=\"horizontal\" />\n\t\tBar\n\t</StackVertical>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

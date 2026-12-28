@@ -1,0 +1,19 @@
+{
+  "components": {
+    "components-design-principles-typography-emphasis": {
+      "id": "components-design-principles-typography-emphasis",
+      "name": "Emphasis",
+      "path": "../components/src/Emphasis/Emphasis.stories.jsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Emphasis",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/components/src/Emphasis/Emphasis.component.jsx",
+        "description": "",
+        "jsDocTags": {},
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}
