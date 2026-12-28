@@ -50,7 +50,7 @@
     "react-is": "^18.3.1",
     "react-transition-group": "^4.4.5",
     "react-use": "^17.6.1",
-    "react-virtualized": "^9.22.6",
+    "react-virtualized": "^10.0.2",
     "typeface-inconsolata": "^1.1.13",
     "typeface-source-sans-pro": "^1.1.13"
   },
