@@ -1,6 +1,6 @@
 # ActionDropdown component
 
-This component displays a dropdown with items in it. It uses react-bootstrap component [DropdownButton](https://react-bootstrap.github.io/components/dropdowns/#btn-dropdowns), [MenuItem](https://react-bootstrap.github.io/components/dropdowns/#menu-items) and [TooltipTrigger](https://react-bootstrap.github.io/components/tooltips/#tooltips).
+This component displays a dropdown with items in it. It uses react-bootstrap component [DropdownButton](https://react-bootstrap.github.io/docs/components/dropdowns/), [MenuItem](https://react-bootstrap.github.io/docs/components/dropdowns/) and [TooltipTrigger](https://react-bootstrap.github.io/components/tooltips/#tooltips).
 
 A basic example of use
 
@@ -105,11 +105,11 @@ Each of this component should be defined as an object using the following api :
 | component     | String (Required if not a divider)                                                         |
 | divider       | Bool                                                                                       |
 | withMenuItem  | Bool                                                                                       |
-| menuItemProps | [react-bootstrap](https://react-bootstrap.github.io/components/dropdowns/#menu-item-props) |
+| menuItemProps | [react-bootstrap](https://react-bootstrap.github.io/docs/components/dropdowns/) |
 | liProps       | Object                                                                                     |
 
 Your component will be wrapped into a `MenuItem` if `withMenuItem` property is set to true
-This will give you access to customisation of [react-bootstrap](https://react-bootstrap.github.io/components/dropdowns/#menu-items) `MenuItem` component
+This will give you access to customisation of [react-bootstrap](https://react-bootstrap.github.io/docs/components/dropdowns/) `MenuItem` component
 
 The `<li>` and `<MenuItem>` can be deeply customized with menuItemProps and liProps.
 You can add them to your component object
