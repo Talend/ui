@@ -1,0 +1,29 @@
+{
+  "v": 1,
+  "components": {
+    "faceted-search-badge": {
+      "id": "faceted-search-badge",
+      "name": "FacetedSearch.Faceted",
+      "docgen": {
+        "$ref": "../services/core/docgen/faceted-search-badge.json#/components/faceted-search-badge"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/faceted-search-badge.json#/components/faceted-search-badge"
+      }
+    },
+    "faceted-search-main": {
+      "id": "faceted-search-main",
+      "name": "FacetedSearch.Faceted",
+      "docgen": {
+        "$ref": "../services/core/docgen/faceted-search-main.json#/components/faceted-search-main"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/faceted-search-main.json#/components/faceted-search-main"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "react-component-meta",
+    "durationMs": 0
+  }
+}

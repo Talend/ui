@@ -1,0 +1,21 @@
+{
+  "components": {
+    "design-system-form-fields-date": {
+      "id": "design-system-form-fields-date",
+      "name": "Form.Date",
+      "path": "../design-system/src/stories/form/Field/Input/Input.Date.stories.tsx",
+      "import": "import { Form, StackVertical } from '@talend/design-system';",
+      "stories": {
+        "design-system-form-fields-date--date": {
+          "id": "design-system-form-fields-date--date",
+          "name": "Date",
+          "snippet": "const Date = () => (\n\t<StackVertical gap=\"M\" justify=\"stretch\" align=\"stretch\">\n\t\t<Form.Date placeholder=\"Placeholder\" name=\"date\" label=\"Date\" />\n\t\t<Form.Date placeholder=\"Placeholder\" name=\"date\" label=\"Date disabled\" disabled />\n\t\t<Form.Date placeholder=\"Placeholder\" name=\"date\" label=\"Date read-only\" readOnly />\n\t\t<Form.Date name=\"date\" label=\"Date filled\" defaultValue=\"2011-09-29\" />\n\t\t<Form.Date name=\"date\" label=\"Date filled disabled\" defaultValue=\"2011-09-29\" disabled />\n\t\t<Form.Date name=\"date\" label=\"Date filled read-only\" defaultValue=\"2011-09-29\" readOnly />\n\t</StackVertical>\n);",
+          "template": [
+            "const Date = () => (\n\t<StackVertical gap=\"M\" justify=\"stretch\" align=\"stretch\">\n\t\t<Form.Date placeholder=\"Placeholder\" name=\"date\" label=\"Date\" />\n\t\t<Form.Date placeholder=\"Placeholder\" name=\"date\" label=\"Date disabled\" disabled />\n\t\t<Form.Date placeholder=\"Placeholder\" name=\"date\" label=\"Date read-only\" readOnly />\n\t\t<Form.Date name=\"date\" label=\"Date filled\" defaultValue=\"2011-09-29\" />\n\t\t<Form.Date name=\"date\" label=\"Date filled disabled\" defaultValue=\"2011-09-29\" disabled />\n\t\t<Form.Date name=\"date\" label=\"Date filled read-only\" defaultValue=\"2011-09-29\" readOnly />\n\t</StackVertical>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

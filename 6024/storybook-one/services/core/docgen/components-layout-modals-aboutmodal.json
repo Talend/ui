@@ -1,0 +1,27 @@
+{
+  "components": {
+    "components-layout-modals-aboutmodal": {
+      "id": "components-layout-modals-aboutmodal",
+      "name": "AboutDialog",
+      "path": "../components/src/AboutDialog/AboutModal.stories.jsx",
+      "jsDocTags": {
+        "type": [
+          "Function"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "AboutDialogWithTranslation",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/components/src/AboutDialog/index.js",
+        "description": "",
+        "jsDocTags": {
+          "type": [
+            "Function"
+          ]
+        },
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "components": {
+    "selectobject": {
+      "id": "selectobject",
+      "name": "SelectObject",
+      "path": "./src/SelectObject/SelectObject.stories.jsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SelectObject",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/containers/src/SelectObject/index.js",
+        "description": "",
+        "jsDocTags": {},
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}
