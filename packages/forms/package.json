@@ -80,6 +80,7 @@
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-virtualized": "^10.0.2",
+    "react-virtualized-auto-sizer": "^2.0.5",
     "react-i18next": "^17.0.15",
     "react-test-renderer": "^18.3.1",
     "storybook": "11.0.0-rc.1"

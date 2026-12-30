@@ -128,23 +128,28 @@ class Items extends PureComponent {
 				style={calculateListHeight ? { height: `${calculateListHeight(this.props.items)}px` } : {}}
 			>
 				<AutoSizer
-					renderProp={({ height, width }) => (
-						<List
-							/**
-							 * The props 'items' and 'actions' does not exist in <List>
-							 * but only way to refresh component when items or actions change
-							 * See https://github.com/bvaughn/react-virtualized/#pure-components
-							 */
-							items={this.props.items}
-							actions={actions}
-							className={theme['tc-list-items']}
-							rowRenderer={this.rowRenderer}
-							width={width}
-							height={height}
-							rowCount={this.props.items.length}
-							rowHeight={this.getRowHeight}
-						/>
-					)}
+					renderProp={({ height, width }) => {
+						if (height === undefined || width === undefined) {
+							return null;
+						}
+						return (
+							<List
+								/**
+								 * The props 'items' and 'actions' does not exist in <List>
+								 * but only way to refresh component when items or actions change
+								 * See https://github.com/bvaughn/react-virtualized/#pure-components
+								 */
+								items={this.props.items}
+								actions={actions}
+								className={theme['tc-list-items']}
+								rowRenderer={this.rowRenderer}
+								width={width}
+								height={height}
+								rowCount={this.props.items.length}
+								rowHeight={this.getRowHeight}
+							/>
+						);
+					}}
 				/>
 			</div>
 		);

@@ -37,6 +37,31 @@ class RendererSelector extends Component {
 		this.noRowsRenderer = this.noRowsRenderer.bind(this);
 	}
 
+	componentDidMount() {
+		this.scrollToRow();
+	}
+
+	componentDidUpdate(prevProps) {
+		if (
+			prevProps.scrollToIndex !== this.props.scrollToIndex ||
+			prevProps.scrollToAlignment !== this.props.scrollToAlignment
+		) {
+			this.scrollToRow();
+		}
+	}
+
+	setListRef = list => {
+		this.listRef = list;
+		this.props.registerChild?.(list);
+	};
+
+	scrollToRow() {
+		const { scrollToAlignment, scrollToIndex } = this.props;
+		if (scrollToIndex !== undefined) {
+			this.listRef?.scrollToRow({ index: scrollToIndex, align: scrollToAlignment });
+		}
+	}
+
 	noRowsRenderer() {
 		if (this.props.inProgress) {
 			return <Loader className="tc-virtualizedlist-no-result" />;
@@ -67,9 +92,6 @@ class RendererSelector extends Component {
 			rowRenderers,
 			rowCount,
 			onRowsRendered,
-			registerChild,
-			scrollToIndex,
-			scrollToAlignment,
 			headerAction,
 			headerHeight,
 		} = this.props;
@@ -91,9 +113,6 @@ class RendererSelector extends Component {
 			rowHeight,
 			width,
 			onRowsRendered,
-			registerChild,
-			scrollToIndex,
-			scrollToAlignment,
 		};
 
 		let ListRenderer;
@@ -116,7 +135,7 @@ class RendererSelector extends Component {
 			customProps = { rowRenderer, ...options };
 		}
 
-		return <ListRenderer {...commonProps} {...customProps} />;
+		return <ListRenderer {...commonProps} {...customProps} ref={this.setListRef} />;
 	}
 }
 

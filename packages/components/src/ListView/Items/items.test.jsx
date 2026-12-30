@@ -3,8 +3,12 @@ import { screen, render } from '@testing-library/react';
 import { vi } from 'vitest';
 import { ItemsComponent } from './Items.component';
 
+const { autoSizerDimensions } = vi.hoisted(() => ({
+	autoSizerDimensions: { height: 30, width: 30 },
+}));
+
 vi.mock('react-virtualized-auto-sizer', () => ({
-	AutoSizer: props => <div id="autoSizer">{props.renderProp({ height: 30, width: 30 })}</div>, // eslint-disable-line react/prop-types
+	AutoSizer: props => <div id="autoSizer">{props.renderProp(autoSizerDimensions)}</div>, // eslint-disable-line react/prop-types
 }));
 
 vi.mock('react-virtualized', async () => {
@@ -15,6 +19,11 @@ vi.mock('react-virtualized', async () => {
 });
 
 describe('Items', () => {
+	beforeEach(() => {
+		autoSizerDimensions.height = 30;
+		autoSizerDimensions.width = 30;
+	});
+
 	const props = {
 		items: [
 			{ label: 'Lorem ipsum dolor sit amet 0' },
@@ -40,6 +49,13 @@ describe('Items', () => {
 
 		// then
 		expect(container.firstChild).toMatchSnapshot();
+	});
+
+	it('should wait for AutoSizer to measure before rendering the list', () => {
+		autoSizerDimensions.height = undefined;
+		render(<ItemsComponent {...props} />);
+
+		expect(screen.queryByRole('listbox')).not.toBeInTheDocument();
 	});
 
 	it('should render with provided id', () => {

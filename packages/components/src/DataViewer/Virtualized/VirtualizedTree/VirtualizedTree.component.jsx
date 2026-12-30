@@ -52,19 +52,24 @@ export default class VirtualizedTree extends Component {
 				)}
 			>
 				<AutoSizer
-					renderProp={({ height, width }) => (
-						<List
-							{...this.props}
-							cache={cache}
-							deferredMeasurementCache={cache}
-							height={this.props.disableHeight ? 0 : height}
-							onRowsRendered={this.lazyLoadingCallBack}
-							rowCount={this.props.rowCount}
-							rowHeight={cache.rowHeight}
-							rowRenderer={this.renderTreeCellMeasurer}
-							width={width}
-						/>
-					)}
+					renderProp={({ height, width }) => {
+						if (width === undefined || (!this.props.disableHeight && height === undefined)) {
+							return null;
+						}
+						return (
+							<List
+								{...this.props}
+								cache={cache}
+								deferredMeasurementCache={cache}
+								height={this.props.disableHeight ? 0 : height}
+								onRowsRendered={this.lazyLoadingCallBack}
+								rowCount={this.props.rowCount}
+								rowHeight={cache.rowHeight}
+								rowRenderer={this.renderTreeCellMeasurer}
+								width={width}
+							/>
+						);
+					}}
 				/>
 			</div>
 		);

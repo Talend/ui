@@ -207,27 +207,32 @@ export class ItemsComponent extends PureComponent {
 		return (
 			<div className={itemsClasses}>
 				<AutoSizer
-					renderProp={({ height, width }) => (
-						<List
-							/**
-							 * The props 'items' and 'actions' does not exist in <List>
-							 * but only way to refresh component when items or actions change
-							 * See https://github.com/bvaughn/react-virtualized/#pure-components
-							 */
-							ref={node => {
-								this.list = node;
-							}}
-							items={this.props.items}
-							className={listClasses}
-							rowRenderer={this.rowRenderer}
-							width={width}
-							height={height}
-							rowCount={this.getRowCount()}
-							rowHeight={this.getRowHeight}
-							role="listbox"
-							containerProps={this.props.containerProps}
-						/>
-					)}
+					renderProp={({ height, width }) => {
+						if (height === undefined || width === undefined) {
+							return null;
+						}
+						return (
+							<List
+								/**
+								 * The props 'items' and 'actions' does not exist in <List>
+								 * but only way to refresh component when items or actions change
+								 * See https://github.com/bvaughn/react-virtualized/#pure-components
+								 */
+								ref={node => {
+									this.list = node;
+								}}
+								items={this.props.items}
+								className={listClasses}
+								rowRenderer={this.rowRenderer}
+								width={width}
+								height={height}
+								rowCount={this.getRowCount()}
+								rowHeight={this.getRowHeight}
+								role="listbox"
+								containerProps={this.props.containerProps}
+							/>
+						);
+					}}
 				/>
 			</div>
 		);

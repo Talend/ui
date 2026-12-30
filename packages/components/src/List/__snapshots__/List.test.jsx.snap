@@ -187,99 +187,81 @@ exports[`List > should render 1`] = `
     class="tc-list-display-virtualized _display-mode-table_9fef90"
   >
     <div
-      style="overflow: visible; height: 0px; width: 0px;"
+      aria-colcount="3"
+      aria-rowcount="3"
+      class="ReactVirtualized__Table tc-list-table _tc-list-table_cdefb9"
+      role="grid"
     >
       <div
-        aria-colcount="3"
-        aria-rowcount="3"
-        class="ReactVirtualized__Table tc-list-table _tc-list-table_cdefb9"
-        role="grid"
+        class="tc-list-headerRow _tc-list-headerRow_cdefb9 ReactVirtualized__Table__headerRow tc-list-item _tc-list-item_cdefb9 _row_cdefb9 __row_cdefb9_cdefb9 _row_42b6e2 __row_42b6e2_cdefb9 _ReactVirtualized__Table__headerRow tc-list-item _tc-list-item_cdefb9 _row_cdefb9 __row_cdefb9_cdefb9 _row_42b6e2 __row_42b6e2_cdefb9_cdefb9"
+        role="row"
+        style="height: 40px; overflow: hidden; padding-right: 0px; width: 0px;"
       >
         <div
-          class="tc-list-headerRow _tc-list-headerRow_cdefb9 ReactVirtualized__Table__headerRow tc-list-item _tc-list-item_cdefb9 _row_cdefb9 __row_cdefb9_cdefb9 _row_42b6e2 __row_42b6e2_cdefb9 _ReactVirtualized__Table__headerRow tc-list-item _tc-list-item_cdefb9 _row_cdefb9 __row_cdefb9_cdefb9 _row_42b6e2 __row_42b6e2_cdefb9_cdefb9"
-          role="row"
-          style="height: 40px; overflow: hidden; padding-right: 0px; width: 0px;"
+          class="ReactVirtualized__Table__headerColumn _header_cdefb9 tc-list-cell-"
+          id="tc-list-internal-row-selector"
+          role="columnheader"
+          style="flex: 0 0 35px;"
         >
-          <div
-            class="ReactVirtualized__Table__headerColumn _header_cdefb9 tc-list-cell-"
-            id="tc-list-internal-row-selector"
-            role="columnheader"
-            style="flex: 0 0 35px;"
+          <form
+            class="tc-list-checkbox _tc-list-checkbox_a1edc0"
           >
-            <form
-              class="tc-list-checkbox _tc-list-checkbox_a1edc0"
+            <div
+              class="checkbox"
+              title="Select all"
             >
-              <div
-                class="checkbox"
-                title="Select all"
-              >
-                <label>
-                  <div
-                    class="checkbox tc-checkbox"
+              <label>
+                <div
+                  class="checkbox tc-checkbox"
+                >
+                  <label
+                    data-feature="list.select_all.enable"
                   >
-                    <label
-                      data-feature="list.select_all.enable"
-                    >
-                      <input
-                        data-checked="0"
-                        type="checkbox"
-                      />
-                      <span />
-                    </label>
-                  </div>
-                  <span
-                    class="sr-only"
-                  >
-                    Select all
-                  </span>
-                </label>
-              </div>
-            </form>
-          </div>
-          <div
-            class="ReactVirtualized__Table__headerColumn _header_cdefb9 tc-list-cell-id"
-            role="columnheader"
-          >
-            <span
-              class="ReactVirtualized__Table__headerTruncatedText"
-              title="Id"
-            >
-              Id
-            </span>
-          </div>
-          <div
-            class="ReactVirtualized__Table__headerColumn _header_cdefb9 tc-list-cell-name"
-            role="columnheader"
-          >
-            <span
-              class="ReactVirtualized__Table__headerTruncatedText"
-              title="Name"
-            >
-              Name
-            </span>
-          </div>
+                    <input
+                      data-checked="0"
+                      type="checkbox"
+                    />
+                    <span />
+                  </label>
+                </div>
+                <span
+                  class="sr-only"
+                >
+                  Select all
+                </span>
+              </label>
+            </div>
+          </form>
         </div>
         <div
-          aria-label="grid"
-          class="ReactVirtualized__Grid ReactVirtualized__Table__Grid _grid_cdefb9 tc-dropdown-container"
-          role="rowgroup"
-          style="box-sizing: border-box; direction: ltr; height: 210px; position: relative; width: 0px; will-change: transform; overflow-x: hidden; overflow-y: hidden;"
-          tabindex="0"
-        />
-      </div>
-    </div>
-    <div
-      class="resize-triggers"
-    >
-      <div
-        class="expand-trigger"
-      >
+          class="ReactVirtualized__Table__headerColumn _header_cdefb9 tc-list-cell-id"
+          role="columnheader"
+        >
+          <span
+            class="ReactVirtualized__Table__headerTruncatedText"
+            title="Id"
+          >
+            Id
+          </span>
+        </div>
         <div
-          style="width: 1px; height: 1px;"
-        />
+          class="ReactVirtualized__Table__headerColumn _header_cdefb9 tc-list-cell-name"
+          role="columnheader"
+        >
+          <span
+            class="ReactVirtualized__Table__headerTruncatedText"
+            title="Name"
+          >
+            Name
+          </span>
+        </div>
       </div>
       <div
-        class="contract-trigger"
+        aria-label="grid"
+        class="ReactVirtualized__Grid ReactVirtualized__Table__Grid _grid_cdefb9 tc-dropdown-container"
+        role="rowgroup"
+        style="box-sizing: border-box; direction: ltr; height: 210px; position: relative; width: 0px; will-change: transform; overflow-x: hidden; overflow-y: hidden;"
+        tabindex="0"
       />
     </div>
   </div>

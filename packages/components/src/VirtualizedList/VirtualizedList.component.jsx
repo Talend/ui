@@ -94,39 +94,44 @@ function VirtualizedList(props) {
 	return (
 		<virtualizedListContext.Provider value={{ resizeColumn }}>
 			<AutoSizer
-				renderProp={({ height, width }) => (
-					<RendererSelector
-						ref={rendererSelectorRef}
-						collection={collection}
-						noRowsRenderer={noRowsRenderer}
-						height={disableHeight ? defaultHeight : height || defaultHeight}
-						id={id}
-						isActive={isActive}
-						isSelected={isSelected}
-						getRowState={getRowState}
-						onRowClick={onRowClick}
-						onRowDoubleClick={onRowDoubleClick}
-						onScroll={onScroll}
-						rowHeight={rowHeight}
-						sort={sort}
-						sortBy={sortBy}
-						sortDirection={sortDirection}
-						type={type}
-						width={width}
-						disableHeader={disableHeader}
-						inProgress={inProgress}
-						rowRenderers={rowRenderers}
-						rowCount={rowCount}
-						onRowsRendered={onRowsRendered}
-						registerChild={registerChild}
-						scrollToIndex={scrollToIndex}
-						scrollToAlignment={scrollToAlignment}
-						headerAction={headerAction}
-						headerHeight={headerHeight}
-					>
-						{columnDefinitions}
-					</RendererSelector>
-				)}
+				renderProp={({ height, width }) => {
+					if (width === undefined) {
+						return null;
+					}
+					return (
+						<RendererSelector
+							ref={rendererSelectorRef}
+							collection={collection}
+							noRowsRenderer={noRowsRenderer}
+							height={disableHeight ? defaultHeight : height || defaultHeight}
+							id={id}
+							isActive={isActive}
+							isSelected={isSelected}
+							getRowState={getRowState}
+							onRowClick={onRowClick}
+							onRowDoubleClick={onRowDoubleClick}
+							onScroll={onScroll}
+							rowHeight={rowHeight}
+							sort={sort}
+							sortBy={sortBy}
+							sortDirection={sortDirection}
+							type={type}
+							width={width}
+							disableHeader={disableHeader}
+							inProgress={inProgress}
+							rowRenderers={rowRenderers}
+							rowCount={rowCount}
+							onRowsRendered={onRowsRendered}
+							registerChild={registerChild}
+							scrollToIndex={scrollToIndex}
+							scrollToAlignment={scrollToAlignment}
+							headerAction={headerAction}
+							headerHeight={headerHeight}
+						>
+							{columnDefinitions}
+						</RendererSelector>
+					);
+				}}
 			/>
 		</virtualizedListContext.Provider>
 	);

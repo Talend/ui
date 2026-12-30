@@ -2,7 +2,6 @@
 
 exports[`VirtualizedList > should render 1`] = `
 <div
-  data-disableheight="false"
   data-testid="AutoSizer"
 >
   <div
