@@ -1,5 +1,12 @@
 # @talend/bootstrap-theme
 
+## 10.1.6
+
+### Patch Changes
+
+- ec9eaf5: Update Vite from 7.3.8 to 8.4.4 (and @vitejs/plugin-react to 6.3.1). Build config moves from `rollupOptions` to `rolldownOptions`, and the react-virtualized pre-bundling fix is now a Rolldown plugin instead of `esbuild-plugin-react-virtualized`.
+- edb651a: Update Vite from 7.3.7 to 7.3.8.
+
 ## 10.1.5
 
 ### Patch Changes

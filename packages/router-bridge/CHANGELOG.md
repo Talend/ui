@@ -1,5 +1,12 @@
 # @talend/router-bridge
 
+## 4.0.2
+
+### Patch Changes
+
+- Updated dependencies [c10de1f]
+  - @talend/connected-react-router@8.0.0
+
 ## 4.0.1
 
 ### Patch Changes

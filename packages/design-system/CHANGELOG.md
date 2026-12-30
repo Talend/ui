@@ -1,5 +1,20 @@
 # @talend/design-system
 
+## 15.0.0
+
+### Major Changes
+
+- 3132691: Upgrade `react-virtualized` to 10.0.2 and migrate virtualized lists, tables, trees, enumeration, and lazy-loading components to the v10 API.
+
+  Breaking migration: `react-virtualized` 10 removes `AutoSizer`, the `scrollToIndex`/`scrollToAlignment` controlled props, deep-package imports, the separate DefinitelyTyped dependency, and the legacy UMD export. `AutoSizer` now comes from `react-virtualized-auto-sizer` and uses `renderProp` instead of function children; its dimensions can be `undefined` until measured. Guard virtualized list rendering until required dimensions are available, or use an explicit default height where appropriate. Replace controlled scroll props with ref methods such as `listRef.current?.scrollToRow({ index, align })`. Update mocks and do not rely on removed UMD or DefinitelyTyped surfaces.
+
+### Patch Changes
+
+- f481a76: chore(deps): upgrade react-transition-group from 2.9.0 to 4.4.5
+
+  `@talend/react-stepper` does not use `react-transition-group` directly, so it is no longer a peer dependency.
+  If you pass a custom `animation` / `transition` component to `@talend/react-bootstrap`, use `react-transition-group` v4.
+
 ## 14.0.1
 
 ### Patch Changes
