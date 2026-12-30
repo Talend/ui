@@ -2,7 +2,7 @@
 
 exports[`CellDatetime > should render CellDatetime 1`] = `
 <div
-  aria-label="2016-09-22 00:00:00"
+  aria-label="2016-09-21 22:00:00"
   data-placement="top"
   data-testid="TooltipTrigger"
 >
