@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { AutoSizer, InfiniteLoader, List } from 'react-virtualized';
+import { AutoSizer } from 'react-virtualized-auto-sizer';
+import { InfiniteLoader, List } from 'react-virtualized';
 
 import { I18N_DOMAIN_DESIGN_SYSTEM } from '../constants';
 import { EmptyState } from '../EmptyState';
@@ -129,8 +130,8 @@ export const Enumeration = ({
 					rowCount={filteredItems.length}
 				>
 					{({ onRowsRendered, registerChild }) => (
-						<AutoSizer disableHeight={true}>
-							{({ width }) => (
+						<AutoSizer
+							renderProp={({ width }) => (
 								<List
 									scrollToIndex={scrollToIndex}
 									height={Math.min(filteredItems.length * ENUMERATION_ITEM_HEIGHT, 400)}
@@ -153,10 +154,10 @@ export const Enumeration = ({
 											/>
 										</div>
 									)}
-									width={width}
+									width={width ?? 0}
 								/>
 							)}
-						</AutoSizer>
+						/>
 					)}
 				</InfiniteLoader>
 			) : (

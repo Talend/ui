@@ -1,7 +1,8 @@
 import PropTypes from 'prop-types';
 import { PureComponent } from 'react';
 import classNames from 'classnames';
-import { AutoSizer, List } from 'react-virtualized';
+import { AutoSizer } from 'react-virtualized-auto-sizer';
+import { List } from 'react-virtualized';
 import get from 'lodash/get';
 import Action from '../../Actions/Action/Action.component';
 import Item from './Item/Item.component';
@@ -126,8 +127,8 @@ class Items extends PureComponent {
 				onScroll={this.scrollEnumeration}
 				style={calculateListHeight ? { height: `${calculateListHeight(this.props.items)}px` } : {}}
 			>
-				<AutoSizer>
-					{({ height, width }) => (
+				<AutoSizer
+					renderProp={({ height, width }) => (
 						<List
 							/**
 							 * The props 'items' and 'actions' does not exist in <List>
@@ -144,7 +145,7 @@ class Items extends PureComponent {
 							rowHeight={this.getRowHeight}
 						/>
 					)}
-				</AutoSizer>
+				/>
 			</div>
 		);
 	}

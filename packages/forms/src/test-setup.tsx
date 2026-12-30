@@ -43,10 +43,10 @@ vi.mock('react-virtualized', async () => {
 	}) => children({ measure: () => {} });
 
 	const MockAutoSizer = ({
-		children,
+		renderProp,
 	}: {
-		children: (arg: { width: number; height: number }) => unknown;
-	}) => children({ width: 1024, height: 768 });
+		renderProp: (arg: { width: number; height: number }) => unknown;
+	}) => renderProp({ width: 1024, height: 768 });
 
 	const MockList = React.forwardRef(function MockList(
 		{

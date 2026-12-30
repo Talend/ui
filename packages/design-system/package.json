@@ -50,7 +50,8 @@
     "react-is": "^18.3.1",
     "react-transition-group": "^4.4.5",
     "react-use": "^17.6.1",
-    "react-virtualized": "^9.22.6",
+    "react-virtualized": "^10.0.2",
+    "react-virtualized-auto-sizer": "^2.0.5",
     "typeface-inconsolata": "^1.1.13",
     "typeface-source-sans-pro": "^1.1.13"
   },
@@ -68,7 +69,6 @@
     "@types/react-dom": "^18.3.7",
     "@types/react-is": "^18.3.1",
     "@types/react-transition-group": "^4.4.12",
-    "@types/react-virtualized": "^9.22.3",
     "concurrently": "^8.2.2",
     "focus-outline-manager": "^1.0.2",
     "i18next": "^26.4.2",

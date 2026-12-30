@@ -32,18 +32,16 @@ const contentFields = [
 	/>,
 ];
 
+vi.mock('react-virtualized-auto-sizer', () => ({
+	// eslint-disable-next-line react/prop-types
+	AutoSizer: ({ renderProp }) => (
+		<div data-testid="AutoSizer">{renderProp({ height: 100, width: 100 })}</div>
+	),
+}));
+
 vi.mock('react-virtualized', async () => {
 	const mod = await vi.importActual('react-virtualized');
-	// eslint-disable-next-line @typescript-eslint/no-shadow
-	return {
-		...mod,
-		// eslint-disable-next-line react/prop-types
-		AutoSizer: ({ disableHeight, children }) => (
-			<div data-testid="AutoSizer" data-disableheight={disableHeight}>
-				{children({ height: 100, width: 100 })}
-			</div>
-		),
-	};
+	return mod;
 });
 
 describe('VirtualizedList', () => {

@@ -3,11 +3,14 @@ import { screen, render } from '@testing-library/react';
 import { vi } from 'vitest';
 import { ItemsComponent } from './Items.component';
 
+vi.mock('react-virtualized-auto-sizer', () => ({
+	AutoSizer: props => <div id="autoSizer">{props.renderProp({ height: 30, width: 30 })}</div>, // eslint-disable-line react/prop-types
+}));
+
 vi.mock('react-virtualized', async () => {
 	const mod = await vi.importActual('react-virtualized');
 	return {
 		...mod,
-		AutoSizer: props => <div id="autoSizer">{props.children({ height: 30, width: 30 })}</div>, // eslint-disable-line react/prop-types
 	};
 });
 

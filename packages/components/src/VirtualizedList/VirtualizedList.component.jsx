@@ -1,5 +1,5 @@
 import { Children, useEffect, useRef, useState } from 'react';
-import { AutoSizer } from 'react-virtualized';
+import { AutoSizer } from 'react-virtualized-auto-sizer';
 import get from 'lodash/get';
 import { listTypes, SELECTION_MODE } from './utils/constants';
 import Loader from '../Loader';
@@ -93,13 +93,13 @@ function VirtualizedList(props) {
 
 	return (
 		<virtualizedListContext.Provider value={{ resizeColumn }}>
-			<AutoSizer disableHeight={disableHeight}>
-				{({ height, width }) => (
+			<AutoSizer
+				renderProp={({ height, width }) => (
 					<RendererSelector
 						ref={rendererSelectorRef}
 						collection={collection}
 						noRowsRenderer={noRowsRenderer}
-						height={height || defaultHeight}
+						height={disableHeight ? defaultHeight : height || defaultHeight}
 						id={id}
 						isActive={isActive}
 						isSelected={isSelected}
@@ -127,7 +127,7 @@ function VirtualizedList(props) {
 						{columnDefinitions}
 					</RendererSelector>
 				)}
-			</AutoSizer>
+			/>
 		</virtualizedListContext.Provider>
 	);
 }

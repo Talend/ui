@@ -1,6 +1,7 @@
 import { PureComponent } from 'react';
 import { withTranslation } from 'react-i18next';
-import { AutoSizer, CellMeasurer, CellMeasurerCache, List } from 'react-virtualized';
+import { AutoSizer } from 'react-virtualized-auto-sizer';
+import { CellMeasurer, CellMeasurerCache, List } from 'react-virtualized';
 
 import classNames from 'classnames';
 import PropTypes from 'prop-types';
@@ -205,8 +206,8 @@ export class ItemsComponent extends PureComponent {
 
 		return (
 			<div className={itemsClasses}>
-				<AutoSizer>
-					{({ height, width }) => (
+				<AutoSizer
+					renderProp={({ height, width }) => (
 						<List
 							/**
 							 * The props 'items' and 'actions' does not exist in <List>
@@ -227,7 +228,7 @@ export class ItemsComponent extends PureComponent {
 							containerProps={this.props.containerProps}
 						/>
 					)}
-				</AutoSizer>
+				/>
 			</div>
 		);
 	}

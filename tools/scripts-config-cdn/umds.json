@@ -107,15 +107,6 @@
       }
     }
   },
-  "react-virtualized": {
-    "var": "ReactVirtualized",
-    "versions": {
-      ">= 9.21.0": {
-        "development": "/talend-umds/ReactVirtualized.min.js",
-        "production": "/talend-umds/ReactVirtualized.min.js"
-      }
-    }
-  },
   "reactour": {
     "var": "Reactour",
     "versions": {
