@@ -1,0 +1,20 @@
+{
+  "components": {
+    "components-list-virtualizedlist": {
+      "id": "components-list-virtualizedlist",
+      "name": "VirtualizedList",
+      "path": "../components/src/VirtualizedList/VirtualizedList.stories.jsx",
+      "jsDocTags": {},
+      "description": "Composable List based on react-virtualized",
+      "reactComponentMeta": {
+        "displayName": "VirtualizedList",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/components/src/VirtualizedList/index.js",
+        "description": "Composable List based on react-virtualized",
+        "jsDocTags": {},
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

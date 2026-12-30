@@ -1,0 +1,18 @@
+{
+  "components": {
+    "design-tokens-shadows--docs": {
+      "id": "design-tokens-shadows--docs",
+      "name": "design-tokens-shadows--docs",
+      "docs": {
+        "design-tokens-shadows--docs": {
+          "id": "design-tokens-shadows--docs",
+          "name": "Docs",
+          "path": "./src/tokens/Shadows.mdx",
+          "title": "Design Tokens/Shadows",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport tokens from '@talend/design-tokens';\nimport { Divider, StackHorizontal, StackVertical } from '@talend/design-system';\nimport dictionary from '@talend/design-tokens/lib/light/dictionary';\nimport * as utils from './TokenFormatter';\nimport { TokenList } from './TokenValue';\n\n<Meta title=\"Design Tokens/Shadows\" />\n\n# Shadows\n\n<Divider />\n\n<TokenList\n\tstyle={token => ({\n\t\tbackgroundColor: tokens.coralColorAccentBackground,\n\t\tboxShadow: token.value,\n\t})}\n\ttype=\"shadow\"\n\tsortOnValue\n></TokenList>\n",
+          "summary": "# Shadows"
+        }
+      }
+    }
+  }
+}

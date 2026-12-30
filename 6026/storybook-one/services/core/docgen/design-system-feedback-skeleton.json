@@ -1,0 +1,53 @@
+{
+  "components": {
+    "design-system-feedback-skeleton": {
+      "id": "design-system-feedback-skeleton",
+      "name": "SkeletonPrimitive",
+      "path": "../design-system/src/stories/feedback/Skeleton.stories.tsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SkeletonPrimitive",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/design-system/src/components/Skeleton/Primitive/Skeleton.Primitive.tsx",
+        "description": "",
+        "jsDocTags": {},
+        "props": {
+          "isBlock": {
+            "name": "isBlock",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SkeletonPrimitiveProps",
+              "fileName": "../design-system/src/components/Skeleton/Primitive/Skeleton.Primitive.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Skeleton/Primitive/Skeleton.Primitive.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "isBlock": {
+          "name": "isBlock",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

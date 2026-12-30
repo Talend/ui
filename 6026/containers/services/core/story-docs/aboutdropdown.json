@@ -1,0 +1,21 @@
+{
+  "components": {
+    "aboutdropdown": {
+      "id": "aboutdropdown",
+      "name": "AboutDropdown",
+      "path": "./src/ActionDropdown/ActionDropdown.stories.jsx",
+      "import": "import { ActionDropdown } from '@talend/react-containers';\nimport { action } from 'storybook/actions';",
+      "stories": {
+        "aboutdropdown--default": {
+          "id": "aboutdropdown--default",
+          "name": "Default",
+          "snippet": "function Default({ onSelect }) {\n\tconst propsInjectedItems = {\n\t\tid: 'injected-items',\n\t\tdisplayMode: 'dropdown',\n\t\tlabel: 'my injected items',\n\t\tonSelect,\n\t\tcomponents: {\n\t\t\titemsDropdown: [\n\t\t\t\t{\n\t\t\t\t\tcomponent: 'Action',\n\t\t\t\t\tactionId: 'menu:first',\n\t\t\t\t\twithMenuItem: true,\n\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\tdivider: true,\n\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\tcomponent: 'FilterBar',\n\t\t\t\t\tdockable: false,\n\t\t\t\t\tdocked: false,\n\t\t\t\t\twithMenuItem: true,\n\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\tcomponent: 'Action',\n\t\t\t\t\tactionId: 'menu:second',\n\t\t\t\t},\n\t\t\t],\n\t\t},\n\t};\n\tconst propsImmutableItems = {\n\t\tid: 'immutable-items',\n\t\tdisplayMode: 'dropdown',\n\t\tlabel: 'my immutable items',\n\t\tonSelect,\n\t\titems: fromJS([\n\t\t\t{\n\t\t\t\tid: 'item1',\n\t\t\t\tlabel: 'First immutable label',\n\t\t\t},\n\t\t\t{\n\t\t\t\tid: 'item2',\n\t\t\t\tlabel: '2nd immutable',\n\t\t\t},\n\t\t]),\n\t};\n\n\treturn (\n\t\t<div>\n\t\t\t<p>ActionDropdown with items in the settings</p>\n\t\t\t<ActionDropdown actionId=\"menu:items-id\" />\n\t\t\t<p>ActionDropdown with items from an expression</p>\n\t\t\t<ActionDropdown actionId=\"menu:items\" />\n\t\t\t<p>ActionDropdown from setting and items from props</p>\n\t\t\t<ActionDropdown actionId=\"menu:first\" actionIds={['menu:first', 'menu:second']} />\n\t\t\t<p>ActionDropdown from setting and a link into the items</p>\n\t\t\t<ActionDropdown actionId=\"action-dropdown:href\" />\n\t\t\t<p>ActionDropdown with components</p>\n\t\t\t<ActionDropdown {...propsInjectedItems} />\n\t\t\t<p>ActionDropdown with immutable items</p>\n\t\t\t<ActionDropdown {...propsImmutableItems} />\n\t\t</div>\n\t);\n}",
+          "template": [
+            "function Default({ onSelect }) {\n\tconst propsInjectedItems = {\n\t\tid: 'injected-items',\n\t\tdisplayMode: 'dropdown',\n\t\tlabel: 'my injected items',\n\t\tonSelect,\n\t\tcomponents: {\n\t\t\titemsDropdown: [\n\t\t\t\t{\n\t\t\t\t\tcomponent: 'Action',\n\t\t\t\t\tactionId: 'menu:first',\n\t\t\t\t\twithMenuItem: true,\n\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\tdivider: true,\n\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\tcomponent: 'FilterBar',\n\t\t\t\t\tdockable: false,\n\t\t\t\t\tdocked: false,\n\t\t\t\t\twithMenuItem: true,\n\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\tcomponent: 'Action',\n\t\t\t\t\tactionId: 'menu:second',\n\t\t\t\t},\n\t\t\t],\n\t\t},\n\t};\n\tconst propsImmutableItems = {\n\t\tid: 'immutable-items',\n\t\tdisplayMode: 'dropdown',\n\t\tlabel: 'my immutable items',\n\t\tonSelect,\n\t\titems: fromJS([\n\t\t\t{\n\t\t\t\tid: 'item1',\n\t\t\t\tlabel: 'First immutable label',\n\t\t\t},\n\t\t\t{\n\t\t\t\tid: 'item2',\n\t\t\t\tlabel: '2nd immutable',\n\t\t\t},\n\t\t]),\n\t};\n\n\treturn (\n\t\t<div>\n\t\t\t<p>ActionDropdown with items in the settings</p>\n\t\t\t<ActionDropdown actionId=\"menu:items-id\" />\n\t\t\t<p>ActionDropdown with items from an expression</p>\n\t\t\t<ActionDropdown actionId=\"menu:items\" />\n\t\t\t<p>ActionDropdown from setting and items from props</p>\n\t\t\t<ActionDropdown actionId=\"menu:first\" actionIds={['menu:first', 'menu:second']} />\n\t\t\t<p>ActionDropdown from setting and a link into the items</p>\n\t\t\t<ActionDropdown actionId=\"action-dropdown:href\" />\n\t\t\t<p>ActionDropdown with components</p>\n\t\t\t<ActionDropdown {...propsInjectedItems} />\n\t\t\t<p>ActionDropdown with immutable items</p>\n\t\t\t<ActionDropdown {...propsImmutableItems} />\n\t\t</div>\n\t);\n}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

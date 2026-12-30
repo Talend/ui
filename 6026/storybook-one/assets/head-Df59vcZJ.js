@@ -1,0 +1,1 @@
+import{t as e}from"./rolldown-runtime-DJdMvP4l.js";var t=e(((e,t)=>{t.exports=function(e){return e&&e.length?e[0]:void 0}}));export{t};

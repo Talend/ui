@@ -1,0 +1,18 @@
+{
+  "components": {
+    "form-fields-week": {
+      "id": "form-fields-week",
+      "name": "form-fields-week",
+      "docs": {
+        "form-fields-week--docs": {
+          "id": "form-fields-week--docs",
+          "name": "Docs",
+          "path": "../design-system/src/stories/form/Field/Input/Input.Week.mdx",
+          "title": "Form/Fields/Week",
+          "content": "import { Canvas, Meta } from '@storybook/addon-docs/blocks';\n\nimport { Status } from '../../../Status.block';\n\nimport * as Stories from './Input.Week.stories';\n\n<Meta of={Stories} />\n<Status id=\"formFieldInputWeek\" />\n\n# Week\n\n`Form.Week` allows easy entry of a year plus the ISO 8601 week number during that year (i.e., week 1 to 52 or 53).\n\nIt's a semantic input with browser-specific UI elements.\n\n## Style\n\nN/C\n\n## States\n\n<Canvas of={Stories.Week} />\n\n## Interactions\n\nN/C\n\n## Usage\n\nN/C\n\n## Accessibility\n\nN/C\n",
+          "summary": "# Week `Form.Week` allows easy entry of a year plus the ISO 8601 week number during that y..."
+        }
+      }
+    }
+  }
+}

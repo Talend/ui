@@ -1,0 +1,33 @@
+{
+  "components": {
+    "components-actions-buttongroup": {
+      "id": "components-actions-buttongroup",
+      "name": "Actions",
+      "path": "../components/src/Actions/ButtonGroup.stories.jsx",
+      "jsDocTags": {
+        "param": [
+          "props react props"
+        ],
+        "example": [
+          "const actions: [\n{\nlabel: 'edit',\nicon: 'fa fa-edit',\nonClick: action('onEdit'),\n},\n{\nlabel: 'delete',\nicon: 'fa fa-trash-o',\nonClick: action('onDelete'),\n},\n{\ndisplayMode: 'dropdown',\nlabel: 'related items',\nicon: 'fa fa-file-excel-o',\nitems: [\n{\nlabel: 'document 1',\nonClick: action('document 1 click'),\n},\n{\nlabel: 'document 2',\nonClick: action('document 2 click'),\n},\n],\n},\n{\nid: 'split-dropdown-id',\ndisplayMode: 'splitDropdown',\nlabel: 'add file',\nonClick: action('onClick'),\nitems: [\n{\nlabel: 'file 1',\nonClick: action('file 1 click'),\n},\n{\nlabel: 'file 2',\nonClick: action('file 2 click'),\n},\n],\n},\n];\n<Actions actions={actions} tooltipPlacement=\"right\" hideLabel link />"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Actions",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/components/src/Actions/Actions.component.jsx",
+        "description": "",
+        "jsDocTags": {
+          "param": [
+            "props react props"
+          ],
+          "example": [
+            "const actions: [\n{\nlabel: 'edit',\nicon: 'fa fa-edit',\nonClick: action('onEdit'),\n},\n{\nlabel: 'delete',\nicon: 'fa fa-trash-o',\nonClick: action('onDelete'),\n},\n{\ndisplayMode: 'dropdown',\nlabel: 'related items',\nicon: 'fa fa-file-excel-o',\nitems: [\n{\nlabel: 'document 1',\nonClick: action('document 1 click'),\n},\n{\nlabel: 'document 2',\nonClick: action('document 2 click'),\n},\n],\n},\n{\nid: 'split-dropdown-id',\ndisplayMode: 'splitDropdown',\nlabel: 'add file',\nonClick: action('onClick'),\nitems: [\n{\nlabel: 'file 1',\nonClick: action('file 1 click'),\n},\n{\nlabel: 'file 2',\nonClick: action('file 2 click'),\n},\n],\n},\n];\n<Actions actions={actions} tooltipPlacement=\"right\" hideLabel link />"
+          ]
+        },
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "components": {
+    "form-fields-select": {
+      "id": "form-fields-select",
+      "name": "form-fields-select",
+      "docs": {
+        "form-fields-select--docs": {
+          "id": "form-fields-select--docs",
+          "name": "Docs",
+          "path": "../design-system/src/stories/form/Field/Select/Input.Select.mdx",
+          "title": "Form/Fields/Select",
+          "content": "import { Canvas, Meta } from '@storybook/addon-docs/blocks';\n\nimport { Use } from '@talend/storybook-docs';\n\nimport { Status } from '../../../Status.block';\n\nimport * as Stories from './Input.Select.stories';\n\n<Meta of={Stories} />\n<Status id=\"formFieldInputSelect\" />\n\n# Select\n\n`Form.Select` lets users choose one option or multiple options from a list.\n\n## Style\n\n## States\n\n### Default\n\n<Canvas of={Stories.Select} />\n\n### Filled\n\n<Canvas of={Stories.SelectWithValue} />\n\n### Multiple\n\n<Canvas of={Stories.SelectMultiple} />\n\n### With option groups\n\n<Canvas of={Stories.SelectOptionGroups} />\n\n## Content\n\nWhen you use clear terms and order them logically in the list, you enable users to scan quickly and select what they need.\n\n<Use>\n\t<Use.Do>\n\t\t<ul>\n\t\t\t<li>Aim for terms and words which are very familiar to users.</li>\n\t\t\t<li>\n\t\t\t\tWrite items/option in order (alphabetical order or any other order which makes sense).\n\t\t\t</li>\n\t\t</ul>\n\t</Use.Do>\n\t<Use.Dont>\n\t\t<ul>\n\t\t\t<li>\n\t\t\t\tDon’t use vague or misleading options that are difficult to understand by average users.\n\t\t\t</li>\n\t\t</ul>\n\t</Use.Dont>\n</Use>\n\n## Interactions\n\n- When a user clicks into the text input field, they trigger the selection menu which is the browser default one (for compatibility reason).\n\n## Usage\n\nTo do\n\n## Accessibility\n\nThe keyboard gestures are the default ones, such as:\n\n- Press arrows keys to display and navigate into the menu.\n- Press <kbd>ENTER</kbd> or <kbd>SPACE</kbd> to select the option.\n",
+          "summary": "# Select `Form.Select` lets users choose one option or multiple options from a list. ## St..."
+        }
+      }
+    }
+  }
+}
