@@ -1,1 +1,0 @@
-import{t as e}from"./rolldown-runtime-DJdMvP4l.js";import{n as t}from"./isArguments-BtJHAdac.js";var n=e(((e,n)=>{var r=t();n.exports=function(e,t,n){var i=e==null?void 0:r(e,t);return i===void 0?n:i}}));export{n as t};

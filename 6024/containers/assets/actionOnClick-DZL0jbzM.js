@@ -1,1 +1,0 @@
-import{n as e,s as t}from"./rolldown-runtime-DJdMvP4l.js";import{Zi as n}from"./Icon-DSyw9zqN.js";function r(e,t){return e.href||!e.actionCreator&&!(0,i.default)(e,`payload.type`)?{}:{onClick(n,r){e.actionCreator?t.dispatchActionCreator(e.actionCreator,n,r):t.dispatch({model:t.model,...e.payload})}}}var i;function a(){return(a=e((()=>{i=t(n())})))()}export{a as n,r as t};
