@@ -1,0 +1,21 @@
+{
+  "components": {
+    "components-dataviz-ratiobar": {
+      "id": "components-dataviz-ratiobar",
+      "name": "RatioBar",
+      "path": "../components/src/RatioBar/RatioBar.stories.jsx",
+      "import": "import { RatioBar } from '@talend/react-components';",
+      "stories": {
+        "components-dataviz-ratiobar--ratio-bar": {
+          "id": "components-dataviz-ratiobar--ratio-bar",
+          "name": "Ratio Bar",
+          "snippet": "const _RatioBar = () => (\n\t<section style={{ maxWidth: 500, padding: 20 }}>\n\t\t<header>Ratio Bar</header>\n\t\t<div>\n\t\t\t<div>Not applicable amount</div>\n\t\t\t<RatioBar total={12} />\n\t\t\t<div>With an amount of 0</div>\n\t\t\t<RatioBar amount={0} total={12} />\n\t\t\t<div>With an amount of 10/12</div>\n\t\t\t<RatioBar amount={10} total={12} />\n\t\t\t<div>With an amount of 12/12</div>\n\t\t\t<RatioBar amount={12} total={12} />\n\t\t\t<div>With an amount of 532/1000</div>\n\t\t\t<RatioBar amount={532} total={1000} />\n\t\t\t<div>With an amount of 10/20 with 1 error</div>\n\t\t\t<RatioBar amount={10} errors={1} total={20} />\n\t\t\t<div>With an amount of 532/1000 and no label</div>\n\t\t\t<RatioBar amount={532} total={1000} hideLabel />\n\t\t</div>\n\t</section>\n);",
+          "template": [
+            "const _RatioBar = () => (\n\t<section style={{ maxWidth: 500, padding: 20 }}>\n\t\t<header>Ratio Bar</header>\n\t\t<div>\n\t\t\t<div>Not applicable amount</div>\n\t\t\t<RatioBar total={12} />\n\t\t\t<div>With an amount of 0</div>\n\t\t\t<RatioBar amount={0} total={12} />\n\t\t\t<div>With an amount of 10/12</div>\n\t\t\t<RatioBar amount={10} total={12} />\n\t\t\t<div>With an amount of 12/12</div>\n\t\t\t<RatioBar amount={12} total={12} />\n\t\t\t<div>With an amount of 532/1000</div>\n\t\t\t<RatioBar amount={532} total={1000} />\n\t\t\t<div>With an amount of 10/20 with 1 error</div>\n\t\t\t<RatioBar amount={10} errors={1} total={20} />\n\t\t\t<div>With an amount of 532/1000 and no label</div>\n\t\t\t<RatioBar amount={532} total={1000} hideLabel />\n\t\t</div>\n\t</section>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

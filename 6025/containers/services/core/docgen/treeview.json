@@ -1,0 +1,19 @@
+{
+  "components": {
+    "treeview": {
+      "id": "treeview",
+      "name": "TreeView",
+      "path": "./src/TreeView/TreeView.stories.jsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TreeView",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/containers/src/TreeView/index.js",
+        "description": "",
+        "jsDocTags": {},
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

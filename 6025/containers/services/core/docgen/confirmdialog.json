@@ -1,0 +1,19 @@
+{
+  "components": {
+    "confirmdialog": {
+      "id": "confirmdialog",
+      "name": "ConfirmDialog",
+      "path": "./src/ConfirmDialog/ConfirmDialog.stories.jsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ConfirmDialog",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/containers/src/ConfirmDialog/index.js",
+        "description": "",
+        "jsDocTags": {},
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

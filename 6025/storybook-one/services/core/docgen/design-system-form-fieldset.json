@@ -1,0 +1,168 @@
+{
+  "components": {
+    "design-system-form-fieldset": {
+      "id": "design-system-form-fieldset",
+      "name": "Form.Fieldset",
+      "path": "../design-system/src/stories/form/Fieldset/Fieldset.stories.tsx",
+      "jsDocTags": {
+        "template": [
+          "P The props the component accepts, if any."
+        ],
+        "see": [
+          "{@link ExoticComponent}"
+        ]
+      },
+      "description": "The type of the component returned from {@link forwardRef}.",
+      "reactComponentMeta": {
+        "displayName": "Form.Fieldset",
+        "exportName": "Form",
+        "filePath": "/home/runner/work/ui/ui/packages/design-system/src/index.ts",
+        "description": "The type of the component returned from {@link forwardRef}.",
+        "jsDocTags": {
+          "template": [
+            "P The props the component accepts, if any."
+          ],
+          "see": [
+            "{@link ExoticComponent}"
+          ]
+        },
+        "props": {
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FieldsetHTMLAttributes",
+              "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "FieldsetHTMLAttributes",
+                "fileName": "../../node_modules/.pnpm/@types+react@18.3.31/node_modules/@types/react/index.d.ts"
+              },
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Form/Fieldset/Fieldset.tsx"
+              }
+            ]
+          },
+          "legend": {
+            "name": "legend",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FieldsetProps",
+              "fileName": "../design-system/src/components/Form/Fieldset/Fieldset.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Form/Fieldset/Fieldset.tsx"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FieldsetProps",
+              "fileName": "../design-system/src/components/Form/Fieldset/Fieldset.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Form/Fieldset/Fieldset.tsx"
+              }
+            ]
+          },
+          "readOnly": {
+            "name": "readOnly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FieldsetProps",
+              "fileName": "../design-system/src/components/Form/Fieldset/Fieldset.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../design-system/src/components/Form/Fieldset/Fieldset.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "disabled": {
+          "name": "disabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "legend": {
+          "name": "legend",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "readOnly": {
+          "name": "readOnly",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

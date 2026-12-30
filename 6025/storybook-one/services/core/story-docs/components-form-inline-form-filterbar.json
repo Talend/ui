@@ -1,0 +1,45 @@
+{
+  "components": {
+    "components-form-inline-form-filterbar": {
+      "id": "components-form-inline-form-filterbar",
+      "name": "FilterBar",
+      "path": "../components/src/FilterBar/Filter.stories.jsx",
+      "import": "import { ActionBar, FilterBar } from '@talend/react-components';",
+      "stories": {
+        "components-form-inline-form-filterbar--default-dock-and-dockable": {
+          "id": "components-form-inline-form-filterbar--default-dock-and-dockable",
+          "name": "Default Dock And Dockable",
+          "snippet": "const DefaultDockAndDockable = () => (\n\t<div style={divStyle}>\n\t\t<p>When not docked but dockable in an ActionBar</p>\n\t\t<ActionBar>\n\t\t\t<FilterBar {...propsDockToggle} />\n\t\t</ActionBar>\n\t</div>\n);",
+          "template": [
+            "const DefaultDockAndDockable = () => (\n\t<div style={divStyle}>\n\t\t<p>When not docked but dockable in an ActionBar</p>\n\t\t<ActionBar>\n\t\t\t<FilterBar {...propsDockToggle} />\n\t\t</ActionBar>\n\t</div>\n);"
+          ]
+        },
+        "components-form-inline-form-filterbar--no-docked-no-dockable-and-icon-visible": {
+          "id": "components-form-inline-form-filterbar--no-docked-no-dockable-and-icon-visible",
+          "name": "No Docked No Dockable And Icon Visible",
+          "snippet": "const NoDockedNoDockableAndIconVisible = () => (\n\t<div style={divStyle}>\n\t\t<p>When icon always visible and not docked, no dockable in an ActionBar</p>\n\t\t<ActionBar>\n\t\t\t<FilterBar {...propsIconAlwaysVisble} />\n\t\t</ActionBar>\n\t</div>\n);",
+          "template": [
+            "const NoDockedNoDockableAndIconVisible = () => (\n\t<div style={divStyle}>\n\t\t<p>When icon always visible and not docked, no dockable in an ActionBar</p>\n\t\t<ActionBar>\n\t\t\t<FilterBar {...propsIconAlwaysVisble} />\n\t\t</ActionBar>\n\t</div>\n);"
+          ]
+        },
+        "components-form-inline-form-filterbar--custom-undock-no-dockable": {
+          "id": "components-form-inline-form-filterbar--custom-undock-no-dockable",
+          "name": "Custom Undock No Dockable",
+          "snippet": "const CustomUndockNoDockable = () => (\n\t<div>\n\t\t<p>When not docked and no dockable take full width</p>\n\t\t<FilterBar {...propsNoDockToggle} />\n\t</div>\n);",
+          "template": [
+            "const CustomUndockNoDockable = () => (\n\t<div>\n\t\t<p>When not docked and no dockable take full width</p>\n\t\t<FilterBar {...propsNoDockToggle} />\n\t</div>\n);"
+          ]
+        },
+        "components-form-inline-form-filterbar--disabled-input": {
+          "id": "components-form-inline-form-filterbar--disabled-input",
+          "name": "Disabled Input",
+          "snippet": "const DisabledInput = () => (\n\t<div style={divStyle}>\n\t\t<p>With the input filter disable</p>\n\t\t<ActionBar>\n\t\t\t<FilterBar {...propsDisabled} />\n\t\t</ActionBar>\n\t</div>\n);",
+          "template": [
+            "const DisabledInput = () => (\n\t<div style={divStyle}>\n\t\t<p>With the input filter disable</p>\n\t\t<ActionBar>\n\t\t\t<FilterBar {...propsDisabled} />\n\t\t</ActionBar>\n\t</div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

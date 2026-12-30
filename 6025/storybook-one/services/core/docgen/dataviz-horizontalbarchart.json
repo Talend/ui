@@ -1,0 +1,269 @@
+{
+  "components": {
+    "dataviz-horizontalbarchart": {
+      "id": "dataviz-horizontalbarchart",
+      "name": "HorizontalBarChart",
+      "path": "../dataviz/src/components/BarChart/HorizontalBarChart/HorizontalBarChart.stories.tsx",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HorizontalBarChart",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/dataviz/src/components/BarChart/HorizontalBarChart/index.ts",
+        "description": "",
+        "jsDocTags": {},
+        "props": {
+          "data": {
+            "name": "data",
+            "required": true,
+            "type": {
+              "name": "ChartEntry<string>[]",
+              "element": {
+                "name": "ChartEntry<string>"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HorizontalBarChartProps",
+              "fileName": "../dataviz/src/components/BarChart/HorizontalBarChart/HorizontalBarChart.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HorizontalBarChartProps",
+                "fileName": "../dataviz/src/components/BarChart/HorizontalBarChart/HorizontalBarChart.component.tsx"
+              }
+            ]
+          },
+          "dataFeature": {
+            "name": "dataFeature",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HorizontalBarChartProps",
+              "fileName": "../dataviz/src/components/BarChart/HorizontalBarChart/HorizontalBarChart.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HorizontalBarChartProps",
+                "fileName": "../dataviz/src/components/BarChart/HorizontalBarChart/HorizontalBarChart.component.tsx"
+              }
+            ]
+          },
+          "chartStyle": {
+            "name": "chartStyle",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "ChartStyle.VALUE | ChartStyle.PATTERN",
+              "value": [
+                {
+                  "value": "\"value\""
+                },
+                {
+                  "value": "\"pattern\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HorizontalBarChartProps",
+              "fileName": "../dataviz/src/components/BarChart/HorizontalBarChart/HorizontalBarChart.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HorizontalBarChartProps",
+                "fileName": "../dataviz/src/components/BarChart/HorizontalBarChart/HorizontalBarChart.component.tsx"
+              }
+            ]
+          },
+          "onBarClick": {
+            "name": "onBarClick",
+            "required": true,
+            "type": {
+              "name": "(event: MouseEvent, entry: ChartEntry<string>) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HorizontalBarChartProps",
+              "fileName": "../dataviz/src/components/BarChart/HorizontalBarChart/HorizontalBarChart.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HorizontalBarChartProps",
+                "fileName": "../dataviz/src/components/BarChart/HorizontalBarChart/HorizontalBarChart.component.tsx"
+              }
+            ]
+          },
+          "getTooltipContent": {
+            "name": "getTooltipContent",
+            "required": true,
+            "type": {
+              "name": "(entry: ChartEntry<string>) => Element"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HorizontalBarChartProps",
+              "fileName": "../dataviz/src/components/BarChart/HorizontalBarChart/HorizontalBarChart.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HorizontalBarChartProps",
+                "fileName": "../dataviz/src/components/BarChart/HorizontalBarChart/HorizontalBarChart.component.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HorizontalBarChartProps",
+              "fileName": "../dataviz/src/components/BarChart/HorizontalBarChart/HorizontalBarChart.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HorizontalBarChartProps",
+                "fileName": "../dataviz/src/components/BarChart/HorizontalBarChart/HorizontalBarChart.component.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HorizontalBarChartProps",
+              "fileName": "../dataviz/src/components/BarChart/HorizontalBarChart/HorizontalBarChart.component.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HorizontalBarChartProps",
+                "fileName": "../dataviz/src/components/BarChart/HorizontalBarChart/HorizontalBarChart.component.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "ChartEntry<string>[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "ChartEntry<string>"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ChartEntry<string>[]"
+            }
+          }
+        },
+        "dataFeature": {
+          "name": "dataFeature",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "chartStyle": {
+          "name": "chartStyle",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "ChartStyle.VALUE | ChartStyle.PATTERN",
+            "name": "enum",
+            "value": [
+              "value",
+              "pattern"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"value\" | \"pattern\""
+            }
+          }
+        },
+        "onBarClick": {
+          "name": "onBarClick",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(event: MouseEvent, entry: ChartEntry<string>) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: MouseEvent, entry: ChartEntry<string>) => void"
+            }
+          }
+        },
+        "getTooltipContent": {
+          "name": "getTooltipContent",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(entry: ChartEntry<string>) => Element"
+          },
+          "table": {
+            "type": {
+              "summary": "(entry: ChartEntry<string>) => Element"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        }
+      }
+    }
+  }
+}
