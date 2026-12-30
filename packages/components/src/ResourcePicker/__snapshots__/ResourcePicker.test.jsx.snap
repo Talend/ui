@@ -18,7 +18,7 @@ exports[`ResourcePicker component > should render ResourceList 1`] = `
           aria-readonly="true"
           class="ReactVirtualized__Grid ReactVirtualized__List tc-list-list _tc-list-list_da7845"
           role="group"
-          style="box-sizing: border-box; direction: ltr; height: 250px; position: relative; width: 0px; -webkit-overflow-scrolling: touch; will-change: transform; overflow-x: hidden; overflow-y: hidden;"
+          style="box-sizing: border-box; direction: ltr; height: 250px; position: relative; width: 0px; will-change: transform; overflow-x: hidden; overflow-y: hidden;"
           tabindex="0"
         />
       </div>

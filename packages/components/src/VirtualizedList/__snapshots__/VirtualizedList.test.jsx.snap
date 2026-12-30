@@ -87,7 +87,7 @@ exports[`VirtualizedList > should render 1`] = `
       aria-label="grid"
       class="ReactVirtualized__Grid ReactVirtualized__Table__Grid _grid_cdefb9 tc-dropdown-container"
       role="rowgroup"
-      style="box-sizing: border-box; direction: ltr; height: 60px; position: relative; width: 100px; -webkit-overflow-scrolling: touch; will-change: transform; overflow-x: hidden; overflow-y: auto;"
+      style="box-sizing: border-box; direction: ltr; height: 60px; position: relative; width: 100px; will-change: transform; overflow-x: hidden; overflow-y: auto;"
       tabindex="0"
     >
       <div

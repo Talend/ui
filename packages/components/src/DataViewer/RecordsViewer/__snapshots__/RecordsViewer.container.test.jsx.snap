@@ -42,7 +42,7 @@ exports[`RecordsViewer > should render recordsViewer 1`] = `
         aria-readonly="true"
         class="ReactVirtualized__Grid ReactVirtualized__List _tc-records-viewer-tree_ad9b4e tc-records-viewer-tree"
         role="grid"
-        style="box-sizing: border-box; direction: ltr; height: 0px; position: relative; width: 0px; -webkit-overflow-scrolling: touch; will-change: transform; overflow-x: hidden; overflow-y: auto;"
+        style="box-sizing: border-box; direction: ltr; height: 0px; position: relative; width: 0px; will-change: transform; overflow-x: hidden; overflow-y: auto;"
         tabindex="0"
       />
     </div>

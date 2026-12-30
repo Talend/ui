@@ -7,7 +7,7 @@ exports[`ListGrid > should render react-virtualized list 1`] = `
   class="ReactVirtualized__Grid ReactVirtualized__List tc-list-list _tc-list-list_da7845"
   id="my-list"
   role="group"
-  style="box-sizing: border-box; direction: ltr; height: 600px; position: relative; width: 1024px; -webkit-overflow-scrolling: touch; will-change: transform; overflow-x: hidden; overflow-y: hidden;"
+  style="box-sizing: border-box; direction: ltr; height: 600px; position: relative; width: 1024px; will-change: transform; overflow-x: hidden; overflow-y: hidden;"
   tabindex="0"
 >
   <div
