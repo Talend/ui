@@ -1,6 +1,6 @@
 {
   "name": "@talend/react-bootstrap",
-  "version": "5.0.3",
+  "version": "6.0.0",
   "description": "Bootstrap 3 components built with React",
   "repository": {
     "type": "git",

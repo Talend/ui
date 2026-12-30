@@ -1,5 +1,11 @@
 # @talend/react-cmf
 
+## 14.0.0
+
+### Major Changes
+
+- c10de1f: chore(deps): update react-redux from 7.x to 9.3
+
 ## 13.0.1
 
 ### Patch Changes

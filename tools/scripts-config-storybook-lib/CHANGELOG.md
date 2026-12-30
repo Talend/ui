@@ -1,5 +1,29 @@
 # @talend/scripts-config-storybook-lib
 
+## 8.0.0
+
+### Major Changes
+
+- 3132691: Upgrade `react-virtualized` to 10.0.2 and migrate virtualized lists, tables, trees, enumeration, and lazy-loading components to the v10 API.
+
+  Breaking migration: `react-virtualized` 10 removes `AutoSizer`, the `scrollToIndex`/`scrollToAlignment` controlled props, deep-package imports, the separate DefinitelyTyped dependency, and the legacy UMD export. `AutoSizer` now comes from `react-virtualized-auto-sizer` and uses `renderProp` instead of function children; its dimensions can be `undefined` until measured. Guard virtualized list rendering until required dimensions are available, or use an explicit default height where appropriate. Replace controlled scroll props with ref methods such as `listRef.current?.scrollToRow({ index, align })`. Update mocks and do not rely on removed UMD or DefinitelyTyped surfaces.
+
+### Patch Changes
+
+- ec9eaf5: Update Vite from 7.3.8 to 8.4.4 (and @vitejs/plugin-react to 6.3.1). Build config moves from `rollupOptions` to `rolldownOptions`, and the react-virtualized pre-bundling fix is now a Rolldown plugin instead of `esbuild-plugin-react-virtualized`.
+- edb651a: Update Vite from 7.3.7 to 7.3.8.
+- Updated dependencies [942e3d7]
+- Updated dependencies [f481a76]
+- Updated dependencies [c10de1f]
+- Updated dependencies [3132691]
+- Updated dependencies [ec9eaf5]
+- Updated dependencies [edb651a]
+- Updated dependencies [edb651a]
+  - @talend/icons@8.0.6
+  - @talend/design-system@15.0.0
+  - @talend/react-cmf@14.0.0
+  - @talend/bootstrap-theme@10.1.6
+
 ## 7.0.3
 
 ### Patch Changes
