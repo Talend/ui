@@ -1,7 +1,8 @@
 import PropTypes from 'prop-types';
 import { PureComponent } from 'react';
 import classNames from 'classnames';
-import { AutoSizer, List } from 'react-virtualized';
+import { AutoSizer } from 'react-virtualized-auto-sizer';
+import { List } from 'react-virtualized';
 import get from 'lodash/get';
 import Action from '../../Actions/Action/Action.component';
 import Item from './Item/Item.component';
@@ -126,25 +127,30 @@ class Items extends PureComponent {
 				onScroll={this.scrollEnumeration}
 				style={calculateListHeight ? { height: `${calculateListHeight(this.props.items)}px` } : {}}
 			>
-				<AutoSizer>
-					{({ height, width }) => (
-						<List
-							/**
-							 * The props 'items' and 'actions' does not exist in <List>
-							 * but only way to refresh component when items or actions change
-							 * See https://github.com/bvaughn/react-virtualized/#pure-components
-							 */
-							items={this.props.items}
-							actions={actions}
-							className={theme['tc-list-items']}
-							rowRenderer={this.rowRenderer}
-							width={width}
-							height={height}
-							rowCount={this.props.items.length}
-							rowHeight={this.getRowHeight}
-						/>
-					)}
-				</AutoSizer>
+				<AutoSizer
+					renderProp={({ height, width }) => {
+						if (height === undefined || width === undefined) {
+							return null;
+						}
+						return (
+							<List
+								/**
+								 * The props 'items' and 'actions' does not exist in <List>
+								 * but only way to refresh component when items or actions change
+								 * See https://github.com/bvaughn/react-virtualized/#pure-components
+								 */
+								items={this.props.items}
+								actions={actions}
+								className={theme['tc-list-items']}
+								rowRenderer={this.rowRenderer}
+								width={width}
+								height={height}
+								rowCount={this.props.items.length}
+								rowHeight={this.getRowHeight}
+							/>
+						);
+					}}
+				/>
 			</div>
 		);
 	}

@@ -1,5 +1,6 @@
 import { Component } from 'react';
-import { AutoSizer, CellMeasurerCache, List } from 'react-virtualized';
+import { AutoSizer } from 'react-virtualized-auto-sizer';
+import { CellMeasurerCache, List } from 'react-virtualized';
 import PropTypes from 'prop-types';
 import classNames from 'classnames';
 import TreeCellMeasurer from '../TreeCellMeasurer';
@@ -50,21 +51,26 @@ export default class VirtualizedTree extends Component {
 					this.props.className,
 				)}
 			>
-				<AutoSizer disableHeight={this.props.disableHeight}>
-					{({ height, width }) => (
-						<List
-							{...this.props}
-							cache={cache}
-							deferredMeasurementCache={cache}
-							height={height}
-							onRowsRendered={this.lazyLoadingCallBack}
-							rowCount={this.props.rowCount}
-							rowHeight={cache.rowHeight}
-							rowRenderer={this.renderTreeCellMeasurer}
-							width={width}
-						/>
-					)}
-				</AutoSizer>
+				<AutoSizer
+					renderProp={({ height, width }) => {
+						if (width === undefined || (!this.props.disableHeight && height === undefined)) {
+							return null;
+						}
+						return (
+							<List
+								{...this.props}
+								cache={cache}
+								deferredMeasurementCache={cache}
+								height={this.props.disableHeight ? 0 : height}
+								onRowsRendered={this.lazyLoadingCallBack}
+								rowCount={this.props.rowCount}
+								rowHeight={cache.rowHeight}
+								rowRenderer={this.renderTreeCellMeasurer}
+								width={width}
+							/>
+						);
+					}}
+				/>
 			</div>
 		);
 	}

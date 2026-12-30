@@ -93,7 +93,7 @@
   "react-debounce-input": "3.2.0",
   "react-grid-layout": "0.16.6",
   "react-jsonschema-form": "0.51.0",
-  "react-virtualized": "9.21.0",
+  "react-virtualized": "10.0.2",
   "//comment_dev": "// dev deps",
   "deepmerge": "^1.5.1",
   "@storybook/react": "^5.3.1",

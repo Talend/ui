@@ -1,7 +1,7 @@
 /* eslint-disable react/no-unused-prop-types */
 import { isValidElement } from 'react';
 import PropTypes from 'prop-types';
-import { Column } from 'react-virtualized';
+import { defaultTableCellDataGetter, defaultTableHeaderRenderer } from 'react-virtualized';
 import TooltipTrigger from '../TooltipTrigger';
 
 function isPrimitive(value) {
@@ -52,8 +52,13 @@ DefaultRenderer.propTypes = {
 };
 
 export const defaultColumnConfiguration = {
-	...Column.defaultProps,
+	cellDataGetter: defaultTableCellDataGetter,
 	cellRenderer: DefaultRenderer,
+	defaultSortDirection: 'ASC',
+	flexGrow: 0,
+	flexShrink: 1,
+	headerRenderer: defaultTableHeaderRenderer,
+	style: {},
 	width: -1,
 };
 

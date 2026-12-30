@@ -1,6 +1,7 @@
 import { PureComponent } from 'react';
 import { withTranslation } from 'react-i18next';
-import { AutoSizer, CellMeasurer, CellMeasurerCache, List } from 'react-virtualized';
+import { AutoSizer } from 'react-virtualized-auto-sizer';
+import { CellMeasurer, CellMeasurerCache, List } from 'react-virtualized';
 
 import classNames from 'classnames';
 import PropTypes from 'prop-types';
@@ -205,29 +206,34 @@ export class ItemsComponent extends PureComponent {
 
 		return (
 			<div className={itemsClasses}>
-				<AutoSizer>
-					{({ height, width }) => (
-						<List
-							/**
-							 * The props 'items' and 'actions' does not exist in <List>
-							 * but only way to refresh component when items or actions change
-							 * See https://github.com/bvaughn/react-virtualized/#pure-components
-							 */
-							ref={node => {
-								this.list = node;
-							}}
-							items={this.props.items}
-							className={listClasses}
-							rowRenderer={this.rowRenderer}
-							width={width}
-							height={height}
-							rowCount={this.getRowCount()}
-							rowHeight={this.getRowHeight}
-							role="listbox"
-							containerProps={this.props.containerProps}
-						/>
-					)}
-				</AutoSizer>
+				<AutoSizer
+					renderProp={({ height, width }) => {
+						if (height === undefined || width === undefined) {
+							return null;
+						}
+						return (
+							<List
+								/**
+								 * The props 'items' and 'actions' does not exist in <List>
+								 * but only way to refresh component when items or actions change
+								 * See https://github.com/bvaughn/react-virtualized/#pure-components
+								 */
+								ref={node => {
+									this.list = node;
+								}}
+								items={this.props.items}
+								className={listClasses}
+								rowRenderer={this.rowRenderer}
+								width={width}
+								height={height}
+								rowCount={this.getRowCount()}
+								rowHeight={this.getRowHeight}
+								role="listbox"
+								containerProps={this.props.containerProps}
+							/>
+						);
+					}}
+				/>
 			</div>
 		);
 	}

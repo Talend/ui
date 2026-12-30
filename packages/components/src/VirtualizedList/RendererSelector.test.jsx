@@ -245,8 +245,8 @@ describe('RendererSelector', () => {
 	});
 	it('should render the grid with the rowRenders', () => {
 		// when
-		function Custom() {
-			return <span data-testid="Custom">Custom</span>;
+		function Custom({ index, parent }) {
+			return <span data-testid="Custom">{parent.props.collection[index].name}</span>;
 		}
 		render(
 			<RendererSelector
@@ -271,5 +271,6 @@ describe('RendererSelector', () => {
 
 		// then
 		expect(screen.getAllByTestId('Custom')).toHaveLength(2);
+		expect(screen.getAllByTestId('Custom')[0]).toHaveTextContent(collection[0].name);
 	});
 });

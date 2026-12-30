@@ -2,6 +2,11 @@ import '@testing-library/jest-dom/vitest';
 import i18next from 'i18next';
 import { initReactI18next } from 'react-i18next';
 
+vi.mock('react-virtualized-auto-sizer', () => ({
+	// eslint-disable-next-line react/prop-types
+	AutoSizer: ({ renderProp }) => renderProp({ height: 0, width: 0 }),
+}));
+
 // Node.js v22+ injects a native `localStorage` own data-property on `globalThis`
 // that has no working `setItem`/`getItem` when `--localstorage-file` is not a
 // valid path. In Vitest's jsdom environment `window === globalThis`, so jsdom's

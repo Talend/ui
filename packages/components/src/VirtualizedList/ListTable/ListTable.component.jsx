@@ -1,3 +1,4 @@
+import { forwardRef } from 'react';
 import PropTypes from 'prop-types';
 import {
 	Table as VirtualizedTable,
@@ -39,7 +40,7 @@ ListTableRowRenderer.propTypes = {
 /**
  * List renderer that renders a react-virtualized Table
  */
-function ListTable(props) {
+function ListTable(props, ref) {
 	const {
 		collection,
 		id,
@@ -75,6 +76,7 @@ function ListTable(props) {
 		<>
 			{headerAction && <div className={css('tc-list-table-right-action')}>{headerAction}</div>}
 			<VirtualizedTable
+				ref={ref}
 				className={css('tc-list-table', { 'right-action': !!headerAction })}
 				gridClassName={`${theme.grid} ${DROPDOWN_CONTAINER_CN}`}
 				headerHeight={headerHeight}
@@ -94,9 +96,10 @@ function ListTable(props) {
 	);
 }
 
-ListTable.displayName = 'VirtualizedList(ListTable)';
+const ForwardedListTable = forwardRef(ListTable);
+ForwardedListTable.displayName = 'VirtualizedList(ListTable)';
 
-ListTable.propTypes = {
+ForwardedListTable.propTypes = {
 	children: PropTypes.arrayOf(PropTypes.element),
 	collection: PropTypes.arrayOf(PropTypes.object),
 	disableHeader: PropTypes.bool,
@@ -118,9 +121,9 @@ ListTable.propTypes = {
 	headerHeight: PropTypes.number,
 };
 
-ListTable.defaultProps = {
+ForwardedListTable.defaultProps = {
 	disableHeader: false,
 	rowHeight: 50,
 };
 
-export default ListTable;
+export default ForwardedListTable;

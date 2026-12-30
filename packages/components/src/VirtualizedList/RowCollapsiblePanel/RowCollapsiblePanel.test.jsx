@@ -1,13 +1,13 @@
 /* eslint-disable react/prop-types */
 import { screen, render } from '@testing-library/react';
-import { measure } from 'react-virtualized';
 import { vi } from 'vitest';
 import RowCollapsiblePanel from './RowCollapsiblePanel.component';
+
+const { measure } = vi.hoisted(() => ({ measure: vi.fn() }));
 
 vi.mock('react-virtualized', async () => {
 	const mod = await vi.importActual('react-virtualized');
 	// eslint-disable-next-line @typescript-eslint/no-shadow
-	const measure = vi.fn();
 	return {
 		...mod,
 		CellMeasurer: props => <div data-testid="CellMeasurer">{props.children({ measure })}</div>,

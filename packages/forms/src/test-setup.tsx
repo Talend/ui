@@ -21,6 +21,16 @@ vi.mock('@talend/utils', async () => {
 	};
 });
 
+vi.mock('react-virtualized-auto-sizer', () => {
+	const MockAutoSizer = ({
+		renderProp,
+	}: {
+		renderProp: (arg: { width: number; height: number }) => unknown;
+	}) => renderProp({ width: 1024, height: 768 });
+
+	return { AutoSizer: MockAutoSizer };
+});
+
 vi.mock('react-virtualized', async () => {
 	const actual = await vi.importActual<Record<string, unknown>>('react-virtualized');
 
@@ -41,12 +51,6 @@ vi.mock('react-virtualized', async () => {
 	}: {
 		children: (arg: { measure: () => void }) => unknown;
 	}) => children({ measure: () => {} });
-
-	const MockAutoSizer = ({
-		children,
-	}: {
-		children: (arg: { width: number; height: number }) => unknown;
-	}) => children({ width: 1024, height: 768 });
 
 	const MockList = React.forwardRef(function MockList(
 		{
@@ -80,7 +84,6 @@ vi.mock('react-virtualized', async () => {
 
 	return {
 		...actual,
-		AutoSizer: MockAutoSizer,
 		CellMeasurer: MockCellMeasurer,
 		CellMeasurerCache: MockCellMeasurerCache,
 		List: MockList,

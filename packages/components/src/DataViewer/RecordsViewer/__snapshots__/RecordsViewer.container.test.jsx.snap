@@ -35,31 +35,11 @@ exports[`RecordsViewer > should render recordsViewer 1`] = `
     class="_tc-virtualized-tree_2e1d33 tc-virtualized-tree _tc-records-viewer-tree_ad9b4e tc-records-viewer-tree"
   >
     <div
-      style="overflow: visible; height: 0px; width: 0px;"
-    >
-      <div
-        aria-label="grid"
-        aria-readonly="true"
-        class="ReactVirtualized__Grid ReactVirtualized__List _tc-records-viewer-tree_ad9b4e tc-records-viewer-tree"
-        role="grid"
-        style="box-sizing: border-box; direction: ltr; height: 0px; position: relative; width: 0px; will-change: transform; overflow-x: hidden; overflow-y: auto;"
-        tabindex="0"
-      />
-    </div>
-    <div
-      class="resize-triggers"
-    >
-      <div
-        class="expand-trigger"
-      >
-        <div
-          style="width: 1px; height: 1px;"
-        />
-      </div>
-      <div
-        class="contract-trigger"
-      />
-    </div>
+      class="ReactVirtualized__Grid ReactVirtualized__List _tc-records-viewer-tree_ad9b4e tc-records-viewer-tree"
+      role="list"
+      style="box-sizing: border-box; direction: ltr; height: 0px; position: relative; width: 0px; will-change: transform; overflow-x: hidden; overflow-y: auto;"
+      tabindex="0"
+    />
   </div>
 </div>
 `;

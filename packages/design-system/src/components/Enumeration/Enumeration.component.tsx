@@ -1,6 +1,7 @@
-import { useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { AutoSizer, InfiniteLoader, List } from 'react-virtualized';
+import { AutoSizer } from 'react-virtualized-auto-sizer';
+import { InfiniteLoader, List, type ListImperativeAPI } from 'react-virtualized';
 
 import { I18N_DOMAIN_DESIGN_SYSTEM } from '../constants';
 import { EmptyState } from '../EmptyState';
@@ -30,12 +31,32 @@ export const Enumeration = ({
 	const [selectedItems, setSelectedItems] = useState<string[]>([]);
 	const [filteredItems, setFilteredItems] = useState(items);
 	const [scrollToIndex, setScrollToIndex] = useState<number>();
+	const listState = useRef<{
+		list: ListImperativeAPI | null;
+		registerChild?: (list: ListImperativeAPI | null) => void;
+		scrollToIndex?: number;
+	}>({ list: null });
 	const [uiItems, setUiItems] = useState<UiEnumerationItem[]>(
 		filteredItems.map(item => ({
 			value: item,
 			isToAnimate: false,
 		})),
 	);
+
+	const registerList = useCallback((list: ListImperativeAPI | null) => {
+		listState.current.list = list;
+		listState.current.registerChild?.(list);
+		if (list && listState.current.scrollToIndex !== undefined) {
+			list.scrollToRow({ index: listState.current.scrollToIndex });
+		}
+	}, []);
+
+	useEffect(() => {
+		listState.current.scrollToIndex = scrollToIndex;
+		if (scrollToIndex !== undefined) {
+			listState.current.list?.scrollToRow({ index: scrollToIndex });
+		}
+	}, [scrollToIndex]);
 
 	const setIsToAnimate = (itemsToAnimate: string[], isToAnimate: boolean) => {
 		const newItems = [...uiItems];
@@ -129,34 +150,39 @@ export const Enumeration = ({
 					rowCount={filteredItems.length}
 				>
 					{({ onRowsRendered, registerChild }) => (
-						<AutoSizer disableHeight={true}>
-							{({ width }) => (
-								<List
-									scrollToIndex={scrollToIndex}
-									height={Math.min(filteredItems.length * ENUMERATION_ITEM_HEIGHT, 400)}
-									onRowsRendered={onRowsRendered}
-									overscanRowCount={25}
-									ref={registerChild}
-									rowCount={filteredItems.length}
-									rowHeight={ENUMERATION_ITEM_HEIGHT}
-									rowRenderer={({ index, key, style }) => (
-										<div style={style}>
-											<EnumerationItem
-												isToAnimate={uiItems[index]?.isToAnimate}
-												key={key}
-												mode={mode}
-												onEdit={value => handleOnEdit(value, index)}
-												onRemove={handleOnRemove}
-												selectedItems={selectedItems}
-												setSelectedItems={setSelectedItems}
-												value={filteredItems[index]}
-											/>
-										</div>
-									)}
-									width={width}
-								/>
-							)}
-						</AutoSizer>
+						<AutoSizer
+							renderProp={({ width }) => {
+								listState.current.registerChild = registerChild;
+								if (width === undefined) {
+									return null;
+								}
+								return (
+									<List
+										height={Math.min(filteredItems.length * ENUMERATION_ITEM_HEIGHT, 400)}
+										onRowsRendered={onRowsRendered}
+										overscanRowCount={25}
+										ref={registerList}
+										rowCount={filteredItems.length}
+										rowHeight={ENUMERATION_ITEM_HEIGHT}
+										rowRenderer={({ index, key, style }) => (
+											<div style={style}>
+												<EnumerationItem
+													isToAnimate={uiItems[index]?.isToAnimate}
+													key={key}
+													mode={mode}
+													onEdit={value => handleOnEdit(value, index)}
+													onRemove={handleOnRemove}
+													selectedItems={selectedItems}
+													setSelectedItems={setSelectedItems}
+													value={filteredItems[index]}
+												/>
+											</div>
+										)}
+										width={width}
+									/>
+								);
+							}}
+						/>
 					)}
 				</InfiniteLoader>
 			) : (
