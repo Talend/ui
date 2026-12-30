@@ -12,7 +12,7 @@ exports[`Items > should render 1`] = `
       aria-readonly="true"
       class="ReactVirtualized__Grid ReactVirtualized__List _tc-list-items_d3ffac tc-list-items"
       role="listbox"
-      style="box-sizing: border-box; direction: ltr; height: 30px; position: relative; width: 30px; -webkit-overflow-scrolling: touch; will-change: transform; overflow-x: hidden; overflow-y: auto;"
+      style="box-sizing: border-box; direction: ltr; height: 30px; position: relative; width: 30px; will-change: transform; overflow-x: hidden; overflow-y: auto;"
       tabindex="0"
     >
       <div

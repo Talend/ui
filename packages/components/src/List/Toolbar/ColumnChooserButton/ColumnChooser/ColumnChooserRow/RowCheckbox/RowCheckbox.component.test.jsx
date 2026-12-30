@@ -34,7 +34,10 @@ describe('RowCheckBox', () => {
 		// When
 		render(<Component {...props} />);
 		// Then
-		expect(document.querySelectorAll('use[xlink:href="#locker-closed:M"]')).toHaveLength(1);
+		const lockedIcons = Array.from(document.querySelectorAll('use')).filter(
+			icon => icon.getAttribute('xlink:href') === '#locker-closed:M',
+		);
+		expect(lockedIcons).toHaveLength(1);
 	});
 	it('should call the onClick when checkbox trigger change', async () => {
 		const user = userEvent.setup();

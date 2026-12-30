@@ -20,7 +20,6 @@ exports[`HeaderResizable > should render with no specific props 1`] = `
     <div
       class="tc-header-cell-resizable-drag-button-handle-icon _tc-header-cell-resizable-drag-button-handle-icon_26c359 react-draggable"
       data-testid="draggable"
-      style="transform: translate(0px,undefinedpx);"
       title="Resize column"
     />
   </span>

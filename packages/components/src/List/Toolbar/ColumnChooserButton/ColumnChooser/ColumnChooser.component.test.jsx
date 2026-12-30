@@ -100,6 +100,9 @@ describe('ColumnChooser', () => {
 		// When
 		render(<Component {...props} />);
 		// Then
-		expect(document.querySelectorAll('use[xlink:href="#locker-closed:M"]')).toHaveLength(2);
+		const lockedIcons = Array.from(document.querySelectorAll('use')).filter(
+			icon => icon.getAttribute('xlink:href') === '#locker-closed:M',
+		);
+		expect(lockedIcons).toHaveLength(2);
 	});
 });
