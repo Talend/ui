@@ -1,0 +1,27 @@
+{
+  "components": {
+    "components-deprecated-multiselect": {
+      "id": "components-deprecated-multiselect",
+      "name": "MultiSelect",
+      "path": "../components/src/MultiSelect/MultiSelect.stories.jsx",
+      "jsDocTags": {
+        "type": [
+          "Function"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "MultiSelectWithTranslation",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/components/src/MultiSelect/MultiSelect.container.jsx",
+        "description": "",
+        "jsDocTags": {
+          "type": [
+            "Function"
+          ]
+        },
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

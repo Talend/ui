@@ -1,0 +1,18 @@
+{
+  "components": {
+    "messaging-popover": {
+      "id": "messaging-popover",
+      "name": "messaging-popover",
+      "docs": {
+        "messaging-popover--docs": {
+          "id": "messaging-popover--docs",
+          "name": "Docs",
+          "path": "../design-system/src/stories/messaging/Popover.mdx",
+          "title": "Messaging/Popover",
+          "content": "import { Canvas, Meta } from '@storybook/addon-docs/blocks';\n\nimport * as Stories from './Popover.stories';\nimport { InlineMessageWarning, StackVertical } from '../../';\nimport { Status } from '../Status.block';\n\n<Meta of={Stories} />\n<Status id=\"popover\" />\n\n# Popover\n\nPopover displays floating informative and actionable content in relation to its disclosure.\n\n## Style\n\n### Default\n\n<Canvas height=\"12rem\" of={Stories.DefaultStory} />\n\n### Disable padding in popover contents\n\n<Canvas height=\"12rem\" of={Stories.WithoutPaddingStory} />\n\n### Disclosure\n\nYou can use any of the design system's \"Clickable\" or \"Form\" component as a disclosure.\n\n<Canvas height=\"12rem\" of={Stories.DisclosureStory} />\n\n<Canvas height=\"15rem\" of={Stories.FormDisclosureStory} />\n\n## States\n\n## Content\n\n_Not applicable_\n\n## Interaction\n\n## Accessibility\n\n## Usage\n\n### Close popover from the inside\n\nYou may need to programmatically close the popover with an interaction from its content.\n\nSuch would be the case when submitting a setting or simply clicking on a \"close\" button.\n\nYou can do just so by using the \"function as children\" pattern:\n\n<Canvas height=\"12rem\" of={Stories.WithFunctionAsChildren} />\n\nAs you can see, the button inside that popover consumes the popover's state and its methods.\n",
+          "summary": "# Popover Popover displays floating informative and actionable content in relation to its ..."
+        }
+      }
+    }
+  }
+}

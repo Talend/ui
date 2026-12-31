@@ -1,0 +1,18 @@
+{
+  "components": {
+    "design-tokens-elevations--docs": {
+      "id": "design-tokens-elevations--docs",
+      "name": "design-tokens-elevations--docs",
+      "docs": {
+        "design-tokens-elevations--docs": {
+          "id": "design-tokens-elevations--docs",
+          "name": "Docs",
+          "path": "./src/tokens/Elevations.mdx",
+          "title": "Design Tokens/Elevations",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport tokens from '@talend/design-tokens';\nimport { Divider, StackHorizontal, StackVertical } from '@talend/design-system';\nimport dictionary from '@talend/design-tokens/lib/light/dictionary';\nimport * as utils from './TokenFormatter';\nimport { TokenList } from './TokenValue';\n\n<Meta title=\"Design Tokens/Elevations\" />\n\n# Elevations\n\n<Divider />\n\n<TokenList\n\tstyle={token => ({\n\t\tbackgroundColor: tokens.coralColorAccentBackground,\n\t\tboxShadow: `${tokens.coralSpacingXs} ${token.value}px 0 ${tokens.coralColorAccentBackgroundStrong}`,\n\t})}\n\ttype=\"elevation\"\n\tsortOnValue\n>\n\t{token => token.value}\n</TokenList>\n",
+          "summary": "# Elevations"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "components": {
+    "form-fields-file": {
+      "id": "form-fields-file",
+      "name": "form-fields-file",
+      "docs": {
+        "form-fields-file--docs": {
+          "id": "form-fields-file--docs",
+          "name": "Docs",
+          "path": "../design-system/src/stories/form/Field/Input/Input.File.mdx",
+          "title": "Form/Fields/File",
+          "content": "import { Canvas, Meta } from '@storybook/addon-docs/blocks';\n\nimport { Use } from '@talend/storybook-docs';\n\nimport { Status } from '../../../Status.block';\n\nimport * as Stories from './Input.File.stories';\n\n<Meta of={Stories} />\n<Status id=\"formFieldInputFile\" />\n\n# File\n\nThe `Form.File` inputs allows users to select a file through drag and drop or by clicking on the input.\n\n## States\n\n### Default\n\n<Canvas of={Stories.File} />\n\n### Multiple\n\n<Canvas of={Stories.FileMultiple} />\n\n### Error\n\n<Canvas of={Stories.FileError} />\n\n## Content\n\n<Use>\n\t<Use.Do>\n\t\t<ul>\n\t\t\t<li>\n\t\t\t\tUse the following text for the uploader and link: _Drop your files here or browse to find\n\t\t\t\tthem_\n\t\t\t</li>\n\t\t\t<li>Use ellipses if the filename is too long.</li>\n\t\t</ul>\n\t</Use.Do>\n</Use>\n\n## Interactions\n\n- When a user clicks on the \"add a file button\" it triggers a browser-specific selection window.\n- Once the user chooses files to upload, the browser-specific window closes and the files will appear in the file input.\n\n## Usage\n\nN/C\n\n## Accessibility\n\nN/C\n",
+          "summary": "# File The `Form.File` inputs allows users to select a file through drag and drop or by cl..."
+        }
+      }
+    }
+  }
+}

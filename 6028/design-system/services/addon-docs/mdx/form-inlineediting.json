@@ -1,0 +1,18 @@
+{
+  "components": {
+    "form-inlineediting": {
+      "id": "form-inlineediting",
+      "name": "form-inlineediting",
+      "docs": {
+        "form-inlineediting--docs": {
+          "id": "form-inlineediting--docs",
+          "name": "Docs",
+          "path": "../design-system/src/stories/form/InlineEditing.mdx",
+          "title": "Form/InlineEditing",
+          "content": "import { Canvas, Meta } from '@storybook/addon-docs/blocks';\n\nimport * as Stories from './InlineEditing.stories';\nimport { Status } from '../Status.block';\n\n<Meta of={Stories} />\n<Status id=\"inlineEditing\" />\n\n# Inline Editing\n\nUser can perform inline editing by using inline form.\n\n## Style\n\n### Variations\n\n**Single line**\n\n<Canvas of={Stories.Text} />\n\n**Empty single line with a placeholder**\n\n<Canvas of={Stories.EmptyTextWithPlaceholder} />\n\n**Controlled component**\n\n<Canvas of={Stories.ControlledComponent} />\n\n**Multi lines**\n\n<Canvas of={Stories.Textarea} />\n\n## States\n\n### Loading\n\n<Canvas of={Stories.LoadingMode} />\n\n### Error\n\nIn this example, async submit will always end up with an error.\n\n<Canvas of={Stories.InUse} />\n\n## Interactions\n\nThe edit mode can be triggered by clicking on the pencil icon, or by double-clicking on the text.\n\n### Quality Assurance\n\nNon-regression testing can be performed using:\n\n<table>\n\t<tr>\n\t\t<th>data-test</th>\n\t\t<th>description</th>\n\t</tr>\n\t<tr>\n\t\t<td>`inlineediting`</td>\n\t\t<td>Container containing value and actions</td>\n\t</tr>\n\t<tr>\n\t\t<td>`inlineediting.button.edit`</td>\n\t\t<td>Edit button to pass into \"editing\" mode</td>\n\t</tr>\n\t<tr>\n\t\t<td>`inlineediting.input` or `inlineediting.textarea`</td>\n\t\t<td>Control to change its value in \"editing\" mode depending on the variant in use</td>\n\t</tr>\n\t<tr>\n\t\t<td>`inlineediting.button.cancel`</td>\n\t\t<td>Cancel button to quit \"editing\" mode</td>\n\t</tr>\n\t<tr>\n\t\t<td>`inlineediting.button.submit`</td>\n\t\t<td>Submit button to validate edition in \"editing\" mode</td>\n\t</tr>\n</table>\n\n## Usage\n\n<Canvas of={Stories.Default} />\n<Canvas of={Stories.WithEllipsis} />\n<Canvas of={Stories.WithTextarea} />\n<Canvas of={Stories.LongTextInTextarea} />\n<Canvas of={Stories.AsHeading} />\n\n## Manage edition\n\nSet edition mode by default\n\n<Canvas of={Stories.DefaultEditionMode} />\n\nControl edition mode\n\n<Canvas of={Stories.ControlEditionMode} />\n\n## Accessibility\n\n- In single line mode, press <kbd>Enter</kbd> to validate the edition\n- Buttons can be focused by using <kbd>Tab</kbd>\n- Press <kbd>Esc</kbd> to cancel the edition\n\nClicking outside the form will cancel the edition as well\n",
+          "summary": "# Inline Editing User can perform inline editing by using inline form. ## Style ### Variat..."
+        }
+      }
+    }
+  }
+}

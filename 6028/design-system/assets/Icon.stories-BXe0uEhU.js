@@ -1,0 +1,20 @@
+import{n as e,r as t}from"./rolldown-runtime-Dxh6kD9_.js";import{M as n}from"./iframe-D04KOQS_.js";import{c as r,f as i,l as a}from"./blocks-wAecaqlX.js";import{t as o}from"./jsx-runtime-DmxQi1QM.js";import{C as s,Gt as c,wn as l,xn as u}from"./Enumeration-CmKxqVSy.js";import{t as d}from"./src-DAprgrZT.js";var f,p,m,h;function g(){return(g=e((()=>{f=n(),i(),d(),p=o(),m=({children:e,docs:t})=>{let[n,i]=f.useState([]),[a,o]=f.useState(``),[u,d]=f.useState(2),[m,h]=f.useState(),[g,_]=f.useState(``),[v,y]=f.useState(),[b,x]=f.useState(),[S,C]=f.useState();return f.useEffect(()=>{l.getAllIconIds().then(e=>{let t=e.filter(e=>e&&!e.includes(`:`));i(t)})},[]),p.jsxs(p.Fragment,{children:[p.jsxs(s,{children:[p.jsxs(c,{gap:`M`,children:[p.jsx(s.Search,{name:`search`,label:`Search`,onChange:e=>{o(e.currentTarget.value)}}),p.jsxs(s.Select,{name:`Size`,label:`Size`,onChange:e=>{d(parseFloat(e.currentTarget.value))},value:u,children:[p.jsx(`option`,{value:`1`,children:`S`}),p.jsx(`option`,{value:`2`,children:`M`}),p.jsx(`option`,{value:`3`,children:`L`}),p.jsx(`option`,{value:`4`,children:`XL`})]}),p.jsxs(s.Select,{name:`Transform`,label:`Transform`,onChange:e=>{_(e.currentTarget.value)},children:[p.jsx(`option`,{children:`spin`}),p.jsx(`option`,{children:`rotate-45`}),p.jsx(`option`,{children:`rotate-90`}),p.jsx(`option`,{children:`rotate-135`}),p.jsx(`option`,{children:`rotate-180`}),p.jsx(`option`,{children:`rotate-225`}),p.jsx(`option`,{children:`rotate-270`}),p.jsx(`option`,{children:`rotate-315`}),p.jsx(`option`,{children:`flip-horizontal`}),p.jsx(`option`,{children:`flip-vertical`})]})]}),p.jsxs(c,{gap:`M`,children:[p.jsx(s.ToggleSwitch,{label:`Use color`,name:`color`,onChange:()=>y(!v),checked:!!v}),p.jsx(s.ToggleSwitch,{label:`Use border`,name:`border`,onChange:()=>C(!S),checked:!!S}),p.jsx(s.ToggleSwitch,{name:`grayscale`,label:`Use grayscale filter`,onChange:()=>h(!m),checked:!!m})]}),v?p.jsx(s.Color,{label:`Color`,onChange:e=>x(e.currentTarget.value),value:b,name:`color`}):null]}),p.jsx(`div`,{style:{marginTop:`1.875rem`,color:b},children:p.jsx(e=>t?p.jsx(r,{children:e.children}):p.jsx(`div`,{children:e.children}),{children:n.filter(e=>e&&e.includes(a)).map(t=>t&&e({name:t,size:u,transform:g,useCurrentColor:v,border:S,filter:m}))})})]})},h=()=>p.jsx(m,{docs:!0,children:({name:e,size:t,transform:n,border:r,filter:i,useCurrentColor:o})=>p.jsx(a,{name:e,children:p.jsx(u,{name:e,style:{width:`${t}rem`,height:`${t}rem`,filter:i?`url('#talend-grayscale')`:`none`},transform:n,border:r})},e)})})))()}var _=t({AllIcons:()=>x,Usage:()=>b,__namedExportsOrder:()=>S,default:()=>y}),v,y,b,x,S;function C(){return(C=e((()=>{d(),g(),v=o(),y={title:`Icons/Icon`},b=e=>v.jsxs(c,{gap:`XS`,children:[v.jsx(u,{name:e.name,style:{width:`0.75rem`,height:`0.75rem`}}),v.jsx(u,{name:e.name}),v.jsx(u,{name:e.name,style:{width:`1.5rem`,height:`1.5rem`}})]}),b.args={name:`talend-cross`},b.argTypes={name:{control:`string`}},x=()=>v.jsx(m,{children:({name:e,size:t,transform:n,border:r,filter:i,useCurrentColor:a})=>v.jsx(u,{name:e,size:t,transform:n,border:r,filter:i,useCurrentColor:a})}),x.parameters={chromatic:{disableSnapshot:!0}},S=[`Usage`,`AllIcons`],b.parameters={...b.parameters,docs:{...b.parameters?.docs,source:{originalSource:`(args: UsageProps) => (
+	<StackHorizontal gap="XS">
+		<Icon name={args.name} style={{ width: '0.75rem', height: '0.75rem' }} />
+		<Icon name={args.name} />
+		<Icon name={args.name} style={{ width: '1.5rem', height: '1.5rem' }} />
+	</StackHorizontal>
+)`,...b.parameters?.docs?.source}}},x.parameters={...x.parameters,docs:{...x.parameters?.docs,source:{originalSource:`() => (
+	<AllIconsTemplate>
+		{({ name, size, transform, border, filter, useCurrentColor }) => (
+			<Icon
+				name={name}
+				size={size}
+				transform={transform}
+				border={border}
+				filter={filter}
+				useCurrentColor={useCurrentColor}
+			/>
+		)}
+	</AllIconsTemplate>
+)`,...x.parameters?.docs?.source}}}})))()}export{g as a,h as i,b as n,C as r,_ as t};

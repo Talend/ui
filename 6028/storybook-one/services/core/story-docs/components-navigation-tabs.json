@@ -1,0 +1,45 @@
+{
+  "components": {
+    "components-navigation-tabs": {
+      "id": "components-navigation-tabs",
+      "name": "Tabs",
+      "path": "../components/src/TabBar/Tabs.stories.jsx",
+      "import": "import { ActionButton, TabBar } from '@talend/react-components';",
+      "stories": {
+        "components-navigation-tabs--default": {
+          "id": "components-navigation-tabs--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n\t<nav>\n\t\t<h3>Default TabBar</h3>\n\t\t<div id=\"default\">\n\t\t\t<TabBar {...tabProps}>{renderContent()}</TabBar>\n\t\t</div>\n\t\t<div id=\"with right children\">\n\t\t\t<TabBar {...rightProps}>{renderContent()}</TabBar>\n\t\t</div>\n\t\t<h3>Default TabBar with too small container</h3>\n\t\t<div id=\"default-smaller\" style={{ width: '18.75rem', border: '1px solid' }}>\n\t\t\t<TabBar {...tabProps}>{renderContent()}</TabBar>\n\t\t</div>\n\t\t<h3>\n\t\t\tDefault TabBar with too small container and <code>responsive = false</code>\n\t\t</h3>\n\t\t<div id=\"default-smaller\" style={{ width: '29.375rem', border: '1px solid' }}>\n\t\t\t<TabBar {...tabProps} responsive={false}>\n\t\t\t\t{renderContent()}\n\t\t\t</TabBar>\n\t\t</div>\n\t</nav>\n);",
+          "template": [
+            "const Default = () => (\n\t<nav>\n\t\t<h3>Default TabBar</h3>\n\t\t<div id=\"default\">\n\t\t\t<TabBar {...tabProps}>{renderContent()}</TabBar>\n\t\t</div>\n\t\t<div id=\"with right children\">\n\t\t\t<TabBar {...rightProps}>{renderContent()}</TabBar>\n\t\t</div>\n\t\t<h3>Default TabBar with too small container</h3>\n\t\t<div id=\"default-smaller\" style={{ width: '18.75rem', border: '1px solid' }}>\n\t\t\t<TabBar {...tabProps}>{renderContent()}</TabBar>\n\t\t</div>\n\t\t<h3>\n\t\t\tDefault TabBar with too small container and <code>responsive = false</code>\n\t\t</h3>\n\t\t<div id=\"default-smaller\" style={{ width: '29.375rem', border: '1px solid' }}>\n\t\t\t<TabBar {...tabProps} responsive={false}>\n\t\t\t\t{renderContent()}\n\t\t\t</TabBar>\n\t\t</div>\n\t</nav>\n);"
+          ]
+        },
+        "components-navigation-tabs--custom-id-generator": {
+          "id": "components-navigation-tabs--custom-id-generator",
+          "name": "Custom Id Generator",
+          "snippet": "const CustomIdGenerator = () => (\n\t<nav>\n\t\t<h3>TabBar with custom ids</h3>\n\t\t<p>\n\t\t\tBy default, you pass an id (required for accessibility) to the component and all ids are\n\t\t\tgenerated.\n\t\t\t<br />\n\t\t\tBut you can customize the ids.\n\t\t\t<br />\n\t\t\tThe generated id will be passed to the panel as aria-describedby.\n\t\t</p>\n\n\t\t<pre>\n\t\t\t{`\nfunction generateChildId(key, kind) {\n    if (kind === 'tab') {\n        return \\`my-custom-id-\\${key}\\`;\n    }\n}\n...\n<TabBar\n    {...tabProps}\n    generateChildId={generateChildId}\n>\n    I'm the child\n</TabBar>\n                `}\n\t\t</pre>\n\t\t<div id=\"customId\">\n\t\t\t<TabBar {...tabProps} generateChildId={generateChildId}>\n\t\t\t\tI'm the child\n\t\t\t</TabBar>\n\t\t</div>\n\t</nav>\n);",
+          "template": [
+            "const CustomIdGenerator = () => (\n\t<nav>\n\t\t<h3>TabBar with custom ids</h3>\n\t\t<p>\n\t\t\tBy default, you pass an id (required for accessibility) to the component and all ids are\n\t\t\tgenerated.\n\t\t\t<br />\n\t\t\tBut you can customize the ids.\n\t\t\t<br />\n\t\t\tThe generated id will be passed to the panel as aria-describedby.\n\t\t</p>\n\n\t\t<pre>\n\t\t\t{`\nfunction generateChildId(key, kind) {\n    if (kind === 'tab') {\n        return \\`my-custom-id-\\${key}\\`;\n    }\n}\n...\n<TabBar\n    {...tabProps}\n    generateChildId={generateChildId}\n>\n    I'm the child\n</TabBar>\n                `}\n\t\t</pre>\n\t\t<div id=\"customId\">\n\t\t\t<TabBar {...tabProps} generateChildId={generateChildId}>\n\t\t\t\tI'm the child\n\t\t\t</TabBar>\n\t\t</div>\n\t</nav>\n);"
+          ]
+        },
+        "components-navigation-tabs--with-existing-content": {
+          "id": "components-navigation-tabs--with-existing-content",
+          "name": "With Existing Content",
+          "snippet": "const WithExistingContent = () => (\n\t<nav>\n\t\t<h3>TabBar with custom content</h3>\n\t\t<div id=\"customContent\">\n\t\t\t<TabBar {...tabProps} generateChildId={generateChildId} />\n\t\t\t<div id=\"my-custom-id-1\" style={{ display: 'none' }}>\n\t\t\t\tI'm the existing content of tab 1\n\t\t\t</div>\n\t\t\t<div id=\"my-custom-id-2\">I'm the existing content of tab 2</div>\n\t\t\t<div id=\"my-custom-id-3\" style={{ display: 'none' }}>\n\t\t\t\tI'm the existing content of tab 3\n\t\t\t</div>\n\t\t\t<div id=\"my-custom-id-4\" style={{ display: 'none' }}>\n\t\t\t\tI'm the existing content of tab 4\n\t\t\t</div>\n\t\t\t<div id=\"my-custom-id-5\" style={{ display: 'none' }}>\n\t\t\t\tI'm the existing content of tab 5\n\t\t\t</div>\n\t\t</div>\n\t</nav>\n);",
+          "template": [
+            "const WithExistingContent = () => (\n\t<nav>\n\t\t<h3>TabBar with custom content</h3>\n\t\t<div id=\"customContent\">\n\t\t\t<TabBar {...tabProps} generateChildId={generateChildId} />\n\t\t\t<div id=\"my-custom-id-1\" style={{ display: 'none' }}>\n\t\t\t\tI'm the existing content of tab 1\n\t\t\t</div>\n\t\t\t<div id=\"my-custom-id-2\">I'm the existing content of tab 2</div>\n\t\t\t<div id=\"my-custom-id-3\" style={{ display: 'none' }}>\n\t\t\t\tI'm the existing content of tab 3\n\t\t\t</div>\n\t\t\t<div id=\"my-custom-id-4\" style={{ display: 'none' }}>\n\t\t\t\tI'm the existing content of tab 4\n\t\t\t</div>\n\t\t\t<div id=\"my-custom-id-5\" style={{ display: 'none' }}>\n\t\t\t\tI'm the existing content of tab 5\n\t\t\t</div>\n\t\t</div>\n\t</nav>\n);"
+          ]
+        },
+        "components-navigation-tabs--fully-interactive": {
+          "id": "components-navigation-tabs--fully-interactive",
+          "name": "Fully Interactive",
+          "snippet": "const FullyInteractive = () => (\n\t<nav>\n\t\t<h3>Interactive TabBar demo</h3>\n\t\t<div id=\"interactive\">\n\t\t\t<InteractiveTabs {...tabProps}>I'm the child</InteractiveTabs>\n\t\t</div>\n\t\t<div id=\"interactive-responsive\" style={{ width: '18.75rem', border: '1px solid' }}>\n\t\t\t<InteractiveResponsiveTabs {...tabProps}>I'm the responsive child</InteractiveResponsiveTabs>\n\t\t</div>\n\t</nav>\n);",
+          "template": [
+            "const FullyInteractive = () => (\n\t<nav>\n\t\t<h3>Interactive TabBar demo</h3>\n\t\t<div id=\"interactive\">\n\t\t\t<InteractiveTabs {...tabProps}>I'm the child</InteractiveTabs>\n\t\t</div>\n\t\t<div id=\"interactive-responsive\" style={{ width: '18.75rem', border: '1px solid' }}>\n\t\t\t<InteractiveResponsiveTabs {...tabProps}>I'm the responsive child</InteractiveResponsiveTabs>\n\t\t</div>\n\t</nav>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

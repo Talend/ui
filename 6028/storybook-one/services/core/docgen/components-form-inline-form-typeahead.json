@@ -1,0 +1,157 @@
+{
+  "components": {
+    "components-form-inline-form-typeahead": {
+      "id": "components-form-inline-form-typeahead",
+      "name": "Typeahead",
+      "path": "../components/src/Typeahead/Typeahead.stories.jsx",
+      "jsDocTags": {
+        "example": [
+          "<Typeahead {...props} />"
+        ]
+      },
+      "description": "Show suggestions for search bar",
+      "reactComponentMeta": {
+        "displayName": "Typeahead",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/components/src/Typeahead/Typeahead.component.jsx",
+        "description": "Show suggestions for search bar",
+        "jsDocTags": {
+          "example": [
+            "<Typeahead {...props} />"
+          ]
+        },
+        "props": {
+          "onToggle": {
+            "name": "onToggle",
+            "required": true,
+            "type": {
+              "name": "any"
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "icon": {
+            "name": "icon",
+            "required": true,
+            "type": {
+              "name": "any"
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "position": {
+            "name": "position",
+            "required": true,
+            "type": {
+              "name": "any"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'left'"
+            }
+          },
+          "docked": {
+            "name": "docked",
+            "required": true,
+            "type": {
+              "name": "any"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            }
+          },
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "any"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "null"
+            }
+          }
+        }
+      },
+      "argTypes": {
+        "onToggle": {
+          "name": "onToggle",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "any"
+          },
+          "table": {
+            "type": {
+              "summary": "any"
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "any"
+          },
+          "table": {
+            "type": {
+              "summary": "any"
+            }
+          }
+        },
+        "position": {
+          "name": "position",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "any"
+          },
+          "table": {
+            "type": {
+              "summary": "any"
+            },
+            "defaultValue": {
+              "summary": "'left'"
+            }
+          }
+        },
+        "docked": {
+          "name": "docked",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "any"
+          },
+          "table": {
+            "type": {
+              "summary": "any"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "items": {
+          "name": "items",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "any"
+          },
+          "table": {
+            "type": {
+              "summary": "any"
+            }
+          }
+        }
+      }
+    }
+  }
+}
