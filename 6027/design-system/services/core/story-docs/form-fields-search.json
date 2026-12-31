@@ -1,0 +1,21 @@
+{
+  "components": {
+    "form-fields-search": {
+      "id": "form-fields-search",
+      "name": "Form.Search",
+      "path": "../design-system/src/stories/form/Field/Input/Input.Search.stories.tsx",
+      "import": "import { Form, StackVertical } from '@talend/design-system';",
+      "stories": {
+        "form-fields-search--search": {
+          "id": "form-fields-search--search",
+          "name": "Search",
+          "snippet": "const Search = () => (\n\t<StackVertical gap=\"M\" justify=\"stretch\" align=\"stretch\">\n\t\t<Form.Search placeholder=\"Placeholder\" name=\"datetimelocal\" label=\"Search\" />\n\t\t<Form.Search placeholder=\"Placeholder\" name=\"datetimelocal\" label=\"Search disabled\" disabled />\n\t\t<Form.Search placeholder=\"Placeholder\" name=\"datetimelocal\" label=\"Search read-only\" readOnly />\n\t\t<Form.Search name=\"datetimelocal\" label=\"Search filled\" defaultValue=\"* where name='DOE'\" />\n\t\t<Form.Search\n\t\t\tname=\"datetimelocal\"\n\t\t\tlabel=\"Search filled disabled\"\n\t\t\tdefaultValue=\"* where name='DOE'\"\n\t\t\tdisabled\n\t\t/>\n\t\t<Form.Search\n\t\t\tname=\"datetimelocal\"\n\t\t\tlabel=\"Search filled read-only\"\n\t\t\tdefaultValue=\"* where name='DOE'\"\n\t\t\treadOnly\n\t\t/>\n\t</StackVertical>\n);",
+          "template": [
+            "const Search = () => (\n\t<StackVertical gap=\"M\" justify=\"stretch\" align=\"stretch\">\n\t\t<Form.Search placeholder=\"Placeholder\" name=\"datetimelocal\" label=\"Search\" />\n\t\t<Form.Search placeholder=\"Placeholder\" name=\"datetimelocal\" label=\"Search disabled\" disabled />\n\t\t<Form.Search placeholder=\"Placeholder\" name=\"datetimelocal\" label=\"Search read-only\" readOnly />\n\t\t<Form.Search name=\"datetimelocal\" label=\"Search filled\" defaultValue=\"* where name='DOE'\" />\n\t\t<Form.Search\n\t\t\tname=\"datetimelocal\"\n\t\t\tlabel=\"Search filled disabled\"\n\t\t\tdefaultValue=\"* where name='DOE'\"\n\t\t\tdisabled\n\t\t/>\n\t\t<Form.Search\n\t\t\tname=\"datetimelocal\"\n\t\t\tlabel=\"Search filled read-only\"\n\t\t\tdefaultValue=\"* where name='DOE'\"\n\t\t\treadOnly\n\t\t/>\n\t</StackVertical>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

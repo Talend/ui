@@ -1,0 +1,69 @@
+{
+  "components": {
+    "components-list-list": {
+      "id": "components-list-list",
+      "name": "List",
+      "path": "../components/src/List/List.stories.jsx",
+      "import": "import { List } from '@talend/react-components';",
+      "stories": {
+        "components-list-list--table-display": {
+          "id": "components-list-list--table-display",
+          "name": "Table Display",
+          "snippet": "const TableDisplay = () => (\n\t<div style={{ height: '70vh' }} className=\"virtualized-list\">\n\t\t<h1>List</h1>\n\t\t<p>Display the list in table mode. This is the default mode.</p>\n\t\t<List {...props} />\n\t</div>\n);",
+          "template": [
+            "const TableDisplay = () => (\n\t<div style={{ height: '70vh' }} className=\"virtualized-list\">\n\t\t<h1>List</h1>\n\t\t<p>Display the list in table mode. This is the default mode.</p>\n\t\t<List {...props} />\n\t</div>\n);"
+          ]
+        },
+        "components-list-list--table-with-number": {
+          "id": "components-list-list--table-with-number",
+          "name": "Table With Number",
+          "snippet": "const TableWithNumber = () => {\n\tconst customProps = cloneDeep(props);\n\tcustomProps.toolbar.itemsNumber = {\n\t\ttotalItems: customProps.list.items.length,\n\t\tlabel: `${customProps.list.items.length} users`,\n\t};\n\treturn (\n\t\t<div style={{ height: '70vh' }} className=\"virtualized-list\">\n\t\t\t<h1>List</h1>\n\t\t\t<p>Display the list in table mode with the total number of items.</p>\n\t\t\t<List {...customProps} />\n\t\t</div>\n\t);\n};",
+          "template": [
+            "const TableWithNumber = () => {\n\tconst customProps = cloneDeep(props);\n\tcustomProps.toolbar.itemsNumber = {\n\t\ttotalItems: customProps.list.items.length,\n\t\tlabel: `${customProps.list.items.length} users`,\n\t};\n\treturn (\n\t\t<div style={{ height: '70vh' }} className=\"virtualized-list\">\n\t\t\t<h1>List</h1>\n\t\t\t<p>Display the list in table mode with the total number of items.</p>\n\t\t\t<List {...customProps} />\n\t\t</div>\n\t);\n};"
+          ]
+        },
+        "components-list-list--table-icons": {
+          "id": "components-list-list--table-icons",
+          "name": "Table Icons",
+          "snippet": "const TableIcons = () => {\n\tconst customProps = cloneDeep(props);\n\tconst itemsForListWithIcons = [\n\t\t{ id: 0, name: 'Title 1', status: 'ok', cat: 'fluffy' },\n\t\t{ id: 1, name: 'Title 2', status: 'warning', cat: 'fat' },\n\t\t{ id: 2, name: 'Title 3', status: 'random', cat: 'regular' },\n\t];\n\tconst getIcon = item => {\n\t\tswitch (item.cat) {\n\t\t\tcase 'fluffy':\n\t\t\t\treturn { label: 'OK!', icon: 'talend-star', onClick: () => {} };\n\t\t\tcase 'fat':\n\t\t\t\treturn { label: 'Oh no!', icon: 'talend-warning', onClick: () => {} };\n\t\t\tdefault:\n\t\t\t\treturn null;\n\t\t}\n\t};\n\tcustomProps.list.columns = [\n\t\t{ key: 'id', label: 'Id' },\n\t\t{ key: 'name', label: 'Name' },\n\t\t{ key: 'status', label: 'Status', type: 'texticon', data: { getIcon } },\n\t\t{ key: 'cat', label: 'Cat' },\n\t];\n\tcustomProps.list.items = itemsForListWithIcons;\n\treturn (\n\t\t<div style={{ height: '70vh' }} className=\"virtualized-list\">\n\t\t\t<h1>List</h1>\n\t\t\t<p>Display with icons in status</p>\n\t\t\t<List {...customProps} />\n\t\t</div>\n\t);\n};",
+          "template": [
+            "const TableIcons = () => {\n\tconst customProps = cloneDeep(props);\n\tconst itemsForListWithIcons = [\n\t\t{ id: 0, name: 'Title 1', status: 'ok', cat: 'fluffy' },\n\t\t{ id: 1, name: 'Title 2', status: 'warning', cat: 'fat' },\n\t\t{ id: 2, name: 'Title 3', status: 'random', cat: 'regular' },\n\t];\n\tconst getIcon = item => {\n\t\tswitch (item.cat) {\n\t\t\tcase 'fluffy':\n\t\t\t\treturn { label: 'OK!', icon: 'talend-star', onClick: () => {} };\n\t\t\tcase 'fat':\n\t\t\t\treturn { label: 'Oh no!', icon: 'talend-warning', onClick: () => {} };\n\t\t\tdefault:\n\t\t\t\treturn null;\n\t\t}\n\t};\n\tcustomProps.list.columns = [\n\t\t{ key: 'id', label: 'Id' },\n\t\t{ key: 'name', label: 'Name' },\n\t\t{ key: 'status', label: 'Status', type: 'texticon', data: { getIcon } },\n\t\t{ key: 'cat', label: 'Cat' },\n\t];\n\tcustomProps.list.items = itemsForListWithIcons;\n\treturn (\n\t\t<div style={{ height: '70vh' }} className=\"virtualized-list\">\n\t\t\t<h1>List</h1>\n\t\t\t<p>Display with icons in status</p>\n\t\t\t<List {...customProps} />\n\t\t</div>\n\t);\n};"
+          ]
+        },
+        "components-list-list--large-display": {
+          "id": "components-list-list--large-display",
+          "name": "Large Display",
+          "snippet": "const LargeDisplay = () => {\n\tconst customProps = cloneDeep(props);\n\treturn (\n\t\t<div style={{ height: '70vh' }} className=\"virtualized-list\">\n\t\t\t<h1>List</h1>\n\t\t\t<p>displayMode large</p>\n\t\t\t<List {...customProps} rowHeight={140} displayMode=\"large\" />\n\t\t</div>\n\t);\n};",
+          "template": [
+            "const LargeDisplay = () => {\n\tconst customProps = cloneDeep(props);\n\treturn (\n\t\t<div style={{ height: '70vh' }} className=\"virtualized-list\">\n\t\t\t<h1>List</h1>\n\t\t\t<p>displayMode large</p>\n\t\t\t<List {...customProps} rowHeight={140} displayMode=\"large\" />\n\t\t</div>\n\t);\n};"
+          ]
+        },
+        "components-list-list--empty-table": {
+          "id": "components-list-list--empty-table",
+          "name": "Empty Table",
+          "snippet": "const EmptyTable = () => {\n\tconst emptyListProps = cloneDeep(props);\n\temptyListProps.list.items = [];\n\treturn (\n\t\t<div style={{ height: '70vh' }} className=\"virtualized-list\">\n\t\t\t<h1>List</h1>\n\t\t\t<p>Empty</p>\n\t\t\t<List {...emptyListProps} />\n\t\t</div>\n\t);\n};",
+          "template": [
+            "const EmptyTable = () => {\n\tconst emptyListProps = cloneDeep(props);\n\temptyListProps.list.items = [];\n\treturn (\n\t\t<div style={{ height: '70vh' }} className=\"virtualized-list\">\n\t\t\t<h1>List</h1>\n\t\t\t<p>Empty</p>\n\t\t\t<List {...emptyListProps} />\n\t\t</div>\n\t);\n};"
+          ]
+        },
+        "components-list-list--no-toolbar": {
+          "id": "components-list-list--no-toolbar",
+          "name": "No Toolbar",
+          "snippet": "const NoToolbar = () => {\n\tconst tprops = cloneDeep(props);\n\ttprops.toolbar = undefined;\n\treturn (\n\t\t<div style={{ height: '70vh' }} className=\"virtualized-list\">\n\t\t\t<h1>List</h1>\n\t\t\t<p>List without toolbar</p>\n\t\t\t<List {...tprops} />\n\t\t</div>\n\t);\n};",
+          "template": [
+            "const NoToolbar = () => {\n\tconst tprops = cloneDeep(props);\n\ttprops.toolbar = undefined;\n\treturn (\n\t\t<div style={{ height: '70vh' }} className=\"virtualized-list\">\n\t\t\t<h1>List</h1>\n\t\t\t<p>List without toolbar</p>\n\t\t\t<List {...tprops} />\n\t\t</div>\n\t);\n};"
+          ]
+        },
+        "components-list-list--hidden-header-labels": {
+          "id": "components-list-list--hidden-header-labels",
+          "name": "Hidden Header Labels",
+          "snippet": "const HiddenHeaderLabels = () => {\n\tconst customProps = cloneDeep(props);\n\tcustomProps.list.columns[0].hideHeader = true;\n\treturn (\n\t\t<div style={{ height: '70vh' }} className=\"virtualized-list\">\n\t\t\t<h1>List</h1>\n\t\t\t<p>Hidden header labels</p>\n\t\t\t<List {...customProps} />\n\t\t</div>\n\t);\n};",
+          "template": [
+            "const HiddenHeaderLabels = () => {\n\tconst customProps = cloneDeep(props);\n\tcustomProps.list.columns[0].hideHeader = true;\n\treturn (\n\t\t<div style={{ height: '70vh' }} className=\"virtualized-list\">\n\t\t\t<h1>List</h1>\n\t\t\t<p>Hidden header labels</p>\n\t\t\t<List {...customProps} />\n\t\t</div>\n\t);\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

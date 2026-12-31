@@ -1,0 +1,105 @@
+{
+  "components": {
+    "design-system-icons-sizedicon": {
+      "id": "design-system-icons-sizedicon",
+      "name": "SizedIcon",
+      "path": "../design-system/src/stories/icons/SizedIcon.stories.tsx",
+      "import": "import { SizedIcon, StackHorizontal } from '@talend/design-system';\nimport tokens from '@talend/design-tokens';",
+      "stories": {
+        "design-system-icons-sizedicon--icon-xs": {
+          "id": "design-system-icons-sizedicon--icon-xs",
+          "name": "Icon XS",
+          "snippet": "const IconXS = () => {\n\treturn <SizedIcon size=\"XS\" name=\"pencil\" color={tokens.coralColorNeutralIcon} />;\n};",
+          "template": [
+            "const IconXS = () => {\n\treturn <SizedIcon size=\"XS\"",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"pencil\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": " color={tokens.coralColorNeutralIcon}",
+              "space": " "
+            },
+            " />;\n};"
+          ]
+        },
+        "design-system-icons-sizedicon--icon-s": {
+          "id": "design-system-icons-sizedicon--icon-s",
+          "name": "Icon S",
+          "snippet": "const IconS = () => <SizedIcon size=\"S\" name=\"pencil\" color={tokens.coralColorNeutralIcon} />;",
+          "template": [
+            "const IconS = () => <SizedIcon size=\"S\"",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"pencil\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": " color={tokens.coralColorNeutralIcon}",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "design-system-icons-sizedicon--icon-m": {
+          "id": "design-system-icons-sizedicon--icon-m",
+          "name": "Icon M",
+          "snippet": "const IconM = () => <SizedIcon size=\"M\" name=\"pencil\" color={tokens.coralColorNeutralIcon} />;",
+          "template": [
+            "const IconM = () => <SizedIcon size=\"M\"",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"pencil\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": " color={tokens.coralColorNeutralIcon}",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "design-system-icons-sizedicon--icon-l": {
+          "id": "design-system-icons-sizedicon--icon-l",
+          "name": "Icon L",
+          "snippet": "const IconL = () => <SizedIcon size=\"L\" name=\"pencil\" color={tokens.coralColorNeutralIcon} />;",
+          "template": [
+            "const IconL = () => <SizedIcon size=\"L\"",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"pencil\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": " color={tokens.coralColorNeutralIcon}",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "design-system-icons-sizedicon--example": {
+          "id": "design-system-icons-sizedicon--example",
+          "name": "Example",
+          "snippet": "const Example = () => (\n\t<StackHorizontal gap=\"XS\">\n\t\t<SizedIcon size=\"S\" name=\"note-pencil\" />\n\t\t<SizedIcon size=\"M\" name=\"note-pencil\" />\n\t\t<SizedIcon size=\"L\" name=\"note-pencil\" />\n\t</StackHorizontal>\n);",
+          "template": [
+            "const Example = () => (\n\t<StackHorizontal gap=\"XS\">\n\t\t<SizedIcon size=\"S\" name=\"note-pencil\" />\n\t\t<SizedIcon size=\"M\" name=\"note-pencil\" />\n\t\t<SizedIcon size=\"L\" name=\"note-pencil\" />\n\t</StackHorizontal>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

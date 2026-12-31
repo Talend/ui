@@ -1,0 +1,1202 @@
+{
+  "v": 1,
+  "components": {
+    "clickable-button": {
+      "id": "clickable-button",
+      "name": "ButtonPrimary",
+      "docgen": {
+        "$ref": "../services/core/docgen/clickable-button.json#/components/clickable-button"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/clickable-button.json#/components/clickable-button"
+      }
+    },
+    "clickable-buttonaslink": {
+      "id": "clickable-buttonaslink",
+      "name": "ButtonPrimaryAsLink",
+      "docgen": {
+        "$ref": "../services/core/docgen/clickable-buttonaslink.json#/components/clickable-buttonaslink"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/clickable-buttonaslink.json#/components/clickable-buttonaslink"
+      }
+    },
+    "clickable-buttonicon": {
+      "id": "clickable-buttonicon",
+      "name": "ButtonIcon",
+      "docgen": {
+        "$ref": "../services/core/docgen/clickable-buttonicon.json#/components/clickable-buttonicon"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/clickable-buttonicon.json#/components/clickable-buttonicon"
+      },
+      "docs": {
+        "clickable-buttonicon--docs": {
+          "id": "clickable-buttonicon--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/clickable-buttonicon.json#/components/clickable-buttonicon/docs/clickable-buttonicon--docs"
+          },
+          "summary": "# ButtonIcon This component should be used when icons are meant to be clicked on. It handl..."
+        }
+      }
+    },
+    "clickable-dropdown": {
+      "id": "clickable-dropdown",
+      "name": "Dropdown",
+      "docgen": {
+        "$ref": "../services/core/docgen/clickable-dropdown.json#/components/clickable-dropdown"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/clickable-dropdown.json#/components/clickable-dropdown"
+      }
+    },
+    "clickable-link": {
+      "id": "clickable-link",
+      "name": "Link",
+      "docgen": {
+        "$ref": "../services/core/docgen/clickable-link.json#/components/clickable-link"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/clickable-link.json#/components/clickable-link"
+      }
+    },
+    "clickable-linkasbutton": {
+      "id": "clickable-linkasbutton",
+      "name": "LinkAsButton",
+      "docgen": {
+        "$ref": "../services/core/docgen/clickable-linkasbutton.json#/components/clickable-linkasbutton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/clickable-linkasbutton.json#/components/clickable-linkasbutton"
+      }
+    },
+    "feedback-emptystate": {
+      "id": "feedback-emptystate",
+      "name": "EmptyStateLarge",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-emptystate.json#/components/feedback-emptystate"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-emptystate.json#/components/feedback-emptystate"
+      },
+      "docs": {
+        "feedback-emptystate--docs": {
+          "id": "feedback-emptystate--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/feedback-emptystate.json#/components/feedback-emptystate/docs/feedback-emptystate--docs"
+          },
+          "summary": "# EmptyState They describe the “empty” screens in an application when a system does not ha..."
+        }
+      }
+    },
+    "feedback-errorstate": {
+      "id": "feedback-errorstate",
+      "name": "ErrorState",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-errorstate.json#/components/feedback-errorstate"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-errorstate.json#/components/feedback-errorstate"
+      },
+      "docs": {
+        "feedback-errorstate--docs": {
+          "id": "feedback-errorstate--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/feedback-errorstate.json#/components/feedback-errorstate/docs/feedback-errorstate--docs"
+          },
+          "summary": "# ErrorState They describe the state where the app fails to complete an action or can't re..."
+        }
+      }
+    },
+    "feedback-loading": {
+      "id": "feedback-loading",
+      "name": "Loading",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-loading.json#/components/feedback-loading"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-loading.json#/components/feedback-loading"
+      },
+      "docs": {
+        "feedback-loading--docs": {
+          "id": "feedback-loading--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/feedback-loading.json#/components/feedback-loading/docs/feedback-loading--docs"
+          },
+          "summary": "# Loading ## Style ## States ## Content _Not applicable_ ## Interaction ## Accessibility #..."
+        }
+      }
+    },
+    "feedback-skeleton": {
+      "id": "feedback-skeleton",
+      "name": "SkeletonPrimitive",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-skeleton.json#/components/feedback-skeleton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-skeleton.json#/components/feedback-skeleton"
+      },
+      "docs": {
+        "feedback-skeleton--docs": {
+          "id": "feedback-skeleton--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/feedback-skeleton.json#/components/feedback-skeleton/docs/feedback-skeleton--docs"
+          },
+          "summary": "# Skeleton Skeleton is used as placeholder to fill the space while the real content is loa..."
+        }
+      }
+    },
+    "feedback-status": {
+      "id": "feedback-status",
+      "name": "StatusInProgress",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-status.json#/components/feedback-status"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-status.json#/components/feedback-status"
+      },
+      "docs": {
+        "feedback-status--docs": {
+          "id": "feedback-status--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/feedback-status.json#/components/feedback-status/docs/feedback-status--docs"
+          },
+          "summary": "# Status The status component displays state information using semantic colors and icons. ..."
+        }
+      }
+    },
+    "feedback-statusdot": {
+      "id": "feedback-statusdot",
+      "name": "StatusDot",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-statusdot.json#/components/feedback-statusdot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-statusdot.json#/components/feedback-statusdot"
+      },
+      "docs": {
+        "feedback-statusdot--docs": {
+          "id": "feedback-statusdot--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/feedback-statusdot.json#/components/feedback-statusdot/docs/feedback-statusdot--docs"
+          },
+          "summary": "# StatusDot The status dot component displays state information using circle shape with se..."
+        }
+      }
+    },
+    "form-affix": {
+      "id": "form-affix",
+      "name": "Form.Text",
+      "description": "The type of the component returned from {@link forwardRef}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-affix.json#/components/form-affix"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-affix.json#/components/form-affix"
+      },
+      "docs": {
+        "form-affix--affixes": {
+          "id": "form-affix--affixes",
+          "name": "Affixes",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/form-affix.json#/components/form-affix/docs/form-affix--affixes"
+          },
+          "summary": "# Affixes: `prefix` and `suffix` props All the base inputs (`Form.Text`, `Form.Select`, `F..."
+        }
+      }
+    },
+    "form-buttons": {
+      "id": "form-buttons",
+      "name": "Form.Buttons",
+      "description": "The type of the component returned from {@link forwardRef}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-buttons.json#/components/form-buttons"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-buttons.json#/components/form-buttons"
+      },
+      "docs": {
+        "form-buttons--docs": {
+          "id": "form-buttons--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/form-buttons.json#/components/form-buttons/docs/form-buttons--docs"
+          },
+          "summary": "# Form buttons A Form always displays buttons in order to be cancelled or validated. ## St..."
+        }
+      }
+    },
+    "form-fields-combobox": {
+      "id": "form-fields-combobox",
+      "name": "Combobox",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-fields-combobox.json#/components/form-fields-combobox"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-fields-combobox.json#/components/form-fields-combobox"
+      },
+      "docs": {
+        "form-fields-combobox--fieldcombobox": {
+          "id": "form-fields-combobox--fieldcombobox",
+          "name": "FieldCombobox",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/form-fields-combobox.json#/components/form-fields-combobox/docs/form-fields-combobox--fieldcombobox"
+          },
+          "summary": "# Combobox Combobox is used to suggest items using rich preview. Custom values are still p..."
+        }
+      }
+    },
+    "form-enumeration": {
+      "id": "form-enumeration",
+      "name": "Enumeration",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-enumeration.json#/components/form-enumeration"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-enumeration.json#/components/form-enumeration"
+      },
+      "docs": {
+        "form-enumeration--docs": {
+          "id": "form-enumeration--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/form-enumeration.json#/components/form-enumeration/docs/form-enumeration--docs"
+          },
+          "summary": "# Enumeration Lazy loading list that allows to create, edit and remove items from it. ## V..."
+        }
+      }
+    },
+    "form-fields-datalist": {
+      "id": "form-fields-datalist",
+      "name": "Form.Datalist",
+      "description": "The type of the component returned from {@link forwardRef}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-fields-datalist.json#/components/form-fields-datalist"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-fields-datalist.json#/components/form-fields-datalist"
+      },
+      "docs": {
+        "form-fields-datalist--docs": {
+          "id": "form-fields-datalist--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/form-fields-datalist.json#/components/form-fields-datalist/docs/form-fields-datalist--docs"
+          },
+          "summary": "# Datalist `Form.Datalist` binds a set of options to an input you can fill with a custom v..."
+        }
+      }
+    },
+    "form-fields-about": {
+      "id": "form-fields-about",
+      "name": "Form.Text",
+      "description": "The type of the component returned from {@link forwardRef}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-fields-about.json#/components/form-fields-about"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-fields-about.json#/components/form-fields-about"
+      },
+      "docs": {
+        "form-fields-about--docs": {
+          "id": "form-fields-about--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/form-fields-about.json#/components/form-fields-about/docs/form-fields-about--docs"
+          },
+          "summary": "# Form Fields common rules A Form Field features a label, an input and an optional [small ..."
+        }
+      }
+    },
+    "form-fields-checkbox": {
+      "id": "form-fields-checkbox",
+      "name": "Form.Checkbox",
+      "description": "The type of the component returned from {@link forwardRef}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-fields-checkbox.json#/components/form-fields-checkbox"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-fields-checkbox.json#/components/form-fields-checkbox"
+      },
+      "docs": {
+        "form-fields-checkbox--docs": {
+          "id": "form-fields-checkbox--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/form-fields-checkbox.json#/components/form-fields-checkbox/docs/form-fields-checkbox--docs"
+          },
+          "summary": "# Checkbox Checkbox should be used for item/option selection and only when more than one i..."
+        }
+      }
+    },
+    "form-fields-color": {
+      "id": "form-fields-color",
+      "name": "Form.Color",
+      "description": "The type of the component returned from {@link forwardRef}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-fields-color.json#/components/form-fields-color"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-fields-color.json#/components/form-fields-color"
+      },
+      "docs": {
+        "form-fields-color--docs": {
+          "id": "form-fields-color--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/form-fields-color.json#/components/form-fields-color/docs/form-fields-color--docs"
+          },
+          "summary": "# Color `` lets users specify a color, either by using a visual color picker interface or ..."
+        }
+      }
+    },
+    "form-fields-copy": {
+      "id": "form-fields-copy",
+      "name": "Form.Copy",
+      "description": "The type of the component returned from {@link forwardRef}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-fields-copy.json#/components/form-fields-copy"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-fields-copy.json#/components/form-fields-copy"
+      },
+      "docs": {
+        "form-fields-copy--docs": {
+          "id": "form-fields-copy--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/form-fields-copy.json#/components/form-fields-copy/docs/form-fields-copy--docs"
+          },
+          "summary": "# Copy A shortcut to a read-only `Form.Text` field with prefix and a state, it's used to l..."
+        }
+      }
+    },
+    "form-fields-date": {
+      "id": "form-fields-date",
+      "name": "Form.Date",
+      "description": "The type of the component returned from {@link forwardRef}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-fields-date.json#/components/form-fields-date"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-fields-date.json#/components/form-fields-date"
+      },
+      "docs": {
+        "form-fields-date--docs": {
+          "id": "form-fields-date--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/form-fields-date.json#/components/form-fields-date/docs/form-fields-date--docs"
+          },
+          "summary": "# Date It creates input fields that let the user enter a date, either with a textbox that ..."
+        }
+      }
+    },
+    "form-fields-datetimelocal": {
+      "id": "form-fields-datetimelocal",
+      "name": "Form.DatetimeLocal",
+      "description": "The type of the component returned from {@link forwardRef}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-fields-datetimelocal.json#/components/form-fields-datetimelocal"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-fields-datetimelocal.json#/components/form-fields-datetimelocal"
+      },
+      "docs": {
+        "form-fields-datetimelocal--docs": {
+          "id": "form-fields-datetimelocal--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/form-fields-datetimelocal.json#/components/form-fields-datetimelocal/docs/form-fields-datetimelocal--docs"
+          },
+          "summary": "# Datetime Local `Form.DatetimeLocal` lets users easily enter both a date and a time, incl..."
+        }
+      }
+    },
+    "form-fields-email": {
+      "id": "form-fields-email",
+      "name": "Form.Email",
+      "description": "The type of the component returned from {@link forwardRef}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-fields-email.json#/components/form-fields-email"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-fields-email.json#/components/form-fields-email"
+      },
+      "docs": {
+        "form-fields-email--docs": {
+          "id": "form-fields-email--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/form-fields-email.json#/components/form-fields-email/docs/form-fields-email--docs"
+          },
+          "summary": "# Email `Form.Email` is an alias for the HTML native email input. It's used to let the use..."
+        }
+      }
+    },
+    "form-fields-file": {
+      "id": "form-fields-file",
+      "name": "Form.File",
+      "description": "The type of the component returned from {@link forwardRef}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-fields-file.json#/components/form-fields-file"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-fields-file.json#/components/form-fields-file"
+      },
+      "docs": {
+        "form-fields-file--docs": {
+          "id": "form-fields-file--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/form-fields-file.json#/components/form-fields-file/docs/form-fields-file--docs"
+          },
+          "summary": "# File The `Form.File` inputs allows users to select a file through drag and drop or by cl..."
+        }
+      }
+    },
+    "form-fields-month": {
+      "id": "form-fields-month",
+      "name": "Form.Month",
+      "description": "The type of the component returned from {@link forwardRef}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-fields-month.json#/components/form-fields-month"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-fields-month.json#/components/form-fields-month"
+      },
+      "docs": {
+        "form-fields-month--docs": {
+          "id": "form-fields-month--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/form-fields-month.json#/components/form-fields-month/docs/form-fields-month--docs"
+          },
+          "summary": "# Month `Form.Month` lets users input a month and year. The value is a string formatted \"Y..."
+        }
+      }
+    },
+    "form-fields-number": {
+      "id": "form-fields-number",
+      "name": "Form.Number",
+      "description": "The type of the component returned from {@link forwardRef}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-fields-number.json#/components/form-fields-number"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-fields-number.json#/components/form-fields-number"
+      },
+      "docs": {
+        "form-fields-number--docs": {
+          "id": "form-fields-number--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/form-fields-number.json#/components/form-fields-number/docs/form-fields-number--docs"
+          },
+          "summary": "# Number `Form.Number` only let users enter a number. They include built-in validation to ..."
+        }
+      }
+    },
+    "form-fields-radio": {
+      "id": "form-fields-radio",
+      "name": "Form.Radio",
+      "description": "The type of the component returned from {@link forwardRef}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-fields-radio.json#/components/form-fields-radio"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-fields-radio.json#/components/form-fields-radio"
+      },
+      "docs": {
+        "form-fields-radio--docs": {
+          "id": "form-fields-radio--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/form-fields-radio.json#/components/form-fields-radio/docs/form-fields-radio--docs"
+          },
+          "summary": "# Radio `Form.Radio` inputs are used when a question has only one answer. Radio only lets ..."
+        }
+      }
+    },
+    "form-fields-search": {
+      "id": "form-fields-search",
+      "name": "Form.Search",
+      "description": "The type of the component returned from {@link forwardRef}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-fields-search.json#/components/form-fields-search"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-fields-search.json#/components/form-fields-search"
+      },
+      "docs": {
+        "form-fields-search--docs": {
+          "id": "form-fields-search--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/form-fields-search.json#/components/form-fields-search/docs/form-fields-search--docs"
+          },
+          "summary": "# Search `Form.Search` is a text field designed for user queries. These are functionally i..."
+        }
+      }
+    },
+    "form-fields-tel": {
+      "id": "form-fields-tel",
+      "name": "Form.Tel",
+      "description": "The type of the component returned from {@link forwardRef}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-fields-tel.json#/components/form-fields-tel"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-fields-tel.json#/components/form-fields-tel"
+      },
+      "docs": {
+        "form-fields-tel--docs": {
+          "id": "form-fields-tel--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/form-fields-tel.json#/components/form-fields-tel/docs/form-fields-tel--docs"
+          },
+          "summary": "# Tel `Form.Tel` lets users enter and edit a telephone number. It's a semantic field and i..."
+        }
+      }
+    },
+    "form-fields-text": {
+      "id": "form-fields-text",
+      "name": "Form.Text",
+      "description": "The type of the component returned from {@link forwardRef}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-fields-text.json#/components/form-fields-text"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-fields-text.json#/components/form-fields-text"
+      },
+      "docs": {
+        "form-fields-text--docs": {
+          "id": "form-fields-text--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/form-fields-text.json#/components/form-fields-text/docs/form-fields-text--docs"
+          },
+          "summary": "# Input text `Form.Text` is a user input for short content and data. ## Style ## States ##..."
+        }
+      }
+    },
+    "form-fields-time": {
+      "id": "form-fields-time",
+      "name": "Form.Time",
+      "description": "The type of the component returned from {@link forwardRef}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-fields-time.json#/components/form-fields-time"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-fields-time.json#/components/form-fields-time"
+      },
+      "docs": {
+        "form-fields-time--docs": {
+          "id": "form-fields-time--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/form-fields-time.json#/components/form-fields-time/docs/form-fields-time--docs"
+          },
+          "summary": "# Time `Form.Time` fields are designed to let users input a time value (hours and minutes,..."
+        }
+      }
+    },
+    "form-fields-url": {
+      "id": "form-fields-url",
+      "name": "Form.Url",
+      "description": "The type of the component returned from {@link forwardRef}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-fields-url.json#/components/form-fields-url"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-fields-url.json#/components/form-fields-url"
+      },
+      "docs": {
+        "form-fields-url--docs": {
+          "id": "form-fields-url--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/form-fields-url.json#/components/form-fields-url/docs/form-fields-url--docs"
+          },
+          "summary": "# Url `Form.Url` lets users enter and edit a URL. It's a semantic field with validation pa..."
+        }
+      }
+    },
+    "form-fields-week": {
+      "id": "form-fields-week",
+      "name": "Form.Week",
+      "description": "The type of the component returned from {@link forwardRef}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-fields-week.json#/components/form-fields-week"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-fields-week.json#/components/form-fields-week"
+      },
+      "docs": {
+        "form-fields-week--docs": {
+          "id": "form-fields-week--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/form-fields-week.json#/components/form-fields-week/docs/form-fields-week--docs"
+          },
+          "summary": "# Week `Form.Week` allows easy entry of a year plus the ISO 8601 week number during that y..."
+        }
+      }
+    },
+    "form-fields-password": {
+      "id": "form-fields-password",
+      "name": "Form.Password",
+      "description": "The type of the component returned from {@link forwardRef}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-fields-password.json#/components/form-fields-password"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-fields-password.json#/components/form-fields-password"
+      },
+      "docs": {
+        "form-fields-password--docs": {
+          "id": "form-fields-password--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/form-fields-password.json#/components/form-fields-password/docs/form-fields-password--docs"
+          },
+          "summary": "# Password `Form.Password` provides a way for users to securely enter a password. Its cont..."
+        }
+      }
+    },
+    "form-fields-select": {
+      "id": "form-fields-select",
+      "name": "Form.Select",
+      "description": "The type of the component returned from {@link forwardRef}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-fields-select.json#/components/form-fields-select"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-fields-select.json#/components/form-fields-select"
+      },
+      "docs": {
+        "form-fields-select--docs": {
+          "id": "form-fields-select--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/form-fields-select.json#/components/form-fields-select/docs/form-fields-select--docs"
+          },
+          "summary": "# Select `Form.Select` lets users choose one option or multiple options from a list. ## St..."
+        }
+      }
+    },
+    "form-fields-textarea": {
+      "id": "form-fields-textarea",
+      "name": "Form.Textarea",
+      "description": "The type of the component returned from {@link forwardRef}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-fields-textarea.json#/components/form-fields-textarea"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-fields-textarea.json#/components/form-fields-textarea"
+      },
+      "docs": {
+        "form-fields-textarea--docs": {
+          "id": "form-fields-textarea--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/form-fields-textarea.json#/components/form-fields-textarea/docs/form-fields-textarea--docs"
+          },
+          "summary": "# Text Area `Form.Textarea` lets users enter multiple lines of text. ## Style ## States ##..."
+        }
+      }
+    },
+    "form-fieldset": {
+      "id": "form-fieldset",
+      "name": "Form.Fieldset",
+      "description": "The type of the component returned from {@link forwardRef}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-fieldset.json#/components/form-fieldset"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-fieldset.json#/components/form-fieldset"
+      },
+      "docs": {
+        "form-fieldset--docs": {
+          "id": "form-fieldset--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/form-fieldset.json#/components/form-fieldset/docs/form-fieldset--docs"
+          },
+          "summary": "# Form Fieldset Fieldsets group together fields within a form. It's a semantic group, not ..."
+        },
+        "form-fieldset--formfieldset": {
+          "id": "form-fieldset--formfieldset",
+          "name": "FormFieldset",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/form-fieldset.json#/components/form-fieldset/docs/form-fieldset--formfieldset"
+          },
+          "summary": "# Form Fieldset Fieldsets group together fields within a form. It's a semantic group, not ..."
+        }
+      }
+    },
+    "form-form": {
+      "id": "form-form",
+      "name": "Form",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-form.json#/components/form-form"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-form.json#/components/form-form"
+      },
+      "docs": {
+        "form-form--docs": {
+          "id": "form-form--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/form-form.json#/components/form-form/docs/form-form--docs"
+          },
+          "summary": "# Form The `Form` component is a slightly opinionated `` tag with a flex layout and set ve..."
+        }
+      }
+    },
+    "form-inlineediting": {
+      "id": "form-inlineediting",
+      "name": "InlineEditing",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-inlineediting.json#/components/form-inlineediting"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-inlineediting.json#/components/form-inlineediting"
+      },
+      "docs": {
+        "form-inlineediting--docs": {
+          "id": "form-inlineediting--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/form-inlineediting.json#/components/form-inlineediting/docs/form-inlineediting--docs"
+          },
+          "summary": "# Inline Editing User can perform inline editing by using inline form. ## Style ### Variat..."
+        }
+      }
+    },
+    "form-richradiobutton": {
+      "id": "form-richradiobutton",
+      "name": "RichRadioButton",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-richradiobutton.json#/components/form-richradiobutton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-richradiobutton.json#/components/form-richradiobutton"
+      },
+      "docs": {
+        "form-richradiobutton--docs": {
+          "id": "form-richradiobutton--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/form-richradiobutton.json#/components/form-richradiobutton/docs/form-richradiobutton--docs"
+          },
+          "summary": "# Rich Radio Button Selectable card with the same behavior as a radio button with multiple..."
+        }
+      }
+    },
+    "form-switch": {
+      "id": "form-switch",
+      "name": "Switch",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-switch.json#/components/form-switch"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-switch.json#/components/form-switch"
+      },
+      "docs": {
+        "form-switch--docs": {
+          "id": "form-switch--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/form-switch.json#/components/form-switch/docs/form-switch--docs"
+          },
+          "summary": "# Switch Switches are a quick way to make a selection between two states (or three sometim..."
+        }
+      }
+    },
+    "form-fields-toggleswitch": {
+      "id": "form-fields-toggleswitch",
+      "name": "Form.ToggleSwitch",
+      "description": "The type of the component returned from {@link forwardRef}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-fields-toggleswitch.json#/components/form-fields-toggleswitch"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-fields-toggleswitch.json#/components/form-fields-toggleswitch"
+      },
+      "docs": {
+        "form-fields-toggleswitch--docs": {
+          "id": "form-fields-toggleswitch--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/form-fields-toggleswitch.json#/components/form-fields-toggleswitch/docs/form-fields-toggleswitch--docs"
+          },
+          "summary": "# ToggleSwitch ToggleSwitches are a quick way to view and switch between two states or on-..."
+        }
+      }
+    },
+    "icons-icon": {
+      "id": "icons-icon",
+      "name": "Icon",
+      "docgen": {
+        "$ref": "../services/core/docgen/icons-icon.json#/components/icons-icon"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/icons-icon.json#/components/icons-icon"
+      },
+      "docs": {
+        "icons-icon--docs": {
+          "id": "icons-icon--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/icons-icon.json#/components/icons-icon/docs/icons-icon--docs"
+          },
+          "summary": "# Icon This component is generic and can be seens as a Primitive to display SVG, img, remo..."
+        }
+      }
+    },
+    "icons-sizedicon": {
+      "id": "icons-sizedicon",
+      "name": "SizedIcon",
+      "docgen": {
+        "$ref": "../services/core/docgen/icons-sizedicon.json#/components/icons-sizedicon"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/icons-sizedicon.json#/components/icons-sizedicon"
+      },
+      "docs": {
+        "icons-sizedicon--docs": {
+          "id": "icons-sizedicon--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/icons-sizedicon.json#/components/icons-sizedicon/docs/icons-sizedicon--docs"
+          },
+          "summary": "# SizedIcon This component serves every icon in the Icon Library. It follows the same rule..."
+        }
+      }
+    },
+    "layout-card": {
+      "id": "layout-card",
+      "name": "Card",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-card.json#/components/layout-card"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-card.json#/components/layout-card"
+      }
+    },
+    "layout-modal": {
+      "id": "layout-modal",
+      "name": "Modal",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-modal.json#/components/layout-modal"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-modal.json#/components/layout-modal"
+      },
+      "docs": {
+        "layout-modal--docs": {
+          "id": "layout-modal--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/layout-modal.json#/components/layout-modal/docs/layout-modal--docs"
+          },
+          "summary": "# Modal A modal serves as a root component for all varieties of dialog (confirm ...). ## S..."
+        }
+      }
+    },
+    "layout-stack": {
+      "id": "layout-stack",
+      "name": "StackHorizontal",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-stack.json#/components/layout-stack"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-stack.json#/components/layout-stack"
+      },
+      "docs": {
+        "layout-stack--docs": {
+          "id": "layout-stack--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/layout-stack.json#/components/layout-stack/docs/layout-stack--docs"
+          },
+          "summary": "# Stack (aka \"Autolayout\") `StackVertical` and `StackHorizontal` are opinionated layout co..."
+        }
+      }
+    },
+    "messaging-badge": {
+      "id": "messaging-badge",
+      "name": "Badge",
+      "docgen": {
+        "$ref": "../services/core/docgen/messaging-badge.json#/components/messaging-badge"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/messaging-badge.json#/components/messaging-badge"
+      },
+      "docs": {
+        "messaging-badge--docs": {
+          "id": "messaging-badge--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/messaging-badge.json#/components/messaging-badge/docs/messaging-badge--docs"
+          },
+          "summary": "# Badge A wonderful Badge ## Style ## Variations ### Badge #### Properties Name Props Type..."
+        }
+      }
+    },
+    "messaging-inlinemessage": {
+      "id": "messaging-inlinemessage",
+      "name": "InlineMessage",
+      "docgen": {
+        "$ref": "../services/core/docgen/messaging-inlinemessage.json#/components/messaging-inlinemessage"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/messaging-inlinemessage.json#/components/messaging-inlinemessage"
+      },
+      "docs": {
+        "messaging-inlinemessage--docs": {
+          "id": "messaging-inlinemessage--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/messaging-inlinemessage.json#/components/messaging-inlinemessage/docs/messaging-inlinemessage--docs"
+          },
+          "summary": "# Inline Message Inline Message semantically highlights necessary information to the user ..."
+        }
+      }
+    },
+    "messaging-message": {
+      "id": "messaging-message",
+      "name": "MessagePrimitive",
+      "docgen": {
+        "$ref": "../services/core/docgen/messaging-message.json#/components/messaging-message"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/messaging-message.json#/components/messaging-message"
+      },
+      "docs": {
+        "messaging-message--docs": {
+          "id": "messaging-message--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/messaging-message.json#/components/messaging-message/docs/messaging-message--docs"
+          },
+          "summary": "# Message Message is a component that displays some information to the user and provide ac..."
+        }
+      }
+    },
+    "messaging-popover": {
+      "id": "messaging-popover",
+      "name": "Popover",
+      "docgen": {
+        "$ref": "../services/core/docgen/messaging-popover.json#/components/messaging-popover"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/messaging-popover.json#/components/messaging-popover"
+      },
+      "docs": {
+        "messaging-popover--docs": {
+          "id": "messaging-popover--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/messaging-popover.json#/components/messaging-popover/docs/messaging-popover--docs"
+          },
+          "summary": "# Popover Popover displays floating informative and actionable content in relation to its ..."
+        }
+      }
+    },
+    "messaging-tag": {
+      "id": "messaging-tag",
+      "name": "Tag",
+      "docgen": {
+        "$ref": "../services/core/docgen/messaging-tag.json#/components/messaging-tag"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/messaging-tag.json#/components/messaging-tag"
+      },
+      "docs": {
+        "messaging-tag--docs": {
+          "id": "messaging-tag--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/messaging-tag.json#/components/messaging-tag/docs/messaging-tag--docs"
+          },
+          "summary": "# Tag The Tag component is useful to emphasize information to the user, works best with si..."
+        }
+      }
+    },
+    "messaging-tooltip": {
+      "id": "messaging-tooltip",
+      "name": "Tooltip",
+      "docgen": {
+        "$ref": "../services/core/docgen/messaging-tooltip.json#/components/messaging-tooltip"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/messaging-tooltip.json#/components/messaging-tooltip"
+      },
+      "docs": {
+        "messaging-tooltip--docs": {
+          "id": "messaging-tooltip--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/messaging-tooltip.json#/components/messaging-tooltip/docs/messaging-tooltip--docs"
+          },
+          "summary": "# Tooltip Tooltips provide helpful, additional content for their paired elements on hover...."
+        }
+      }
+    },
+    "navigation-accordion": {
+      "id": "navigation-accordion",
+      "name": "Accordion",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-accordion.json#/components/navigation-accordion"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-accordion.json#/components/navigation-accordion"
+      },
+      "docs": {
+        "navigation-accordion--docs": {
+          "id": "navigation-accordion--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/navigation-accordion.json#/components/navigation-accordion/docs/navigation-accordion--docs"
+          },
+          "summary": "# Accordion Accordion is used to display expandable/collapsable cards with a title. ## Col..."
+        }
+      }
+    },
+    "navigation-breadcrumbs": {
+      "id": "navigation-breadcrumbs",
+      "name": "Breadcrumbs",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-breadcrumbs.json#/components/navigation-breadcrumbs"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-breadcrumbs.json#/components/navigation-breadcrumbs"
+      },
+      "docs": {
+        "navigation-breadcrumbs--docs": {
+          "id": "navigation-breadcrumbs--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/navigation-breadcrumbs.json#/components/navigation-breadcrumbs/docs/navigation-breadcrumbs--docs"
+          },
+          "summary": "# Breadcrumbs Breadcrumbs are navigation elements providing comprehensive context to users..."
+        }
+      }
+    },
+    "navigation-divider": {
+      "id": "navigation-divider",
+      "name": "Divider",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-divider.json#/components/navigation-divider"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-divider.json#/components/navigation-divider"
+      },
+      "docs": {
+        "navigation-divider--docs": {
+          "id": "navigation-divider--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/navigation-divider.json#/components/navigation-divider/docs/navigation-divider--docs"
+          },
+          "summary": "# Divider A divider that separates and distinguishes sections of content or groups of menu..."
+        }
+      }
+    },
+    "navigation-floatingdrawer": {
+      "id": "navigation-floatingdrawer",
+      "name": "FloatingDrawer",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-floatingdrawer.json#/components/navigation-floatingdrawer"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-floatingdrawer.json#/components/navigation-floatingdrawer"
+      },
+      "docs": {
+        "navigation-floatingdrawer--docs": {
+          "id": "navigation-floatingdrawer--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/navigation-floatingdrawer.json#/components/navigation-floatingdrawer/docs/navigation-floatingdrawer--docs"
+          },
+          "summary": "# Drawer Drawer slides into the screen from the right side and is placed visually over the..."
+        }
+      }
+    },
+    "navigation-stepper-step": {
+      "id": "navigation-stepper-step",
+      "name": "Stepper.Step",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-stepper-step.json#/components/navigation-stepper-step"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-stepper-step.json#/components/navigation-stepper-step"
+      },
+      "docs": {
+        "navigation-stepper-step--docs": {
+          "id": "navigation-stepper-step--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/navigation-stepper-step.json#/components/navigation-stepper-step/docs/navigation-stepper-step--docs"
+          },
+          "summary": "# Step Steps are the main elements for the stepper. ## Style ### Variations ### Sizes The ..."
+        }
+      }
+    },
+    "navigation-stepper-stepper": {
+      "id": "navigation-stepper-stepper",
+      "name": "Stepper",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-stepper-stepper.json#/components/navigation-stepper-stepper"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-stepper-stepper.json#/components/navigation-stepper-stepper"
+      },
+      "docs": {
+        "navigation-stepper-stepper--docs": {
+          "id": "navigation-stepper-stepper--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/navigation-stepper-stepper.json#/components/navigation-stepper-stepper/docs/navigation-stepper-stepper--docs"
+          },
+          "summary": "# Stepper `Stepper` is used to display the different steps needed to complete an action. I..."
+        }
+      }
+    },
+    "navigation-tabs": {
+      "id": "navigation-tabs",
+      "name": "Tabs",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-tabs.json#/components/navigation-tabs"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-tabs.json#/components/navigation-tabs"
+      },
+      "docs": {
+        "navigation-tabs--docs": {
+          "id": "navigation-tabs--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/navigation-tabs.json#/components/navigation-tabs/docs/navigation-tabs--docs"
+          },
+          "summary": "# Tabs Tabs are used for switching between different views, functional aspects or categori..."
+        }
+      }
+    }
+  },
+  "meta": {
+    "docgen": "react-component-meta",
+    "durationMs": 0
+  }
+}

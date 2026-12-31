@@ -1,0 +1,29 @@
+{
+  "components": {
+    "sidepanel": {
+      "id": "sidepanel",
+      "name": "SidePanel",
+      "path": "./src/SidePanel/SidePanel.stories.jsx",
+      "import": "import { SidePanel } from '@talend/react-containers';",
+      "stories": {
+        "sidepanel--default": {
+          "id": "sidepanel--default",
+          "name": "Default",
+          "snippet": "const Default = () => <SidePanel actions={actions} />;",
+          "template": [
+            "const Default = () => <SidePanel actions={actions} />;"
+          ]
+        },
+        "sidepanel--injected-settings": {
+          "id": "sidepanel--injected-settings",
+          "name": "Injected Settings",
+          "snippet": "const InjectedSettings = () => (\n\t<SidePanel\n\t\tactionIds={['menu:first', 'menu:second', 'menu:third']}\n\t\tcomponents={{\n\t\t\t'before-actions': [\n\t\t\t\t{\n\t\t\t\t\tcomponent: 'FilterBar',\n\t\t\t\t\tdocked: false,\n\t\t\t\t},\n\t\t\t],\n\t\t}}\n\t/>\n);",
+          "template": [
+            "const InjectedSettings = () => (\n\t<SidePanel\n\t\tactionIds={['menu:first', 'menu:second', 'menu:third']}\n\t\tcomponents={{\n\t\t\t'before-actions': [\n\t\t\t\t{\n\t\t\t\t\tcomponent: 'FilterBar',\n\t\t\t\t\tdocked: false,\n\t\t\t\t},\n\t\t\t],\n\t\t}}\n\t/>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

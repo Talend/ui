@@ -1,0 +1,33 @@
+{
+  "components": {
+    "components-layout-modals-modal": {
+      "id": "components-layout-modals-modal",
+      "name": "Dialog",
+      "path": "../components/src/Dialog/Dialog.stories.jsx",
+      "jsDocTags": {
+        "param": [
+          "props react props"
+        ],
+        "example": [
+          "<Dialog header=\"Hello world\">content</Dialog>"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Dialog",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/components/src/Dialog/Dialog.component.jsx",
+        "description": "",
+        "jsDocTags": {
+          "param": [
+            "props react props"
+          ],
+          "example": [
+            "<Dialog header=\"Hello world\">content</Dialog>"
+          ]
+        },
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

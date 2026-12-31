@@ -1,0 +1,18 @@
+{
+  "components": {
+    "clickable-about--docs": {
+      "id": "clickable-about--docs",
+      "name": "clickable-about--docs",
+      "docs": {
+        "clickable-about--docs": {
+          "id": "clickable-about--docs",
+          "name": "Docs",
+          "path": "../design-system/src/stories/clickable/About.mdx",
+          "title": "Clickable/About",
+          "content": "import { Canvas, Meta } from '@storybook/addon-docs/blocks';\n\nimport { Variations as ButtonVariations } from './Button.stories';\nimport { Variations as ButtonAsLinkVariations } from './ButtonAsLink.stories';\nimport { Variations as ButtonIconVariations } from './ButtonIcon.stories';\n\n<Meta title=\"Clickable/About\" />\n\n# About Clickables\n\nClickables are just the things that look like buttons. It's a UI pattern that has various UX effects.\n\n## Buttons\n\n[Checkout the Button docs here.](/docs/clickable-button--docs)\n\nUse `Button` when you need highly readable CTAs that trigger an action on the page.\n\n<Canvas sourceState=\"hidden\" of={ButtonVariations} />\n\n## ButtonAsLinks\n\n[Checkout the ButtonAsLink docs here.](/docs/clickable-buttonaslink--docs)\n\nUse `ButtonAsLink` when you need a CTA that will navigate to a new page.\n\n<Canvas sourceState=\"hidden\" of={ButtonAsLinkVariations} />\n\n## ButtonIcon\n\n[Checkout the ButtonIcon docs here.](/docs/clickable-buttonicon--docs)\n\nUse `ButtonIcon` when you need to click on a standalone icon. This should never be a hyperlink.\n\n<Canvas sourceState=\"hidden\" of={ButtonIconVariations} />\n",
+          "summary": "# About Clickables Clickables are just the things that look like buttons. It's a UI patter..."
+        }
+      }
+    }
+  }
+}

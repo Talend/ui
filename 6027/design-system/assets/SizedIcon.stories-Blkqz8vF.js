@@ -1,0 +1,15 @@
+import{n as e,r as t}from"./rolldown-runtime-Dxh6kD9_.js";import{t as n}from"./jsx-runtime-DmxQi1QM.js";import{O as r,k as i}from"./useCopyToClipboard-DWDeK22U.js";import{c as a,s as o}from"./Transition-CvVEZ0e7.js";import{Gt as s,yn as c}from"./Enumeration-CmKxqVSy.js";import{t as l}from"./src-DAprgrZT.js";var u=t({Example:()=>y,IconL:()=>g,IconM:()=>h,IconS:()=>m,IconXS:()=>p,__namedExportsOrder:()=>b,default:()=>f}),d,f,p,m,h,g,_,v,y,b;function x(){return(x=e((()=>{i(),o(),l(),d=n(),f={title:`Icons/SizedIcon`,component:c},p=e=>d.jsx(c,{size:`XS`,name:e.name,color:e.color}),m=e=>d.jsx(c,{size:`S`,name:e.name,color:e.color}),h=e=>d.jsx(c,{size:`M`,name:e.name,color:e.color}),g=e=>d.jsx(c,{size:`L`,name:e.name,color:e.color}),_={options:[a.coralColorSuccessIcon,a.coralColorAccentIcon,a.coralColorDangerIcon,a.coralColorNeutralIcon,a.coralColorWarningIcon],control:{type:`select`,labels:{[a.coralColorSuccessIcon]:`Success`,[a.coralColorAccentIcon]:`Accent`,[a.coralColorDangerIcon]:`Danger`,[a.coralColorNeutralIcon]:`Neutral`,[a.coralColorWarningIcon]:`Warning`}}},v={color:a.coralColorNeutralIcon,name:`pencil`},p.argTypes={name:{options:r.XS,control:{type:`select`}},color:_,size:{table:{disable:!0}}},p.args=v,m.argTypes={name:{options:r.S,control:{type:`select`}},color:_,size:{table:{disable:!0}}},m.args=v,h.argTypes={name:{options:r.M,control:{type:`select`}},color:_,size:{table:{disable:!0}}},h.args=v,g.argTypes={name:{options:r.L,control:{type:`select`}},color:_,size:{table:{disable:!0}}},g.args=v,y=()=>d.jsxs(s,{gap:`XS`,children:[d.jsx(c,{size:`S`,name:`note-pencil`}),d.jsx(c,{size:`M`,name:`note-pencil`}),d.jsx(c,{size:`L`,name:`note-pencil`})]}),b=[`IconXS`,`IconS`,`IconM`,`IconL`,`Example`],p.parameters={...p.parameters,docs:{...p.parameters?.docs,source:{originalSource:`(args: { name: IconNameWithSize<'XS'>; color: string }) => {
+	return <SizedIcon size="XS" name={args.name} color={args.color} />;
+}`,...p.parameters?.docs?.source}}},m.parameters={...m.parameters,docs:{...m.parameters?.docs,source:{originalSource:`(args: { name: IconNameWithSize<'S'>; color: string }) => (
+	<SizedIcon size="S" name={args.name} color={args.color} />
+)`,...m.parameters?.docs?.source}}},h.parameters={...h.parameters,docs:{...h.parameters?.docs,source:{originalSource:`(args: { name: IconNameWithSize<'M'>; color: string }) => (
+	<SizedIcon size="M" name={args.name} color={args.color} />
+)`,...h.parameters?.docs?.source}}},g.parameters={...g.parameters,docs:{...g.parameters?.docs,source:{originalSource:`(args: { name: IconNameWithSize<'L'>; color: string }) => (
+	<SizedIcon size="L" name={args.name} color={args.color} />
+)`,...g.parameters?.docs?.source}}},y.parameters={...y.parameters,docs:{...y.parameters?.docs,source:{originalSource:`() => (
+	<StackHorizontal gap="XS">
+		<SizedIcon size="S" name="note-pencil" />
+		<SizedIcon size="M" name="note-pencil" />
+		<SizedIcon size="L" name="note-pencil" />
+	</StackHorizontal>
+)`,...y.parameters?.docs?.source}}}})))()}export{p as a,m as i,g as n,u as o,h as r,x as s,y as t};

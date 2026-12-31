@@ -1,0 +1,28 @@
+{
+  "components": {
+    "components-actions-file": {
+      "id": "components-actions-file",
+      "name": "Action",
+      "path": "../components/src/Actions/ActionFile/File.stories.jsx",
+      "jsDocTags": {
+        "param": [
+          ""
+        ]
+      },
+      "description": "This component is a component selector which to discover which kind of\naction you want to display to the user.\nThe choice is fully based on the props displayMode\nYou can override the component using props renderer",
+      "reactComponentMeta": {
+        "displayName": "Action",
+        "exportName": "default",
+        "filePath": "/home/runner/work/ui/ui/packages/components/src/Actions/Action/index.js",
+        "description": "This component is a component selector which to discover which kind of\naction you want to display to the user.\nThe choice is fully based on the props displayMode\nYou can override the component using props renderer",
+        "jsDocTags": {
+          "param": [
+            ""
+          ]
+        },
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

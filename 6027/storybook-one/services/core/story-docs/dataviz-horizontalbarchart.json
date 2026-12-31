@@ -1,0 +1,218 @@
+{
+  "components": {
+    "dataviz-horizontalbarchart": {
+      "id": "dataviz-horizontalbarchart",
+      "name": "HorizontalBarChart",
+      "path": "../dataviz/src/components/BarChart/HorizontalBarChart/HorizontalBarChart.stories.tsx",
+      "import": "import { HorizontalBarChart, KeyValueTooltip } from '@talend/react-dataviz';\nimport { action } from 'storybook/actions';\nimport { getHorizontalBarChartTooltip, ValueType } from '../barChart.tooltip';\nimport { ChartStyle } from '../../../types';",
+      "stories": {
+        "dataviz-horizontalbarchart--profile-chart-with-filter": {
+          "id": "dataviz-horizontalbarchart--profile-chart-with-filter",
+          "name": "Profile Chart With Filter",
+          "snippet": "const ProfileChartWithFilter = () => <HorizontalBarChart dataFeature=\"on.bar.click\" onBarClick={action('onClick')} getTooltipContent={entry => (\n\t<KeyValueTooltip entries={getHorizontalBarChartTooltip(entry, ValueType.OCCURRENCES)} />\n)} data={[\n\t{\n\t\tkey: 'Entry fully matching filter',\n\t\tvalue: 2145,\n\t\tfilteredValue: 2145,\n\t},\n\t{\n\t\tkey: 'Entry not matching filter',\n\t\tvalue: 1500,\n\t\tfilteredValue: 0,\n\t},\n\t{\n\t\tkey: 'Entry partially matching filter',\n\t\tvalue: 3200,\n\t\tfilteredValue: 2080,\n\t},\n]} chartStyle={HorizontalBarChart.ChartStyle.VALUE} />;",
+          "template": [
+            "const ProfileChartWithFilter = () => <HorizontalBarChart",
+            {
+              "kind": "attr",
+              "arg": "dataFeature",
+              "text": " dataFeature=\"on.bar.click\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onBarClick",
+              "text": " onBarClick={action('onClick')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "getTooltipContent",
+              "text": " getTooltipContent={entry => (\n\t<KeyValueTooltip entries={getHorizontalBarChartTooltip(entry, ValueType.OCCURRENCES)} />\n)}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={[\n\t{\n\t\tkey: 'Entry fully matching filter',\n\t\tvalue: 2145,\n\t\tfilteredValue: 2145,\n\t},\n\t{\n\t\tkey: 'Entry not matching filter',\n\t\tvalue: 1500,\n\t\tfilteredValue: 0,\n\t},\n\t{\n\t\tkey: 'Entry partially matching filter',\n\t\tvalue: 3200,\n\t\tfilteredValue: 2080,\n\t},\n]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "chartStyle",
+              "text": " chartStyle={HorizontalBarChart.ChartStyle.VALUE}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "dataFeature",
+                "onBarClick",
+                "getTooltipContent",
+                "data",
+                "chartStyle"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        },
+        "dataviz-horizontalbarchart--pattern-chart": {
+          "id": "dataviz-horizontalbarchart--pattern-chart",
+          "name": "Pattern Chart",
+          "snippet": "const PatternChart = () => <HorizontalBarChart dataFeature=\"on.bar.click\" onBarClick={action('onClick')} getTooltipContent={entry => (\n\t<KeyValueTooltip\n\t\tentries={getHorizontalBarChartTooltip(entry, ValueType.OCCURRENCES)}\n\t\tchartStyle={ChartStyle.PATTERN}\n\t/>\n)} data={[\n\t{\n\t\tkey: 'Entry fully matching filter',\n\t\tvalue: 2145,\n\t\tfilteredValue: 2145,\n\t},\n\t{\n\t\tkey: 'Entry not matching filter',\n\t\tvalue: 1500,\n\t\tfilteredValue: 0,\n\t},\n\t{\n\t\tkey: 'Entry partially matching filter',\n\t\tvalue: 3200,\n\t\tfilteredValue: 2080,\n\t},\n]} chartStyle={HorizontalBarChart.ChartStyle.PATTERN} />;",
+          "template": [
+            "const PatternChart = () => <HorizontalBarChart",
+            {
+              "kind": "attr",
+              "arg": "dataFeature",
+              "text": " dataFeature=\"on.bar.click\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onBarClick",
+              "text": " onBarClick={action('onClick')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "getTooltipContent",
+              "text": " getTooltipContent={entry => (\n\t<KeyValueTooltip\n\t\tentries={getHorizontalBarChartTooltip(entry, ValueType.OCCURRENCES)}\n\t\tchartStyle={ChartStyle.PATTERN}\n\t/>\n)}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={[\n\t{\n\t\tkey: 'Entry fully matching filter',\n\t\tvalue: 2145,\n\t\tfilteredValue: 2145,\n\t},\n\t{\n\t\tkey: 'Entry not matching filter',\n\t\tvalue: 1500,\n\t\tfilteredValue: 0,\n\t},\n\t{\n\t\tkey: 'Entry partially matching filter',\n\t\tvalue: 3200,\n\t\tfilteredValue: 2080,\n\t},\n]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "chartStyle",
+              "text": " chartStyle={HorizontalBarChart.ChartStyle.PATTERN}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "dataFeature",
+                "onBarClick",
+                "getTooltipContent",
+                "data",
+                "chartStyle"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        },
+        "dataviz-horizontalbarchart--too-many-bars": {
+          "id": "dataviz-horizontalbarchart--too-many-bars",
+          "name": "Too Many Bars",
+          "snippet": "const TooManyBars = () => <HorizontalBarChart dataFeature=\"on.bar.click\" onBarClick={action('onClick')} getTooltipContent={entry => (\n\t<KeyValueTooltip entries={getHorizontalBarChartTooltip(entry, ValueType.OCCURRENCES)} />\n)} chartStyle={HorizontalBarChart.ChartStyle.VALUE} data={[...Array(10)].flatMap(() => data)} />;",
+          "template": [
+            "const TooManyBars = () => <HorizontalBarChart",
+            {
+              "kind": "attr",
+              "arg": "dataFeature",
+              "text": " dataFeature=\"on.bar.click\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onBarClick",
+              "text": " onBarClick={action('onClick')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "getTooltipContent",
+              "text": " getTooltipContent={entry => (\n\t<KeyValueTooltip entries={getHorizontalBarChartTooltip(entry, ValueType.OCCURRENCES)} />\n)}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "chartStyle",
+              "text": " chartStyle={HorizontalBarChart.ChartStyle.VALUE}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={[...Array(10)].flatMap(() => data)}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "dataFeature",
+                "onBarClick",
+                "getTooltipContent",
+                "chartStyle",
+                "data"
+              ],
+              "text": ""
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `data` could not be resolved statically."
+        },
+        "dataviz-horizontalbarchart--special-values": {
+          "id": "dataviz-horizontalbarchart--special-values",
+          "name": "Special Values",
+          "snippet": "const SpecialValues = () => <HorizontalBarChart dataFeature=\"on.bar.click\" onBarClick={action('onClick')} getTooltipContent={entry => (\n\t<KeyValueTooltip entries={getHorizontalBarChartTooltip(entry, ValueType.OCCURRENCES)} />\n)} chartStyle={HorizontalBarChart.ChartStyle.VALUE} data={[\n\t{\n\t\tkey: 'Bar should be at least 3px long',\n\t\tvalue: 1,\n\t},\n\t{\n\t\tvalue: 50,\n\t\tkey: '',\n\t},\n\t{\n\t\tvalue: 50,\n\t\tkey: '   trailing spaces',\n\t},\n]} />;",
+          "template": [
+            "const SpecialValues = () => <HorizontalBarChart",
+            {
+              "kind": "attr",
+              "arg": "dataFeature",
+              "text": " dataFeature=\"on.bar.click\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onBarClick",
+              "text": " onBarClick={action('onClick')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "getTooltipContent",
+              "text": " getTooltipContent={entry => (\n\t<KeyValueTooltip entries={getHorizontalBarChartTooltip(entry, ValueType.OCCURRENCES)} />\n)}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "chartStyle",
+              "text": " chartStyle={HorizontalBarChart.ChartStyle.VALUE}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={[\n\t{\n\t\tkey: 'Bar should be at least 3px long',\n\t\tvalue: 1,\n\t},\n\t{\n\t\tvalue: 50,\n\t\tkey: '',\n\t},\n\t{\n\t\tvalue: 50,\n\t\tkey: '   trailing spaces',\n\t},\n]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "dataFeature",
+                "onBarClick",
+                "getTooltipContent",
+                "chartStyle",
+                "data"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

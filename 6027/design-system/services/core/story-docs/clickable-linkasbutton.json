@@ -1,0 +1,64 @@
+{
+  "components": {
+    "clickable-linkasbutton": {
+      "id": "clickable-linkasbutton",
+      "name": "LinkAsButton",
+      "path": "../design-system/src/stories/clickable/LinkAsButton.stories.tsx",
+      "import": "import { LinkAsButton } from '@talend/design-system';\nimport { action } from 'storybook/actions';",
+      "stories": {
+        "clickable-linkasbutton--link-as-button-story": {
+          "id": "clickable-linkasbutton--link-as-button-story",
+          "name": "Link As Button Story",
+          "snippet": "const LinkAsButtonStory = () => {\n\treturn <LinkAsButton onClick={action('Button clicked')} icon=\"talend-info-circle\" disabled={false} focusable={false}>Link label</LinkAsButton>;\n};",
+          "template": [
+            "const LinkAsButtonStory = () => {\n\treturn <LinkAsButton",
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": " onClick={action('Button clicked')}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon=\"talend-info-circle\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "focusable",
+              "text": " focusable={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onClick",
+                "icon",
+                "disabled",
+                "focusable",
+                "children"
+              ],
+              "text": ""
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Link label"
+            },
+            "</LinkAsButton>;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

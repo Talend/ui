@@ -1,0 +1,53 @@
+{
+  "components": {
+    "components-form-controls-datepicker-date-range": {
+      "id": "components-form-controls-datepicker-date-range",
+      "name": "DateRange",
+      "path": "../components/src/DateTimePickers/InputDateRangePicker/DateRangePicker.stories.jsx",
+      "import": "import { DateManager, DatePicker, InputDateRangePicker } from '@talend/react-components';",
+      "stories": {
+        "components-form-controls-datepicker-date-range--input": {
+          "id": "components-form-controls-datepicker-date-range--input",
+          "name": "Input",
+          "snippet": "const Input = () => (\n\t<InputDateRangePicker\n\t\tid=\"my-date-picker\"\n\t\tname=\"daterange\"\n\t\tonBlur={action('onBlur')}\n\t\tonChange={action('onChange')}\n\t/>\n);",
+          "template": [
+            "const Input = () => (\n\t<InputDateRangePicker\n\t\tid=\"my-date-picker\"\n\t\tname=\"daterange\"\n\t\tonBlur={action('onBlur')}\n\t\tonChange={action('onChange')}\n\t/>\n);"
+          ]
+        },
+        "components-form-controls-datepicker-date-range--disabled": {
+          "id": "components-form-controls-datepicker-date-range--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n\t<InputDateRangePicker\n\t\tdisabled\n\t\tid=\"my-date-picker\"\n\t\tname=\"daterange\"\n\t\tonBlur={action('onBlur')}\n\t\tonChange={action('onChange')}\n\t/>\n);",
+          "template": [
+            "const Disabled = () => (\n\t<InputDateRangePicker\n\t\tdisabled\n\t\tid=\"my-date-picker\"\n\t\tname=\"daterange\"\n\t\tonBlur={action('onBlur')}\n\t\tonChange={action('onChange')}\n\t/>\n);"
+          ]
+        },
+        "components-form-controls-datepicker-date-range--input-with-min-width": {
+          "id": "components-form-controls-datepicker-date-range--input-with-min-width",
+          "name": "Input With Min Width",
+          "snippet": "const InputWithMinWidth = () => (\n\t<InputDateRangePicker\n\t\tid=\"my-date-picker\"\n\t\tname=\"daterange\"\n\t\tonBlur={action('onBlur')}\n\t\tonChange={action('onChange')}\n\t\tminWidth={250}\n\t/>\n);",
+          "template": [
+            "const InputWithMinWidth = () => (\n\t<InputDateRangePicker\n\t\tid=\"my-date-picker\"\n\t\tname=\"daterange\"\n\t\tonBlur={action('onBlur')}\n\t\tonChange={action('onChange')}\n\t\tminWidth={250}\n\t/>\n);"
+          ]
+        },
+        "components-form-controls-datepicker-date-range--picker": {
+          "id": "components-form-controls-datepicker-date-range--picker",
+          "name": "Picker",
+          "snippet": "const Picker = () => (\n\t<div style={{ border: '1px solid black', width: 320 }}>\n\t\t<DateManager id=\"simple\" onChange={action('onChange', { depth: 3 })}>\n\t\t\t<DatePicker selectedDate={new Date(2019, 9, 24)} endDate={new Date(2019, 9, 30)} />\n\t\t</DateManager>\n\t</div>\n);",
+          "template": [
+            "const Picker = () => (\n\t<div style={{ border: '1px solid black', width: 320 }}>\n\t\t<DateManager id=\"simple\" onChange={action('onChange', { depth: 3 })}>\n\t\t\t<DatePicker selectedDate={new Date(2019, 9, 24)} endDate={new Date(2019, 9, 30)} />\n\t\t</DateManager>\n\t</div>\n);"
+          ]
+        },
+        "components-form-controls-datepicker-date-range--inline": {
+          "id": "components-form-controls-datepicker-date-range--inline",
+          "name": "Inline",
+          "snippet": "const Inline = () => (\n\t<InputDateRangePicker\n\t\tid=\"my-date-picker\"\n\t\tname=\"daterange\"\n\t\tonBlur={action('onBlur')}\n\t\tonChange={action('onChange')}\n\t\tinline\n\t/>\n);",
+          "template": [
+            "const Inline = () => (\n\t<InputDateRangePicker\n\t\tid=\"my-date-picker\"\n\t\tname=\"daterange\"\n\t\tonBlur={action('onBlur')}\n\t\tonChange={action('onChange')}\n\t\tinline\n\t/>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
